@@ -8,7 +8,14 @@ Ein Nachschlagewerk für Lehrkräfte an bayerischen Berufsschulen: Wo stecken Kl
 
 Herausgeber und Ansprechpartner: Simon Dümig, StR an der Berufsschule 1 Aschaffenburg, Juryvorsitz Klimaschule Bayern. Er liefert nach und nach Rahmenlehrpläne und Ausbildungsordnungen, Claude Code arbeitet sie als neuen Beruf ein. Ziel sind langfristig alle rund 275 Ausbildungsberufe (in Wellen, nicht auf einmal).
 
-Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon). Liegt dessen Code in `referenz/gymnasium/`, dort Design und Bedienlogik abschauen.
+Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon). Sein kompletter Code liegt in `referenz/gymnasium/`, Hinweise zur Übernahme in `referenz/README.md`. Design und Bedienlogik dort abschauen, den Ordner aber nie verlinken oder ausliefern.
+
+## Stand
+
+- Erster Beruf erfasst: `data/berufe/elektroniker-betriebstechnik.json` (Jgst. 11 bis 13 aus der bayerischen LPR 2018, Jgst. 10 fehlt noch).
+- Quellen mit Textauszug liegen in `quellen/`. Für Fundstellen immer die `.txt` nutzen, die PDF nur für Scans (Anhang).
+- Offene Punkte für Simon: `docs/OFFEN.md`. Neue Unsicherheiten dort ergänzen.
+- Die Website selbst (`index.html`, `assets/`) ist noch ein Platzhalter. Nächster Schritt ist `docs/ZIEL.md`.
 
 ## Technische Regeln
 
@@ -52,8 +59,8 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 
 ## Arbeitsablauf: neuer Beruf
 
-1. Simon legt den Plan (PDF) in `quellen/` ab oder hängt ihn im Chat an. `quellen/` ist per `.gitignore` vom Repo ausgeschlossen, im JSON steht nur der Link zur offiziellen Quelle.
-2. Lernfelder mit Titel, Jahr und Zeitrichtwert vollständig erfassen, auch solche ohne Klimabezug.
+1. Simon legt den Plan (PDF) in `quellen/` ab oder hängt ihn im Chat an. Mit `pdftotext -layout` einen Textauszug daneben legen. Benennung siehe `quellen/README.md`.
+2. Lernfelder mit Fach, Jahrgangsstufe, Zeitrichtwert und fpL vollständig erfassen, auch solche ohne Klimabezug. Aufgeteilte Lernfelder als zwei Einträge mit `teil`. Stundentafel und berufsbezogene Vorbemerkungen (`uebergreifend`) nicht vergessen.
 3. Bezüge suchen und einstufen, Fundstelle notieren.
 4. Pro Lernfeld mit Bezug ein bis drei Unterrichtsideen, aufbauend.
 5. Datei `data/berufe/<id>.json` nach `docs/DATENMODELL.md` anlegen, Eintrag in `data/berufe.json` ergänzen.

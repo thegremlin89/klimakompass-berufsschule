@@ -1,0 +1,1037 @@
+Bayerisches Staatsministerium
+für Unterricht und Kultus
+
+
+
+
+                                Lehrplanrichtlinien für die
+                                Berufsschule
+
+                                Fachklassen
+                                Elektroniker für Betriebstechnik
+                                Elektronikerin für Betriebstechnik
+
+
+
+
+                                Jahrgangsstufen 11 bis 13
+
+
+
+
+Oktober 2018
+BAYERISCHES STAATSMINISTERIUM FÜR UNTERRICHT UND KULTUS
+
+
+
+
+Lehrplanrichtlinien für die Berufsschule
+
+Fachklassen
+Elektroniker für Betriebstechnik
+Elektronikerin für Betriebstechnik
+
+
+Unterrichtsfächer:   Installations- und Energietechnik
+                     System- und Gerätetechnik
+                     Steuerungstechnik
+                     Betriebstechnik
+
+
+
+
+Jahrgangsstufen 11 bis 13
+
+
+
+
+Oktober 2018
+Die Lehrplanrichtlinien wurden mit Verfügung vom 22.10.2018 (AZ VI.3-BS9410.0-1/8/1) für ver-
+bindlich erklärt und gelten beginnend mit der Jahrgangsstufe 11 ab dem Schuljahr 2018/19.
+
+Herausgeber:
+Staatsinstitut für Schulqualität und Bildungsforschung, Schellingstr. 155, 80797 München,
+Telefon 089 2170-2211, Telefax 089 2170-2215
+Internet: www.isb.bayern.de
+Einführung                                         Elektroniker/-in für Betriebstechnik
+
+INHALTSVERZEICHNIS
+
+EINFÜHRUNG                                                                    SEITE
+
+1   Bildungs- und Erziehungsauftrag der Berufsschule                               1
+2   Leitgedanken für den Unterricht an Berufsschulen                               2
+3   Verbindlichkeit der Lehrplanrichtlinien                                        2
+4   Ordnungsmittel und Stundentafeln                                               3
+5   Übersicht über die Fächer und Lernfelder                                       6
+6   Berufsbezogene Vorbemerkungen                                                  7
+
+
+
+LEHRPLANRICHTLINIEN
+
+Jahrgangsstufe 11
+Installations- und Energietechnik                                                10
+System -und Gerätetechnik                                                        12
+Steuerungstechnik                                                                14
+
+Jahrgangsstufe 12/13
+Installations- und Energietechnik                                                16
+System -und Gerätetechnik                                                        17
+Steuerungstechnik                                                                18
+Betriebstechnik                                                                  20
+
+
+ANHANG
+
+Mitglieder der Lehrplankommission                                                22
+Verordnung über die Berufsausbildung
+Einführung                                           Elektroniker/-in für Betriebstechnik
+
+EINFÜHRUNG
+1 Bildungs- und Erziehungsauftrag der Berufsschule
+   Die Berufsschule hat gemäß Art. 11 des Bayerischen Gesetzes über das Erzie-
+   hungs- und Unterrichtswesen (BayEUG) die Aufgabe, den Schülerinnen und
+   Schülern berufliche und allgemein bildende Lerninhalte unter besonderer Berück-
+   sichtigung der Anforderungen der Berufsausbildung zu vermitteln. Die Berufs-
+   schule und die Ausbildungsbetriebe erfüllen dabei in der dualen Berufsausbildung
+   einen gemeinsamen Bildungsauftrag.
+
+   Zentrales Ziel von Berufsschule ist es, die Entwicklung umfassender berufsbezo-
+   gener und berufsübergreifender Handlungskompetenz zu fördern. Damit werden
+   die Schülerinnen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf
+   sowie zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökono-
+   mischer und ökologischer Verantwortung, insbesondere vor dem Hintergrund sich
+   wandelnder Anforderungen, befähigt.
+   Das schließt die Förderung der Kompetenzen der jungen Menschen
+   - zur persönlichen und strukturellen Reflexion,
+   - zum lebensbegleitenden Lernen,
+   - zur beruflichen sowie individuellen Flexibilität und Mobilität im Hinblick auf das
+     Zusammenwachsen Europas
+    ein.
+
+   Um ihren Bildungsauftrag zu erfüllen, muss die Berufsschule ein differenziertes
+   Bildungsangebot gewährleisten, das
+   - in didaktischen Planungen für das Schuljahr mit der betrieblichen Ausbildung
+     abgestimmte handlungsorientierte Lernarrangements entwickelt,
+   - einen inklusiven Unterricht mit entsprechender individueller Förderung vor
+     dem Hintergrund unterschiedlicher Erfahrungen, Fähigkeiten und Begabungen
+     aller Schülerinnen und Schüler ermöglicht,
+   - für Gesunderhaltung sowie spezifische Unfallgefahren in Beruf, für Privatleben
+     und Gesellschaft sensibilisiert,
+   - Perspektiven unterschiedlicher Formen von Beschäftigung einschließlich un-
+     ternehmerischer Selbstständigkeit aufzeigt, um eine selbstverantwortliche Be-
+     rufs- und Lebensplanung zu unterstützen,
+   - an den relevanten wissenschaftlichen Erkenntnissen und Ergebnissen im Hin-
+     blick auf Kompetenzentwicklung und Kompetenzfeststellung ausgerichtet ist.
+
+
+
+
+                                                                                  Seite 1
+Einführung                                           Elektroniker/-in für Betriebstechnik
+
+2 Leitgedanken für den Unterricht an Berufsschulen
+   Die Umsetzung kompetenz- und lernfeldorientierter Lehrpläne hat zum Ziel, die
+   Handlungskompetenz der Schülerinnen und Schüler zu fördern. Unter Hand-
+   lungskompetenz wird hier die Bereitschaft und Befähigung des Einzelnen, sich in
+   beruflichen, gesellschaftlichen und privaten Situationen sachgerecht durchdacht,
+   sowie individuell und sozial verantwortlich zu verhalten, verstanden.
+
+   Ziel eines auf Handlungskompetenz ausgerichteten Unterrichts ist es, dass die
+   Schülerinnen und Schüler die Bereitschaft und Befähigung entwickeln, auf der
+   Grundlage fachlichen Wissens und Könnens, Aufgaben und Probleme zielorien-
+   tiert, sachgerecht, methodengeleitet und selbstständig zu lösen und das Ergebnis
+   zu beurteilen (Fachkompetenz).
+   Des Weiteren sind stets die Entwicklung ihrer Persönlichkeit sowie die Entfaltung
+   ihrer individuellen Begabungen und Lebenspläne im Fokus des Unterrichts. Dabei
+   werden Wertvorstellungen wie Selbstständigkeit, Kritikfähigkeit, Selbstvertrauen,
+   Zuverlässigkeit, Verantwortungs- und Pflichtbewusstsein vermittelt und entspre-
+   chende Eigenschaften entwickelt (Selbstkompetenz).
+   Die Bereitschaft und Fähigkeit, soziale Beziehungen zu leben und zu gestalten,
+   Zuwendung und Spannungen zu erfassen und zu verstehen sowie sich mit ande-
+   ren rational und verantwortungsbewusst auseinanderzusetzen und zu verständi-
+   gen, müssen ebenfalls im Unterricht gefördert und unterstützt werden (Sozial-
+   kompetenz).
+   Der Erwerb beruflicher Handlungskompetenz als maßgebende Zielsetzung beruf-
+   licher Bildung bedingt auch, die mittelbaren Auswirkungen der weiter voranschrei-
+   tenden Digitalisierung im Unterricht zu berücksichtigen. Dabei sind die Kompeten-
+   zen im Umgang mit digitalen Medien als Querschnittskompetenzen zu betrachten,
+   die an Berufsschulen als integraler Bestandteil einer umfassenden Handlungs-
+   kompetenz erworben werden.
+
+
+
+3 Verbindlichkeit der Lehrplanrichtlinien
+   Die Ziele und Inhalte der Lehrplanrichtlinien bilden zusammen mit den Prinzipien
+   des Grundgesetzes für die Bundesrepublik Deutschland, der Verfassung des
+   Freistaates Bayern und des Bayerischen Gesetzes über das Erziehungs- und Un-
+   terrichtswesen die verbindliche Grundlage für den Unterricht und die Erziehungs-
+   arbeit. Im Rahmen dieser Bindung trifft die Lehrkraft ihre Entscheidungen in pä-
+   dagogischer Verantwortung.
+
+   Die Reihenfolge der Lernfelder der Lehrplanrichtlinien innerhalb einer Jahrgangs-
+   stufe ist nicht verbindlich, sie ergibt sich aus der gegenseitigen Absprache der
+   Lehrkräfte zur Unterrichtsplanung. Die Zeitrichtwerte der Lernfelder sind als Orien-
+   tierungshilfe gedacht.
+
+
+
+
+                                                                                  Seite 2
+Einführung                                                     Elektroniker/-in für Betriebstechnik
+
+4 Ordnungsmittel und Stundentafeln
+    Ordnungsmittel
+
+    Den Lehrplanrichtlinien1 liegen der Rahmenlehrplan für den Ausbildungsberuf
+    Elektroniker für Betriebstechnik/Elektronikerin für Betriebstechnik – Beschluss der
+    Kultusministerkonferenz vom 16.05.2003 i.d.F. vom 23.02.2018 – und die Verord-
+    nung über die Berufsausbildung in den industriellen Elektroberufen vom
+    03.07.2003 (BGBl. I S. 1144 ff.)2,3 zugrunde.
+
+    Der Ausbildungsberuf Elektroniker für Betriebstechnik/Elektronikerin für Betriebs-
+    technik ist dem Berufsfeld Elektrotechnik zugeordnet. Die Ausbildungszeit beträgt
+    dreieinhalb Jahre.
+
+
+
+
+_______________
+1
+  Lehrplanrichtlinien unterscheiden sich von herkömmlichen Lehrplänen darin, dass die Lernfelder aus
+den KMK-Rahmenlehrplänen im Wesentlichen unverändert übernommen werden.
+2
+  Durch die Novellierung der Verordnung über die Berufsausbildung in den industriellen Elektroberufen
+anlässlich der Überführung der Prüfungsform "gestreckte Abschlussprüfung" in Dauerrecht vom
+24.07.2007 (BGBl. I S. 1678) sind keine Änderungen im Rahmenlehrplan der Kultusministerkonferenz
+erforderlich geworden.
+3
+  Aufgrund der Zweiten Verordnung zur Änderung der Verordnung über die Berufsausbildung in den
+industriellen Elektroberufen vom 07.06.2018 (BGBl. I S. 678) ist der Rahmenlehrplan hinsichtlich der
+Thematik „Digitalisierung der Arbeit, Datenschutz und Informationssicherheit“ angepasst worden.
+
+
+                                                                                             Seite 3
+Einführung                                               Elektroniker/-in für Betriebstechnik
+
+      Stundentafeln
+      Den Lehrplanrichtlinien liegen die folgenden Stundentafeln zugrunde:
+
+
+    Ausbildungsberuf                          Elektroniker/-in für Betriebstechnik
+
+    Unterrichtsform                                    Einzeltagesunterricht
+
+                                            1,5 Tage              1 Tag             1 Tag
+
+                           Jahrgangsstufe
+                                              11                   12                134
+    Fach
+
+    Allgemeinbildender Unterricht
+
+    Religionslehre                             1                    1                  1
+
+    Deutsch                                    1                    1                  1
+
+    Politik und Gesellschaft                   1                    1                  1
+
+    Fachlicher Unterricht
+
+    Installations- und Energietechnik          3                    1                  1
+
+    System- und Gerätetechnik                 2,5                   1                  -
+
+    Steuerungstechnik                         3,5                   2                  1
+
+    Betriebstechnik                            -                    2                  4
+
+    Englisch                                   1                    -                  -
+
+    Summe                                     13                    9                  9
+
+Ggf. wird die Stundentafel durch Wahlunterricht gemäß BSO in der jeweiligen Fassung er-
+gänzt.
+
+
+
+
+_______________
+4
+    12 Unterrichtstage in Jgst. 13
+
+
+                                                                                      Seite 4
+Einführung                                               Elektroniker/-in für Betriebstechnik
+
+
+ Ausbildungsberuf                             Elektroniker/-in für Betriebstechnik
+
+ Unterrichtsform                                        Blockunterricht
+
+                                    12 Blockwochen      12 Blockwochen       2 Blockwochen
+
+                   Jahrgangsstufe
+                                          11                   12                    13
+ Fach
+
+ Allgemeinbildender Unterricht
+
+ Religionslehre                           3                     3                    3
+
+ Deutsch                                  3                     3                    3
+
+ Politik und Gesellschaft                 3                     3                    3
+
+ Sport                                    2                     2                    2
+
+ Fachlicher Unterricht
+ Installations- und Energie-
+                                          8                     6                    6
+ technik
+ System- und Gerätetechnik                7                     4                    4
+
+ Steuerungstechnik                        11                    7                    7
+
+ Betriebstechnik                          -                     9                    9
+
+ Englisch                                 2                     2                    2
+
+ Summe                                    39                   39                    39
+
+Ggf. wird die Stundentafel durch Wahlunterricht gemäß BSO in der jeweiligen Fassung er-
+gänzt.
+
+
+
+
+                                                                                          Seite 5
+Einführung                                                   Elektroniker/-in für Betriebstechnik
+
+5 Übersicht über die Fächer und Lernfelder5
+Jahrgangsstufe 11
+
+    Fächer und Lernfelder                                                   Zeitrichtwerte
+    Nr.                                                                      in Stunden
+    Installations- und Energietechnik                                                    96
+          Elektroenergieversorgung und Sicherheit von Betriebsmitteln
+    5                                                                         84
+          gewährleisten
+    10    Energietechnische Anlagen errichten und in Stand halten             12
+    System- und Gerätetechnik                                                            84
+    6     Geräte und Baugruppen in Anlagen analysieren und prüfen             60
+         Gebäudetechnische Anlagen ausführen und in Betrieb
+    9                                                                         24
+         nehmen
+    Steuerungstechnik                                                                    132
+    7     Steuerungen für Anlagen programmieren und realisieren               72
+    8     Antriebssysteme auswählen und integrieren                           60
+
+
+
+Jahrgangsstufe 12/13
+
+
+    Fächer und Lernfelder                                                   Zeitrichtwerte
+    Nr.                                                                      in Stunden
+    Installations- und Energietechnik                                                    84
+    10    Energietechnische Anlagen errichten und in Stand halten             84
+    System- und Gerätetechnik                                                            56
+          Gebäudetechnische Anlagen ausführen und in Betrieb
+    9                                                                         56
+          nehmen
+    Steuerungstechnik                                                                    98
+          Automatisierte Anlagen in Betrieb nehmen und in Stand
+    11                                                                        98
+          halten
+    Betriebstechnik                                                                      126
+    12    Elektrotechnische Anlagen planen und realisieren                    70
+    13    Elektrotechnische Anlagen in Stand halten und ändern                56
+
+
+
+
+_______________
+5
+ Die Ziffern der ersten Spalte verweisen auf die Nummerierung der Lernfelder gem. KMK-
+Rahmenlehrplan.
+
+
+                                                                                           Seite 6
+Einführung                                          Elektroniker/-in für Betriebstechnik
+
+6 Berufsbezogene Vorbemerkungen
+   Die Lernfelder orientieren sich an den Arbeits- und Produktionsprozessen in der
+   betrieblichen Realität, insbesondere in den beruflichen Handlungsfeldern Installa-
+   tions- und Energietechnik, System- und Gerätetechnik, Steuerungstechnik sowie
+   Betriebstechnik.
+
+   Die Ableitung von Inhalten zur Konkretisierung der einzelnen Kompetenzen liegt
+   im Ermessen der Lehrkraft bzw. des Lehrerteams und orientiert sich an den je-
+   weils gewählten exemplarischen Lern- und Handlungssituationen. Regionale As-
+   pekte sowie aktuelle Entwicklungen und Einsatzschwerpunkte des Berufs sollten
+   dabei angemessen Berücksichtigung finden.
+
+   Die Förderung und Anwendung von Kompetenzen in den Bereichen Arbeitssi-
+   cherheit, Gesundheits- und Umweltschutz sowie Digitalisierung der Arbeit, Daten-
+   schutz und Informationssicherheit sind durchgängige Ziele aller Lernfelder.
+
+   Das Üben und Vertiefen von mathematischen, zeichnerischen und naturwissen-
+   schaftlichen Grundkenntnissen und -fertigkeiten müssen während der gesamten
+   Ausbildung in ausreichendem Maße sichergestellt sein. SI-Einheiten, gesetzliches
+   Regelwerk, Normen bzw. technische Vorschriften sind durchgehend anzuwenden.
+
+   Auf sachgerechte Dokumentation sowie eine mediale Aufbereitung und Präsenta-
+   tion der Arbeits- und Lernergebnisse durch die Schülerinnen und Schüler auch
+   unter Zuhilfenahme zeitgemäßer Informations- und Kommunikationstechnologien
+   ist besonders zu achten. In diesem Zusammenhang sollte das Unterrichtsfach
+   Deutsch an geeigneter Stelle einbezogen werden.
+
+   Die fremdsprachlichen Kompetenzen und Inhalte sind sowohl in die Lernfelder in-
+   tegriert als auch im Fach Englisch enthalten.
+
+   Zur Veranschaulichung der fachlichen Kenntnisse sowie zur Einübung von Fertig-
+   keiten sind Stundenanteile in den jeweiligen Lernfeldern ausgewiesen, um
+   exemplarisch fachpraktische Lerninhalte (fpL) vermitteln zu können.
+
+   Die Gegenstände des Teiles 1 der Abschlussprüfung sind in den Zielen und Inhal-
+   ten der Lernfelder 1 bis 6 berücksichtigt.
+
+   Der ganzheitliche und integrative Ansatz der Abschlussprüfung spiegelt sich ins-
+   besondere in den Kompetenzerweiterungen im siebenten Ausbildungshalbjahr
+   wider. Die Lernfelder des siebenten Ausbildungshalbjahres berücksichtigen ins-
+   besondere die beruflichen Einsatzgebiete in ihrer komplexen Projekt-
+   Aufgabenstellung. Diese komplexen Aufgabenstellungen ermöglichen es einer-
+   seits, bereits vermittelte Kompetenzen und Qualifikationen zusammenfassend
+   und projektbezogen zu nutzen und zu vertiefen und andererseits, zusätzliche ein-
+   satzgebietsspezifische Ziele und Inhalte in Abstimmung und Zusammenarbeit mit
+   den Ausbildungsbetrieben zu erschließen.
+
+
+
+                                                                                 Seite 7
+Einführung                                          Elektroniker/-in für Betriebstechnik
+
+   Die Schülerinnen und Schüler
+
+     arbeiten und kommunizieren im Rahmen der beruflichen Tätigkeit inner- und
+      außerbetrieblich sowie interdisziplinär mit anderen Personen, auch aus ande-
+      ren Kulturkreisen. Sie arbeiten darüber hinaus teamorientiert und wenden ak-
+      tuelle Kommunikationsmittel auch im virtuellen Raum an;
+     berücksichtigen die mit der Digitalisierung der Arbeit verbundene Daten- und
+      Informationssicherheit;
+     beraten und betreuen Kunden, analysieren Kundenanforderungen zur Konzep-
+      tion von elektrotechnischen Systemen und Anlagen;
+     beachten Normen und Vorschriften, nutzen technische Regelwerke und Best-
+      immungen, Datenblätter und Beschreibungen, Betriebsanleitungen und andere
+      berufstypische Informationen, auch in audiovisueller und virtueller Form, sowie
+      in englischer Sprache;
+     nutzen aktuelle Informations- und Kommunikationssysteme zur Beschaffung
+      von Informationen, Bearbeitung von Aufträgen und Projekten, Dokumentation
+      und Präsentation der Arbeitsergebnisse;
+     beschreiben die Funktionsweise, Produktions- und Organisationsabläufe sowie
+      die Einbindung von Cyber-Physischen-Systemen, auch unter Berücksichtigung
+      logistischer Prozessschritte;
+     konzipieren auch rechnergestützt Änderungen und Erweiterungen elektrotech-
+      nischer Systeme und Anlagen;
+     führen auch softwaregestützt technische Berechnungen zur Konzeption elekt-
+      rotechnischer Systeme und Anlagen sowie Berechnungen zur Kostenkalkulati-
+      on durch;
+     planen und steuern Arbeitsabläufe beim Einrichten und Abräumen von Ar-
+      beitsplätzen/Baustellen; organisieren und überwachen die Arbeit von anderen
+      Gewerken und Dienstleistern, kontrollieren, dokumentieren und bewerten Ar-
+      beitsergebnisse;
+     beachten bei der Planung und Durchführung der Arbeit ergonomische, öko-
+      nomische, ökologische und gesellschaftliche Aspekte; sie minimieren durch
+      Verwendung geeigneter Materialien, verantwortungsbewusstes Handeln und
+      Beachtung von Vorschriften des Umweltschutzes negative Auswirkungen des
+      Arbeitsprozesses auf die Umwelt;
+     programmieren und konfigurieren Systeme normkonform auch unter Zuhilfen-
+      ahme intelligenter Sensorik und Aktorik,
+     prüfen die Funktion und die Sicherheitseinrichtungen;
+     installieren/montieren Leitungsführungssysteme, Informations- und Energielei-
+      tungen einschließlich allgemeiner Versorgungsleitungen;
+     installieren Automatisierungssysteme, Maschinen und Antriebssysteme, rich-
+      ten diese ein und vernetzen sie miteinander unter Berücksichtigung der aktuel-
+      len Standards;
+     erweitern Teilsysteme zu Automatisierungssystemen unter Verwendung ge-
+      eigneter Schnittstellen und Protokolle;
+     berücksichtigen die informationstechnischen Schutzziele Verfügbarkeit, Integri-
+      tät, Vertraulichkeit und Authentizität;
+
+
+
+
+                                                                                 Seite 8
+Einführung                                         Elektroniker/-in für Betriebstechnik
+
+     wenden Normen, Vorschriften und Regeln zur Sicherung der Produktqualität
+      an, sichern die störungsfreie Arbeit von Anlagen und Systemen und tragen zur
+      ständigen Verbesserung der Arbeitsabläufe bei;
+     entwickeln Vorgehensweisen für die Inbetriebnahme und Optimierung von
+      elektrotechnischen Systemen und Anlagen auch auf virtueller Ebene;
+     prüfen die Schutzmaßnahmen;
+     übernehmen und übergeben Anlagen, weisen Nutzer in die Bedienung ein und
+      erbringen Serviceleistungen;
+     wenden Programme und Systeme zur Erfassung, Verarbeitung, Visualisierung
+      und Analyse prozessbezogener Daten an und nutzen diese zur Fehlersuche,
+      Verlaufsoptimierung und Anlagensimulation;
+     überwachen und warten Anlagen unter Zuhilfenahme von vorliegenden Fehler-
+      und Prozessdaten, führen regelmäßige Prüfungen durch, analysieren Störun-
+      gen, leiten Sofortmaßnahmen ein und setzen Anlagen in Stand.
+
+
+
+
+                                                                                Seite 9
+Lehrplanrichtlinien                                Elektroniker/-in für Betriebstechnik
+
+LEHRPLANRICHTLINIEN
+INSTALLATIONS- UND ENERGIETECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                     84 Std.
+Elektroenergieversorgung und Sicherheit                                fpL 24 Std.
+von Betriebsmitteln gewährleisten
+
+Zielformulierung
+Die Schülerinnen und Schüler planen die Elektroenergieversorgung für Be-
+triebsmittel und Anlagen. Sie analysieren und klassifizieren Möglichkeiten der
+Elektroenergieversorgung nach funktionalen, ökonomischen und ökologi-
+schen Aspekten.
+
+Die Schülerinnen und Schüler dimensionieren Anlagen unter Berücksichtigung von
+Netzsystemen und Schutzmaßnahmen. Dazu wählen sie Komponenten der Anlagen
+aus, bemessen diese und erstellen Schaltpläne unter Nutzung von Fachliteratur,
+Datenblättern und Gerätebeschreibungen, auch in audiovisueller und virtueller Form
+sowie in englischer Sprache.
+
+Die Schülerinnen und Schüler kontrollieren bei Errichtung, Inbetriebnahme und In-
+standhaltung von Anlagen der Elektroenergieversorgung und bei Betriebsmitteln die
+Einhaltung von Normen, Vorschriften und Regeln zum Schutz gegen elektrischen
+Schlag, zum Arbeitsschutz und zur Unfallverhütung.
+
+Die Schülerinnen und Schüler prüfen ortsfeste und ortsveränderliche elektrische Be-
+triebsmittel und nehmen diese in Betrieb. Sie protokollieren Betriebswerte und Prü-
+fergebnisse und ordnen diese in eine Dokumentation ein.
+Die Schülerinnen und Schüler weisen die Nutzer in das Betreiben der Anlagen ein.
+
+Inhalte:
+Schalt- und Verteilungsanlagen
+Umweltverträglichkeit
+Spannungsebenen
+Wechsel- und Drehstromsystem
+Netzsysteme
+Schutzeinrichtungen
+Mess- und Prüfmittel
+Prüfprotokolle
+Schutzklassen, Isolationsklassen
+Schutzarten
+Nutzereinweisung
+
+
+
+
+                                                                               Seite 10
+Lehrplanrichtlinien                                 Elektroniker/-in für Betriebstechnik
+
+INSTALLATIONS- UND ENERGIETECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                      12 Std.
+Energietechnische Anlagen errichten und
+in Stand halten
+
+Zielformulierung
+Die Schülerinnen und Schüler analysieren Kundenaufträge zur Errichtung von
+Energieversorgungsanlagen und planen die Auftragsabwicklung in Abstim-
+mung mit allen am Prozess Beteiligten.
+
+Die Schülerinnen und Schüler beschaffen auftragsbezogene Informationen über
+Aufbau und Betriebsverhalten von Niederspannungsschaltanlagen und bewerten
+das Zusammenwirken der Komponenten. Sie planen die Arbeitsschritte und treffen
+Entscheidungen zur Arbeitsorganisation, um die Montage und Installation zielgerich-
+tet und zeitökonomisch durchzuführen. Dabei berücksichtigen sie insbesondere die
+Einhaltung der Sicherheitsregeln, Unfallverhütungsvorschriften und Umweltschutz-
+bestimmungen.
+
+Die Schülerinnen und Schüler kontrollieren und bewerten Arbeitsabläufe und Ar-
+beitsergebnisse nach ökonomischen, ökologischen und sicherheitstechnischen As-
+pekten.
+Bei der Inbetriebnahme setzen sie Mess- und Prüfverfahren ein und nehmen erfor-
+derliche Einstellungen und Veränderungen vor.
+
+Die Schülerinnen und Schüler führen fristgerecht Wiederholungsprüfungen durch,
+lokalisieren und beurteilen Betriebsstörungen. Sie besprechen mit den Beteiligten
+Lösungswege zur Beseitigung der Fehler und beheben zielgerichtet Störungen.
+Die Schülerinnen und Schüler dokumentieren alle Arbeitsabläufe und die Verände-
+rungen der Anlagen.
+
+Inhalte:
+Leitungen und Leitungsnetze
+Schaltanlagen
+Schutzeinrichtungen für elektrische Netze
+Netzarten
+Dezentrale und intelligente Energieversorgungssysteme
+Energietechnische Anlagen in Gebäuden, in besonderen Räumen und im Freien
+Kompensation
+Messwert- und Datenerfassung, Verarbeitung und Auswertung
+Fehlerarten und Methoden der Fehlersuche
+Recycling und Entsorgung
+
+
+
+
+                                                                                Seite 11
+Lehrplanrichtlinien                                 Elektroniker/-in für Betriebstechnik
+
+SYSTEM- UND GERÄTETECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                      60 Std.
+Geräte und Baugruppen in Anlagen                                        fpL 12 Std.
+analysieren und prüfen
+
+Zielformulierung
+Die Schülerinnen und Schüler planen und organisieren nach Kundenanforde-
+rungen Änderungs- und Instandsetzungsaufträge an Geräten und Baugruppen
+von Anlagen und legen Arbeitsschritte zur Durchführung von Arbeitsaufträgen
+fest.
+Die Schülerinnen und Schüler analysieren Geräte, Baugruppen sowie Wirkungszu-
+sammenhänge zwischen den Komponenten der Anlage. Dabei nutzen sie Fachlite-
+ratur, Datenblätter und Gerätebeschreibungen, auch in audiovisueller und virtueller
+Form sowie in englischer Sprache. Sie bestimmen Funktion und Betriebsverhalten
+von Baugruppen der Anlage.
+Die Schülerinnen und Schüler nehmen Messwerte und Signalverläufe auf und beur-
+teilen diese im Hinblick auf eine betriebssichere Funktion der Geräte und Baugrup-
+pen.
+Die Schülerinnen und Schüler grenzen Fehler systematisch ein und beseitigen Stö-
+rungen in den Komponenten der Anlage. Sie führen Änderungs- und Instandset-
+zungsarbeiten an Geräten und Baugruppen durch, kontrollieren und prüfen diese.
+Die Schülerinnen und Schüler wenden Normen, Vorschriften und Regeln für die Än-
+derung und Instandsetzung von Geräten und Baugruppen an und beachten die
+Bestimmungen des Arbeits- und Umweltschutzes.
+Die Schülerinnen und Schüler erstellen rechnergestützt technische Unterlagen für
+die Dokumentation der Änderungs- oder Instandsetzungsarbeit. Sie begründen, prä-
+sentieren und bewerten die Arbeitsergebnisse.
+Inhalte:
+Betriebs- und Gebrauchsanleitungen
+Methoden der Schaltungsanalyse
+Analoge und digitale Baugruppen
+Schaltungstechnische Standardlösungen
+Methoden der Fehlereingrenzung
+Simulationssoftware
+Mess- und Prüfverfahren
+Prüfvorschriften, Prüfprotokolle
+Technische Schaltungsunterlagen
+Arbeitsschutz, Gesundheitsschutz
+Elektromagnetische Verträglichkeit (EMV)
+Gesprächsführung, Gesprächsprotokollierung
+aktuelle Kommunikationsmedien und -formen
+
+
+
+                                                                                Seite 12
+Lehrplanrichtlinien                                  Elektroniker/-in für Betriebstechnik
+
+SYSTEM- UND GERÄTETECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                       24 Std.
+Gebäudetechnische Anlagen ausführen und
+in Betrieb nehmen
+
+Zielformulierung
+Die Schülerinnen und Schüler planen die Auftragsabwicklung für elektrische
+Anlagen der Gebäudetechnik unter technischen und zeitlichen Vorgaben. Sie
+koordinieren ihre Zeit- und Arbeitsplanung im Team und in Abstimmung mit
+anderen Gewerken. Die Schülerinnen und Schüler überprüfen ihre Entschei-
+dungen auf Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit.
+Die Schülerinnen und Schüler analysieren, erweitern, errichten und konfigurieren
+Systeme der Gebäudetechnik unter Einschluss von Kommunikationssystemen. Sie
+beachten dabei die Daten- und Informationssicherheit und beziehen bei der Projek-
+tierung die Visualisierung mit ein.
+Die Schülerinnen und Schüler prüfen die fertig gestellten Anlagen der Gebäude-
+technik, nehmen diese in Betrieb und weisen die Nutzer ein.
+Die Schülerinnen und Schüler überwachen Systeme der Gebäudetechnik, grenzen
+bei Störungen Fehler systematisch ein und ergreifen Maßnahmen zu deren Behe-
+bung. Dabei wenden sie Diagnosesysteme an und interpretieren Funktions- und
+Fehlerprotokolle. Sie nutzen Reklamationen zur Verbesserung von Anlagen und
+Dienstleistungen.
+Die Schülerinnen und Schüler beachten Sicherheits- und Brandschutzvorschriften
+und legen Maßnahmen zu deren Einhaltung fest.
+Die Schülerinnen und Schüler bearbeiten und erstellen die für den Betrieb von Anla-
+gen not-wendigen Serviceunterlagen. Dabei nutzen sie branchenübliche Software.
+Die Schülerinnen und Schüler verwenden Fachliteratur, Produktdatenbanken, Gerä-
+te- und Anlagenbeschreibungen, auch in englischer Sprache.
+Inhalte:
+Kundenberatung
+Materialdisposition und Kalkulation
+Licht- und Beleuchtungstechnik
+Gefahren- und Brandmeldeanlagen
+Kommunikationsanlagen
+informationstechnische Schutzziele Verfügbarkeit, Integrität, Vertraulichkeit und Au-
+thentizität
+Blitzschutz
+Gebäudesystemtechnik und deren Komponenten
+Lastmanagement
+Visualisierungssoftware
+Normen, Vorschriften und Regeln
+
+
+
+
+                                                                                 Seite 13
+Lehrplanrichtlinien                                Elektroniker/-in für Betriebstechnik
+
+STEUERUNGSTECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                     72 Std.
+Steuerungen für Anlagen programmieren                                  fpL 24 Std.
+und realisieren
+
+Zielformulierung
+Die Schülerinnen und Schüler planen Steuerungen für Anlagen. Sie analysie-
+ren Steuerungen bestehender Anlagen, um diese an veränderte Kundenanfor-
+derungen anzupassen.
+Die Schülerinnen und Schüler erfassen und analysieren Steuerungsabläufe. Sie
+wenden Werkzeuge zur Programmentwicklung an, konfigurieren und parametrieren
+die notwendigen Hard- und Softwarekomponenten. Dabei wählen sie Darstellungs-
+arten unter Einhaltung der Normen und Vorschriften.
+Die Schülerinnen und Schüler nehmen Steuerungen unter Berücksichtigung der An-
+lagenfunktionen in Betrieb. Sie überprüfen selbstständig die Funktion von Steuerun-
+gen, auch unter sicherheitsrelevanten Aspekten, und nutzen geeignete Prüf- und
+Messverfahren zur Fehlersuche. Sie beheben Fehler in den von ihnen erstellten
+Steuerungsprogrammen.
+Die Schülerinnen und Schüler ergänzen oder erstellen steuerungstechnische Doku-
+mentationen und präsentieren ihre Arbeitsergebnisse.
+Die Schülerinnen und Schüler verwenden im Arbeitsprozess Fachsprache und Fach-
+termini, auch in englischer Sprache.
+Die Schülerinnen und Schüler arbeiten selbstständig und übernehmen Verantwor-
+tung im Team auch interdisziplinär. Sie beurteilen dabei gewonnene Erfahrungen
+und Erkenntnisse.
+Inhalte:
+Anforderungskatalog
+Rechnergestützte Informationsbeschaffung
+Sensoren, Aktoren
+Funktionsgruppen einer Steuerung
+Programmdokumentation
+Funktionen, Funktionsbausteine
+Speicher-, Zeit- und Zählfunktionen
+Schrittketten
+Programmtest an realen und simulierten Prozessen
+Fehlersuche mit Hilfe prozessbezogener Daten
+Prüfprotokolle, technische Dokumentation und Programmarchivierung
+Normen, Vorschriften und Regeln
+Präsentationstechniken mit Standard-Software
+Moderationstechniken
+
+
+
+
+                                                                               Seite 14
+Lehrplanrichtlinien                                Elektroniker/-in für Betriebstechnik
+
+STEUERUNGSTECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                     60 Std.
+Antriebssysteme auswählen und integrieren                              fpL 24 Std.
+
+Zielformulierung
+Die Schülerinnen und Schüler planen die Auftragsabwicklung von antriebs-
+technischen Aufgabenstellungen nach Kundenanforderungen. Sie analysieren
+Aufträge für Antriebssysteme und planen die technische Realisierung des An-
+triebs.
+
+Die Schülerinnen und Schüler koordinieren die Beschaffung von aufgabenbezoge-
+nen, auch englischsprachigen Informationen im Team. Dazu führen sie Fachgesprä-
+che und werten ihre Erkenntnisse aus.
+
+Die Schülerinnen und Schüler wählen die erforderlichen Geräte, Baugruppen und
+Schutzeinrichtungen unter funktionalen, ökonomischen und ökologischen Aspekten
+aus und dimensionieren diese.
+
+Die Schülerinnen und Schüler errichten elektrische und pneumatische Antriebe, prü-
+fen diese und führen nach der Parametrierung der Komponenten die Inbetriebnah-
+me durch. Sie messen und dokumentieren Betriebswerte, erstellen rechnergestützt
+technische Dokumentationen sowie Schaltungsunterlagen, präsentieren diese den
+Nutzern und weisen sie ein.
+
+Die Schülerinnen und Schüler wenden Normen, Vorschriften und Regeln für die Er-
+richtung und den Betrieb von elektrischen Antrieben an und beachten die Bestim-
+mungen des Arbeits- und Umweltschutzes. Sie überprüfen und dokumentieren fach-
+gerecht deren Einhaltung.
+Die Schülerinnen und Schüler bewerten die Arbeitsergebnisse ganzheitlich.
+Inhalte:
+Struktur von Antriebssystemen
+Stellglieder
+Gleich- und Wechselstrommaschinen
+Schutzeinrichtungen
+Bauformen, Betriebsarten, Schutzarten und Kühlung von Maschinen
+Geräte und Baugruppen zum Schalten und Steuern von Antrieben
+Anlass- und Bremsverfahren
+Drehzahlsteuerung
+Prüfverfahren
+Fachgespräch
+Technische Dokumentationen
+
+
+
+
+                                                                               Seite 15
+Lehrplanrichtlinien                                 Elektroniker/-in für Betriebstechnik
+
+INSTALLATIONS- UND ENERGIETECHNIK
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                      84 Std..
+Energietechnische Anlagen errichten und                                 fpL 28 Std.
+in Stand halten
+
+Zielformulierung
+Die Schülerinnen und Schüler analysieren Kundenaufträge zur Errichtung von
+Energieversorgungsanlagen und planen die Auftragsabwicklung in Abstim-
+mung mit allen am Prozess Beteiligten.
+
+Die Schülerinnen und Schüler beschaffen auftragsbezogene Informationen über
+Aufbau und Betriebsverhalten von Niederspannungsschaltanlagen und bewerten
+das Zusammenwirken der Komponenten. Sie planen die Arbeitsschritte und treffen
+Entscheidungen zur Arbeitsorganisation, um die Montage und Installation zielgerich-
+tet und zeitökonomisch durchzuführen. Dabei berücksichtigen sie insbesondere die
+Einhaltung der Sicherheitsregeln, Unfallverhütungsvorschriften und Umweltschutz-
+bestimmungen.
+
+Die Schülerinnen und Schüler kontrollieren und bewerten Arbeitsabläufe und Ar-
+beitsergebnisse nach ökonomischen, ökologischen und sicherheitstechnischen As-
+pekten.
+Bei der Inbetriebnahme setzen sie Mess- und Prüfverfahren ein und nehmen erfor-
+derliche Einstellungen und Veränderungen vor.
+
+Die Schülerinnen und Schüler führen fristgerecht Wiederholungsprüfungen durch,
+lokalisieren und beurteilen Betriebsstörungen. Sie besprechen mit den Beteiligten
+Lösungswege zur Beseitigung der Fehler und beheben zielgerichtet Störungen.
+Die Schülerinnen und Schüler dokumentieren alle Arbeitsabläufe und die Verände-
+rungen der Anlagen.
+Inhalte:
+Leitungen und Leitungsnetze
+Schaltanlagen
+Schutzeinrichtungen für elektrische Netze
+Netzarten
+Dezentrale und intelligente Energieversorgungssysteme
+Energietechnische Anlagen in Gebäuden, in besonderen Räumen und im Freien
+Kompensation
+Messwert- und Datenerfassung, Verarbeitung und Auswertung
+Fehlerarten und Methoden der Fehlersuche
+Recycling und Entsorgung
+
+
+
+
+                                                                                Seite 16
+Lehrplanrichtlinien                                  Elektroniker/-in für Betriebstechnik
+
+SYSTEM- UND GERÄTETECHNIK
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                       56 Std.
+Gebäudetechnische Anlagen ausführen und                                  fpL 14 Std.
+in Betrieb nehmen
+
+Zielformulierung
+Die Schülerinnen und Schüler planen die Auftragsabwicklung für elektrische
+Anlagen der Gebäudetechnik unter technischen und zeitlichen Vorgaben. Sie
+koordinieren ihre Zeit- und Arbeitsplanung im Team und in Abstimmung mit
+anderen Gewerken. Die Schülerinnen und Schüler überprüfen ihre Entschei-
+dungen auf Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit.
+
+Die Schülerinnen und Schüler analysieren, erweitern, errichten und konfigurieren
+Systeme der Gebäudetechnik unter Einschluss von Kommunikationssystemen. Sie
+beachten dabei die Daten- und Informationssicherheit und beziehen bei der Projek-
+tierung die Visualisierung mit ein.
+Die Schülerinnen und Schüler prüfen die fertig gestellten Anlagen der Gebäude-
+technik, nehmen diese in Betrieb und weisen die Nutzer ein.
+Die Schülerinnen und Schüler überwachen Systeme der Gebäudetechnik, grenzen
+bei Störungen Fehler systematisch ein und ergreifen Maßnahmen zu deren Behe-
+bung. Dabei wenden sie Diagnosesysteme an und interpretieren Funktions- und
+Fehlerprotokolle. Sie nutzen Reklamationen zur Verbesserung von Anlagen und
+Dienstleistungen.
+Die Schülerinnen und Schüler beachten Sicherheits- und Brandschutzvorschriften
+und legen Maßnahmen zu deren Einhaltung fest.
+Die Schülerinnen und Schüler bearbeiten und erstellen die für den Betrieb von Anla-
+gen notwendigen Serviceunterlagen. Dabei nutzen sie branchenübliche Software.
+Die Schülerinnen und Schüler verwenden Fachliteratur, Produktdatenbanken, Gerä-
+te- und Anlagenbeschreibungen, auch in englischer Sprache.
+Inhalte:
+Kundenberatung
+Materialdisposition und Kalkulation
+Licht- und Beleuchtungstechnik
+Gefahren- und Brandmeldeanlagen
+Kommunikationsanlagen
+informationstechnische Schutzziele Verfügbarkeit, Integrität, Vertraulichkeit und Au-
+thentizität
+Blitzschutz
+Gebäudesystemtechnik und deren Komponenten
+Lastmanagement
+Visualisierungssoftware
+Normen, Vorschriften und Regeln
+
+
+
+
+                                                                                 Seite 17
+Lehrplanrichtlinien                                Elektroniker/-in für Betriebstechnik
+
+STEUERUNGSTECHNIK
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                     98 Std.
+Automatisierte Anlagen in Betrieb nehmen                               fpL 28 Std.
+und in Stand halten
+
+Zielformulierung
+Die Schülerinnen und Schüler planen Steuerungen für komplexe automatisier-
+te Anlagen. Sie analysieren Steuerungen bestehender Anlagen und installieren
+automatisierte Anlagen. Sie binden Komponenten in übergeordnete Automati-
+sierungssysteme mittels industrieller Kommunikationssysteme ein.
+
+Die Schülerinnen und Schüler organisieren und optimieren ihre Arbeitsprozesse ar-
+beitsteilig. Sie verhindern durch vorausschauende Analyse mögliche Fehlerquellen
+bei der Planung von Anlagen. Sie erfassen die Auswirkungen der Fehlerquellen auf
+die Anlagen und Dienstleistungen und setzen präventive Schritte um.
+
+Die Schülerinnen und Schüler konfigurieren und parametrieren automatisierte Anla-
+gen und die darin eingebundenen Antriebssysteme. Sie berücksichtigen dabei die
+Topologie und die Strukturen von Automatisierungssystemen. Sie erfassen und ana-
+lysieren deren Datenaustausch und setzen Instrumente zur Programmentwicklung
+und -visualisierung ein.
+
+Die Schülerinnen und Schüler wenden Normen, Vorschriften und Regeln für die Er-
+richtung und den Betrieb von automatisierten Anlagen sowie kommunikationsfähigen
+elektrischen Antrieben und Bestimmungen des Arbeitsschutzes an. Sie dokumentie-
+ren fachgerecht deren Einhaltung.
+
+Die Schülerinnen und Schüler überprüfen selbstständig die Funktion und Sicherheit
+von automatisierten Anlagen und nehmen sie in Betrieb.
+Die Schülerinnen und Schüler führen Wartungs- und Diagnosearbeiten, auch Fern-
+diagnose, an automatisierten Anlagen und Antrieben durch. Sie wenden dabei Stra-
+tegien zur systematischen Fehlereingrenzung und -beseitigung an.
+
+Die Schülerinnen und Schüler erstellen und modifizieren Dokumentationen, nutzen
+auch englischsprachige Unterlagen und präsentieren ihre Ergebnisse. Dabei ver-
+wenden sie Standard- und anwendungsspezifische Software.
+
+Inhalte:
+Ebenen und vernetzte Strukturen der Automatisierungstechnik
+Kennwerte und Normen von Bussystemen
+Konfiguration von Netzwerken und Bussystemen
+Digitale Software-Regelungen
+Betriebsarten von automatisierten Anlagen
+
+
+                                                                               Seite 18
+Lehrplanrichtlinien                            Elektroniker/-in für Betriebstechnik
+
+Wortverarbeitung, Analogwertverarbeitung
+Datennutzung, -analyse und -verarbeitung
+Steuern und Regeln von kommunikationsfähigen Antriebssystemen
+Umrichtergespeiste Antriebe
+Netzrückwirkungen und EMV-Maßnahmen
+Fehlermöglichkeits- und Fehlereinflussanalyse
+kontinuierlicher Verbesserungsprozess
+Konfliktlösungsstrategien
+
+
+
+
+                                                                           Seite 19
+Lehrplanrichtlinien                                 Elektroniker/-in für Betriebstechnik
+
+BETRIEBSTECHNIK
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                      70 Std.
+Elektrotechnische Anlagen planen und realisieren                        fpL 14 Std.
+
+Zielformulierung
+Die Schülerinnen und Schüler planen Projekte für elektrotechnische Anlagen.
+Sie definieren Ziele, analysieren und strukturieren Aufgaben im Hinblick auf
+ihre Durchführbarkeit und berücksichtigen bei der Projektauswahl die Ein-
+satzgebiete.
+
+Die Schülerinnen und Schüler planen, entwickeln und realisieren praxisgerechte Lö-
+sungen. Dabei übernehmen sie Verantwortung für die Projektorganisation sowie die
+Abstimmung der Lern- und Arbeitsprozesse. Die Schülerinnen und Schüler doku-
+mentieren den Projektfortschritt, analysieren und bewerten den Verlauf. Sie beach-
+ten grundlegende Normen und Abläufe des Qualitätsmanagements und sichern
+dadurch die Qualität von Produkten und Prozessen.
+
+Die Schülerinnen und Schüler errichten die elektrotechnischen Anlagen oder Anla-
+genkomponenten, nehmen diese in Betrieb und prüfen Teil- und Gesamtfunktionen.
+Sie demonstrieren Aufbau und Funktion der Anlagen oder Anlagenkomponenten.
+Die Schülerinnen und Schüler beachten bei der Projektrealisierung Recyclingmög-
+lichkeiten und Umweltverträglichkeiten.
+
+Sie erstellen und modifizieren Dokumentationen, nutzen auch englischsprachige
+Unterlagen und präsentieren ihre Ergebnisse. Dabei verwenden sie aktuelle Infor-
+mations- und Kommunikationsmedien.
+Die Schülerinnen und Schüler beurteilen Projektergebnisse und Handlungsprozesse
+unter lern- und arbeitsorganisatorischen, technischen und ökonomischen Aspekten.
+
+Inhalte:
+Projektbeschreibung
+Zeit- und Arbeitsplanung
+Wirtschaftlichkeit, Organisations- und Prozessabläufe
+Anlagen- und Produktgestaltung
+Normen, Vorschriften und Regeln
+Qualitätssicherung
+Projektbeurteilung
+
+
+
+
+                                                                                Seite 20
+Lehrplanrichtlinien                                 Elektroniker/-in für Betriebstechnik
+
+BETRIEBSTECHNIK
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                      56 Std.
+Elektrotechnische Anlagen in Stand halten                               fpL 14 Std.
+und ändern
+
+Zielformulierung
+Die Schülerinnen und Schüler planen Instandhaltungs- und Änderungsmaß-
+nahmen in elektrotechnischen Anlagen.
+
+Die Schülerinnen und Schüler analysieren Störungen und wenden Methoden und
+Strategien zur systematischen Fehlereingrenzung und -beseitigung in elektrotechni-
+schen Anlagen oder Anlagenkomponenten an. Sie ändern elektrotechnische Anla-
+gen oder Anlagenkomponenten nach Kundenwünschen und dokumentieren diese
+fachgerecht.
+
+Die Schülerinnen und Schüler weisen die Kunden in die Bedienung der veränderten
+Anlagen ein, informieren über gesetzliche Auflagen bei der Instandhaltung und er-
+läutern die veränderten Instandhaltungsbedingungen.
+Für die Projektdokumentation nutzen die Schülerinnen und Schüler auch englisch-
+sprachige Unterlagen und präsentieren ihre Ergebnisse.
+
+Die Schülerinnen und Schüler reflektieren ihre beruflichen Lern- und Arbeitsprozes-
+se. Zur Weiterentwicklung ihrer Kompetenzen und Qualifikationen nutzen sie geeig-
+nete Qualifizierungsmöglichkeiten sowie unterschiedliche Lerntechniken und -
+medien.
+
+Inhalte:
+Zeit- und Arbeitsplanung
+Instandhaltungskonzepte
+Normen, Vorschriften und Regeln
+Kundenberatung und -einweisung
+Prozessdokumentation
+Wissensmanagement
+
+
+
+
+                                                                                Seite 21

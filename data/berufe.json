@@ -1,0 +1,16 @@
+{
+  "stand": "2026-12-11",
+  "berufsfelder": [
+    { "id": "elektrotechnik", "name": "Elektrotechnik" }
+  ],
+  "berufe": [
+    {
+      "id": "elektroniker-betriebstechnik",
+      "name": "Elektroniker/-in für Betriebstechnik",
+      "berufsfeld": "elektrotechnik",
+      "datei": "berufe/elektroniker-betriebstechnik.json",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 11 bis 13 erfasst, Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch."
+    }
+  ]
+}

@@ -1,6 +1,2 @@
-# Lehrplan-PDFs nur lokal, im Repo steht der Link zur offiziellen Quelle
-quellen/*
-!quellen/README.md
-
 .DS_Store
 Thumbs.db

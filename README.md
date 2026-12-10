@@ -8,7 +8,7 @@ Für Lehrkräfte an bayerischen Berufsschulen. Ein Projekt von Simon Dümig (Ber
 
 ## Stand
 
-Im Aufbau. Erster Beruf: Elektroniker/-in für Betriebstechnik.
+Im Aufbau. Erster Beruf: Elektroniker/-in für Betriebstechnik (Daten für Jgst. 11 bis 13 erfasst, Website folgt).
 
 ## Aufbau
 
@@ -19,8 +19,10 @@ data/berufe.json    Verzeichnis aller erfassten Berufe
 data/berufe/        eine JSON-Datei pro Beruf
 data/gemeinsam.json Bezüge, die für alle Berufe gelten
 docs/               Ziel und Datenmodell
-tools/              Prüfskript für die Daten
-quellen/            Lehrplan-PDFs zum Bearbeiten (nicht im Repo)
+docs/OFFEN.md       offene Fragen und ungeprüfte Stellen
+tools/              Prüfskript für die Daten (folgt)
+quellen/            Lehrpläne als PDF und Textauszug
+referenz/           Klimakompass Gymnasium als Vorlage (nicht Teil der Website)
 ```
 
 ## Einen Beruf ergänzen

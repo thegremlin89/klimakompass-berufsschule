@@ -1,0 +1,645 @@
+{
+  "id": "elektroniker-betriebstechnik",
+  "name": "Elektroniker/-in für Betriebstechnik",
+  "berufsfeld": "elektrotechnik",
+  "dauer_monate": 42,
+  "stand": "2026-12-11",
+  "quellen": [
+    {
+      "art": "Lehrplanrichtlinien Bayern",
+      "titel": "Lehrplanrichtlinien für die Berufsschule, Fachklassen Elektroniker/Elektronikerin für Betriebstechnik, Jahrgangsstufen 11 bis 13",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2018-10",
+      "gueltig_ab": "Schuljahr 2018/19, beginnend mit Jgst. 11",
+      "url": "https://www.isb.bayern.de",
+      "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für den Ausbildungsberuf Elektroniker für Betriebstechnik/Elektronikerin für Betriebstechnik",
+      "stand": "Beschluss vom 16.05.2003 in der Fassung vom 23.02.2018",
+      "url": "",
+      "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung in den industriellen Elektroberufen",
+      "stand": "vom 03.07.2003, zuletzt geändert 2018 und 2021 (konsolidierte Fassung des BIBB im Anhang der LPR)",
+      "url": "",
+      "kuerzel": "AO"
+    }
+  ],
+  "standardberufsbildposition_nachhaltigkeit": false,
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "ausbildungsjahr": "1. Ausbildungsjahr",
+      "hinweis": "Lernfelder 1 bis 4 im gemeinsamen Lehrplan für das Berufsfeld Elektrotechnik. Dieser Lehrplan liegt noch nicht vor."
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "ausbildungsjahr": "2. Ausbildungsjahr"
+    },
+    {
+      "id": "12/13",
+      "name": "Jahrgangsstufe 12/13",
+      "ausbildungsjahr": "3. und 4. Ausbildungsjahr (bis zum 7. Halbjahr)"
+    }
+  ],
+  "faecher": [
+    { "id": "iet", "name": "Installations- und Energietechnik" },
+    { "id": "sgt", "name": "System- und Gerätetechnik" },
+    { "id": "st", "name": "Steuerungstechnik" },
+    { "id": "bt", "name": "Betriebstechnik" }
+  ],
+  "stundentafel": {
+    "fundstelle": "LPR S. 4 und 5",
+    "teilzeit": {
+      "beschreibung": "Einzeltagesunterricht, Wochenstunden (Jgst. 11: 1,5 Tage, Jgst. 12 und 13: 1 Tag)",
+      "spalten": ["11", "12", "13"],
+      "zeilen": [
+        { "fach": "Religionslehre", "werte": [1, 1, 1] },
+        { "fach": "Deutsch", "werte": [1, 1, 1] },
+        { "fach": "Politik und Gesellschaft", "werte": [1, 1, 1] },
+        { "fach": "Installations- und Energietechnik", "werte": [3, 1, 1] },
+        { "fach": "System- und Gerätetechnik", "werte": [2.5, 1, 0] },
+        { "fach": "Steuerungstechnik", "werte": [3.5, 2, 1] },
+        { "fach": "Betriebstechnik", "werte": [0, 2, 4] },
+        { "fach": "Englisch", "werte": [1, 0, 0] }
+      ]
+    },
+    "block": {
+      "beschreibung": "Blockunterricht, Wochenstunden (Jgst. 11 und 12: je 12 Blockwochen, Jgst. 13: 2 Blockwochen)",
+      "spalten": ["11", "12", "13"],
+      "zeilen": [
+        { "fach": "Religionslehre", "werte": [3, 3, 3] },
+        { "fach": "Deutsch", "werte": [3, 3, 3] },
+        { "fach": "Politik und Gesellschaft", "werte": [3, 3, 3] },
+        { "fach": "Sport", "werte": [2, 2, 2] },
+        { "fach": "Installations- und Energietechnik", "werte": [8, 6, 6] },
+        { "fach": "System- und Gerätetechnik", "werte": [7, 4, 4] },
+        { "fach": "Steuerungstechnik", "werte": [11, 7, 7] },
+        { "fach": "Betriebstechnik", "werte": [0, 9, 9] },
+        { "fach": "Englisch", "werte": [2, 2, 2] }
+      ]
+    }
+  },
+  "einleitung": "Betriebselektroniker versorgen Anlagen mit Energie, bauen Antriebe ein, automatisieren und halten Anlagen in Stand. An fast jeder dieser Stellen entscheiden sie mit, wie viel Energie ein Betrieb verbraucht. Der Lehrplan nennt Umweltschutz als durchgängiges Ziel aller Lernfelder und verlangt in mehreren Lernfeldern ausdrücklich eine Bewertung nach ökologischen Aspekten. Die stärksten Ansatzpunkte sind die Energieversorgung (LF 5 und 10), Antriebe (LF 8 und 11), Gebäudetechnik mit Lastmanagement (LF 9) und das Abschlussprojekt (LF 12).",
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Umweltschutz in allen Lernfeldern",
+      "text": "Kompetenzen in Arbeitssicherheit, Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder.",
+      "zitat": false,
+      "fundstelle": "LPR S. 7, Berufsbezogene Vorbemerkungen"
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Ökologische Aspekte bei Planung und Durchführung",
+      "text": "Die Schülerinnen und Schüler beachten ökologische Aspekte und minimieren durch geeignete Materialien, verantwortungsbewusstes Handeln und Umweltschutzvorschriften die negativen Auswirkungen des Arbeitsprozesses auf die Umwelt.",
+      "zitat": false,
+      "fundstelle": "LPR S. 8, Berufsbezogene Vorbemerkungen"
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Nachhaltigkeit in der Ausbildungsordnung",
+      "text": "Bei der Vermittlung ist der Nachhaltigkeitsaspekt zu berücksichtigen.",
+      "zitat": true,
+      "fundstelle": "AO § 3 Abs. 2"
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Kernqualifikation Umweltschutz",
+      "text": "Umweltschutz ist eine der gemeinsamen Kernqualifikationen aller industriellen Elektroberufe, die während der gesamten Ausbildung vermittelt werden.",
+      "zitat": false,
+      "fundstelle": "AO § 3 Abs. 2 in Verbindung mit dem Ausbildungsberufsbild (Kernqualifikation Nr. 4)",
+      "hinweis": "Nummer am Ausbildungsberufsbild des Elektronikers für Betriebstechnik (§ 11) gegen das Original prüfen, gelesen wurde § 7."
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 1,
+      "titel": "Elektrotechnische Systeme analysieren und Funktionen prüfen",
+      "jgst": "10",
+      "fach": null,
+      "stunden": null,
+      "ausstehend": true,
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch. Titel nach KMK-Rahmenlehrplan, gegen Original prüfen."
+    },
+    {
+      "nr": 2,
+      "titel": "Elektrische Installationen planen und ausführen",
+      "jgst": "10",
+      "fach": null,
+      "stunden": null,
+      "ausstehend": true,
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch. Titel nach KMK-Rahmenlehrplan, gegen Original prüfen."
+    },
+    {
+      "nr": 3,
+      "titel": "Steuerungen analysieren und anpassen",
+      "jgst": "10",
+      "fach": null,
+      "stunden": null,
+      "ausstehend": true,
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch. Titel nach KMK-Rahmenlehrplan, gegen Original prüfen."
+    },
+    {
+      "nr": 4,
+      "titel": "Informationstechnische Systeme bereitstellen",
+      "jgst": "10",
+      "fach": null,
+      "stunden": null,
+      "ausstehend": true,
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch. Titel nach KMK-Rahmenlehrplan, gegen Original prüfen."
+    },
+    {
+      "nr": 5,
+      "titel": "Elektroenergieversorgung und Sicherheit von Betriebsmitteln gewährleisten",
+      "jgst": "11",
+      "fach": "iet",
+      "stunden": 84,
+      "fpl": 24,
+      "fundstelle": "LPR S. 10",
+      "kompetenz": "Energieversorgung für Betriebsmittel und Anlagen planen, Anlagen unter Berücksichtigung von Netzsystemen und Schutzmaßnahmen dimensionieren, Betriebsmittel prüfen, in Betrieb nehmen und Nutzer einweisen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Energieversorgung ökologisch bewerten",
+          "text": "Möglichkeiten der Elektroenergieversorgung werden nach funktionalen, ökonomischen und ökologischen Aspekten analysiert und klassifiziert.",
+          "zitat": false,
+          "fundstelle": "LPR S. 10, Zielformulierung Absatz 1"
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Umweltverträglichkeit",
+          "text": "Umweltverträglichkeit",
+          "zitat": true,
+          "fundstelle": "LPR S. 10, Inhalte"
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Netze und Spannungsebenen",
+          "text": "Spannungsebenen, Wechsel- und Drehstromsystem und Netzsysteme bieten den Einstieg in die Frage, woher der Strom kommt und wie sich das Netz durch erneuerbare Energien verändert.",
+          "zitat": false,
+          "fundstelle": "LPR S. 10, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Strommix und CO₂ pro Kilowattstunde",
+          "beschreibung": "Die Klasse vergleicht Kraftwerksarten nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) und rechnet aus, wie viel CO₂ der Jahresverbrauch einer Maschine aus dem Ausbildungsbetrieb verursacht. Das Ergebnis dient als Bezugsgröße für alle späteren Lernfelder.",
+          "dauer": "4 UE",
+          "baut_auf": [],
+          "sdg": [7, 13]
+        },
+        {
+          "titel": "Vom Kraftwerk bis zur Steckdose",
+          "beschreibung": "Die Spannungsebenen werden als Weg des Stroms dargestellt, ergänzt um Einspeisepunkte für Wind und Photovoltaik. Daran wird sichtbar, warum Netze heute in beide Richtungen arbeiten.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [7]
+        }
+      ]
+    },
+    {
+      "nr": 6,
+      "titel": "Geräte und Baugruppen in Anlagen analysieren und prüfen",
+      "jgst": "11",
+      "fach": "sgt",
+      "stunden": 60,
+      "fpl": 12,
+      "fundstelle": "LPR S. 12",
+      "kompetenz": "Änderungs- und Instandsetzungsaufträge an Geräten und Baugruppen planen, Wirkungszusammenhänge analysieren, Fehler systematisch eingrenzen und beseitigen, Arbeiten dokumentieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschutz bei Instandsetzung",
+          "text": "Bei Änderung und Instandsetzung beachten die Schülerinnen und Schüler die Bestimmungen des Arbeits- und Umweltschutzes.",
+          "zitat": false,
+          "fundstelle": "LPR S. 12, Zielformulierung Absatz 5"
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Reparieren statt ersetzen",
+          "text": "Instandsetzung von Geräten und Baugruppen ist ein Anknüpfungspunkt für Ressourcenschonung und Kreislaufwirtschaft.",
+          "zitat": false,
+          "fundstelle": "LPR S. 12, Zielformulierung Absatz 1 und 4"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Reparatur oder Neukauf?",
+          "beschreibung": "Für eine defekte Baugruppe vergleicht die Klasse Instandsetzung und Austausch nach Kosten, Ausfallzeit und Materialaufwand. Sie hält fest, welche Bauteile bei einem Austausch entsorgt würden.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [12]
+        }
+      ]
+    },
+    {
+      "nr": 7,
+      "titel": "Steuerungen für Anlagen programmieren und realisieren",
+      "jgst": "11",
+      "fach": "st",
+      "stunden": 72,
+      "fpl": 24,
+      "fundstelle": "LPR S. 14",
+      "kompetenz": "Steuerungen planen, bestehende Steuerungen an veränderte Kundenanforderungen anpassen, programmieren, in Betrieb nehmen, Fehler suchen und dokumentieren.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Energiesparen per Programm",
+          "text": "Das Anpassen von Steuerungen an veränderte Anforderungen und die Fehlersuche mit prozessbezogenen Daten erlauben es, Energiesparfunktionen wie Abschalten im Leerlauf als Anforderung aufzunehmen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 14, Zielformulierung Absatz 1, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Die Anlage schläft mit",
+          "beschreibung": "Eine Übungssteuerung (zum Beispiel ein Förderband) bekommt als zusätzliche Kundenanforderung eine Leerlaufabschaltung über Zeitfunktion. Mit dem CO₂-Faktor aus LF 5 schätzt die Klasse die Einsparung pro Jahr ab.",
+          "dauer": "4 UE",
+          "baut_auf": [5],
+          "sdg": [7, 12]
+        }
+      ]
+    },
+    {
+      "nr": 8,
+      "titel": "Antriebssysteme auswählen und integrieren",
+      "jgst": "11",
+      "fach": "st",
+      "stunden": 60,
+      "fpl": 24,
+      "fundstelle": "LPR S. 15",
+      "kompetenz": "Antriebssysteme nach Kundenanforderung planen, Geräte und Schutzeinrichtungen auswählen und dimensionieren, elektrische und pneumatische Antriebe errichten, parametrieren und in Betrieb nehmen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Antriebe ökologisch auswählen",
+          "text": "Geräte, Baugruppen und Schutzeinrichtungen werden unter funktionalen, ökonomischen und ökologischen Aspekten ausgewählt und dimensioniert.",
+          "zitat": false,
+          "fundstelle": "LPR S. 15, Zielformulierung Absatz 3"
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschutz bei Antrieben",
+          "text": "Bei Errichtung und Betrieb elektrischer Antriebe beachten die Schülerinnen und Schüler die Bestimmungen des Arbeits- und Umweltschutzes.",
+          "zitat": false,
+          "fundstelle": "LPR S. 15, Zielformulierung Absatz 5"
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Drehzahlsteuerung",
+          "text": "Drehzahlsteuerung, Anlass- und Bremsverfahren sowie die Wahl der Maschine bestimmen den Energiebedarf eines Antriebs maßgeblich.",
+          "zitat": false,
+          "fundstelle": "LPR S. 15, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Lebenszykluskosten eines Motors",
+          "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffung gegen Stromkosten und CO₂. Die Klasse erkennt, dass der Kaufpreis meist der kleinste Posten ist.",
+          "dauer": "3 UE",
+          "baut_auf": [5],
+          "sdg": [7, 9, 13]
+        },
+        {
+          "titel": "Drossel gegen Drehzahl",
+          "beschreibung": "Am Beispiel eines Lüfters oder einer Pumpe vergleicht die Klasse Drosselung und Drehzahlsteuerung. Die Messwerte aus dem fachpraktischen Teil werden in LF 11 bei umrichtergespeisten Antrieben wieder aufgegriffen.",
+          "dauer": "4 UE",
+          "baut_auf": [],
+          "sdg": [7, 9]
+        }
+      ]
+    },
+    {
+      "nr": 9,
+      "teil": 1,
+      "titel": "Gebäudetechnische Anlagen ausführen und in Betrieb nehmen",
+      "jgst": "11",
+      "fach": "sgt",
+      "stunden": 24,
+      "fpl": null,
+      "fundstelle": "LPR S. 13",
+      "kompetenz": "Auftragsabwicklung für elektrische Anlagen der Gebäudetechnik planen, Systeme der Gebäudetechnik analysieren, errichten, konfigurieren, prüfen, in Betrieb nehmen und überwachen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umweltverträglichkeit von Entscheidungen",
+          "text": "Die Schülerinnen und Schüler überprüfen ihre Entscheidungen auf Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit.",
+          "zitat": false,
+          "fundstelle": "LPR S. 13, Zielformulierung Absatz 1"
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Beleuchtung",
+          "text": "Licht- und Beleuchtungstechnik ist einer der größten Hebel für den Stromverbrauch von Gebäuden.",
+          "zitat": false,
+          "fundstelle": "LPR S. 13, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Lichtcheck im Klassenzimmer",
+          "beschreibung": "Die Klasse misst Beleuchtungsstärke und Leistungsaufnahme der vorhandenen Beleuchtung, vergleicht mit einer LED-Lösung mit Präsenzmelder und bewertet nach den drei Kriterien des Lehrplans (Durchführbarkeit, Wirtschaftlichkeit, Umweltverträglichkeit).",
+          "dauer": "4 UE",
+          "baut_auf": [5],
+          "sdg": [7, 11]
+        }
+      ],
+      "hinweis": "Das Lernfeld ist auf Jgst. 11 (24 Std.) und Jgst. 12/13 (56 Std.) aufgeteilt, Zielformulierung und Inhalte sind gleich."
+    },
+    {
+      "nr": 10,
+      "teil": 1,
+      "titel": "Energietechnische Anlagen errichten und in Stand halten",
+      "jgst": "11",
+      "fach": "iet",
+      "stunden": 12,
+      "fpl": null,
+      "fundstelle": "LPR S. 11",
+      "kompetenz": "Kundenaufträge zur Errichtung von Energieversorgungsanlagen analysieren, Niederspannungsschaltanlagen planen, montieren, in Betrieb nehmen, prüfen und Störungen beheben.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschutzbestimmungen",
+          "text": "Bei Montage und Installation berücksichtigen die Schülerinnen und Schüler insbesondere Sicherheitsregeln, Unfallverhütungsvorschriften und Umweltschutzbestimmungen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 11, Zielformulierung Absatz 2"
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Ökologische Bewertung der Arbeit",
+          "text": "Arbeitsabläufe und Arbeitsergebnisse werden nach ökonomischen, ökologischen und sicherheitstechnischen Aspekten kontrolliert und bewertet.",
+          "zitat": false,
+          "fundstelle": "LPR S. 11, Zielformulierung Absatz 3"
+        }
+      ],
+      "ideen": [],
+      "hinweis": "Kurzer Einstieg (12 Std.) in Jgst. 11, Schwerpunkt in Jgst. 12/13. Unterrichtsideen siehe dort."
+    },
+    {
+      "nr": 9,
+      "teil": 2,
+      "titel": "Gebäudetechnische Anlagen ausführen und in Betrieb nehmen",
+      "jgst": "12/13",
+      "fach": "sgt",
+      "stunden": 56,
+      "fpl": 14,
+      "fundstelle": "LPR S. 17",
+      "kompetenz": "Wie in Jgst. 11, vertieft: Gebäudesystemtechnik mit Kommunikationssystemen und Visualisierung projektieren, überwachen, Diagnosesysteme anwenden, Serviceunterlagen erstellen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umweltverträglichkeit von Entscheidungen",
+          "text": "Die Schülerinnen und Schüler überprüfen ihre Entscheidungen auf Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit.",
+          "zitat": false,
+          "fundstelle": "LPR S. 17, Zielformulierung Absatz 1"
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Lastmanagement",
+          "text": "Lastmanagement",
+          "zitat": true,
+          "fundstelle": "LPR S. 17, Inhalte"
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Gebäudesystemtechnik und Visualisierung",
+          "text": "Gebäudesystemtechnik mit Visualisierung macht Verbräuche sichtbar und erlaubt bedarfsgerechtes Steuern von Licht, Heizung und Verbrauchern.",
+          "zitat": false,
+          "fundstelle": "LPR S. 17, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Lastspitzen kappen",
+          "beschreibung": "Anhand eines Lastgangs (Schule oder Ausbildungsbetrieb) plant die Klasse ein Lastmanagement: Welche Verbraucher lassen sich verschieben, wenn die PV-Anlage aus LF 10 Strom liefert? Umsetzung als Szenario in der Gebäudesystemtechnik.",
+          "dauer": "6 UE",
+          "baut_auf": [5, 10],
+          "sdg": [7, 11, 13]
+        },
+        {
+          "titel": "Energie sichtbar machen",
+          "beschreibung": "Die Klasse ergänzt eine Visualisierung um eine Verbrauchsanzeige pro Raum. Die Lichtmessung aus Jgst. 11 dient als Vergleichswert.",
+          "dauer": "4 UE",
+          "baut_auf": [9],
+          "sdg": [7, 12]
+        }
+      ],
+      "hinweis": "Zweiter Teil des Lernfelds 9."
+    },
+    {
+      "nr": 10,
+      "teil": 2,
+      "titel": "Energietechnische Anlagen errichten und in Stand halten",
+      "jgst": "12/13",
+      "fach": "iet",
+      "stunden": 84,
+      "fpl": 28,
+      "fundstelle": "LPR S. 16",
+      "kompetenz": "Wie in Jgst. 11, vertieft: Energieversorgungsanlagen errichten, Wiederholungsprüfungen durchführen, Betriebsstörungen lokalisieren und beheben, Änderungen dokumentieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschutzbestimmungen",
+          "text": "Bei Montage und Installation berücksichtigen die Schülerinnen und Schüler insbesondere Sicherheitsregeln, Unfallverhütungsvorschriften und Umweltschutzbestimmungen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16, Zielformulierung Absatz 2"
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Ökologische Bewertung der Arbeit",
+          "text": "Arbeitsabläufe und Arbeitsergebnisse werden nach ökonomischen, ökologischen und sicherheitstechnischen Aspekten kontrolliert und bewertet.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16, Zielformulierung Absatz 3"
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Recycling und Entsorgung",
+          "text": "Recycling und Entsorgung",
+          "zitat": true,
+          "fundstelle": "LPR S. 16, Inhalte"
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Dezentrale und intelligente Energieversorgung",
+          "text": "Dezentrale und intelligente Energieversorgungssysteme",
+          "zitat": true,
+          "fundstelle": "LPR S. 16, Inhalte"
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Kompensation",
+          "text": "Blindleistungskompensation senkt Leitungsverluste und entlastet das Netz.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16, Inhalte"
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Messwerterfassung",
+          "text": "Messwert- und Datenerfassung, Verarbeitung und Auswertung sind die Grundlage für ein Energiemonitoring.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "PV-Anlage mit Speicher für den Betrieb",
+          "beschreibung": "Die Klasse plant eine Photovoltaikanlage mit Speicher als Kundenauftrag: Einbindung in die Niederspannungsschaltanlage, Schutzeinrichtungen, erwartete Erträge und CO₂-Einsparung mit dem Faktor aus LF 5.",
+          "dauer": "8 UE",
+          "baut_auf": [5],
+          "sdg": [7, 13]
+        },
+        {
+          "titel": "Blindleistung kostet",
+          "beschreibung": "Mit Messwerten einer Maschine aus LF 8 berechnet die Klasse Verluste mit und ohne Kompensation und bewertet die Maßnahme ökonomisch und ökologisch.",
+          "dauer": "3 UE",
+          "baut_auf": [8],
+          "sdg": [7, 9]
+        },
+        {
+          "titel": "Wohin mit der alten Schaltanlage?",
+          "beschreibung": "Beim Rückbau einer Anlage erstellt die Klasse ein Entsorgungskonzept: Was ist Elektroschrott, was enthält Wertstoffe, was ist gefährlich (zum Beispiel ältere Kondensatoren)?",
+          "dauer": "2 UE",
+          "baut_auf": [6],
+          "sdg": [12]
+        }
+      ],
+      "hinweis": "Zweiter Teil des Lernfelds 10."
+    },
+    {
+      "nr": 11,
+      "titel": "Automatisierte Anlagen in Betrieb nehmen und in Stand halten",
+      "jgst": "12/13",
+      "fach": "st",
+      "stunden": 98,
+      "fpl": 28,
+      "fundstelle": "LPR S. 18 und 19",
+      "kompetenz": "Steuerungen für komplexe automatisierte Anlagen planen, Komponenten über industrielle Kommunikation einbinden, Antriebe parametrieren, Daten analysieren, warten, Fehler systematisch beseitigen.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Umrichtergespeiste Antriebe",
+          "text": "Umrichtergespeiste Antriebe sind die wichtigste Technik, um den Energiebedarf von Antrieben an den tatsächlichen Bedarf anzupassen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 19, Inhalte"
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Datenanalyse",
+          "text": "Datennutzung, Datenanalyse und Datenverarbeitung ermöglichen es, Energieverbräuche einer Anlage zu erfassen und zu optimieren.",
+          "zitat": false,
+          "fundstelle": "LPR S. 19, Inhalte"
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Kontinuierliche Verbesserung",
+          "text": "Der kontinuierliche Verbesserungsprozess lässt sich mit Energiekennzahlen als Ziel verbinden.",
+          "zitat": false,
+          "fundstelle": "LPR S. 19, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Energiedaten aus dem Umrichter",
+          "beschreibung": "Die Klasse liest Leistungs- und Energiewerte aus einem Umrichter über das Bussystem aus und vergleicht sie mit den Messungen zur Drehzahlsteuerung aus LF 8.",
+          "dauer": "6 UE",
+          "baut_auf": [8],
+          "sdg": [7, 9]
+        },
+        {
+          "titel": "KVP mit Energiekennzahl",
+          "beschreibung": "Für eine automatisierte Anlage legt die Klasse eine Kennzahl fest (zum Beispiel kWh pro gefertigtem Teil), sammelt Verbesserungsvorschläge und bewertet sie nach Aufwand und Wirkung.",
+          "dauer": "4 UE",
+          "baut_auf": [7, 10],
+          "sdg": [9, 12]
+        }
+      ],
+      "hinweis": "Kein ausdrücklicher Umweltbezug in der Zielformulierung. Die Einstufung als direkt beruht auf den Inhalten Umrichter und Datenanalyse."
+    },
+    {
+      "nr": 12,
+      "titel": "Elektrotechnische Anlagen planen und realisieren",
+      "jgst": "12/13",
+      "fach": "bt",
+      "stunden": 70,
+      "fpl": 14,
+      "fundstelle": "LPR S. 20",
+      "kompetenz": "Projekte für elektrotechnische Anlagen planen, organisieren und realisieren, Qualität sichern, Ergebnisse dokumentieren, präsentieren und beurteilen. Komplexe Projektaufgabe im 7. Ausbildungshalbjahr.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Recycling und Umweltverträglichkeit im Projekt",
+          "text": "Die Schülerinnen und Schüler beachten bei der Projektrealisierung Recyclingmöglichkeiten und Umweltverträglichkeiten.",
+          "zitat": false,
+          "fundstelle": "LPR S. 20, Zielformulierung Absatz 3"
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Anlagen- und Produktgestaltung",
+          "text": "Anlagen- und Produktgestaltung sowie Wirtschaftlichkeit sind Anknüpfungspunkte für Ökodesign und Lebenszyklusdenken.",
+          "zitat": false,
+          "fundstelle": "LPR S. 20, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Abschlussprojekt mit Klimabilanz",
+          "beschreibung": "Jedes Projekt enthält einen Abschnitt zu Energiebedarf, CO₂ und Recycling der geplanten Anlage. Die Klasse nutzt dafür die Werkzeuge aus den früheren Lernfeldern: CO₂-Faktor (LF 5), Lebenszykluskosten (LF 8), Entsorgungskonzept (LF 10), Energiekennzahl (LF 11).",
+          "dauer": "im Projekt",
+          "baut_auf": [5, 8, 10, 11],
+          "sdg": [9, 12, 13]
+        }
+      ]
+    },
+    {
+      "nr": 13,
+      "titel": "Elektrotechnische Anlagen in Stand halten und ändern",
+      "jgst": "12/13",
+      "fach": "bt",
+      "stunden": 56,
+      "fpl": 14,
+      "fundstelle": "LPR S. 21",
+      "kompetenz": "Instandhaltungs- und Änderungsmaßnahmen planen, Störungen systematisch beseitigen, Anlagen nach Kundenwunsch ändern, Kunden einweisen und über Instandhaltung beraten, eigene Lernprozesse reflektieren.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Instandhaltungskonzepte",
+          "text": "Instandhaltungskonzepte bestimmen, wie lange Anlagen effizient laufen und wann sie ersetzt werden.",
+          "zitat": false,
+          "fundstelle": "LPR S. 21, Inhalte"
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Kundenberatung",
+          "text": "Bei Kundenberatung und Einweisung in veränderte Anlagen können Energiesparmöglichkeiten vermittelt werden.",
+          "zitat": false,
+          "fundstelle": "LPR S. 21, Zielformulierung Absatz 3, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Modernisieren statt Abreißen",
+          "beschreibung": "Für eine ältere Anlage im Betrieb erarbeitet die Klasse einen Änderungsvorschlag (zum Beispiel neue Antriebe oder LED) und präsentiert ihn als Kundenberatung mit Einsparung und Amortisation.",
+          "dauer": "4 UE",
+          "baut_auf": [8, 9, 11],
+          "sdg": [9, 12, 13]
+        }
+      ],
+      "hinweis": "Kein ausdrücklicher Umweltbezug im Lernfeld. Die durchgängigen Ziele (LPR S. 7) gelten trotzdem."
+    }
+  ]
+}
