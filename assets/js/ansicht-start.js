@@ -32,7 +32,7 @@ export async function startAnsicht(main) {
   main.innerHTML = `<div class="wrap">
     <section class="hero">
       <h1>Klimabildung im Lehrplan der Ausbildungsberufe</h1>
-      <p class="lead">Wo stecken Klimaschutz, Umweltschutz und Nachhaltigkeit im Lehrplan eines Berufs, in welcher Reihenfolge kommen sie in der Ausbildung vor, und wie lässt sich das im Unterricht aufgreifen? Für Lehrkräfte an bayerischen Berufsschulen.</p>
+      <p class="lead">Der Klimakompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Klimaschutz, Umweltschutz und Nachhaltigkeit im Lehrplan eines Ausbildungsberufs verankert sind, in welcher Reihenfolge sie in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>
     </section>
 
     <section aria-labelledby="h-wahl" class="wahl">
@@ -54,8 +54,8 @@ export async function startAnsicht(main) {
     </section>
 
     <section aria-labelledby="h-so" class="so">
-      <h2 id="h-so">So liest du den Kompass</h2>
-      <p>Jeder Beruf zeigt seine Lernfelder in der Reihenfolge der Ausbildung, nach Jahrgangsstufe und Unterrichtsfach. Die Farbe zeigt den stärksten Klimabezug eines Lernfelds, das Wort daneben sagt dasselbe. Ein Klick auf ein Lernfeld führt zu den Fundstellen im Lehrplan und zu Unterrichtsideen, die aufeinander aufbauen.</p>
+      <h2 id="h-so">Aufbau des Klimakompasses</h2>
+      <p>Jeder Beruf zeigt seine Lernfelder in der Reihenfolge der Ausbildung, nach Jahrgangsstufe und Unterrichtsfach. Farbe und Bezeichnung geben den stärksten Klimabezug eines Lernfelds an. Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und Unterrichtsideen, die aufeinander aufbauen.</p>
       ${legende()}
       <p class="klein">Jeder Bezug ist auf eine Stelle im Lehrplan zurückgeführt. Die Unterrichtsideen sind Vorschläge und stehen nicht im Lehrplan.</p>
     </section>

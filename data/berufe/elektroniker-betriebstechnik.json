@@ -86,7 +86,7 @@
       ]
     }
   },
-  "einleitung": "Betriebselektroniker versorgen Anlagen mit Energie, bauen Antriebe ein, automatisieren und halten Anlagen in Stand. An fast jeder dieser Stellen entscheiden sie mit, wie viel Energie ein Betrieb verbraucht. Der Lehrplan nennt Umweltschutz als durchgängiges Ziel aller Lernfelder und verlangt in mehreren Lernfeldern ausdrücklich eine Bewertung nach ökologischen Aspekten. Die stärksten Ansatzpunkte sind die Energieversorgung (LF 5 und 10), Antriebe (LF 8 und 11), Gebäudetechnik mit Lastmanagement (LF 9) und das Abschlussprojekt (LF 12).",
+  "einleitung": "Elektronikerinnen und Elektroniker für Betriebstechnik versorgen Anlagen mit Energie, bauen Antriebe ein, automatisieren Anlagen und halten sie in Stand. Bei diesen Tätigkeiten beeinflussen sie, wie viel Energie ein Betrieb verbraucht. Der Lehrplan nennt Umweltschutz als durchgängiges Ziel aller Lernfelder und verlangt in mehreren Lernfeldern ausdrücklich eine Bewertung nach ökologischen Aspekten. Die stärksten Ansatzpunkte sind die Energieversorgung (LF 5 und 10), Antriebe (LF 8 und 11), Gebäudetechnik mit Lastmanagement (LF 9) und das Abschlussprojekt (LF 12).",
   "uebergreifend": [
     {
       "stufe": "explizit",
@@ -196,15 +196,15 @@
       ],
       "ideen": [
         {
-          "titel": "Strommix und CO₂ pro Kilowattstunde",
+          "titel": "Strommix und CO₂-Emissionen je Kilowattstunde",
           "beschreibung": "Die Klasse vergleicht Kraftwerksarten nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) und rechnet aus, wie viel CO₂ der Jahresverbrauch einer Maschine aus dem Ausbildungsbetrieb verursacht. Das Ergebnis dient als Bezugsgröße für alle späteren Lernfelder.",
           "dauer": "4 UE",
           "baut_auf": [],
           "sdg": [7, 13]
         },
         {
-          "titel": "Vom Kraftwerk bis zur Steckdose",
-          "beschreibung": "Die Spannungsebenen werden als Weg des Stroms dargestellt, ergänzt um Einspeisepunkte für Wind und Photovoltaik. Daran wird sichtbar, warum Netze heute in beide Richtungen arbeiten.",
+          "titel": "Spannungsebenen und Einspeisung erneuerbarer Energien",
+          "beschreibung": "Die Spannungsebenen werden als Weg des Stroms dargestellt, ergänzt um Einspeisepunkte für Wind und Photovoltaik. Daran lässt sich erläutern, dass Energie in heutigen Netzen in beide Richtungen fließt.",
           "dauer": "2 UE",
           "baut_auf": [],
           "sdg": [7]
@@ -230,7 +230,7 @@
         },
         {
           "stufe": "indirekt",
-          "thema": "Reparieren statt ersetzen",
+          "thema": "Instandsetzung und Ressourcenschonung",
           "text": "Instandsetzung von Geräten und Baugruppen ist ein Anknüpfungspunkt für Ressourcenschonung und Kreislaufwirtschaft.",
           "zitat": false,
           "fundstelle": "LPR S. 12, Zielformulierung Absatz 1 und 4"
@@ -238,7 +238,7 @@
       ],
       "ideen": [
         {
-          "titel": "Reparatur oder Neukauf?",
+          "titel": "Instandsetzung und Austausch im Vergleich",
           "beschreibung": "Für eine defekte Baugruppe vergleicht die Klasse Instandsetzung und Austausch nach Kosten, Ausfallzeit und Materialaufwand. Sie hält fest, welche Bauteile bei einem Austausch entsorgt würden.",
           "dauer": "2 UE",
           "baut_auf": [],
@@ -258,7 +258,7 @@
       "bezuege": [
         {
           "stufe": "indirekt",
-          "thema": "Energiesparen per Programm",
+          "thema": "Energiesparfunktionen in Steuerungen",
           "text": "Das Anpassen von Steuerungen an veränderte Anforderungen und die Fehlersuche mit prozessbezogenen Daten erlauben es, Energiesparfunktionen wie Abschalten im Leerlauf als Anforderung aufzunehmen.",
           "zitat": false,
           "fundstelle": "LPR S. 14, Zielformulierung Absatz 1, Inhalte"
@@ -266,7 +266,7 @@
       ],
       "ideen": [
         {
-          "titel": "Die Anlage schläft mit",
+          "titel": "Leerlaufabschaltung in einer Steuerung",
           "beschreibung": "Eine Übungssteuerung (zum Beispiel ein Förderband) bekommt als zusätzliche Kundenanforderung eine Leerlaufabschaltung über Zeitfunktion. Mit dem CO₂-Faktor aus LF 5 schätzt die Klasse die Einsparung pro Jahr ab.",
           "dauer": "4 UE",
           "baut_auf": [5],
@@ -309,13 +309,13 @@
       "ideen": [
         {
           "titel": "Lebenszykluskosten eines Motors",
-          "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffung gegen Stromkosten und CO₂. Die Klasse erkennt, dass der Kaufpreis meist der kleinste Posten ist.",
+          "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffung gegen Stromkosten und CO₂. Die Klasse ermittelt, welchen Anteil Anschaffung und Energiekosten an den Gesamtkosten haben.",
           "dauer": "3 UE",
           "baut_auf": [5],
           "sdg": [7, 9, 13]
         },
         {
-          "titel": "Drossel gegen Drehzahl",
+          "titel": "Drosselung und Drehzahlsteuerung im Vergleich",
           "beschreibung": "Am Beispiel eines Lüfters oder einer Pumpe vergleicht die Klasse Drosselung und Drehzahlsteuerung. Die Messwerte aus dem fachpraktischen Teil werden in LF 11 bei umrichtergespeisten Antrieben wieder aufgegriffen.",
           "dauer": "4 UE",
           "baut_auf": [],
@@ -344,14 +344,14 @@
         {
           "stufe": "direkt",
           "thema": "Beleuchtung",
-          "text": "Licht- und Beleuchtungstechnik ist einer der größten Hebel für den Stromverbrauch von Gebäuden.",
+          "text": "Die Inhalte nennen Licht- und Beleuchtungstechnik. Auswahl und Steuerung der Beleuchtung beeinflussen den Stromverbrauch von Gebäuden.",
           "zitat": false,
           "fundstelle": "LPR S. 13, Inhalte"
         }
       ],
       "ideen": [
         {
-          "titel": "Lichtcheck im Klassenzimmer",
+          "titel": "Beleuchtung im Klassenraum messen und bewerten",
           "beschreibung": "Die Klasse misst Beleuchtungsstärke und Leistungsaufnahme der vorhandenen Beleuchtung, vergleicht mit einer LED-Lösung mit Präsenzmelder und bewertet nach den drei Kriterien des Lehrplans (Durchführbarkeit, Wirtschaftlichkeit, Umweltverträglichkeit).",
           "dauer": "4 UE",
           "baut_auf": [5],
@@ -424,14 +424,14 @@
       ],
       "ideen": [
         {
-          "titel": "Lastspitzen kappen",
-          "beschreibung": "Anhand eines Lastgangs (Schule oder Ausbildungsbetrieb) plant die Klasse ein Lastmanagement: Welche Verbraucher lassen sich verschieben, wenn die PV-Anlage aus LF 10 Strom liefert? Umsetzung als Szenario in der Gebäudesystemtechnik.",
+          "titel": "Lastmanagement auf Grundlage eines Lastgangs",
+          "beschreibung": "Anhand eines Lastgangs (Schule oder Ausbildungsbetrieb) plant die Klasse ein Lastmanagement. Sie ermittelt, welche Verbraucher sich in Zeiten mit hohem Ertrag der PV-Anlage aus LF 10 verschieben lassen, und setzt das Ergebnis als Szenario in der Gebäudesystemtechnik um.",
           "dauer": "6 UE",
           "baut_auf": [5, 10],
           "sdg": [7, 11, 13]
         },
         {
-          "titel": "Energie sichtbar machen",
+          "titel": "Verbrauchsanzeige in der Visualisierung",
           "beschreibung": "Die Klasse ergänzt eine Visualisierung um eine Verbrauchsanzeige pro Raum. Die Lichtmessung aus Jgst. 11 dient als Vergleichswert.",
           "dauer": "4 UE",
           "baut_auf": [9],
@@ -503,15 +503,15 @@
           "sdg": [7, 13]
         },
         {
-          "titel": "Blindleistung kostet",
+          "titel": "Blindleistungskompensation bewerten",
           "beschreibung": "Mit Messwerten einer Maschine aus LF 8 berechnet die Klasse Verluste mit und ohne Kompensation und bewertet die Maßnahme ökonomisch und ökologisch.",
           "dauer": "3 UE",
           "baut_auf": [8],
           "sdg": [7, 9]
         },
         {
-          "titel": "Wohin mit der alten Schaltanlage?",
-          "beschreibung": "Beim Rückbau einer Anlage erstellt die Klasse ein Entsorgungskonzept: Was ist Elektroschrott, was enthält Wertstoffe, was ist gefährlich (zum Beispiel ältere Kondensatoren)?",
+          "titel": "Entsorgungskonzept für eine Schaltanlage",
+          "beschreibung": "Beim Rückbau einer Anlage erstellt die Klasse ein Entsorgungskonzept. Sie ordnet die Bauteile nach Elektroaltgeräten, Wertstoffen und gefährlichen Stoffen (zum Beispiel ältere Kondensatoren).",
           "dauer": "2 UE",
           "baut_auf": [6],
           "sdg": [12]
@@ -532,7 +532,7 @@
         {
           "stufe": "direkt",
           "thema": "Umrichtergespeiste Antriebe",
-          "text": "Umrichtergespeiste Antriebe sind die wichtigste Technik, um den Energiebedarf von Antrieben an den tatsächlichen Bedarf anzupassen.",
+          "text": "Umrichtergespeiste Antriebe ermöglichen es, die Leistung von Antrieben an den tatsächlichen Bedarf anzupassen.",
           "zitat": false,
           "fundstelle": "LPR S. 19, Inhalte"
         },
@@ -560,7 +560,7 @@
           "sdg": [7, 9]
         },
         {
-          "titel": "KVP mit Energiekennzahl",
+          "titel": "Kontinuierliche Verbesserung mit Energiekennzahl",
           "beschreibung": "Für eine automatisierte Anlage legt die Klasse eine Kennzahl fest (zum Beispiel kWh pro gefertigtem Teil), sammelt Verbesserungsvorschläge und bewertet sie nach Aufwand und Wirkung.",
           "dauer": "4 UE",
           "baut_auf": [7, 10],
@@ -596,8 +596,8 @@
       ],
       "ideen": [
         {
-          "titel": "Abschlussprojekt mit Klimabilanz",
-          "beschreibung": "Jedes Projekt enthält einen Abschnitt zu Energiebedarf, CO₂ und Recycling der geplanten Anlage. Die Klasse nutzt dafür die Werkzeuge aus den früheren Lernfeldern: CO₂-Faktor (LF 5), Lebenszykluskosten (LF 8), Entsorgungskonzept (LF 10), Energiekennzahl (LF 11).",
+          "titel": "Energie- und Ressourcenbilanz im Abschlussprojekt",
+          "beschreibung": "Jedes Projekt enthält einen Abschnitt zu Energiebedarf, CO₂-Emissionen und Recycling der geplanten Anlage. Die Klasse nutzt dafür die Methoden aus den früheren Lernfeldern: CO₂-Faktor (LF 5), Lebenszykluskosten (LF 8), Entsorgungskonzept (LF 10), Energiekennzahl (LF 11).",
           "dauer": "im Projekt",
           "baut_auf": [5, 8, 10, 11],
           "sdg": [9, 12, 13]
@@ -631,7 +631,7 @@
       ],
       "ideen": [
         {
-          "titel": "Modernisieren statt Abreißen",
+          "titel": "Modernisierung einer Bestandsanlage",
           "beschreibung": "Für eine ältere Anlage im Betrieb erarbeitet die Klasse einen Änderungsvorschlag (zum Beispiel neue Antriebe oder LED) und präsentiert ihn als Kundenberatung mit Einsparung und Amortisation.",
           "dauer": "4 UE",
           "baut_auf": [8, 9, 11],

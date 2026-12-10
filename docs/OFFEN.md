@@ -23,6 +23,7 @@ Regel seit 2026-12-10: Es wird nur mit den hochgeladenen Plänen gearbeitet, and
 - [ ] **Links zu den Quellen:** genaue URLs der LPR beim ISB, des KMK-Rahmenlehrplans und der Ausbildungsordnung beim BIBB fehlen noch (Felder `url` leer bzw. nur ISB-Startseite).
 - [ ] **Einstufungen prüfen:** LF 11 (Umrichter, Datenanalyse) als „direkt“ eingestuft, obwohl die Zielformulierung keinen Umweltbezug nennt. LF 6 Reparatur und LF 13 Instandhaltung als „indirekt“.
 - [ ] **Unterrichtsideen** sind Vorschläge von Claude, nicht aus dem Lehrplan. Aus der Praxis an der BS1 ergänzen oder ersetzen.
+- [x] **Sprachstil** (2026-12-10): Titel der Unterrichtsideen und Bezüge sachlich umformuliert (zum Beispiel „Die Anlage schläft mit“ zu „Leerlaufabschaltung in einer Steuerung“), unbelegte Superlative entfernt, Einleitung mit amtlicher Berufsbezeichnung. Regeln dazu in `CLAUDE.md`, Abschnitt Sprache und Stil.
 
 ### Stichprobe gegen die LPR (2026-12-10)
 

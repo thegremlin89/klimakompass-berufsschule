@@ -130,7 +130,7 @@ export async function lernfeldAnsicht(main, r) {
     </div>
     <div class="aktionen noprint">
       <button type="button" class="knopf" id="lf-drucken">Lernfeld drucken</button>
-      ${hatIdeen ? '<span class="klein">Einzelne Unterrichtsideen druckst du direkt bei der Idee.</span>' : ''}
+      ${hatIdeen ? '<span class="klein">Einzelne Unterrichtsideen lassen sich direkt bei der Idee drucken.</span>' : ''}
     </div>
     ${mehrteilig ? `<p class="teil-info"><span aria-hidden="true">⇄</span> Dieses Lernfeld ist auf ${teile.map((t) => `Jgst. ${esc(t.jgst)} (${t.stunden || '?'} Std.)`).join(' und ')} verteilt. Beide Teile stehen hier untereinander.</p>` : ''}
     ${teile.map((t) => teilHtml(b, t, mehrteilig)).join('')}

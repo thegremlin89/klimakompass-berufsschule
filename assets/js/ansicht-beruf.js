@@ -176,9 +176,9 @@ export async function berufAnsicht(main, r) {
     <section class="verlauf" aria-labelledby="h-verlauf">
       <div class="verlauf-kopf">
         <h2 id="h-verlauf">Verlauf der Ausbildung</h2>
-        <details class="leg-mini noprint"><summary>Was bedeuten die Farben?</summary>${legende()}</details>
+        <details class="leg-mini noprint"><summary>Erläuterung der Farben</summary>${legende()}</details>
       </div>
-      <p class="klein noprint">Ein Klick auf ein Lernfeld zeigt die Fundstellen im Lehrplan und Unterrichtsideen zum Drucken.</p>
+      <p class="klein noprint">Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und druckbare Unterrichtsideen.</p>
       <div class="spalten" style="--n:${b.jahrgangsstufen.length}">
         ${b.jahrgangsstufen.map((j) => spalte(b, j)).join('')}
       </div>

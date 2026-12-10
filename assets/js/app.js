@@ -46,8 +46,8 @@ async function render() {
   } catch (e) {
     console.error(e);
     const lokal = location.protocol === 'file:';
-    main.innerHTML = `<div class="wrap"><h1 tabindex="-1">Das hat nicht geklappt</h1>
-      <p>${esc(e instanceof Ladefehler ? e.message : 'Die Daten konnten nicht geladen werden.')}</p>
+    main.innerHTML = `<div class="wrap"><h1 tabindex="-1">Die Daten konnten nicht geladen werden</h1>
+      <p>${esc(e instanceof Ladefehler ? e.message : 'Bitte die Seite neu laden. Bleibt der Fehler bestehen, ist eine Datendatei fehlerhaft.')}</p>
       ${lokal ? '<p>Die Seite wurde direkt als Datei geöffnet. Bitte über einen kleinen Webserver starten, zum Beispiel mit <code>python3 -m http.server 8000</code> im Projektordner.</p>' : ''}
       <p><a href="#/">Zur Startseite</a></p></div>`;
   }

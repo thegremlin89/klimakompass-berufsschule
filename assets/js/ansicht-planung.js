@@ -75,7 +75,7 @@ export async function planungAnsicht(main, r) {
     const s = main.querySelector('#speicherstatus');
     s.textContent = speicherOk
       ? 'Gespeichert in diesem Browser.'
-      : 'Speichern ist in diesem Browser nicht möglich (zum Beispiel im privaten Modus). Die Planung geht beim Schließen verloren, drucken geht trotzdem.';
+      : 'Speichern ist in diesem Browser nicht möglich (zum Beispiel im privaten Modus). Die Planung geht beim Schließen verloren, Drucken ist weiterhin möglich.';
     s.classList.toggle('warn', !speicherOk);
   };
 
@@ -239,6 +239,6 @@ export async function planungAnsicht(main, r) {
   main.querySelector('#drucken').addEventListener('click', () => window.print());
 
   const s = main.querySelector('#speicherstatus');
-  s.textContent = speicherOk ? 'Änderungen werden automatisch in diesem Browser gespeichert.' : 'Speichern ist in diesem Browser nicht möglich (zum Beispiel im privaten Modus). Drucken geht trotzdem.';
+  s.textContent = speicherOk ? 'Änderungen werden automatisch in diesem Browser gespeichert.' : 'Speichern ist in diesem Browser nicht möglich (zum Beispiel im privaten Modus). Drucken ist weiterhin möglich.';
   s.classList.toggle('warn', !speicherOk);
 }
