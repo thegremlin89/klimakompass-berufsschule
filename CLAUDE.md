@@ -1,0 +1,61 @@
+# Klimakompass Berufsschule
+
+Arbeitsanweisungen für Claude Code in diesem Repository. Das Gesamtziel steht in `docs/ZIEL.md`, das Datenformat in `docs/DATENMODELL.md`.
+
+## Worum es geht
+
+Ein Nachschlagewerk für Lehrkräfte an bayerischen Berufsschulen: Wo stecken Klimabildung, Umweltschutz und Nachhaltigkeit im Lehrplan eines Ausbildungsberufs, in welcher Reihenfolge kommen sie im Ausbildungsverlauf vor, und wie lässt sich das im Unterricht aufgreifen?
+
+Herausgeber und Ansprechpartner: Simon Dümig, StR an der Berufsschule 1 Aschaffenburg, Juryvorsitz Klimaschule Bayern. Er liefert nach und nach Rahmenlehrpläne und Ausbildungsordnungen, Claude Code arbeitet sie als neuen Beruf ein. Ziel sind langfristig alle rund 275 Ausbildungsberufe (in Wellen, nicht auf einmal).
+
+Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon). Liegt dessen Code in `referenz/gymnasium/`, dort Design und Bedienlogik abschauen.
+
+## Technische Regeln
+
+- Reine statische Seite für **GitHub Pages**: HTML, CSS, JavaScript, JSON. Kein Server, kein PHP, keine Datenbank.
+- **Kein Build-Schritt**, kein Framework, keine npm-Abhängigkeiten. Vanilla JavaScript als ES-Module ist erlaubt.
+- **Nur relative Pfade** (`data/berufe.json`, nie `/data/...`), weil die Seite unter `https://thegremlin89.github.io/klimakompass-berufsschule/` liegt.
+- **Keine externen Quellen zur Laufzeit**: keine Google Fonts, keine CDNs, kein Tracking. Die Schrift Hanken Grotesk liegt als `woff2` in `assets/fonts/` (Datenschutz, DSGVO).
+- Daten werden per `fetch` aus `data/` geladen. Ein neuer Beruf darf **nur** eine neue JSON-Datei und einen Eintrag in `data/berufe.json` erfordern, nie eine Änderung an HTML oder JavaScript.
+- Navigation über den URL-Hash (`#/beruf/elektroniker-betriebstechnik/lf/5`), damit Links teilbar sind und der Zurück-Button funktioniert.
+- Lokal testen mit `python3 -m http.server 8000` im Repo-Hauptordner (direktes Öffnen der Datei blockiert `fetch`).
+- Barrierearm: echte Überschriften, Tastaturbedienung, Kontrast, Farbe nie als einzige Information (immer auch Text oder Symbol).
+- Druckansicht für Jahresplanung und Übersicht pro Beruf (A4).
+- Hell und dunkel über `light-dark()` wie im Vorbild.
+
+## Design (aus dem Gymnasium-Vorbild übernommen)
+
+- Klimastreifen nach Ed Hawkins als Leitidee und als schmaler Streifen oben.
+- Farben für die Art des Lehrplanbezugs: **explizit** `#b2182b` (rot), **direkt** `#ef8a62` (orange), **indirekt** `#4f97c7` (blau).
+- Weißer Grund, Schrift Blau-Schwarz `#14202b`, gedämpft `#5b6873`, Linien `#dde3e8`.
+- Hanken Grotesk, 300 für Titel, 400 bis 600 für Text.
+- Ruhig, eine Sache pro Ansicht, große Klickflächen, mobil benutzbar.
+
+## Inhaltliche Regeln (wichtig)
+
+- **Nichts erfinden.** Jeder Bezug muss sich auf eine Stelle im gelieferten Plan zurückführen lassen (Lernfeld, Seite oder Wortlaut). Fehlt etwas im Plan, wird es nicht hineingedeutet.
+- Einstufung jedes Bezugs:
+  - **explizit**: Der Plan nennt Klima, Klimaschutz, Nachhaltigkeit, Umweltschutz, Energieeffizienz, Ressourcenschonung oder Ähnliches wörtlich.
+  - **direkt**: Der Inhalt ist eindeutig klimarelevant, auch ohne das Wort (zum Beispiel Photovoltaik, Wärmepumpe, Lastmanagement, Entsorgung, Lebenszyklus).
+  - **indirekt**: Ein Anknüpfungspunkt, an dem die Lehrkraft Klimabildung sinnvoll einbauen kann.
+- Zitate aus dem Plan kurz halten und als Zitat kennzeichnen, sonst sinngemäß wiedergeben.
+- **Chronologie**: Lernfelder in der Reihenfolge des Rahmenlehrplans, gruppiert nach Ausbildungsjahr bzw. Jahrgangsstufe (in Bayern meist 10 bis 12 oder 13). Unterrichtsideen bauen aufeinander auf und verweisen auf frühere Lernfelder.
+- Die Standardberufsbildposition **"Umweltschutz und Nachhaltigkeit"** (in allen seit August 2021 neu geordneten oder modernisierten Ausbildungsordnungen) und die allgemeinbildenden Fächer (Deutsch, Politik und Gesellschaft, Religionslehre bzw. Ethik, Sport) stehen einmal in `data/gemeinsam.json` und werden bei jedem Beruf mit angezeigt.
+- SDG-Bezüge nur, wenn sie wirklich passen (vor allem 4, 7, 9, 11, 12, 13).
+- Bei Unsicherheit im Feld `hinweis` vermerken und Simon fragen, statt zu raten.
+
+## Sprache und Stil
+
+- Alle Texte auf Deutsch, Sie-Form ist nicht nötig, sachlich für Lehrkräfte.
+- **Keine Gedankenstriche** (– oder —) und keine Bindestriche als Stilmittel. Stattdessen Komma, Klammer oder neuer Satz. Bindestriche nur, wo grammatisch nötig (E-Mail, Kfz-Mechatroniker, Elektroniker/-in).
+- Kurze Sätze, keine Werbesprache.
+
+## Arbeitsablauf: neuer Beruf
+
+1. Simon legt den Plan (PDF) in `quellen/` ab oder hängt ihn im Chat an. `quellen/` ist per `.gitignore` vom Repo ausgeschlossen, im JSON steht nur der Link zur offiziellen Quelle.
+2. Lernfelder mit Titel, Jahr und Zeitrichtwert vollständig erfassen, auch solche ohne Klimabezug.
+3. Bezüge suchen und einstufen, Fundstelle notieren.
+4. Pro Lernfeld mit Bezug ein bis drei Unterrichtsideen, aufbauend.
+5. Datei `data/berufe/<id>.json` nach `docs/DATENMODELL.md` anlegen, Eintrag in `data/berufe.json` ergänzen.
+6. `node tools/pruefen.mjs` ausführen (prüft JSON-Struktur, sobald das Skript existiert), lokal ansehen.
+7. Commit: `Beruf: <Name> ergänzt`. Kurze Zusammenfassung an Simon, welche Stellen unsicher sind.
