@@ -189,7 +189,7 @@
         {
           "stufe": "indirekt",
           "thema": "Netze und Spannungsebenen",
-          "text": "Spannungsebenen, Wechsel- und Drehstromsystem und Netzsysteme bieten den Einstieg in die Frage, woher der Strom kommt und wie sich das Netz durch erneuerbare Energien verändert.",
+          "text": "Spannungsebenen, Wechsel- und Drehstromsystem und Netzsysteme bieten einen Anknüpfungspunkt für die Herkunft der elektrischen Energie und die Veränderung der Netze durch erneuerbare Energien.",
           "zitat": false,
           "fundstelle": "LPR S. 10, Inhalte"
         }
@@ -197,7 +197,7 @@
       "ideen": [
         {
           "titel": "Strommix und CO₂-Emissionen je Kilowattstunde",
-          "beschreibung": "Die Klasse vergleicht Kraftwerksarten nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) und rechnet aus, wie viel CO₂ der Jahresverbrauch einer Maschine aus dem Ausbildungsbetrieb verursacht. Das Ergebnis dient als Bezugsgröße für alle späteren Lernfelder.",
+          "beschreibung": "Die Klasse vergleicht Kraftwerksarten nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) und berechnet, wie viel CO₂ der Jahresverbrauch einer Maschine aus dem Ausbildungsbetrieb verursacht. Das Ergebnis dient als Bezugsgröße für alle späteren Lernfelder.",
           "dauer": "4 UE",
           "baut_auf": [],
           "sdg": [7, 13]
@@ -267,7 +267,7 @@
       "ideen": [
         {
           "titel": "Leerlaufabschaltung in einer Steuerung",
-          "beschreibung": "Eine Übungssteuerung (zum Beispiel ein Förderband) bekommt als zusätzliche Kundenanforderung eine Leerlaufabschaltung über Zeitfunktion. Mit dem CO₂-Faktor aus LF 5 schätzt die Klasse die Einsparung pro Jahr ab.",
+          "beschreibung": "Eine Übungssteuerung (zum Beispiel ein Förderband) erhält als zusätzliche Kundenanforderung eine Leerlaufabschaltung über Zeitfunktion. Mit dem CO₂-Faktor aus LF 5 schätzt die Klasse die Einsparung pro Jahr ab.",
           "dauer": "4 UE",
           "baut_auf": [5],
           "sdg": [7, 12]
@@ -417,7 +417,7 @@
         {
           "stufe": "direkt",
           "thema": "Gebäudesystemtechnik und Visualisierung",
-          "text": "Gebäudesystemtechnik mit Visualisierung macht Verbräuche sichtbar und erlaubt bedarfsgerechtes Steuern von Licht, Heizung und Verbrauchern.",
+          "text": "Gebäudesystemtechnik mit Visualisierung stellt Verbräuche dar und ermöglicht eine bedarfsgerechte Steuerung von Beleuchtung, Heizung und weiteren Verbrauchern.",
           "zitat": false,
           "fundstelle": "LPR S. 17, Inhalte"
         }

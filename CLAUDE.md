@@ -60,6 +60,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 - Oberfläche ohne direkte Anrede (weder du noch Sie), unpersönlich formulieren („Einzelne Ideen lassen sich bei der Idee drucken“). Ausnahme: Datenschutzerklärung in der Sie-Form.
 - **Titel von Unterrichtsideen und Bezügen** als sachliche Fachbegriffe oder Nominalgruppen („Leerlaufabschaltung in einer Steuerung“, „Blindleistungskompensation bewerten“). Keine Wortspiele, keine Umgangssprache, keine Fragen, keine Werbesprache („Die Anlage schläft mit“, „Lastspitzen kappen“, „Blindleistung kostet“ sind Beispiele, wie es nicht sein soll).
 - Keine unbelegten Wertungen oder Superlative („die wichtigste Technik“, „einer der größten Hebel“). Was nicht im Plan steht, vorsichtig und überprüfbar formulieren.
+- Keine Umgangssprache, auch nicht in Beschreibungen und Hinweisen: „berechnet“ statt „rechnet aus“, „erhält“ statt „bekommt“, „stellt dar“ statt „macht sichtbar“, „elektrische Energie“ statt „Strom“, wo es fachlich genauer ist.
 - Berufsbezeichnungen in der amtlichen Form (Elektronikerinnen und Elektroniker für Betriebstechnik), keine Kurzformen wie „Betriebselektroniker“.
 - **Keine Gedankenstriche** (– oder —) und keine Bindestriche als Stilmittel. Stattdessen Komma, Klammer oder neuer Satz. Bindestriche nur, wo grammatisch nötig (E-Mail, Kfz-Mechatroniker, Elektroniker/-in).
 - Kurze Sätze, keine Werbesprache.

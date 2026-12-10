@@ -75,7 +75,7 @@ export async function planungAnsicht(main, r) {
     const s = main.querySelector('#speicherstatus');
     s.textContent = speicherOk
       ? 'Gespeichert in diesem Browser.'
-      : 'Speichern ist in diesem Browser nicht möglich (zum Beispiel im privaten Modus). Die Planung geht beim Schließen verloren, Drucken ist weiterhin möglich.';
+      : 'Speichern ist in diesem Browser nicht möglich (zum Beispiel im privaten Modus). Die Eingaben bleiben nur bis zum Schließen der Seite erhalten, Drucken ist weiterhin möglich.';
     s.classList.toggle('warn', !speicherOk);
   };
 
