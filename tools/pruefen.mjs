@@ -98,6 +98,8 @@ function idee(i, ort, nrs, reihenfolge, eigenePos) {
     else if (reihenfolge && reihenfolge.get(n) > eigenePos)
       W(`${ort}.baut_auf[${k}]`, `verweist auf LF ${n}, das im Verlauf erst später beginnt. Unterrichtsideen sollen auf frühere Lernfelder aufbauen.`);
   }
+  for (const f of ['ziele', 'material']) liste(i, f, ort, false).forEach((z, k) => { if (!istText(z)) F(`${ort}.${f}[${k}]`, 'muss Text sein.'); });
+  liste(i, 'ablauf', ort, false).forEach((a, k) => { text(a, 'phase', `${ort}.ablauf[${k}]`); text(a, 'text', `${ort}.ablauf[${k}]`); });
   for (const [k, s] of liste(i, 'sdg', ort, false).entries()) if (!Number.isInteger(s) || s < 1 || s > 17) F(`${ort}.sdg[${k}]`, `SDG muss eine Zahl von 1 bis 17 sein (ist ${JSON.stringify(s)}).`);
 }
 

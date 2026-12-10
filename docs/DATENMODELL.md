@@ -85,6 +85,19 @@ Optional:
 }
 ```
 
+Optional kann eine Idee ausgearbeitet werden. Die Felder erscheinen in der Ansicht und auf dem Druckblatt der Idee:
+
+```json
+{
+  "ziele": ["Die Lernenden vergleichen ...", "..."],
+  "ablauf": [
+    { "phase": "Einstieg", "dauer": "15 min", "text": "..." },
+    { "phase": "Erarbeitung", "dauer": "60 min", "text": "..." }
+  ],
+  "material": ["Arbeitsblatt Lastgang", "Messgerät ..."]
+}
+```
+
 Regeln:
 
 - `stufe`: `explizit`, `direkt` oder `indirekt` (Definition in `CLAUDE.md`).

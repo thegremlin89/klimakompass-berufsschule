@@ -1,16 +1,13 @@
 // Detailansicht eines Lernfelds. Aufgeteilte Lernfelder (Teil 1 und 2) stehen gemeinsam auf einer Seite.
+// Jede Unterrichtsidee lässt sich als eigenes A4-Blatt drucken, das ganze Lernfeld ebenfalls.
 import { beruf, lfNummern, lfTeile } from './daten.js';
-import { esc, badge, bezugHtml, lfStufe, pruefHinweis, sdgListe, staerkste, STUFE_INFO } from './hilfen.js';
+import { esc, badge, bezugHtml, lfStufe, pruefHinweis, sdgListe, staerkste, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
 import { nichtGefunden } from './ansicht-beruf.js';
 
-function lfTitel(b, nr) {
-  const lf = b.lernfelder.find((x) => x.nr === nr);
-  return lf ? lf.titel : '';
-}
-
-function lfLink(b, nr, zusatz = '') {
-  return `<a href="#/beruf/${esc(b.id)}/lf/${nr}">LF ${nr}${zusatz}</a>`;
-}
+const lfTitel = (b, nr) => b.lernfelder.find((x) => x.nr === nr)?.titel || '';
+const lfLink = (b, nr, zusatz = '') => `<a href="#/beruf/${esc(b.id)}/lf/${nr}">LF ${nr}${zusatz}</a>`;
+const fachName = (b, id) => b.faecher.find((f) => f.id === id)?.name || '';
+const jgName = (b, id) => b.jahrgangsstufen.find((j) => j.id === id)?.name || `Jgst. ${id}`;
 
 // Wo wird dieses Lernfeld später in Unterrichtsideen aufgegriffen?
 function spaeter(b, nr) {
@@ -22,38 +19,85 @@ function spaeter(b, nr) {
   return treffer;
 }
 
-function ideeHtml(b, i, n) {
+// Optionale Ausarbeitung einer Idee (ziele, ablauf, material), siehe docs/DATENMODELL.md.
+function ausarbeitung(i) {
+  let h = '';
+  if (i.ziele?.length) h += `<h4>Ziele</h4><ul class="punkte">${i.ziele.map((z) => `<li>${esc(z)}</li>`).join('')}</ul>`;
+  if (i.ablauf?.length)
+    h += `<h4>Ablauf</h4><ol class="ablauf">${i.ablauf
+      .map((a) => `<li><span class="ab-k"><b>${esc(a.phase || '')}</b>${a.dauer ? ` <span>${esc(a.dauer)}</span>` : ''}</span><span>${esc(a.text || '')}</span></li>`)
+      .join('')}</ol>`;
+  if (i.material?.length) h += `<h4>Material</h4><ul class="punkte">${i.material.map((z) => `<li>${esc(z)}</li>`).join('')}</ul>`;
+  return h;
+}
+
+function ideeHtml(b, lf, i, n) {
   const bauen = i.baut_auf || [];
   return `<details class="idee"${n === 0 ? ' open' : ''}>
     <summary><span class="idee-t">${esc(i.titel)}</span>${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}</summary>
     <div class="idee-body">
       <p>${esc(i.beschreibung)}</p>
+      ${ausarbeitung(i)}
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `${lfLink(b, x)} <span class="klein">${esc(lfTitel(b, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
+      <p class="idee-akt noprint"><button type="button" class="knopf klein-k" data-druck="${esc(`${lf.nr}|${lf.teil || 0}|${n}`)}">Diese Idee drucken</button></p>
     </div>
   </details>`;
 }
 
+// Druckblatt einer Unterrichtsidee: alles, was die Lehrkraft im Unterricht braucht, auf einer Seite.
+function ideeBlatt(b, lf, i) {
+  const lpr = b.quellen.find((q) => q.kuerzel === 'LPR');
+  const vorher = (i.baut_auf || []).map((nr) => {
+    const ideen = lfTeile(b, nr).flatMap((t) => t.ideen || []).map((x) => x.titel);
+    return `<li><b>LF ${nr}</b> ${esc(lfTitel(b, nr))}${ideen.length ? `<br><span class="klein">Ideen dort: ${ideen.map(esc).join(', ')}</span>` : ''}</li>`;
+  });
+  const meta = [
+    jgName(b, lf.jgst),
+    fachName(b, lf.fach),
+    lf.stunden ? `Zeitrichtwert ${lf.stunden} Std.` : '',
+    i.dauer ? `Umfang der Idee: ${i.dauer}` : ''
+  ].filter(Boolean);
+  return `<article class="blatt">
+    <header class="bl-kopf">
+      <p class="bl-marke">Klimakompass Berufsschule · Unterrichtsidee</p>
+      <p class="bl-beruf">${esc(b.name)}</p>
+      <p class="bl-lf">Lernfeld ${lf.nr}${lf.teil ? ` (Teil ${lf.teil})` : ''}: ${esc(lf.titel)}</p>
+      <p class="bl-meta">${meta.map(esc).join(' · ')}</p>
+    </header>
+    <h1>${esc(i.titel)}</h1>
+    <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i)}</section>
+    ${lf.bezuege?.length ? `<section><h2>Bezug zum Lehrplan</h2><ul class="bl-bezuege">${lf.bezuege
+      .map((x) => `<li><span class="bl-st">${esc(STUFE_INFO[x.stufe].name)}</span><span><b>${esc(x.thema)}:</b> ${x.zitat ? `„${esc(x.text)}“` : esc(x.text)} <span class="klein">(${esc(x.fundstelle || '')})</span></span></li>`)
+      .join('')}</ul></section>` : ''}
+    ${vorher.length ? `<section><h2>Baut auf</h2><ul class="bl-liste">${vorher.join('')}</ul></section>` : ''}
+    ${i.sdg?.length ? `<section><h2>Nachhaltigkeitsziele (SDGs)</h2><p>${i.sdg.map((n) => `${n} ${esc(SDG[n])}`).join(' · ')}</p></section>` : ''}
+    <section class="bl-notiz"><h2>Notizen</h2><div class="linien"></div></section>
+    <footer class="bl-fuss">Vorschlag aus dem Klimakompass Berufsschule, nicht Teil des Lehrplans. Bezüge nach: ${esc(lpr ? `${lpr.titel} (${lpr.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
+  </article>`;
+}
+
 function teilHtml(b, lf, mehrteilig) {
-  const fach = b.faecher.find((f) => f.id === lf.fach)?.name;
   const jg = b.jahrgangsstufen.find((j) => j.id === lf.jgst);
   const meta = [
-    ['Jahrgangsstufe', jg ? `${jg.name}${jg.ausbildungsjahr ? ` (${jg.ausbildungsjahr})` : ''}` : lf.jgst],
-    ['Unterrichtsfach', fach || 'noch offen'],
+    ['Jahrgangsstufe', jg ? `${jg.name}${jg.ausbildungsjahr ? `, ${jg.ausbildungsjahr}` : ''}` : lf.jgst],
+    ['Unterrichtsfach', fachName(b, lf.fach) || 'noch offen'],
     ['Zeitrichtwert', lf.stunden ? `${lf.stunden} Stunden` : 'noch offen'],
     ['davon fachpraktisch (fpL)', lf.fpl != null ? `${lf.fpl} Stunden` : lf.ausstehend ? 'noch offen' : 'nicht ausgewiesen'],
     ['Fundstelle', lf.fundstelle || 'noch offen']
   ];
   const st = lfStufe(lf);
-  const kopf = mehrteilig ? `<h2 class="teil-h">Teil ${lf.teil}: ${esc(jg?.name || lf.jgst)} ${badge(st)}</h2>` : '';
+  const H = mehrteilig ? 'h3' : 'h2';
+  const abschnitt = (titel, inhalt) => `<section class="abschnitt"><${H}>${titel}</${H}>${inhalt}</section>`;
   return `<section class="teil st-${st}">
-    ${kopf}
+    ${mehrteilig ? `<h2 class="teil-h">Teil ${lf.teil}: ${esc(jg?.name || lf.jgst)} ${badge(st)}</h2>` : ''}
     <dl class="meta">${meta.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
     ${lf.ausstehend ? `<p class="hinweis-aus"><b>Lehrplantext folgt.</b> ${esc(STUFE_INFO.ausstehend.erkl)}</p>` : ''}
-    ${lf.kompetenz ? `<${mehrteilig ? 'h3' : 'h2'}>Worum es geht</${mehrteilig ? 'h3' : 'h2'}><p class="kompetenz">${esc(lf.kompetenz)} <span class="sinn">(sinngemäß)</span></p>` : ''}
-    ${lf.bezuege?.length ? `<${mehrteilig ? 'h3' : 'h2'}>Bezüge im Lehrplan</${mehrteilig ? 'h3' : 'h2'}><ul class="bezuege">${lf.bezuege.map(bezugHtml).join('')}</ul>`
-      : lf.ausstehend ? '' : `<p class="klein">Im Lehrplantext dieses Lernfelds wurde kein Anknüpfungspunkt gefunden. Die übergreifenden Bezüge gelten trotzdem.</p>`}
-    ${lf.ideen?.length ? `<${mehrteilig ? 'h3' : 'h2'}>Unterrichtsideen</${mehrteilig ? 'h3' : 'h2'}><p class="klein">Vorschläge, nicht aus dem Lehrplan. Sie bauen auf früheren Lernfeldern auf.</p><div class="ideen">${lf.ideen.map((i, n) => ideeHtml(b, i, n)).join('')}</div>` : ''}
+    ${lf.kompetenz ? abschnitt('Worum es geht', `<p class="kompetenz">${esc(lf.kompetenz)} <span class="sinn">(sinngemäß)</span></p>`) : ''}
+    ${lf.bezuege?.length
+      ? abschnitt('Bezüge im Lehrplan', `<ul class="bezuege">${lf.bezuege.map(bezugHtml).join('')}</ul>`)
+      : lf.ausstehend ? '' : abschnitt('Bezüge im Lehrplan', '<p class="klein">Im Lehrplantext dieses Lernfelds wurde kein Anknüpfungspunkt gefunden. Die übergreifenden Bezüge gelten trotzdem.</p>')}
+    ${lf.ideen?.length ? abschnitt('Unterrichtsideen', `<p class="klein">Vorschläge, nicht aus dem Lehrplan. Sie bauen auf früheren Lernfeldern auf.<span class="noprint"> Jede Idee lässt sich einzeln als Blatt drucken.</span></p><div class="ideen">${lf.ideen.map((i, n) => ideeHtml(b, lf, i, n)).join('')}</div>`) : ''}
     ${lf.hinweis ? (lf.ausstehend ? pruefHinweis(lf.hinweis) : `<p class="anm"><span class="anm-l">Anmerkung:</span> ${esc(lf.hinweis)}</p>`) : ''}
   </section>`;
 }
@@ -72,24 +116,39 @@ export async function lernfeldAnsicht(main, r) {
   const vor = nrs[pos - 1];
   const nach = nrs[pos + 1];
   const mehrteilig = teile.length > 1;
-  const gesamt = staerkste(teile.flatMap((t) => t.bezuege || []));
-  const stGesamt = teile.every((t) => t.ausstehend) ? 'ausstehend' : gesamt;
+  const stGesamt = teile.every((t) => t.ausstehend) ? 'ausstehend' : staerkste(teile.flatMap((t) => t.bezuege || []));
   const spaet = spaeter(b, r.nr);
+  const hatIdeen = teile.some((t) => t.ideen?.length);
 
   main.innerHTML = `<div class="wrap lf-seite">
     <nav class="brot noprint" aria-label="Pfad"><a href="#/">Alle Berufe</a> <span aria-hidden="true">›</span> <a href="#/beruf/${esc(b.id)}">${esc(b.name)}</a> <span aria-hidden="true">›</span> <span>LF ${r.nr}</span></nav>
+    <p class="druck-only druck-beruf">${esc(b.name)}</p>
     <div class="lf-kopf st-${stGesamt}">
       <p class="kicker">Lernfeld ${r.nr}${mehrteilig ? `, aufgeteilt in ${teile.length} Teile` : ''}</p>
       <h1>${esc(teile[0].titel)}</h1>
       <p class="lf-stufe">${badge(stGesamt)} <span>${esc(STUFE_INFO[stGesamt].lang)}</span></p>
     </div>
+    <div class="aktionen noprint">
+      <button type="button" class="knopf" id="lf-drucken">Lernfeld drucken</button>
+      ${hatIdeen ? '<span class="klein">Einzelne Unterrichtsideen druckst du direkt bei der Idee.</span>' : ''}
+    </div>
     ${mehrteilig ? `<p class="teil-info"><span aria-hidden="true">⇄</span> Dieses Lernfeld ist auf ${teile.map((t) => `Jgst. ${esc(t.jgst)} (${t.stunden || '?'} Std.)`).join(' und ')} verteilt. Beide Teile stehen hier untereinander.</p>` : ''}
     ${teile.map((t) => teilHtml(b, t, mehrteilig)).join('')}
     ${spaet.length ? `<section class="spaeter"><h2>Wird später aufgegriffen</h2><ul>${spaet.map((s) => `<li>${lfLink(b, s.lf.nr, s.lf.teil ? ` (Teil ${s.lf.teil})` : '')}: ${esc(s.idee.titel)}</li>`).join('')}</ul></section>` : ''}
+    <p class="druck-only bl-fuss">Klimakompass Berufsschule. Unterrichtsideen sind Vorschläge und nicht Teil des Lehrplans. Gedruckt am ${heute()}.</p>
     <nav class="blaettern noprint" aria-label="Lernfelder blättern">
-      ${vor != null ? `<a href="#/beruf/${esc(b.id)}/lf/${vor}" rel="prev"><span>Vorheriges</span>LF ${vor}: ${esc(lfTitel(b, vor))}</a>` : '<span></span>'}
-      ${nach != null ? `<a href="#/beruf/${esc(b.id)}/lf/${nach}" rel="next" class="nach"><span>Nächstes</span>LF ${nach}: ${esc(lfTitel(b, nach))}</a>` : '<span></span>'}
+      ${vor != null ? `<a href="#/beruf/${esc(b.id)}/lf/${vor}" rel="prev"><span>Vorheriges Lernfeld</span>LF ${vor}: ${esc(lfTitel(b, vor))}</a>` : '<span></span>'}
+      ${nach != null ? `<a href="#/beruf/${esc(b.id)}/lf/${nach}" rel="next" class="nach"><span>Nächstes Lernfeld</span>LF ${nach}: ${esc(lfTitel(b, nach))}</a>` : '<span></span>'}
     </nav>
     <p class="noprint"><a href="#/beruf/${esc(b.id)}">Zurück zum Verlauf: ${esc(b.name)}</a></p>
   </div>`;
+
+  main.querySelector('#lf-drucken').addEventListener('click', () => druckeAnsicht(main));
+  main.querySelectorAll('[data-druck]').forEach((btn) =>
+    btn.addEventListener('click', () => {
+      const [nr, teil, n] = btn.dataset.druck.split('|').map(Number);
+      const lf = b.lernfelder.find((x) => x.nr === nr && (x.teil || 0) === teil);
+      druckeBlatt(ideeBlatt(b, lf, lf.ideen[n]));
+    })
+  );
 }

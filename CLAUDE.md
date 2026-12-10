@@ -38,9 +38,11 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 - Weißer Grund, Schrift Blau-Schwarz `#14202b`, gedämpft `#5b6873`, Linien `#dde3e8`.
 - Atkinson Hyperlegible Next (gut lesbar, variable Schrift), 300 für Titel, 400 bis 700 für Text. Simon hat die Schrift freigegeben („gut lesbar“), sie ersetzt Hanken Grotesk aus dem Vorbild.
 - Ruhig, eine Sache pro Ansicht, große Klickflächen, mobil benutzbar.
+- Intuitiv: Überschriften müssen sich klar vom Fließtext abheben (Größe, Gewicht, Farbe `--ink` gegen `--text`), auch im Dunkelmodus. Was man ansehen kann, kann man auch drucken (Druckknopf, sauberes A4).
 
 ## Inhaltliche Regeln (wichtig)
 
+- **Nur gelieferte Quellen.** Inhalte kommen ausschließlich aus den Plänen, die Simon hochgeladen hat (`quellen/`). Andere Quellen (andere Lehrpläne, BIBB, KMK, Internet, eigenes Wissen über Plantexte, Zahlen wie CO₂-Faktoren) nur nach Rückfrage bei Simon.
 - **Nichts erfinden.** Jeder Bezug muss sich auf eine Stelle im gelieferten Plan zurückführen lassen (Lernfeld, Seite oder Wortlaut). Fehlt etwas im Plan, wird es nicht hineingedeutet.
 - Einstufung jedes Bezugs:
   - **explizit**: Der Plan nennt Klima, Klimaschutz, Nachhaltigkeit, Umweltschutz, Energieeffizienz, Ressourcenschonung oder Ähnliches wörtlich.
@@ -63,7 +65,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 1. Simon legt den Plan (PDF) in `quellen/` ab oder hängt ihn im Chat an. Mit `pdftotext -layout` einen Textauszug daneben legen. Benennung siehe `quellen/README.md`.
 2. Lernfelder mit Fach, Jahrgangsstufe, Zeitrichtwert und fpL vollständig erfassen, auch solche ohne Klimabezug. Aufgeteilte Lernfelder als zwei Einträge mit `teil`. Stundentafel und berufsbezogene Vorbemerkungen (`uebergreifend`) nicht vergessen.
 3. Bezüge suchen und einstufen, Fundstelle notieren.
-4. Pro Lernfeld mit Bezug ein bis drei Unterrichtsideen, aufbauend.
+4. Pro Lernfeld mit Bezug ein bis drei Unterrichtsideen, aufbauend. Jede Idee muss sich als eigenes Blatt drucken lassen und im Unterricht direkt nutzbar sein (optionale Felder `ziele`, `ablauf`, `material`, siehe Datenmodell).
 5. Datei `data/berufe/<id>.json` nach `docs/DATENMODELL.md` anlegen, Eintrag in `data/berufe.json` ergänzen.
 6. `node tools/pruefen.mjs` ausführen (Fehler beheben, Hinweise ansehen), lokal ansehen.
 7. Commit: `Beruf: <Name> ergänzt`. Kurze Zusammenfassung an Simon, welche Stellen unsicher sind.

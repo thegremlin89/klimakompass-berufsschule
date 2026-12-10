@@ -8,6 +8,14 @@ Fragen und Unsicherheiten, die Simon klären muss. Erledigtes mit Datum abhaken.
 - [ ] **Schrift:** Statt Hanken Grotesk ist jetzt Atkinson Hyperlegible Next eingebaut (für gute Lesbarkeit entwickelt, SIL Open Font License). Die Null hat in dieser Schrift einen Schrägstrich, damit sie sich vom O unterscheidet („LF 1Ø“). Passt das, oder lieber eine andere Schrift?
 - [ ] **Veröffentlichung:** `_config.yml` schließt `referenz/`, `quellen/`, `docs/`, `tools/`, `README.md` und `CLAUDE.md` von GitHub Pages aus. Nach dem ersten Veröffentlichen prüfen, dass zum Beispiel `.../klimakompass-berufsschule/referenz/gymnasium/` nicht erreichbar ist.
 
+## Quellen außerhalb der hochgeladenen Pläne (Entscheidung nötig)
+
+Regel seit 2026-12-10: Es wird nur mit den hochgeladenen Plänen gearbeitet, andere Quellen nur nach Rückfrage. Diese Inhalte stammen bereits jetzt nicht aus `quellen/`:
+
+- [ ] **Titel von LF 1 bis 4** (Jgst. 10): aus dem KMK-Rahmenlehrplan, aus dem Gedächtnis übernommen. Sie stehen nicht in der LPR. Vorschlag: bis zum Lehrplan der Jgst. 10 nur „Lernfeld 1, Titel folgt“ anzeigen, oder die Titel so lassen (sie sind als „noch zu prüfen“ markiert).
+- [ ] **Lernziele der Standardberufsbildposition** in `data/gemeinsam.json`: aus dem Gedächtnis, nicht aus einer hochgeladenen Quelle. Die AO im Anhang der LPR (Fassung 2018) enthält die Position noch nicht. Vorschlag: ausblenden, bis die BIBB-Empfehlung oder eine neue AO hochgeladen ist.
+- [ ] **SDG-Namen** (Ziele für nachhaltige Entwicklung) sind die offiziellen deutschen Kurztitel, allgemein bekannt, keine Lehrplaninhalte. Bleiben, wenn nichts dagegen spricht.
+
 ## Elektroniker/-in für Betriebstechnik
 
 - [ ] **Jahrgangsstufe 10 fehlt.** Die LPR gilt nur für Jgst. 11 bis 13. LF 1 bis 4 stehen mit Titeln nach KMK-Rahmenlehrplan als „ausstehend“ im JSON. Der Lehrplan der Jgst. 10 gilt für alle Elektroberufe gleich und kommt als eigene Datei `data/berufsfelder/elektrotechnik-jgst10.json` (siehe `docs/DATENMODELL.md`, Abschnitt Grundstufe). Sobald sie da ist und in `berufe.json` beim Berufsfeld eingetragen ist, ersetzt sie die ausstehenden Lernfelder bei allen Elektroberufen.
