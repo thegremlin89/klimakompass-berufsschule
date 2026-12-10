@@ -1,0 +1,214 @@
+// Verlaufsansicht eines Berufs: Jahrgangsstufen als Spalten, Lernfelder nach Fach gruppiert.
+import { beruf, gemeinsam, lfTeile } from './daten.js';
+import { esc, badge, bezugHtml, legende, lfStufe, pruefHinweis, staerkste, zahl, STUFE_INFO } from './hilfen.js';
+
+const stundentafelForm = { wert: 'teilzeit' };
+
+export function nichtGefunden(main, id) {
+  main.innerHTML = `<div class="wrap"><h1>Beruf nicht gefunden</h1><p>Zu „${esc(id)}“ gibt es noch keine Daten.</p><p><a href="#/">Zur Berufsauswahl</a></p></div>`;
+}
+
+export function berufKopf(b, feld, eintrag, unterzeile = '') {
+  const jahre = b.dauer_monate ? `${zahl(b.dauer_monate / 12)} Jahre Ausbildung` : '';
+  return `<p class="kicker">${esc(feld?.name || '')}${jahre ? ` · ${esc(jahre)}` : ''}</p>
+    <h1>${esc(b.name)}${unterzeile}</h1>
+    ${eintrag.status === 'in-arbeit' ? `<p class="status-zeile"><span class="status status-in-arbeit">in Arbeit</span> ${esc(eintrag.hinweis || '')}</p>` : ''}`;
+}
+
+// Kurze Zeile zum Lernfeld, die auch die zusammengehörigen Teile nennt.
+function teilText(b, lf) {
+  if (!lf.teil) return '';
+  const teile = lfTeile(b, lf.nr);
+  const andere = teile.filter((t) => t !== lf).map((t) => `Jgst. ${t.jgst}`);
+  const richtung = lf.teil === 1 ? 'weiter in' : 'Beginn in';
+  return `<span class="lfk-teil"><span aria-hidden="true">⇄</span> Teil ${lf.teil} von ${teile.length}, ${richtung} ${esc(andere.join(', '))}</span>`;
+}
+
+function lfKarte(b, lf) {
+  const st = lfStufe(lf);
+  const ideen = (lf.ideen || []).length;
+  const fuss = [];
+  if (lf.stunden) fuss.push(`${lf.stunden} Std.`);
+  if (ideen) fuss.push(`${ideen} ${ideen === 1 ? 'Idee' : 'Ideen'}`);
+  return `<li class="lfk st-${st}${lf.teil ? ' geteilt' : ''}" data-nr="${lf.nr}">
+    <a href="#/beruf/${esc(b.id)}/lf/${lf.nr}">
+      <span class="lfk-nr">LF ${lf.nr}</span>
+      <span class="lfk-titel">${esc(lf.titel)}</span>
+      ${teilText(b, lf)}
+      <span class="lfk-fuss">${badge(st)}${fuss.length ? `<span>${fuss.join(' · ')}</span>` : ''}</span>
+      ${lf.ausstehend ? '<span class="lfk-aus">Lehrplantext folgt</span>' : ''}
+    </a>
+  </li>`;
+}
+
+function spalte(b, j) {
+  const lfs = b.lernfelder.filter((lf) => lf.jgst === j.id);
+  const gruppen = [];
+  for (const lf of lfs) {
+    const key = lf.fach || '';
+    let g = gruppen.find((x) => x.key === key);
+    if (!g) gruppen.push((g = { key, lfs: [] }));
+    g.lfs.push(lf);
+  }
+  const fachName = (id) => b.faecher.find((f) => f.id === id)?.name || 'Unterrichtsfach noch offen';
+  const stunden = lfs.reduce((s, lf) => s + (lf.stunden || 0), 0);
+  return `<section class="spalte" aria-labelledby="h-j-${esc(j.id.replace('/', '-'))}">
+    <div class="sp-kopf">
+      <h3 id="h-j-${esc(j.id.replace('/', '-'))}">${esc(j.name)}</h3>
+      <p>${esc(j.ausbildungsjahr || '')}${stunden ? ` · ${stunden} Std.` : ''}</p>
+      ${j.hinweis ? `<p class="sp-hinweis">${esc(j.hinweis)}</p>` : ''}
+    </div>
+    ${gruppen.length ? gruppen.map((g) => `<div class="fachgruppe">
+      <h4>${esc(fachName(g.key))}</h4>
+      <ol class="lfliste">${g.lfs.map((lf) => lfKarte(b, lf)).join('')}</ol>
+    </div>`).join('') : '<p class="klein">Keine Lernfelder erfasst.</p>'}
+  </section>`;
+}
+
+// Kleiner Klimastreifen des Berufs: ein Feld pro Lernfeldeintrag in Plan-Reihenfolge.
+function berufsstreifen(b) {
+  const zaehl = { explizit: 0, direkt: 0, indirekt: 0, keiner: 0, ausstehend: 0 };
+  const felder = b.lernfelder.map((lf) => {
+    const st = lfStufe(lf);
+    zaehl[st]++;
+    return `<i class="st-${st}" title="LF ${lf.nr}${lf.teil ? ` Teil ${lf.teil}` : ''}: ${esc(STUFE_INFO[st].name)}"></i>`;
+  });
+  const text = ['explizit', 'direkt', 'indirekt', 'keiner', 'ausstehend']
+    .filter((s) => zaehl[s])
+    .map((s) => `<li>${badge(s)} <b>${zaehl[s]}</b></li>`)
+    .join('');
+  return `<div class="bstreifen">
+    <div class="bs-felder" aria-hidden="true">${felder.join('')}</div>
+    <ul class="bs-zahlen" aria-label="Lernfeldeinträge nach stärkstem Bezug">${text}</ul>
+  </div>`;
+}
+
+function stundentafel(t) {
+  if (!t) return '';
+  const tab = (form) => {
+    const d = t[form];
+    if (!d) return '';
+    return `<div class="st-form" data-form="${form}"${stundentafelForm.wert === form ? '' : ' hidden'}>
+      <p class="klein">${esc(d.beschreibung || '')}</p>
+      <div class="tabwrap"><table class="stafel">
+        <caption class="sr">Stundentafel ${form === 'teilzeit' ? 'Teilzeitunterricht' : 'Blockunterricht'}</caption>
+        <thead><tr><th scope="col">Fach</th>${d.spalten.map((s) => `<th scope="col">Jgst. ${esc(s)}</th>`).join('')}</tr></thead>
+        <tbody>${d.zeilen.map((z) => `<tr><th scope="row">${esc(z.fach)}</th>${z.werte.map((w) => `<td>${zahl(w)}</td>`).join('')}</tr>`).join('')}</tbody>
+      </table></div>
+    </div>`;
+  };
+  return `<details class="kasten" id="stundentafel">
+    <summary><span class="sum-t">Stundentafel</span><span class="sum-s">Wochenstunden je Fach, Teilzeit oder Block</span></summary>
+    <div class="umschalter" role="group" aria-label="Unterrichtsform">
+      <button type="button" data-form="teilzeit" aria-pressed="${stundentafelForm.wert === 'teilzeit'}">Teilzeit</button>
+      <button type="button" data-form="block" aria-pressed="${stundentafelForm.wert === 'block'}">Block</button>
+    </div>
+    ${tab('teilzeit')}${tab('block')}
+    ${t.fundstelle ? `<p class="fund">Fundstelle: ${esc(t.fundstelle)}</p>` : ''}
+  </details>`;
+}
+
+export function gemeinsamHtml(g, b) {
+  const sbp = g.standardberufsbildposition;
+  const sbpGilt = b.standardberufsbildposition_nachhaltigkeit;
+  return `<section class="gemeinsam" aria-labelledby="h-gem">
+    <h2 id="h-gem">Für alle Berufe</h2>
+    <p class="lead-k">Diese Bezüge gelten für jeden Ausbildungsberuf und stehen deshalb bei jedem Beruf.</p>
+    <div class="gem-grid">
+      ${g.bildungsauftrag ? `<article class="kasten offen">
+        <h3>Bildungsauftrag der Berufsschule</h3>
+        <ul class="bezuege">${bezugHtml({ thema: 'Ökologische Verantwortung', ...g.bildungsauftrag })}</ul>
+      </article>` : ''}
+      ${sbp ? `<article class="kasten offen">
+        <h3>Standardberufsbildposition „${esc(sbp.titel)}“</h3>
+        <p class="klein">${sbpGilt
+          ? 'Die Ausbildungsordnung dieses Berufs enthält diese Position.'
+          : 'Die Ausbildungsordnung dieses Berufs ist älter und enthält die Position noch nicht. Die Lernziele zeigen trotzdem, was heute in neu geordneten Berufen verlangt ist.'}
+          ${esc(sbp.gilt_fuer || '')}</p>
+        <ol class="lernziele">${sbp.lernziele.map((z) => `<li>${esc(z)}</li>`).join('')}</ol>
+        ${sbp.quelle?.titel ? `<p class="fund">Quelle: ${esc(sbp.quelle.titel)}</p>` : ''}
+        ${sbp.geprueft === false || sbp.hinweis ? pruefHinweis(sbp.hinweis || 'Wortlaut noch nicht geprüft.') : ''}
+      </article>` : ''}
+      <article class="kasten offen">
+        <h3>Allgemeinbildende Fächer</h3>
+        <ul class="allg">${(g.allgemeinbildung || []).map((f) => `<li>
+          <div class="allg-kopf"><strong>${esc(f.fach)}</strong>${f.bezuege?.length ? badge(staerkste(f.bezuege)) : ''}</div>
+          ${f.bezuege?.length ? `<ul class="bezuege">${f.bezuege.map(bezugHtml).join('')}</ul>` : ''}
+          ${f.hinweis ? `<p class="klein">${esc(f.hinweis)}</p>` : ''}
+        </li>`).join('')}</ul>
+      </article>
+    </div>
+  </section>`;
+}
+
+function quellenHtml(b) {
+  return `<section class="quellen" aria-labelledby="h-q">
+    <h2 id="h-q">Quellen</h2>
+    <ul>${b.quellen.map((q) => `<li><span class="kuerzel">${esc(q.kuerzel || '')}</span> <span>${q.url ? `<a href="${esc(q.url)}" rel="noopener">${esc(q.titel)}</a>` : esc(q.titel)}${q.stand ? `, Stand ${esc(q.stand)}` : ''}${q.herausgeber ? `, ${esc(q.herausgeber)}` : ''}</span></li>`).join('')}</ul>
+  </section>`;
+}
+
+export async function berufAnsicht(main, r) {
+  const [daten, g] = await Promise.all([beruf(r.id), gemeinsam()]);
+  if (!daten) return nichtGefunden(main, r.id);
+  const { beruf: b, feld, eintrag } = daten;
+  const ueb = b.uebergreifend || [];
+
+  main.innerHTML = `<div class="wrap beruf-seite">
+    <div class="kopfzeile">
+      <div>${berufKopf(b, feld, eintrag)}</div>
+      <div class="aktionen noprint">
+        <a class="knopf haupt" href="#/beruf/${esc(b.id)}/planung">Jahresplanung</a>
+        <button type="button" class="knopf" id="drucken">Übersicht drucken</button>
+      </div>
+    </div>
+    ${b.einleitung ? `<p class="lead">${esc(b.einleitung)}</p>` : ''}
+    ${berufsstreifen(b)}
+
+    <div class="vorab">
+      ${ueb.length ? `<details class="kasten" id="uebergreifend">
+        <summary><span class="sum-t">Gilt für alle Lernfelder</span><span class="sum-s">${ueb.length} übergreifende ${ueb.length === 1 ? 'Bezug' : 'Bezüge'} aus Vorbemerkungen und Ausbildungsordnung ${badge(staerkste(ueb))}</span></summary>
+        <ul class="bezuege">${ueb.map(bezugHtml).join('')}</ul>
+      </details>` : ''}
+      ${stundentafel(b.stundentafel)}
+    </div>
+
+    <section class="verlauf" aria-labelledby="h-verlauf">
+      <div class="verlauf-kopf">
+        <h2 id="h-verlauf">Verlauf der Ausbildung</h2>
+        <details class="leg-mini noprint"><summary>Was bedeuten die Farben?</summary>${legende()}</details>
+      </div>
+      <div class="spalten" style="--n:${b.jahrgangsstufen.length}">
+        ${b.jahrgangsstufen.map((j) => spalte(b, j)).join('')}
+      </div>
+    </section>
+
+    ${gemeinsamHtml(g, b)}
+    ${quellenHtml(b)}
+  </div>`;
+
+  // Stundentafel umschalten.
+  main.querySelectorAll('.umschalter button').forEach((btn) =>
+    btn.addEventListener('click', () => {
+      stundentafelForm.wert = btn.dataset.form;
+      main.querySelectorAll('.umschalter button').forEach((x) => x.setAttribute('aria-pressed', String(x === btn)));
+      main.querySelectorAll('.st-form').forEach((x) => (x.hidden = x.dataset.form !== btn.dataset.form));
+    })
+  );
+
+  // Zusammengehörige Teile eines Lernfelds gemeinsam hervorheben.
+  main.querySelectorAll('.lfk.geteilt').forEach((li) => {
+    const an = (on) => main.querySelectorAll(`.lfk[data-nr="${li.dataset.nr}"]`).forEach((x) => x.classList.toggle('partner', on));
+    li.addEventListener('mouseenter', () => an(true));
+    li.addEventListener('mouseleave', () => an(false));
+    li.addEventListener('focusin', () => an(true));
+    li.addEventListener('focusout', () => an(false));
+  });
+
+  main.querySelector('#drucken').addEventListener('click', () => {
+    const offen = [...main.querySelectorAll('details')].map((d) => [d, d.open]);
+    offen.forEach(([d]) => (d.open = true));
+    window.print();
+    offen.forEach(([d, o]) => (d.open = o));
+  });
+}

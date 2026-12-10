@@ -1,0 +1,294 @@
+#!/usr/bin/env node
+// Prüft alle JSON-Dateien in data/ gegen das Datenmodell (docs/DATENMODELL.md).
+// Aufruf im Hauptordner: node tools/pruefen.mjs
+// Fehler brechen ab (Exit-Code 1), Warnungen sind Hinweise zum Nachsehen.
+
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const WURZEL = join(dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = join(WURZEL, 'data');
+const STUFEN = ['explizit', 'direkt', 'indirekt'];
+const STATUS = ['fertig', 'in-arbeit', 'geplant'];
+const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+const fehler = [];
+const warnungen = [];
+let datei = '';
+const F = (ort, text) => fehler.push(`${datei}: ${ort ? ort + ': ' : ''}${text}`);
+const W = (ort, text) => warnungen.push(`${datei}: ${ort ? ort + ': ' : ''}${text}`);
+
+function lesen(pfad) {
+  datei = pfad.replace(WURZEL + '/', '');
+  if (!existsSync(pfad)) {
+    F('', 'Datei fehlt.');
+    return null;
+  }
+  try {
+    return JSON.parse(readFileSync(pfad, 'utf8'));
+  } catch (e) {
+    F('', `kein gültiges JSON (${e.message}). Häufige Ursachen: fehlendes Komma, Komma nach dem letzten Eintrag, gerade Anführungszeichen im Text.`);
+    return null;
+  }
+}
+
+const istText = (v) => typeof v === 'string' && v.trim() !== '';
+function text(o, feld, ort, pflicht = true) {
+  if (o[feld] === undefined || o[feld] === null || o[feld] === '') {
+    if (pflicht) F(ort, `Feld "${feld}" fehlt oder ist leer.`);
+    return false;
+  }
+  if (typeof o[feld] !== 'string') {
+    F(ort, `Feld "${feld}" muss Text sein.`);
+    return false;
+  }
+  return true;
+}
+function liste(o, feld, ort, pflicht = true) {
+  if (o[feld] === undefined) {
+    if (pflicht) F(ort, `Feld "${feld}" fehlt (leere Liste [] ist erlaubt).`);
+    return [];
+  }
+  if (!Array.isArray(o[feld])) {
+    F(ort, `Feld "${feld}" muss eine Liste [...] sein.`);
+    return [];
+  }
+  return o[feld];
+}
+function zahl(o, feld, ort, { pflicht = false, nullOk = false } = {}) {
+  const v = o[feld];
+  if (v === undefined) {
+    if (pflicht) F(ort, `Feld "${feld}" fehlt.`);
+    return;
+  }
+  if (v === null) {
+    if (!nullOk) F(ort, `Feld "${feld}" darf nicht null sein.`);
+    return;
+  }
+  if (typeof v !== 'number' || v < 0) F(ort, `Feld "${feld}" muss eine Zahl ab 0 sein (ist ${JSON.stringify(v)}).`);
+}
+
+// Stilregel aus CLAUDE.md: keine Gedankenstriche.
+function stil(wert, ort) {
+  if (typeof wert === 'string') {
+    const m = /[–—]|\s-\s/.exec(wert);
+    if (m) W(ort, `enthält einen Gedankenstrich. Bitte Komma, Klammer oder neuen Satz verwenden: "…${wert.slice(Math.max(0, m.index - 30), m.index + 30)}…"`);
+  } else if (Array.isArray(wert)) wert.forEach((v, i) => stil(v, `${ort}[${i}]`));
+  else if (wert && typeof wert === 'object') for (const [k, v] of Object.entries(wert)) if (k !== 'url') stil(v, ort ? `${ort}.${k}` : k);
+}
+
+function bezug(b, ort) {
+  if (!b || typeof b !== 'object') return F(ort, 'muss ein Objekt {...} sein.');
+  if (!STUFEN.includes(b.stufe)) F(ort, `"stufe" muss explizit, direkt oder indirekt sein (ist ${JSON.stringify(b.stufe)}).`);
+  text(b, 'thema', ort);
+  text(b, 'text', ort);
+  if (b.zitat !== undefined && typeof b.zitat !== 'boolean') F(ort, '"zitat" muss true oder false sein.');
+  if (!istText(b.fundstelle)) F(ort, 'Feld "fundstelle" fehlt. Jeder Bezug braucht eine Stelle im Plan.');
+  if (b.zitat && b.text && b.text.length > 300) W(ort, 'Zitat ist sehr lang. Zitate kurz halten.');
+}
+
+function idee(i, ort, nrs, reihenfolge, eigenePos) {
+  if (!i || typeof i !== 'object') return F(ort, 'muss ein Objekt {...} sein.');
+  text(i, 'titel', ort);
+  text(i, 'beschreibung', ort);
+  text(i, 'dauer', ort, false);
+  for (const [k, n] of liste(i, 'baut_auf', ort, false).entries()) {
+    if (!nrs.has(n)) F(`${ort}.baut_auf[${k}]`, `Lernfeld ${n} gibt es in diesem Beruf nicht.`);
+    else if (reihenfolge && reihenfolge.get(n) > eigenePos)
+      W(`${ort}.baut_auf[${k}]`, `verweist auf LF ${n}, das im Verlauf erst später beginnt. Unterrichtsideen sollen auf frühere Lernfelder aufbauen.`);
+  }
+  for (const [k, s] of liste(i, 'sdg', ort, false).entries()) if (!Number.isInteger(s) || s < 1 || s > 17) F(`${ort}.sdg[${k}]`, `SDG muss eine Zahl von 1 bis 17 sein (ist ${JSON.stringify(s)}).`);
+}
+
+function lernfelder(lfs, ort0, { jgstIds, fachIds, nrsAlle }) {
+  // Position im Verlauf: Index des ersten Eintrags je Lernfeld, bei Teilen der jeweilige Eintrag.
+  const erstePos = new Map();
+  lfs.forEach((lf, i) => { if (lf && !erstePos.has(lf.nr)) erstePos.set(lf.nr, i); });
+  const gesehen = new Set();
+  lfs.forEach((lf, i) => {
+    const ort = `${ort0}[${i}] (LF ${lf?.nr ?? '?'}${lf?.teil ? ` Teil ${lf.teil}` : ''})`;
+    if (!lf || typeof lf !== 'object') return F(ort, 'muss ein Objekt {...} sein.');
+    if (!Number.isInteger(lf.nr) || lf.nr < 1) F(ort, '"nr" muss eine ganze Zahl ab 1 sein.');
+    text(lf, 'titel', ort);
+    if (!jgstIds.has(lf.jgst)) F(ort, `"jgst" ${JSON.stringify(lf.jgst)} steht nicht in "jahrgangsstufen".`);
+    if (lf.ausstehend) {
+      if (lf.ausstehend !== true) F(ort, '"ausstehend" muss true sein oder fehlen.');
+      if ((lf.bezuege || []).length) F(ort, 'ein ausstehendes Lernfeld darf keine Bezüge haben.');
+      if (lf.fach != null && !fachIds.has(lf.fach)) F(ort, `"fach" ${JSON.stringify(lf.fach)} steht nicht in "faecher".`);
+    } else {
+      if (!fachIds.has(lf.fach)) F(ort, `"fach" ${JSON.stringify(lf.fach)} steht nicht in "faecher".`);
+      zahl(lf, 'stunden', ort, { pflicht: true });
+      zahl(lf, 'fpl', ort, { nullOk: true });
+      if (lf.fpl === undefined) W(ort, '"fpl" fehlt. Wenn der Plan keinen Wert ausweist, null eintragen.');
+      if (typeof lf.fpl === 'number' && typeof lf.stunden === 'number' && lf.fpl > lf.stunden) F(ort, '"fpl" ist größer als "stunden".');
+      text(lf, 'fundstelle', ort);
+      text(lf, 'kompetenz', ort);
+    }
+    const schluessel = `${lf.nr}-${lf.teil || 0}`;
+    if (gesehen.has(schluessel)) F(ort, `LF ${lf.nr}${lf.teil ? ` Teil ${lf.teil}` : ''} kommt doppelt vor.`);
+    gesehen.add(schluessel);
+    if (lf.teil !== undefined && (!Number.isInteger(lf.teil) || lf.teil < 1)) F(ort, '"teil" muss 1, 2, ... sein.');
+    liste(lf, 'bezuege', ort).forEach((b, k) => bezug(b, `${ort}.bezuege[${k}]`));
+    liste(lf, 'ideen', ort).forEach((d, k) => idee(d, `${ort}.ideen[${k}]`, nrsAlle, erstePos, i));
+    if (lf.hinweis !== undefined && typeof lf.hinweis !== 'string') F(ort, '"hinweis" muss Text sein.');
+  });
+  // Aufgeteilte Lernfelder: Teile vollständig und mit gleichem Titel.
+  const nachNr = new Map();
+  for (const lf of lfs) if (lf) nachNr.set(lf.nr, [...(nachNr.get(lf.nr) || []), lf]);
+  for (const [nr, teile] of nachNr) {
+    if (teile.length > 1) {
+      const t = teile.map((x) => x.teil).sort();
+      if (t.some((x, k) => x !== k + 1)) F(ort0, `LF ${nr} steht ${teile.length}-mal drin, braucht dann "teil": 1, 2, ... (ist ${JSON.stringify(t)}).`);
+      if (new Set(teile.map((x) => x.titel)).size > 1) W(ort0, `LF ${nr}: die Teile haben unterschiedliche Titel.`);
+    } else if (teile[0].teil) W(ort0, `LF ${nr} hat "teil", aber nur einen Eintrag.`);
+  }
+}
+
+function stundentafel(t, ort) {
+  if (!t) return W(ort, 'keine Stundentafel erfasst.');
+  for (const form of ['teilzeit', 'block']) {
+    const d = t[form];
+    if (!d) { W(ort, `Stundentafel "${form}" fehlt.`); continue; }
+    const sp = liste(d, 'spalten', `${ort}.${form}`);
+    liste(d, 'zeilen', `${ort}.${form}`).forEach((z, k) => {
+      const o = `${ort}.${form}.zeilen[${k}]`;
+      text(z, 'fach', o);
+      const w = liste(z, 'werte', o);
+      if (w.length !== sp.length) F(o, `${w.length} Werte, aber ${sp.length} Spalten.`);
+      w.forEach((x, n) => { if (typeof x !== 'number') F(`${o}.werte[${n}]`, 'muss eine Zahl sein.'); });
+    });
+  }
+}
+
+function quellen(q, ort) {
+  q.forEach((x, k) => {
+    const o = `${ort}[${k}]`;
+    text(x, 'titel', o);
+    text(x, 'kuerzel', o, false);
+    if (x.url && !/^https?:\/\//.test(x.url)) F(o, '"url" muss mit http:// oder https:// beginnen.');
+    if (!x.url) W(o, `keine URL für "${x.kuerzel || x.titel}".`);
+  });
+}
+
+function berufPruefen(pfad, eintrag, vz) {
+  const b = lesen(pfad);
+  if (!b) return;
+  stil(b, '');
+  if (b.id !== eintrag.id) F('id', `"${b.id}" passt nicht zum Eintrag "${eintrag.id}" in berufe.json.`);
+  if (b.name !== eintrag.name) W('name', `weicht von berufe.json ab ("${eintrag.name}").`);
+  if (b.berufsfeld !== eintrag.berufsfeld) F('berufsfeld', `"${b.berufsfeld}" passt nicht zu berufe.json ("${eintrag.berufsfeld}").`);
+  zahl(b, 'dauer_monate', '', { pflicht: true });
+  text(b, 'stand', '');
+  text(b, 'einleitung', '', false) || W('einleitung', 'fehlt.');
+  if (typeof b.standardberufsbildposition_nachhaltigkeit !== 'boolean') F('standardberufsbildposition_nachhaltigkeit', 'muss true oder false sein.');
+  quellen(liste(b, 'quellen', ''), 'quellen');
+  const jg = liste(b, 'jahrgangsstufen', '');
+  const jgstIds = new Set(jg.map((j) => j.id));
+  jg.forEach((j, k) => { text(j, 'id', `jahrgangsstufen[${k}]`); text(j, 'name', `jahrgangsstufen[${k}]`); });
+  let faecher = liste(b, 'faecher', '');
+  faecher.forEach((f, k) => { text(f, 'id', `faecher[${k}]`); text(f, 'name', `faecher[${k}]`); });
+  stundentafel(b.stundentafel, 'stundentafel');
+  liste(b, 'uebergreifend', '', false).forEach((x, k) => bezug(x, `uebergreifend[${k}]`));
+
+  // Gemeinsame Grundstufe (Jgst. 10) des Berufsfelds: Fächer und Lernfeldnummern mitzählen.
+  const feld = vz.berufsfelder.find((f) => f.id === b.berufsfeld);
+  const gs = 'grundstufe' in eintrag ? eintrag.grundstufe : feld?.grundstufe;
+  let gsLfs = [];
+  if (gs) {
+    const g = grundstufen.get(gs);
+    if (g) {
+      faecher = [...faecher, ...(g.faecher || [])];
+      if (!b.lernfelder?.some((lf) => lf.jgst === '10' && !lf.ausstehend)) gsLfs = g.lernfelder || [];
+    }
+  }
+  const lfs = liste(b, 'lernfelder', '');
+  datei = pfad.replace(WURZEL + '/', '');
+  const nrsAlle = new Set([...lfs, ...gsLfs].map((lf) => lf?.nr));
+  lernfelder(lfs, 'lernfelder', { jgstIds, fachIds: new Set(faecher.map((f) => f.id)), nrsAlle });
+  if (!lfs.some((lf) => (lf.bezuege || []).length)) W('lernfelder', 'kein Lernfeld hat einen Bezug.');
+}
+
+const grundstufen = new Map();
+function grundstufePruefen(pfad, rel) {
+  const g = lesen(pfad);
+  if (!g) return;
+  stil(g, '');
+  text(g, 'titel', '');
+  text(g, 'berufsfeld', '');
+  quellen(liste(g, 'quellen', ''), 'quellen');
+  const faecher = liste(g, 'faecher', '');
+  const lfs = liste(g, 'lernfelder', '');
+  for (const [k, lf] of lfs.entries()) if (lf.jgst !== '10') F(`lernfelder[${k}]`, 'in der Grundstufe muss "jgst" "10" sein.');
+  lernfelder(lfs, 'lernfelder', { jgstIds: new Set(['10']), fachIds: new Set(faecher.map((f) => f.id)), nrsAlle: new Set(lfs.map((lf) => lf.nr)) });
+  grundstufen.set(rel, g);
+}
+
+function gemeinsamPruefen() {
+  const g = lesen(join(DATA, 'gemeinsam.json'));
+  if (!g) return;
+  stil(g, '');
+  if (g.bildungsauftrag) {
+    if (!STUFEN.includes(g.bildungsauftrag.stufe)) F('bildungsauftrag', '"stufe" fehlt oder ist ungültig.');
+    text(g.bildungsauftrag, 'text', 'bildungsauftrag');
+    text(g.bildungsauftrag, 'fundstelle', 'bildungsauftrag');
+  }
+  const s = g.standardberufsbildposition;
+  if (!s) F('', '"standardberufsbildposition" fehlt.');
+  else {
+    text(s, 'titel', 'standardberufsbildposition');
+    liste(s, 'lernziele', 'standardberufsbildposition').forEach((z, k) => { if (!istText(z)) F(`standardberufsbildposition.lernziele[${k}]`, 'muss Text sein.'); });
+    if (s.geprueft === false) W('standardberufsbildposition', 'noch nicht geprüft ("geprueft": false).');
+  }
+  liste(g, 'allgemeinbildung', '').forEach((f, k) => {
+    const o = `allgemeinbildung[${k}]`;
+    text(f, 'fach', o);
+    liste(f, 'bezuege', o).forEach((x, n) => bezug(x, `${o}.bezuege[${n}]`));
+    liste(f, 'ideen', o, false).forEach((x, n) => idee(x, `${o}.ideen[${n}]`, new Set(), null, 0));
+  });
+}
+
+// Ablauf
+const vz = lesen(join(DATA, 'berufe.json'));
+if (vz) {
+  stil(vz, '');
+  text(vz, 'stand', '');
+  const felder = liste(vz, 'berufsfelder', '');
+  const feldIds = new Set();
+  felder.forEach((f, k) => {
+    const o = `berufsfelder[${k}]`;
+    if (text(f, 'id', o) && !ID.test(f.id)) F(o, `id "${f.id}" bitte nur aus Kleinbuchstaben, Ziffern und Bindestrichen.`);
+    text(f, 'name', o);
+    if (feldIds.has(f.id)) F(o, `id "${f.id}" doppelt.`);
+    feldIds.add(f.id);
+    if (f.grundstufe !== undefined && f.grundstufe !== null && !istText(f.grundstufe)) F(o, '"grundstufe" muss ein Pfad sein.');
+  });
+  const berufe = liste(vz, 'berufe', '');
+  const ids = new Set();
+  const dateien = new Set();
+  berufe.forEach((b, k) => {
+    const o = `berufe[${k}] (${b.id || '?'})`;
+    if (text(b, 'id', o) && !ID.test(b.id)) F(o, `id "${b.id}" bitte nur aus Kleinbuchstaben, Ziffern und Bindestrichen (wird Teil der Adresse).`);
+    if (ids.has(b.id)) F(o, `id "${b.id}" doppelt.`);
+    ids.add(b.id);
+    text(b, 'name', o);
+    if (!feldIds.has(b.berufsfeld)) F(o, `Berufsfeld "${b.berufsfeld}" steht nicht in "berufsfelder".`);
+    if (!STATUS.includes(b.status)) F(o, `"status" muss fertig, in-arbeit oder geplant sein (ist ${JSON.stringify(b.status)}).`);
+    if (b.status !== 'geplant') {
+      if (!text(b, 'datei', o)) return;
+      if (b.datei.startsWith('/') || b.datei.startsWith('data/')) F(o, `"datei" relativ zu data/ angeben, zum Beispiel "berufe/${b.id}.json".`);
+      dateien.add(b.datei);
+    }
+  });
+  const pfadeGs = new Set([...felder.map((f) => f.grundstufe), ...berufe.map((b) => b.grundstufe)].filter(Boolean));
+  for (const p of pfadeGs) grundstufePruefen(join(DATA, p), p);
+  for (const b of berufe) if (b.status !== 'geplant' && istText(b.datei)) berufPruefen(join(DATA, b.datei), b, vz);
+  datei = 'data/berufe';
+  for (const f of readdirSync(join(DATA, 'berufe'))) if (f.endsWith('.json') && !dateien.has(`berufe/${f}`)) W(f, 'liegt in data/berufe/, steht aber nicht in berufe.json.');
+}
+gemeinsamPruefen();
+
+for (const w of warnungen) console.log(`  Hinweis  ${w}`);
+for (const f of fehler) console.log(`  FEHLER   ${f}`);
+console.log(fehler.length ? `\n${fehler.length} Fehler, ${warnungen.length} Hinweise. Bitte die Fehler beheben.` : `\nAlles in Ordnung (${warnungen.length} Hinweise).`);
+process.exit(fehler.length ? 1 : 0);

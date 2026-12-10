@@ -28,7 +28,13 @@ Alle Inhalte liegen als JSON in `data/`. Die Seite liest nur diese Dateien, desh
 }
 ```
 
-`status`: `fertig`, `in-arbeit` oder `geplant`.
+`status`: `fertig`, `in-arbeit` oder `geplant`. Berufe mit `geplant` erscheinen auf der Startseite grau und ohne Link, `datei` darf dann fehlen. `in-arbeit` wird mit Hinweis angezeigt.
+
+Optional:
+
+- `berufsfelder[].grundstufe`: Pfad (relativ zu `data/`) zur gemeinsamen Jahrgangsstufe 10 des Berufsfelds, zum Beispiel `"berufsfelder/elektrotechnik-jgst10.json"`. Siehe unten.
+- `berufe[].grundstufe`: überschreibt die Grundstufe des Berufsfelds für diesen einen Beruf. `null` heißt: keine gemeinsame Grundstufe verwenden.
+- `berufe[].suchbegriffe`: Liste weiterer Wörter für die Suche (zum Beispiel alte Berufsbezeichnungen).
 
 ## `data/berufe/<id>.json`: ein Beruf
 
@@ -90,6 +96,24 @@ Regeln:
 - Lernfelder ohne Bezug trotzdem aufführen, mit leerem `bezuege`.
 - Die stärkste Stufe eines Lernfelds (für die Farbe) berechnet der Code.
 
+## `data/berufsfelder/<datei>.json`: gemeinsame Jahrgangsstufe 10
+
+In Bayern steht die Jgst. 10 oft in einem Lehrplan für das ganze Berufsfeld (zum Beispiel für alle Elektroberufe). Damit sie nur einmal gepflegt wird, liegt sie in einer eigenen Datei:
+
+```json
+{
+  "berufsfeld": "elektrotechnik",
+  "titel": "Lehrplan für die Jahrgangsstufe 10, Berufsfeld Elektrotechnik",
+  "stand": "2027-01-15",
+  "hinweis": "",
+  "quellen": [{ "art": "Lehrplan Bayern", "titel": "...", "stand": "...", "url": "", "kuerzel": "LP10" }],
+  "faecher": [{ "id": "et10", "name": "..." }],
+  "lernfelder": [ { "nr": 1, "jgst": "10", "fach": "et10", "...": "Aufbau wie bei einem Beruf" } ]
+}
+```
+
+Wirkung: Ist beim Berufsfeld in `berufe.json` eine `grundstufe` eingetragen, ersetzen deren Lernfelder bei jedem Beruf dieses Felds alle Einträge mit `"jgst": "10"`, solange der Beruf keine eigenen, nicht ausstehenden Lernfelder der Jgst. 10 hat. Fächer und Quellen der Grundstufe werden ergänzt. Der Beruf selbst braucht nur die Jahrgangsstufe `"10"` in `jahrgangsstufen`. Die ausstehenden Platzhalter LF 1 bis 4 können danach aus den Berufsdateien entfernt werden, müssen aber nicht.
+
 ## `data/gemeinsam.json`: für alle Berufe
 
 - `bildungsauftrag`: Bezug aus der allgemeinen Einführung aller bayerischen LPR.
@@ -97,3 +121,7 @@ Regeln:
 - `allgemeinbildung[]`: je Fach `fach`, `bezuege`, `ideen`, `hinweis`.
 
 Felder mit `"geprueft": false` oder einem `hinweis` sind in der Oberfläche dezent als "noch zu prüfen" zu kennzeichnen.
+
+## Prüfen
+
+`node tools/pruefen.mjs` im Hauptordner prüft alle Dateien gegen dieses Modell: Pflichtfelder, gültige Stufen, Fächer und Jahrgangsstufen, Verweise in `baut_auf`, SDG-Nummern, aufgeteilte Lernfelder, Gedankenstriche. **Fehler** müssen behoben werden, **Hinweise** sind zum Nachsehen (zum Beispiel fehlende URLs oder eine Idee, die auf ein späteres Lernfeld verweist).

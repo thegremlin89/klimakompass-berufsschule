@@ -1,0 +1,72 @@
+// Kleine Hilfsfunktionen für alle Ansichten.
+
+export const STUFEN = ['explizit', 'direkt', 'indirekt'];
+
+export const STUFE_INFO = {
+  explizit: { name: 'explizit', lang: 'expliziter Bezug', erkl: 'Der Plan nennt Klima, Umweltschutz, Nachhaltigkeit, Energieeffizienz oder Ähnliches wörtlich.' },
+  direkt: { name: 'direkt', lang: 'direkter Bezug', erkl: 'Der Inhalt ist eindeutig klimarelevant, auch ohne das Wort (zum Beispiel Photovoltaik, Lastmanagement, Entsorgung).' },
+  indirekt: { name: 'indirekt', lang: 'indirekter Bezug', erkl: 'Ein Anknüpfungspunkt, an dem sich Klimabildung sinnvoll einbauen lässt.' },
+  keiner: { name: 'kein Bezug', lang: 'kein Bezug gefunden', erkl: 'Im Lehrplantext wurde kein Anknüpfungspunkt gefunden.' },
+  ausstehend: { name: 'ausstehend', lang: 'Lehrplan fehlt noch', erkl: 'Das Lernfeld ist bekannt, der Lehrplantext liegt noch nicht vor.' }
+};
+
+export const SDG = {
+  1: 'Keine Armut', 2: 'Kein Hunger', 3: 'Gesundheit und Wohlergehen', 4: 'Hochwertige Bildung',
+  5: 'Geschlechtergleichheit', 6: 'Sauberes Wasser und Sanitäreinrichtungen', 7: 'Bezahlbare und saubere Energie',
+  8: 'Menschenwürdige Arbeit und Wirtschaftswachstum', 9: 'Industrie, Innovation und Infrastruktur',
+  10: 'Weniger Ungleichheiten', 11: 'Nachhaltige Städte und Gemeinden', 12: 'Nachhaltige/r Konsum und Produktion',
+  13: 'Maßnahmen zum Klimaschutz', 14: 'Leben unter Wasser', 15: 'Leben an Land',
+  16: 'Frieden, Gerechtigkeit und starke Institutionen', 17: 'Partnerschaften zur Erreichung der Ziele'
+};
+
+const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
+
+// Stärkste Stufe einer Liste von Bezügen.
+export function staerkste(bezuege) {
+  for (const s of STUFEN) if ((bezuege || []).some((b) => b.stufe === s)) return s;
+  return 'keiner';
+}
+
+// Stufe eines Lernfelds für die Farbe.
+export const lfStufe = (lf) => (lf.ausstehend ? 'ausstehend' : staerkste(lf.bezuege));
+
+// Eindeutiger Schlüssel eines Lernfeldeintrags (bei aufgeteilten Lernfeldern mit Teil).
+export const lfKey = (lf) => (lf.teil ? `${lf.nr}-${lf.teil}` : String(lf.nr));
+
+export function badge(stufe) {
+  const i = STUFE_INFO[stufe];
+  return `<span class="badge st-${stufe}"><i aria-hidden="true"></i>${esc(i.name)}</span>`;
+}
+
+export function pruefHinweis(text) {
+  if (!text) return '';
+  return `<p class="pruef"><span class="pruef-l">Noch zu prüfen:</span> ${esc(text)}</p>`;
+}
+
+export function sdgListe(nrs) {
+  if (!nrs || !nrs.length) return '';
+  return `<ul class="sdgs" aria-label="Nachhaltigkeitsziele (SDGs)">${nrs
+    .map((n) => `<li><span class="sdgn s${n}" aria-hidden="true">${n}</span><span><span class="sr">SDG ${n}: </span>${esc(SDG[n] || '')}</span></li>`)
+    .join('')}</ul>`;
+}
+
+// Bezug als Listeneintrag.
+export function bezugHtml(b) {
+  const text = b.zitat ? `<q>${esc(b.text)}</q>` : esc(b.text);
+  return `<li class="bezug st-${b.stufe}">
+    <div class="bz-kopf">${badge(b.stufe)}<strong>${esc(b.thema)}</strong></div>
+    <p class="bz-text">${text}${b.zitat ? '' : ' <span class="sinn">(sinngemäß)</span>'}</p>
+    ${b.fundstelle ? `<p class="fund">Fundstelle: ${esc(b.fundstelle)}</p>` : ''}
+    ${pruefHinweis(b.hinweis)}
+  </li>`;
+}
+
+export function legende() {
+  return `<ul class="legende" aria-label="Legende">${['explizit', 'direkt', 'indirekt', 'keiner', 'ausstehend']
+    .map((s) => `<li>${badge(s)}<span>${esc(STUFE_INFO[s].erkl)}</span></li>`)
+    .join('')}</ul>`;
+}
+
+// Zahlen deutsch formatieren (1,5 statt 1.5).
+export const zahl = (n) => (n == null ? '' : String(n).replace('.', ','));

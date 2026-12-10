@@ -1,0 +1,77 @@
+// Einstieg: Klimastreifen zeichnen, Hash-Routen auswerten, Ansicht rendern.
+import { verzeichnis, Ladefehler } from './daten.js';
+import { esc } from './hilfen.js';
+import { startAnsicht } from './ansicht-start.js';
+import { berufAnsicht } from './ansicht-beruf.js';
+import { lernfeldAnsicht } from './ansicht-lernfeld.js';
+import { planungAnsicht } from './ansicht-planung.js';
+
+// Klimastreifen nach Ed Hawkins (Farbskala von kalt nach warm).
+const STREIFEN = ['#08306b', '#08519c', '#2171b5', '#4292c6', '#6baed6', '#9ecae1', '#c6dbef', '#deebf7', '#fee0d2', '#fcbba1', '#fc9272', '#fb6a4a', '#ef3b2c', '#cb181d', '#a50f15', '#67000d'];
+document.querySelector('.stripes').innerHTML = STREIFEN.map((c) => `<i style="background:${c}"></i>`).join('');
+
+const main = document.getElementById('inhalt');
+let letzteRoute = '';
+
+function route() {
+  const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+  const t = h.split('/').filter(Boolean);
+  if (t[0] === 'beruf' && t[1]) {
+    if (t[2] === 'lf' && t[3]) return { ansicht: 'lf', id: t[1], nr: Number(t[3]) };
+    if (t[2] === 'planung') return { ansicht: 'planung', id: t[1], jgst: t[3] || null };
+    return { ansicht: 'beruf', id: t[1] };
+  }
+  return { ansicht: 'start', q: new URLSearchParams(h.split('?')[1] || '') };
+}
+
+function nav(r) {
+  const el = document.getElementById('hauptnav');
+  const links = [['#/', 'Alle Berufe', r.ansicht === 'start']];
+  if (r.id) {
+    links.push([`#/beruf/${r.id}`, 'Verlauf', r.ansicht === 'beruf' || r.ansicht === 'lf']);
+    links.push([`#/beruf/${r.id}/planung`, 'Jahresplanung', r.ansicht === 'planung']);
+  }
+  el.innerHTML = `<ul>${links.map(([href, t, on]) => `<li><a href="${href}"${on ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul>`;
+}
+
+async function render() {
+  const r = route();
+  document.body.dataset.ansicht = r.ansicht;
+  nav(r);
+  try {
+    if (r.ansicht === 'start') await startAnsicht(main, r);
+    else if (r.ansicht === 'beruf') await berufAnsicht(main, r);
+    else if (r.ansicht === 'lf') await lernfeldAnsicht(main, r);
+    else if (r.ansicht === 'planung') await planungAnsicht(main, r);
+  } catch (e) {
+    console.error(e);
+    const lokal = location.protocol === 'file:';
+    main.innerHTML = `<div class="wrap"><h1 tabindex="-1">Das hat nicht geklappt</h1>
+      <p>${esc(e instanceof Ladefehler ? e.message : 'Die Daten konnten nicht geladen werden.')}</p>
+      ${lokal ? '<p>Die Seite wurde direkt als Datei geöffnet. Bitte über einen kleinen Webserver starten, zum Beispiel mit <code>python3 -m http.server 8000</code> im Projektordner.</p>' : ''}
+      <p><a href="#/">Zur Startseite</a></p></div>`;
+  }
+  // Fokus und Scroll nur beim Wechsel der Ansicht, nicht bei Änderungen innerhalb.
+  const schluessel = location.hash.split('?')[0];
+  if (schluessel !== letzteRoute) {
+    const ziel = main.querySelector('h1');
+    if (letzteRoute && ziel) {
+      ziel.setAttribute('tabindex', '-1');
+      ziel.focus({ preventScroll: true });
+    }
+    window.scrollTo(0, 0);
+    letzteRoute = schluessel;
+  }
+  const h1 = main.querySelector('h1');
+  document.title = h1 && r.ansicht !== 'start' ? `${h1.textContent.trim()} | Klimakompass Berufsschule` : 'Klimakompass Berufsschule';
+}
+
+window.addEventListener('hashchange', render);
+render();
+
+verzeichnis()
+  .then((vz) => {
+    const d = new Date(vz.stand);
+    if (!isNaN(d)) document.getElementById('stand').textContent = `· Stand der Daten: ${d.toLocaleDateString('de-DE')}`;
+  })
+  .catch(() => {});

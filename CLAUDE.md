@@ -12,17 +12,18 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 
 ## Stand
 
-- Erster Beruf erfasst: `data/berufe/elektroniker-betriebstechnik.json` (Jgst. 11 bis 13 aus der bayerischen LPR 2018, Jgst. 10 fehlt noch).
+- Erster Beruf erfasst: `data/berufe/elektroniker-betriebstechnik.json` (Jgst. 11 bis 13 aus der bayerischen LPR 2018). Die Jgst. 10 ist bei allen Elektroberufen gleich und kommt als eigener Lehrplan nach `data/berufsfelder/` (Grundstufe, siehe `docs/DATENMODELL.md`).
 - Quellen mit Textauszug liegen in `quellen/`. Für Fundstellen immer die `.txt` nutzen, die PDF nur für Scans (Anhang).
 - Offene Punkte für Simon: `docs/OFFEN.md`. Neue Unsicherheiten dort ergänzen.
-- Die Website selbst (`index.html`, `assets/`) ist noch ein Platzhalter. Nächster Schritt ist `docs/ZIEL.md`.
+- Erste Ausbaustufe der Website steht (`index.html`, `assets/`, `impressum.html`, `datenschutz.html`), siehe `README.md`. Ziel und spätere Ausbaustufen: `docs/ZIEL.md`.
+- `_config.yml` hält `referenz/`, `quellen/`, `docs/`, `tools/` und die Markdown-Dateien aus GitHub Pages heraus. Neue Arbeitsordner dort ergänzen.
 
 ## Technische Regeln
 
 - Reine statische Seite für **GitHub Pages**: HTML, CSS, JavaScript, JSON. Kein Server, kein PHP, keine Datenbank.
 - **Kein Build-Schritt**, kein Framework, keine npm-Abhängigkeiten. Vanilla JavaScript als ES-Module ist erlaubt.
 - **Nur relative Pfade** (`data/berufe.json`, nie `/data/...`), weil die Seite unter `https://thegremlin89.github.io/klimakompass-berufsschule/` liegt.
-- **Keine externen Quellen zur Laufzeit**: keine Google Fonts, keine CDNs, kein Tracking. Die Schrift Hanken Grotesk liegt als `woff2` in `assets/fonts/` (Datenschutz, DSGVO).
+- **Keine externen Quellen zur Laufzeit**: keine Google Fonts, keine CDNs, kein Tracking. Die Schrift Atkinson Hyperlegible Next liegt als `woff2` in `assets/fonts/` (Datenschutz, DSGVO).
 - Daten werden per `fetch` aus `data/` geladen. Ein neuer Beruf darf **nur** eine neue JSON-Datei und einen Eintrag in `data/berufe.json` erfordern, nie eine Änderung an HTML oder JavaScript.
 - Navigation über den URL-Hash (`#/beruf/elektroniker-betriebstechnik/lf/5`), damit Links teilbar sind und der Zurück-Button funktioniert.
 - Lokal testen mit `python3 -m http.server 8000` im Repo-Hauptordner (direktes Öffnen der Datei blockiert `fetch`).
@@ -35,7 +36,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 - Klimastreifen nach Ed Hawkins als Leitidee und als schmaler Streifen oben.
 - Farben für die Art des Lehrplanbezugs: **explizit** `#b2182b` (rot), **direkt** `#ef8a62` (orange), **indirekt** `#4f97c7` (blau).
 - Weißer Grund, Schrift Blau-Schwarz `#14202b`, gedämpft `#5b6873`, Linien `#dde3e8`.
-- Hanken Grotesk, 300 für Titel, 400 bis 600 für Text.
+- Atkinson Hyperlegible Next (gut lesbar, variable Schrift), 300 für Titel, 400 bis 700 für Text. Simon hat die Schrift freigegeben („gut lesbar“), sie ersetzt Hanken Grotesk aus dem Vorbild.
 - Ruhig, eine Sache pro Ansicht, große Klickflächen, mobil benutzbar.
 
 ## Inhaltliche Regeln (wichtig)
@@ -64,5 +65,5 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 3. Bezüge suchen und einstufen, Fundstelle notieren.
 4. Pro Lernfeld mit Bezug ein bis drei Unterrichtsideen, aufbauend.
 5. Datei `data/berufe/<id>.json` nach `docs/DATENMODELL.md` anlegen, Eintrag in `data/berufe.json` ergänzen.
-6. `node tools/pruefen.mjs` ausführen (prüft JSON-Struktur, sobald das Skript existiert), lokal ansehen.
+6. `node tools/pruefen.mjs` ausführen (Fehler beheben, Hinweise ansehen), lokal ansehen.
 7. Commit: `Beruf: <Name> ergänzt`. Kurze Zusammenfassung an Simon, welche Stellen unsicher sind.

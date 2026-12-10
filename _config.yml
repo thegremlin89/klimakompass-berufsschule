@@ -1,0 +1,8 @@
+# GitHub Pages: nur die Website ausliefern, nicht Quellen, Referenz und Arbeitsdateien.
+exclude:
+  - referenz
+  - quellen
+  - docs
+  - tools
+  - CLAUDE.md
+  - README.md
