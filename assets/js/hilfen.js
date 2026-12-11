@@ -45,7 +45,7 @@ export const lfKey = (lf) => (lf.teil ? `${lf.nr}-${lf.teil}` : String(lf.nr));
 
 export function badge(stufe) {
   const i = STUFE_INFO[stufe];
-  return `<span class="badge st-${stufe}"><i aria-hidden="true"></i>${esc(i.name)}</span>`;
+  return `<span class="badge st-${stufe}" title="${esc(i.erkl)}"><i aria-hidden="true"></i>${esc(i.name)}</span>`;
 }
 
 export function pruefHinweis(text) {
@@ -60,15 +60,15 @@ export function sdgListe(nrs) {
     .join('')}</ul>`;
 }
 
-// SDGs eines Bezugs als kurze Zeile mit Dimension (Zeichen und Text, nicht nur Farbe).
+// SDGs eines Bezugs, ausgeschrieben, mit Zeichen der Dimension (nicht nur Farbe).
 export function sdgKurz(nrs) {
   if (!nrs?.length) return '';
-  return `<p class="bz-sdg"><span class="bz-sdg-l">SDG</span>${nrs
+  return `<ul class="bz-sdg" aria-label="Nachhaltigkeitsziele (SDGs)">${nrs
     .map((n) => {
       const d = dimensionVon(n);
-      return `<span class="bz-sdg-n" title="${esc(`SDG ${n}: ${SDG[n]}${d ? `, ${d.lang}` : ''}`)}"><span aria-hidden="true">${d ? d.zeichen : '✦'}</span> ${n}<span class="sr"> ${esc(SDG[n])}</span></span>`;
+      return `<li class="bz-sdg-n" title="${esc(d ? d.lang : 'alle Dimensionen')}"><span class="bz-sdg-z" aria-hidden="true">${d ? d.zeichen : '✦'}</span> <span>SDG ${n} ${esc(SDG[n])}</span></li>`;
     })
-    .join('')}</p>`;
+    .join('')}</ul>`;
 }
 
 // Bezug als Listeneintrag.

@@ -71,7 +71,7 @@ function bezuegeMitIdeen(b, lf) {
       return ideeHtml(b, lf, i, n);
     });
     const zusatz = teile.length
-      ? `<div class="bz-ideen"><p class="bz-ideen-l">${passend.length === 1 ? 'Unterrichtsidee' : 'Unterrichtsideen'}</p>${teile.join('')}</div>`
+      ? `<div class="bz-ideen"><p class="bz-ideen-l">${passend.length === 1 ? 'Unterrichtsidee' : 'Unterrichtsideen'} <span>(Vorschlag, nicht Teil des Lehrplans)</span></p>${teile.join('')}</div>`
       : '';
     return bezugHtml(bz, zusatz);
   });
@@ -137,9 +137,9 @@ function teilHtml(b, lf, mehrteilig) {
     ${lf.ausstehend ? `<p class="hinweis-aus"><b>Lehrplantext folgt.</b> ${esc(STUFE_INFO.ausstehend.erkl)}</p>` : ''}
     ${lf.kompetenz ? abschnitt('Kompetenzbeschreibung', `<p class="kompetenz">${esc(lf.kompetenz)} <span class="sinn">(sinngemäß)</span></p>`) : ''}
     ${bz ? abschnitt(bz.rest.length < (lf.ideen || []).length ? 'Bezüge im Lehrplan und Unterrichtsideen' : 'Bezüge im Lehrplan',
-        `${bz.rest.length < (lf.ideen || []).length ? `<p class="klein">Unter jedem Bezug stehen passende Unterrichtsideen. Sie sind Vorschläge, nicht aus dem Lehrplan, und bauen auf früheren Lernfeldern auf.<span class="noprint"> Jede Idee lässt sich einzeln als Blatt drucken.</span></p>` : ''}${bz.bezuege}`)
+        bz.bezuege)
       : lf.ausstehend ? '' : abschnitt('Bezüge im Lehrplan', '<p class="klein">Im Lehrplantext dieses Lernfelds wurde kein Anknüpfungspunkt gefunden. Die übergreifenden Bezüge gelten trotzdem.</p>')}
-    ${restIdeen.length ? abschnitt(bz && restIdeen.length < lf.ideen.length ? 'Weitere Unterrichtsideen' : 'Unterrichtsideen', `<p class="klein">Vorschläge, nicht aus dem Lehrplan. Sie bauen auf früheren Lernfeldern auf.<span class="noprint"> Jede Idee lässt sich einzeln als Blatt drucken.</span></p><div class="ideen">${restIdeen.map(({ i, n }) => ideeHtml(b, lf, i, n)).join('')}</div>`) : ''}
+    ${restIdeen.length ? abschnitt(bz && restIdeen.length < lf.ideen.length ? 'Weitere Unterrichtsideen' : 'Unterrichtsideen', `<p class="klein">Vorschläge, nicht Teil des Lehrplans.</p><div class="ideen">${restIdeen.map(({ i, n }) => ideeHtml(b, lf, i, n)).join('')}</div>`) : ''}
     ${lf.hinweis ? (lf.ausstehend ? pruefHinweis(lf.hinweis) : `<p class="anm"><span class="anm-l">Anmerkung:</span> ${esc(lf.hinweis)}</p>`) : ''}
   </section>`;
 }
@@ -168,11 +168,10 @@ export async function lernfeldAnsicht(main, r) {
     <div class="lf-kopf st-${stGesamt}">
       <p class="kicker">Lernfeld ${r.nr}${mehrteilig ? `, aufgeteilt in ${teile.length} Teile` : ''}</p>
       <h1>${esc(teile[0].titel)}</h1>
-      <p class="lf-stufe">${badge(stGesamt)} <span>${esc(STUFE_INFO[stGesamt].lang)}</span></p>
+      <p class="lf-stufe">${badge(stGesamt)}</p>
     </div>
     <div class="aktionen noprint">
       <button type="button" class="knopf" id="lf-drucken">Lernfeld drucken</button>
-      ${hatIdeen ? '<span class="klein">Einzelne Unterrichtsideen lassen sich direkt bei der Idee drucken.</span>' : ''}
     </div>
     ${filterLeiste()}
     ${mehrteilig ? `<p class="teil-info"><span aria-hidden="true">⇄</span> Dieses Lernfeld ist auf ${teile.map((t) => `Jgst. ${esc(t.jgst)} (${t.stunden || '?'} Std.)`).join(' und ')} verteilt. Beide Teile stehen hier untereinander.</p>` : ''}

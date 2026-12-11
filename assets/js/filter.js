@@ -12,7 +12,12 @@ export function filterAusHash() {
 const query = (sel) => (sel.size ? `?sdg=${[...sel].sort((a, b) => a - b).join(',')}` : '');
 const ohneQuery = (href) => href.split('?')[0];
 const passt = (el, sel) => !sel.size || (el.dataset.sdg || '').split(',').some((n) => sel.has(Number(n)));
-export const filterText = (sel) => [...sel].sort((a, b) => a - b).map((n) => `SDG ${n}`).join(', ');
+export const filterText = (sel) => {
+  const nrs = [...sel].sort((a, b) => a - b);
+  const d = DIMENSIONEN.filter((x) => x.sdg.every((n) => sel.has(n)));
+  const rest = nrs.filter((n) => !d.some((x) => x.sdg.includes(n)));
+  return [...d.map((x) => x.name), ...rest.map((n) => `SDG ${n} ${SDG[n]}`)].join(', ');
+};
 
 // Bedienfeld für Übersichtsseiten (Beruf, Fach).
 export function filterPanel(einheit) {
@@ -24,16 +29,15 @@ export function filterPanel(einheit) {
   }).join('');
   return `<div class="filter-bne noprint" data-einheit="${esc(einheit)}">
     <div class="fi-kopf">
-      <span class="fi-l" id="fi-l">Filter nach Dimension</span>
+      <span class="fi-l" id="fi-l">Filtern:</span>
       <div class="fi-dims" role="group" aria-labelledby="fi-l">
         ${DIMENSIONEN.map((d) => `<button type="button" class="fi-dim-k dim-${d.id}" data-dim="${d.id}" aria-pressed="false" title="${esc(`${d.lang}: SDG ${d.sdg.join(', ')}`)}"><span aria-hidden="true">${d.zeichen}</span> ${esc(d.name)}</button>`).join('')}
       </div>
       <button type="button" class="fi-weg" hidden>Filter aufheben</button>
+      <details class="fi-mehr"><summary>einzelne SDGs</summary>
+        <div class="fi-liste">${kaesten}</div>
+      </details>
     </div>
-    <details class="fi-mehr"><summary>Einzelne SDGs wählen</summary>
-      <div class="fi-liste">${kaesten}</div>
-      <p class="klein">Zuordnung der SDGs zu den Dimensionen nach dem SDG-Wedding-Cake (Stockholm Resilience Centre, 2016). SDG 17 gilt für alle Dimensionen.</p>
-    </details>
     <p class="fi-status klein" aria-live="polite"></p>
   </div>`;
 }
@@ -76,14 +80,14 @@ function anwenden(main, sel) {
     });
     const treffer = karten.filter((k) => passt(k, sel)).length;
     panel.querySelector('.fi-status').textContent = sel.size
-      ? `Filter: ${filterText(sel)}. ${treffer} von ${karten.length} ${panel.dataset.einheit} mit Treffern.${aus ? ` ${aus} ${aus === 1 ? 'übergreifender Bezug ist' : 'übergreifende Bezüge sind'} ausgeblendet.` : ''}`
-      : 'Ohne Filter werden alle Bezüge angezeigt.';
+      ? `${treffer} von ${karten.length} ${panel.dataset.einheit} passen zu: ${filterText(sel)}.`
+      : '';
   }
   const leiste = main.querySelector('.filter-leiste');
   if (leiste) {
     leiste.hidden = !sel.size;
     leiste.querySelector('.fl-text').textContent = sel.size
-      ? `Filter aktiv: ${filterText(sel)}. ${aus ? `${aus} ${aus === 1 ? 'Bezug ist' : 'Bezüge sind'} ausgeblendet.` : 'Alle Bezüge dieser Seite passen.'}`
+      ? `Gefiltert: ${filterText(sel)}.${aus ? ` ${aus} ${aus === 1 ? 'Bezug ist' : 'Bezüge sind'} ausgeblendet.` : ''}`
       : '';
   }
   main.querySelectorAll('.fi-weg').forEach((b) => (b.hidden = !sel.size));

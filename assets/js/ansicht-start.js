@@ -29,11 +29,13 @@ export async function startAnsicht(main) {
   const felder = new Map(vz.berufsfelder.map((f) => [f.id, f.name]));
   const sichtbar = vz.berufe.slice().sort((a, b) => a.name.localeCompare(b.name, 'de'));
   const erfasst = sichtbar.filter((b) => b.status !== 'geplant' && b.datei).length;
+  // Auswahl nach Berufsfeld erst, wenn es Berufe aus mehreren Berufsfeldern gibt.
+  const mitFeld = new Set(sichtbar.map((b) => b.berufsfeld)).size > 1;
 
   main.innerHTML = `<div class="wrap">
     <section class="hero">
       <h1>Bildung für nachhaltige Entwicklung im Lehrplan der Ausbildungsberufe</h1>
-      <p class="lead">Der BNE-Kompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Bildung für nachhaltige Entwicklung im Lehrplan eines Ausbildungsberufs verankert ist, ökologisch, sozial und ökonomisch, zugeordnet zu den 17 Zielen für nachhaltige Entwicklung (SDGs). Er zeigt, in welcher Reihenfolge die Themen in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen. Aufbau, Farben und Nutzung erklärt die Seite <a href="#/faq">FAQ</a>.</p>
+      <p class="lead">Wo der Lehrplan ökologische, soziale und ökonomische Nachhaltigkeit anspricht, in welcher Reihenfolge und mit Ideen für den Unterricht. Für Lehrkräfte an bayerischen Berufsschulen. Erklärungen stehen in den <a href="#/faq">FAQ</a>.</p>
     </section>
 
 
@@ -43,7 +45,7 @@ export async function startAnsicht(main) {
         <label class="f-suche">Suche nach Beruf
           <input type="search" id="q" autocomplete="off" placeholder="zum Beispiel Elektroniker" value="${esc(zustand.q)}">
         </label>
-        <label class="f-feld">Berufsfeld
+        <label class="f-feld"${mitFeld ? '' : ' hidden'}>Berufsfeld
           <select id="feld">
             <option value="">Alle Berufsfelder</option>
             ${vz.berufsfelder.map((f) => `<option value="${esc(f.id)}"${zustand.feld === f.id ? ' selected' : ''}>${esc(f.name)}</option>`).join('')}
@@ -72,7 +74,7 @@ export async function startAnsicht(main) {
       if (ok) n++;
     }
     main.querySelector('#leer').hidden = n > 0;
-    main.querySelector('#treffer').textContent = nq || feld.value ? `${n} ${n === 1 ? 'Beruf' : 'Berufe'} gefunden` : `${n} ${n === 1 ? 'Beruf' : 'Berufe'}`;
+    main.querySelector('#treffer').textContent = nq || feld.value ? `${n} ${n === 1 ? 'Beruf' : 'Berufe'} gefunden` : '';
   };
   q.addEventListener('input', filtern);
   feld.addEventListener('change', filtern);

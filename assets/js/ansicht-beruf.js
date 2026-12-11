@@ -143,7 +143,6 @@ export function gemeinsamHtml(g) {
   </details>`;
   return `<section class="gemeinsam" id="alle-berufe" aria-labelledby="h-gem">
     <h2 id="h-gem">Für alle Berufe</h2>
-    <p class="lead-k">Diese Grundlagen gelten für jeden Ausbildungsberuf in Bayern.</p>
     <div class="gem-liste">
       ${recht.length ? kasten('Rechtsgrundlagen in Bayern', `Bayerische Verfassung und Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen ${badge(staerkste(recht))}`,
         `<ul class="bezuege">${recht.map((x) => bezugHtml(x)).join('')}</ul>`) : ''}
@@ -166,7 +165,7 @@ export function gemeinsamHtml(g) {
 
 function quellenHtml(b) {
   return `<details class="kasten quellen">
-    <summary><span class="sum-t">Quellen</span><span class="sum-s">${b.quellen.length} ${b.quellen.length === 1 ? 'Lehrplan oder Ordnung' : 'Lehrpläne und Ordnungen'}, aus denen die Angaben stammen</span></summary>
+    <summary><span class="sum-t">Quellen</span><span class="sum-s">${b.quellen.length} ${b.quellen.length === 1 ? 'Lehrplan oder Ordnung' : 'Lehrpläne und Ordnungen'}</span></summary>
     <ul>${b.quellen.map((q) => `<li><span class="kuerzel">${esc(q.kuerzel || '')}</span> <span>${q.url ? `<a href="${esc(q.url)}" rel="noopener">${esc(q.titel)}</a>` : esc(q.titel)}${q.stand ? `, Stand ${esc(q.stand)}` : ''}${q.herausgeber ? `, ${esc(q.herausgeber)}` : ''}</span></li>`).join('')}</ul>
   </details>`;
 }
@@ -187,28 +186,24 @@ export async function berufAnsicht(main, r) {
     </div>
     ${b.einleitung ? `<p class="lead">${esc(b.einleitung)}</p>` : ''}
 
-    <div class="vorab">
-      ${stundentafel(b.stundentafel, b.grundstufe)}
-      ${ueb.length ? `<details class="kasten" id="uebergreifend">
-        <summary><span class="sum-t">Lernfeldübergreifende Bezüge</span><span class="sum-s">${ueb.length} ${ueb.length === 1 ? 'Bezug' : 'Bezüge'} aus Vorbemerkungen der Lehrpläne und aus der Ausbildungsordnung, gültig für den gesamten Unterricht ${badge(staerkste(ueb))}</span></summary>
-        <ul class="bezuege">${ueb.map(bezugHtml).join('')}</ul>
-      </details>` : ''}
-    </div>
+    <div class="vorab">${stundentafel(b.stundentafel, b.grundstufe)}</div>
 
     <section class="verlauf" aria-labelledby="h-verlauf">
-      <div class="verlauf-kopf">
-        <h2 id="h-verlauf">Verlauf der Ausbildung</h2>
-        <details class="leg-mini noprint"><summary>Erläuterung der Farben</summary>${legende()}</details>
-      </div>
+      <h2 id="h-verlauf">Verlauf der Ausbildung</h2>
       ${berufsstreifen(b)}
       ${filterPanel('Lernfeldeinträgen')}
-      <p class="klein noprint">Jede Jahrgangsstufe lässt sich aufklappen. Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und druckbare Unterrichtsideen.</p>
       <div class="spalten" style="--n:${b.jahrgangsstufen.length}">
         ${b.jahrgangsstufen.map((j) => spalte(b, j)).join('')}
       </div>
     </section>
 
-    ${quellenHtml(b)}
+    <div class="nachher">
+      ${ueb.length ? `<details class="kasten" id="uebergreifend">
+        <summary><span class="sum-t">Für den gesamten Unterricht</span><span class="sum-s">${ueb.length} ${ueb.length === 1 ? 'Bezug' : 'Bezüge'} aus den Vorbemerkungen und der Ausbildungsordnung ${badge(staerkste(ueb))}</span></summary>
+        <ul class="bezuege">${ueb.map(bezugHtml).join('')}</ul>
+      </details>` : ''}
+      ${quellenHtml(b)}
+    </div>
   </div>`;
 
   // Stundentafel umschalten.

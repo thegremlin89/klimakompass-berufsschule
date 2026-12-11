@@ -85,12 +85,8 @@ export async function fachAnsicht(main, r) {
     </div>
 
     <section class="verlauf" aria-labelledby="h-verlauf">
-      <div class="verlauf-kopf">
-        <h2 id="h-verlauf">Module nach Jahrgangsstufe</h2>
-        <details class="leg-mini noprint"><summary>Erläuterung der Farben</summary>${legende()}</details>
-      </div>
+      <h2 id="h-verlauf">Module nach Jahrgangsstufe</h2>
       ${filterPanel('Modulen')}
-      <p class="klein noprint">Jede Jahrgangsstufe lässt sich aufklappen. Die Detailansicht eines Moduls enthält die Fundstellen im Lehrplan und druckbare Unterrichtsideen.</p>
       <div class="spalten" style="--n:${f.jahrgangsstufen.length}">
         ${f.jahrgangsstufen.map((j) => spalte(f, j)).join('')}
       </div>
@@ -164,7 +160,7 @@ function bezuegeMitIdeen(f, m) {
       gezeigt.add(n);
       return ideeHtml(f, m, i, n);
     });
-    const zusatz = teile.length ? `<div class="bz-ideen"><p class="bz-ideen-l">${passend.length === 1 ? 'Unterrichtsidee' : 'Unterrichtsideen'}</p>${teile.join('')}</div>` : '';
+    const zusatz = teile.length ? `<div class="bz-ideen"><p class="bz-ideen-l">${passend.length === 1 ? 'Unterrichtsidee' : 'Unterrichtsideen'} <span>(Vorschlag, nicht Teil des Lehrplans)</span></p>${teile.join('')}</div>` : '';
     return bezugHtml(bz, zusatz);
   });
   const rest = ideen.filter(({ n }) => !gezeigt.has(n));
@@ -203,11 +199,10 @@ export async function modulAnsicht(main, r) {
     <div class="lf-kopf st-${st}">
       <p class="kicker">Modul ${esc(m.nr)} · ${esc(ART[m.art] || '')}</p>
       <h1>${esc(m.titel)}</h1>
-      <p class="lf-stufe">${badge(st)} <span>${esc(STUFE_INFO[st].lang)}</span></p>
+      <p class="lf-stufe">${badge(st)}</p>
     </div>
     <div class="aktionen noprint">
       <button type="button" class="knopf" id="lf-drucken">Modul drucken</button>
-      ${hatIdeen ? '<span class="klein">Einzelne Unterrichtsideen lassen sich direkt bei der Idee drucken.</span>' : ''}
     </div>
     ${filterLeiste()}
     <section class="teil st-${st}">
@@ -215,7 +210,7 @@ export async function modulAnsicht(main, r) {
       <section class="abschnitt">
         <h2>${hatIdeen ? 'Bezüge im Lehrplan und Unterrichtsideen' : 'Bezüge im Lehrplan'}</h2>
         ${m.bezuege.length
-          ? `${hatIdeen ? '<p class="klein">Unter jedem Bezug stehen passende Unterrichtsideen. Sie sind Vorschläge, nicht aus dem Lehrplan.<span class="noprint"> Jede Idee lässt sich einzeln als Blatt drucken.</span></p>' : ''}${bezuegeMitIdeen(f, m)}`
+          ? bezuegeMitIdeen(f, m)
           : '<p class="klein">Im Lehrplantext dieses Moduls wurde kein Anknüpfungspunkt gefunden. Die modulübergreifenden Bezüge gelten trotzdem.</p>'}
       </section>
       ${m.hinweis ? `<p class="anm"><span class="anm-l">Anmerkung:</span> ${esc(m.hinweis)}</p>` : ''}
