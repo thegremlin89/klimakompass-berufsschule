@@ -83,8 +83,25 @@ function berufsstreifen(b) {
   </div>`;
 }
 
-function stundentafel(t) {
+// Stundentafel der Grundstufe (Jgst. 10): eigener Plan, unabhängig von der Unterrichtsform des Berufs.
+function stundentafelGrundstufe(gs) {
+  const t = gs?.stundentafel;
   if (!t) return '';
+  return `<div class="st-gs">
+    <h3 class="st-titel">Jahrgangsstufe 10</h3>
+    <p class="klein">${esc(t.beschreibung || '')}</p>
+    <div class="tabwrap"><table class="stafel">
+      <caption class="sr">Stundentafel Jahrgangsstufe 10</caption>
+      <thead><tr><th scope="col">Fach</th>${t.spalten.map((s) => `<th scope="col">Jgst. ${esc(s)}</th>`).join('')}</tr></thead>
+      <tbody>${t.zeilen.map((z) => `<tr><th scope="row">${esc(z.fach)}</th>${z.werte.map((w) => `<td>${zahl(w)}</td>`).join('')}</tr>`).join('')}</tbody>
+    </table></div>
+    ${t.fundstelle ? `<p class="fund">Fundstelle: ${esc(t.fundstelle)}</p>` : ''}
+  </div>`;
+}
+
+function stundentafel(t, gs) {
+  if (!t) return '';
+  const g = stundentafelGrundstufe(gs);
   const tab = (form) => {
     const d = t[form];
     if (!d) return '';
@@ -99,6 +116,8 @@ function stundentafel(t) {
   };
   return `<details class="kasten" id="stundentafel">
     <summary><span class="sum-t">Stundentafel</span><span class="sum-s">Wochenstunden je Fach, Teilzeit oder Block</span></summary>
+    ${g}
+    ${g ? `<h3 class="st-titel">Jahrgangsstufen ${esc(t.teilzeit?.spalten?.[0] || t.block?.spalten?.[0] || '')} bis ${esc((t.teilzeit || t.block).spalten.at(-1))}</h3>` : ''}
     <div class="umschalter" role="group" aria-label="Unterrichtsform">
       <button type="button" data-form="teilzeit" aria-pressed="${stundentafelForm.wert === 'teilzeit'}">Teilzeit</button>
       <button type="button" data-form="block" aria-pressed="${stundentafelForm.wert === 'block'}">Block</button>
@@ -167,10 +186,10 @@ export async function berufAnsicht(main, r) {
 
     <div class="vorab">
       ${ueb.length ? `<details class="kasten" id="uebergreifend">
-        <summary><span class="sum-t">Gilt für alle Lernfelder</span><span class="sum-s">${ueb.length} übergreifende ${ueb.length === 1 ? 'Bezug' : 'Bezüge'} aus Vorbemerkungen und Ausbildungsordnung ${badge(staerkste(ueb))}</span></summary>
+        <summary><span class="sum-t">Gilt für alle Lernfelder</span><span class="sum-s">${ueb.length} übergreifende ${ueb.length === 1 ? 'Bezug' : 'Bezüge'} aus Lehrplänen und Ausbildungsordnung ${badge(staerkste(ueb))}</span></summary>
         <ul class="bezuege">${ueb.map(bezugHtml).join('')}</ul>
       </details>` : ''}
-      ${stundentafel(b.stundentafel)}
+      ${stundentafel(b.stundentafel, b.grundstufe)}
     </div>
 
     <section class="verlauf" aria-labelledby="h-verlauf">

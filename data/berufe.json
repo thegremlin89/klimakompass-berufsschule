@@ -1,7 +1,7 @@
 {
   "stand": "2026-12-11",
   "berufsfelder": [
-    { "id": "elektrotechnik", "name": "Elektrotechnik" }
+    { "id": "elektrotechnik", "name": "Elektrotechnik", "grundstufe": "berufsfelder/elektrotechnik-jgst10.json" }
   ],
   "berufe": [
     {
@@ -10,7 +10,7 @@
       "berufsfeld": "elektrotechnik",
       "datei": "berufe/elektroniker-betriebstechnik.json",
       "status": "in-arbeit",
-      "hinweis": "Jgst. 11 bis 13 erfasst, Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch."
+      "hinweis": "Jgst. 10 (Berufsfeld Elektrotechnik) und Jgst. 11 bis 13 erfasst."
     }
   ]
 }

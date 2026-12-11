@@ -1,0 +1,213 @@
+{
+  "berufsfeld": "elektrotechnik",
+  "titel": "Lehrplanrichtlinien Jahrgangsstufe 10, Berufsfeld Elektrotechnik",
+  "stand": "2026-12-11",
+  "hinweis": "Gemeinsamer Lehrplan der Jgst. 10 für die Elektroberufe (Berufsgrundbildungsjahr in kooperativer Form, Berufsfeld Elektrotechnik). Die Reihenfolge der Lernfelder innerhalb der Jahrgangsstufe ist nicht verbindlich.",
+  "quellen": [
+    {
+      "art": "Lehrplanrichtlinien Bayern",
+      "titel": "Lehrplanrichtlinien für die Berufsschule, Berufsgrundbildungsjahr in kooperativer Form, Berufsfeld Elektrotechnik, Jahrgangsstufe 10",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2003-07",
+      "gueltig_ab": "Schuljahr 2003/04 (KMBek vom 29.07.2003)",
+      "url": "",
+      "kuerzel": "LPR 10"
+    }
+  ],
+  "faecher": [
+    { "id": "sgt", "name": "System- und Gerätetechnik" },
+    { "id": "iet", "name": "Installations- und Energietechnik" },
+    { "id": "st", "name": "Steuerungstechnik" },
+    { "id": "it", "name": "IT-Systeme" }
+  ],
+  "stundentafel": {
+    "fundstelle": "LPR 10 S. 3",
+    "beschreibung": "Blockunterricht, 12 Blockwochen, Wochenstunden in Jgst. 10. Englisch nach dem Lehrplan Englisch für gewerblich-technische Berufe.",
+    "spalten": ["10"],
+    "zeilen": [
+      { "fach": "Religionslehre", "werte": [3] },
+      { "fach": "Deutsch", "werte": [3] },
+      { "fach": "Sozialkunde", "werte": [3] },
+      { "fach": "Sport", "werte": [2] },
+      { "fach": "System- und Gerätetechnik", "werte": [7] },
+      { "fach": "Installations- und Energietechnik", "werte": [7] },
+      { "fach": "Steuerungstechnik", "werte": [6] },
+      { "fach": "IT-Systeme", "werte": [6] },
+      { "fach": "Englisch", "werte": [2] }
+    ]
+  },
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Jgst. 10: Umweltbedrohungen und natürliche Lebensgrundlagen",
+      "text": "Die Berufsschule weist auf die mit der Berufsausübung verbundenen Umweltbedrohungen hin und zeigt Möglichkeiten zu ihrer Vermeidung auf. Als Kernproblem der Zeit nennt der Plan die Erhaltung der natürlichen Lebensgrundlagen.",
+      "zitat": false,
+      "fundstelle": "LPR 10 S. 1, Bildungs- und Erziehungsauftrag"
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Jgst. 10: Ressourceneinsatz und Umweltschutz im Unterricht",
+      "text": "Im Unterricht ist zu achten auf Sparsamkeit beim Ressourceneinsatz und die gewissenhafte Beachtung aller Maßnahmen, die der Unfallverhütung und dem Umweltschutz dienen.",
+      "zitat": false,
+      "fundstelle": "LPR 10 S. 4, Leitgedanken für den Unterricht"
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Jgst. 10: Ökologische Aspekte bei Planung und Durchführung",
+      "text": "Die Schülerinnen und Schüler beachten ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte und minimieren durch geeignete Materialien und unter Beachtung von Vorschriften des Umweltschutzes negative Auswirkungen des Arbeitsprozesses auf die Umwelt.",
+      "zitat": false,
+      "fundstelle": "LPR 10 S. 6, Berufsbezogene Vorbemerkungen"
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 1,
+      "titel": "Elektrotechnische Systeme analysieren und Funktionen prüfen",
+      "jgst": "10",
+      "fach": "sgt",
+      "stunden": 84,
+      "fpl": 24,
+      "fundstelle": "LPR 10 S. 8",
+      "kompetenz": "Aufgaben und Arbeitsprozesse des Berufs kennenlernen, elektrotechnische Systeme auf Anlagen-, Geräte-, Baugruppen- und Bauelementeebene analysieren, elektrische Größen messen und berechnen, Schaltungen prüfen sowie Fehler analysieren und beheben.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Elektrische Grundgrößen und Messverfahren",
+          "text": "Bei den elektrischen Grundgrößen und Messverfahren lassen sich Leistungsaufnahme und Energiebedarf von Betriebsmitteln einführen. Darauf bauen die späteren Lernfelder auf.",
+          "zitat": false,
+          "fundstelle": "LPR 10 S. 8, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Leistungsaufnahme von Geräten messen",
+          "beschreibung": "Die Klasse misst Spannung, Strom und Leistungsaufnahme ausgewählter Geräte im Betrieb und im Bereitschaftsbetrieb und hält die Werte in einem Messprotokoll fest. Die Messwerte dienen in LF 2 als Grundlage für die Ermittlung des Energiebedarfs.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [7, 12]
+        }
+      ],
+      "hinweis": "Der Plan nummeriert die Lernfelder der Jgst. 10 nicht. Die Nummern 1 bis 4 folgen der Reihenfolge in der Übersicht (LPR 10 S. 5) und schließen an die Nummerierung der Jgst. 11 bis 13 an."
+    },
+    {
+      "nr": 2,
+      "titel": "Elektrische Installationen planen und ausführen",
+      "jgst": "10",
+      "fach": "iet",
+      "stunden": 84,
+      "fpl": 24,
+      "fundstelle": "LPR 10 S. 9",
+      "kompetenz": "Installationsaufträge analysieren, Installationen mit Netzsystemen und Schutzmaßnahmen planen, Komponenten bemessen und auswählen, Kosten ermitteln und Angebote erstellen, Anlagen errichten, in Betrieb nehmen, prüfen und an Kunden übergeben.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Komponenten ökologisch auswählen",
+          "text": "Sie bemessen die Komponenten und wählen diese unter funktionalen, ökonomischen und ökologischen Aspekten aus.",
+          "zitat": true,
+          "fundstelle": "LPR 10 S. 9, Zielformulierung Absatz 2"
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Energiebedarf",
+          "text": "Energiebedarf einer Anlage oder eines Gerätes",
+          "zitat": true,
+          "fundstelle": "LPR 10 S. 9, Inhalte"
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Kostenberechnung und Angebot",
+          "text": "Bei Kostenberechnung und Angebotserstellung lassen sich neben den Errichtungskosten auch die Energiekosten im Betrieb darstellen.",
+          "zitat": false,
+          "fundstelle": "LPR 10 S. 9, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Energiebedarf einer Anlage ermitteln",
+          "beschreibung": "Für einen Installationsauftrag (zum Beispiel einen Werkstattraum) ermittelt die Klasse den Energiebedarf der Verbraucher aus den Betriebsmittelkenndaten und den Messwerten aus LF 1. Sie stellt den jährlichen Energiebedarf und die Energiekosten im Angebot für den Kunden dar.",
+          "dauer": "4 UE",
+          "baut_auf": [1],
+          "sdg": [7, 12]
+        },
+        {
+          "titel": "Betriebsmittel nach ökologischen Aspekten auswählen",
+          "beschreibung": "Für zwei technisch gleichwertige Betriebsmittel (zum Beispiel Leuchten) vergleicht die Klasse Kenndaten, Kosten, Energiebedarf, Lebensdauer und Entsorgung. Sie begründet die Auswahl nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) gegenüber dem Kunden.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [12]
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "titel": "Steuerungen analysieren und anpassen",
+      "jgst": "10",
+      "fach": "st",
+      "stunden": 72,
+      "fpl": 24,
+      "fundstelle": "LPR 10 S. 10",
+      "kompetenz": "Änderungen und Anpassungen von Steuerungen nach Vorgabe planen, Anlagen und Geräte analysieren, Steuerungs- und Regelungsprozesse unterscheiden, Steuerungstechniken bewerten, Steuerungen ändern, in Betrieb nehmen und Veränderungen dokumentieren.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Sensoren, Aktoren und Betriebswerte",
+          "text": "Mit Sensoren, Aktoren und der messtechnischen Erfassung von Betriebswerten lässt sich zeigen, wie eine Steuerung Verbraucher nur bei Bedarf einschaltet.",
+          "zitat": false,
+          "fundstelle": "LPR 10 S. 10, Zielformulierung Absatz 4, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Bedarfsgerechtes Schalten bei einer Steuerungsänderung",
+          "beschreibung": "Bei der Anpassung einer Steuerung nach Vorgabe nimmt die Klasse eine bedarfsgerechte Abschaltung eines Aktors über einen Sensor auf. Sie erfasst die Betriebswerte vor und nach der Änderung mit den Messverfahren aus LF 1 und dokumentiert die Veränderung.",
+          "dauer": "3 UE",
+          "baut_auf": [1],
+          "sdg": [7, 9]
+        }
+      ],
+      "hinweis": "Die Zielformulierung nennt bei der Bewertung von Steuerungstechniken ökonomische und sicherheitstechnische, aber keine ökologischen Aspekte."
+    },
+    {
+      "nr": 4,
+      "titel": "Informationstechnische Systeme bereitstellen",
+      "jgst": "10",
+      "fach": "it",
+      "stunden": 72,
+      "fpl": 12,
+      "fundstelle": "LPR 10 S. 11",
+      "kompetenz": "Bereitstellung und Erweiterung informationstechnischer Systeme nach Pflichtenheft planen, Hard- und Software auswählen und beschaffen, Systeme installieren, konfigurieren und in Netzwerke integrieren, Datenschutz beachten, Ergebnisse dokumentieren und präsentieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umweltverträglichkeit bei der Auswahl",
+          "text": "Hard- und Softwarekomponenten werden unter Berücksichtigung von Funktion, Leistung, Einsatzgebiet, Kompatibilität, Ökonomie und Umweltverträglichkeit ausgewählt und beschafft.",
+          "zitat": false,
+          "fundstelle": "LPR 10 S. 11, Zielformulierung Absatz 2"
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Beschaffung und Konfiguration",
+          "text": "Beschaffungsprozess sowie Installations- und Konfigurationsprozesse bieten einen Anknüpfungspunkt für Energieeinstellungen und die Lebensdauer von Geräten.",
+          "zitat": false,
+          "fundstelle": "LPR 10 S. 11, Inhalte"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Hardwareauswahl mit Bewertungsmatrix",
+          "beschreibung": "Die Klasse wählt für ein Pflichtenheft Hard- und Softwarekomponenten aus und bewertet sie in einer Bewertungsmatrix nach den Kriterien des Lehrplans, darunter Umweltverträglichkeit. Dazu gehören Leistungsaufnahme, Reparierbarkeit und Rücknahme durch den Hersteller.",
+          "dauer": "4 UE",
+          "baut_auf": [],
+          "sdg": [12]
+        },
+        {
+          "titel": "Energieeinstellungen eines Arbeitsplatzrechners",
+          "beschreibung": "Die Klasse konfiguriert die Energieoptionen eines Arbeitsplatzrechners und misst die Leistungsaufnahme in den Betriebszuständen mit den Messverfahren aus LF 1. Sie dokumentiert die empfohlenen Einstellungen für die Übergabe an den Kunden.",
+          "dauer": "2 UE",
+          "baut_auf": [1],
+          "sdg": [7, 12]
+        }
+      ]
+    }
+  ]
+}

@@ -121,11 +121,13 @@ In Bayern steht die Jgst. 10 oft in einem Lehrplan für das ganze Berufsfeld (zu
   "hinweis": "",
   "quellen": [{ "art": "Lehrplan Bayern", "titel": "...", "stand": "...", "url": "", "kuerzel": "LP10" }],
   "faecher": [{ "id": "et10", "name": "..." }],
+  "stundentafel": { "fundstelle": "...", "beschreibung": "...", "spalten": ["10"], "zeilen": [{ "fach": "...", "werte": [3] }] },
+  "uebergreifend": [ { "stufe": "explizit", "thema": "Jgst. 10: ...", "text": "...", "fundstelle": "..." } ],
   "lernfelder": [ { "nr": 1, "jgst": "10", "fach": "et10", "...": "Aufbau wie bei einem Beruf" } ]
 }
 ```
 
-Wirkung: Ist beim Berufsfeld in `berufe.json` eine `grundstufe` eingetragen, ersetzen deren Lernfelder bei jedem Beruf dieses Felds alle Einträge mit `"jgst": "10"`, solange der Beruf keine eigenen, nicht ausstehenden Lernfelder der Jgst. 10 hat. Fächer und Quellen der Grundstufe werden ergänzt. Der Beruf selbst braucht nur die Jahrgangsstufe `"10"` in `jahrgangsstufen`. Die ausstehenden Platzhalter LF 1 bis 4 können danach aus den Berufsdateien entfernt werden, müssen aber nicht.
+Wirkung: Ist beim Berufsfeld in `berufe.json` eine `grundstufe` eingetragen, ersetzen deren Lernfelder bei jedem Beruf dieses Felds alle Einträge mit `"jgst": "10"`, solange der Beruf keine eigenen, nicht ausstehenden Lernfelder der Jgst. 10 hat. Fächer und Quellen der Grundstufe werden ergänzt, ihre übergreifenden Bezüge stehen vor denen des Berufs. Die Stundentafel der Grundstufe (optional, nur eine Tabelle ohne Teilzeit/Block) erscheint getrennt über der des Berufs. Der Beruf selbst braucht nur die Jahrgangsstufe `"10"` in `jahrgangsstufen`. Die ausstehenden Platzhalter LF 1 bis 4 können danach aus den Berufsdateien entfernt werden, müssen aber nicht.
 
 ## `data/gemeinsam.json`: für alle Berufe
 

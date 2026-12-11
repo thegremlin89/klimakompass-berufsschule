@@ -220,6 +220,18 @@ function grundstufePruefen(pfad, rel) {
   text(g, 'berufsfeld', '');
   quellen(liste(g, 'quellen', ''), 'quellen');
   const faecher = liste(g, 'faecher', '');
+  if (g.stundentafel) {
+    const t = g.stundentafel;
+    const sp = liste(t, 'spalten', 'stundentafel');
+    liste(t, 'zeilen', 'stundentafel').forEach((z, k) => {
+      const o = `stundentafel.zeilen[${k}]`;
+      text(z, 'fach', o);
+      const w = liste(z, 'werte', o);
+      if (w.length !== sp.length) F(o, `${w.length} Werte, aber ${sp.length} Spalten.`);
+      w.forEach((x, n) => { if (typeof x !== 'number') F(`${o}.werte[${n}]`, 'muss eine Zahl sein.'); });
+    });
+  } else W('stundentafel', 'keine Stundentafel der Grundstufe erfasst.');
+  liste(g, 'uebergreifend', '', false).forEach((x, k) => bezug(x, `uebergreifend[${k}]`));
   const lfs = liste(g, 'lernfelder', '');
   for (const [k, lf] of lfs.entries()) if (lf.jgst !== '10') F(`lernfelder[${k}]`, 'in der Grundstufe muss "jgst" "10" sein.');
   lernfelder(lfs, 'lernfelder', { jgstIds: new Set(['10']), fachIds: new Set(faecher.map((f) => f.id)), nrsAlle: new Set(lfs.map((lf) => lf.nr)) });

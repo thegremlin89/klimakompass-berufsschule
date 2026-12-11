@@ -12,13 +12,21 @@ Fragen und Unsicherheiten, die Simon klären muss. Erledigtes mit Datum abhaken.
 
 Regel seit 2026-12-10: Es wird nur mit den hochgeladenen Plänen gearbeitet, andere Quellen nur nach Rückfrage. Diese Inhalte stammen bereits jetzt nicht aus `quellen/`:
 
-- [ ] **Titel von LF 1 bis 4** (Jgst. 10): aus dem KMK-Rahmenlehrplan, aus dem Gedächtnis übernommen. Sie stehen nicht in der LPR. Vorschlag: bis zum Lehrplan der Jgst. 10 nur „Lernfeld 1, Titel folgt“ anzeigen, oder die Titel so lassen (sie sind als „noch zu prüfen“ markiert).
+- [x] **Titel von LF 1 bis 4** (2026-12-11): erledigt, sie stammen jetzt aus dem hochgeladenen Lehrplan der Jgst. 10 (Titel identisch).
 - [ ] **Lernziele der Standardberufsbildposition** in `data/gemeinsam.json`: aus dem Gedächtnis, nicht aus einer hochgeladenen Quelle. Die AO im Anhang der LPR (Fassung 2018) enthält die Position noch nicht. Vorschlag: ausblenden, bis die BIBB-Empfehlung oder eine neue AO hochgeladen ist.
 - [ ] **SDG-Namen** (Ziele für nachhaltige Entwicklung) sind die offiziellen deutschen Kurztitel, allgemein bekannt, keine Lehrplaninhalte. Bleiben, wenn nichts dagegen spricht.
 
 ## Elektroniker/-in für Betriebstechnik
 
-- [ ] **Jahrgangsstufe 10 fehlt.** Die LPR gilt nur für Jgst. 11 bis 13. LF 1 bis 4 stehen mit Titeln nach KMK-Rahmenlehrplan als „ausstehend“ im JSON. Der Lehrplan der Jgst. 10 gilt für alle Elektroberufe gleich und kommt als eigene Datei `data/berufsfelder/elektrotechnik-jgst10.json` (siehe `docs/DATENMODELL.md`, Abschnitt Grundstufe). Sobald sie da ist und in `berufe.json` beim Berufsfeld eingetragen ist, ersetzt sie die ausstehenden Lernfelder bei allen Elektroberufen.
+- [x] **Jahrgangsstufe 10** (2026-12-11): Lehrplan der Jgst. 10 (Berufsfeld Elektrotechnik, Juli 2003) als `data/berufsfelder/elektrotechnik-jgst10.json` erfasst und beim Berufsfeld eingetragen. Die ausstehenden LF 1 bis 4 sind aus der Berufsdatei entfernt.
+
+## Jahrgangsstufe 10, Berufsfeld Elektrotechnik
+
+- [ ] **Nummerierung LF 1 bis 4:** Der Plan nummeriert die Lernfelder der Jgst. 10 nicht. Die Nummern folgen der Reihenfolge der Übersicht (S. 5): System- und Gerätetechnik, Installations- und Energietechnik, Steuerungstechnik, IT-Systeme. Passt das zur Zählung an der Schule?
+- [ ] **Alter des Plans:** Der Plan ist von 2003 (BGJ in kooperativer Form). Gilt er so noch, oder gibt es eine neuere Fassung? Das Fach heißt dort noch „Sozialkunde“, in der LPR für Jgst. 11 bis 13 „Politik und Gesellschaft“. Die Stundentafel wird deshalb getrennt angezeigt, nur für Blockunterricht (wie im Plan).
+- [ ] **Einstufungen Jgst. 10:** LF 2 und LF 4 „explizit“ (ökologische Aspekte bzw. Umweltverträglichkeit bei der Auswahl, wörtlich). LF 1 und LF 3 nur „indirekt“: die Zielformulierungen nennen keinen Umweltbezug, LF 3 bewertet Steuerungstechniken nur „unter ökonomischen und sicherheitstechnischen Aspekten“.
+- [ ] **Umsetzungshilfen (S. 13):** Im Inhaltsverzeichnis genannt, im hochgeladenen PDF nicht enthalten bzw. nicht ausgewertet. Falls vorhanden, bitte nachliefern.
+- [ ] **Unterrichtsideen Jgst. 10** (sechs Stück) sind Vorschläge, nicht aus dem Lehrplan. Spätere Ideen in Jgst. 11 können darauf aufbauen (zum Beispiel Messung der Leistungsaufnahme aus LF 1).
 - [x] **Kernqualifikation Umweltschutz** (2026-12-10): Im Scan der AO (Anhang der LPR, PDF S. 31) bestätigt, § 11 Abs. 1 Nr. 4 „Umweltschutz“ gilt auch für den Betriebstechniker. Fundstelle im JSON auf „AO § 3 Abs. 2 Nr. 1 b in Verbindung mit § 11 Abs. 1 Nr. 4“ präzisiert, Prüfhinweis entfernt. Ebenso bestätigt: das Zitat „Bei der Vermittlung ist der Nachhaltigkeitsaspekt zu berücksichtigen.“ steht wörtlich in § 3 Abs. 2 (PDF S. 29).
 - [ ] **Links zu den Quellen:** genaue URLs der LPR beim ISB, des KMK-Rahmenlehrplans und der Ausbildungsordnung beim BIBB fehlen noch (Felder `url` leer bzw. nur ISB-Startseite).
 - [ ] **Einstufungen prüfen:** LF 11 (Umrichter, Datenanalyse) als „direkt“ eingestuft, obwohl die Zielformulierung keinen Umweltbezug nennt. LF 6 Reparatur und LF 13 Instandhaltung als „indirekt“.

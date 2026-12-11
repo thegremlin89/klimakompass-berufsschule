@@ -22,6 +22,7 @@ export const gemeinsam = () => laden('gemeinsam.json');
 
 // Beruf laden. Gibt es für das Berufsfeld (oder den Beruf) eine gemeinsame
 // Grundstufe (Jgst. 10), ersetzt sie die als ausstehend geführten Lernfelder der Jgst. 10.
+// Ihre übergreifenden Bezüge stehen vor denen des Berufs, ihre Stundentafel bleibt getrennt.
 export async function beruf(id) {
   const vz = await verzeichnis();
   const eintrag = vz.berufe.find((b) => b.id === id);
@@ -37,12 +38,13 @@ export async function beruf(id) {
       b.lernfelder = [...structuredClone(gs.lernfelder), ...b.lernfelder.filter((lf) => lf.jgst !== '10')];
       for (const f of gs.faecher || []) if (!b.faecher.some((x) => x.id === f.id)) b.faecher.push(f);
       b.quellen = [...b.quellen, ...(gs.quellen || [])];
+      b.uebergreifend = [...structuredClone(gs.uebergreifend || []), ...(b.uebergreifend || [])];
       const j10 = b.jahrgangsstufen.find((j) => j.id === '10');
       if (j10) {
         delete j10.hinweis;
         if (gs.hinweis) j10.hinweis = gs.hinweis;
       }
-      b.grundstufe = { titel: gs.titel, pfad: gsPfad };
+      b.grundstufe = { titel: gs.titel, pfad: gsPfad, stundentafel: gs.stundentafel || null };
     }
   }
   return { eintrag, feld, beruf: b };

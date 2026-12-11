@@ -12,7 +12,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 
 ## Stand
 
-- Erster Beruf erfasst: `data/berufe/elektroniker-betriebstechnik.json` (Jgst. 11 bis 13 aus der bayerischen LPR 2018). Die Jgst. 10 ist bei allen Elektroberufen gleich und kommt als eigener Lehrplan nach `data/berufsfelder/` (Grundstufe, siehe `docs/DATENMODELL.md`).
+- Erster Beruf erfasst: `data/berufe/elektroniker-betriebstechnik.json` (Jgst. 11 bis 13 aus der bayerischen LPR 2018). Die Jgst. 10 ist bei allen Elektroberufen gleich und steht als eigener Lehrplan in `data/berufsfelder/elektrotechnik-jgst10.json` (Grundstufe, siehe `docs/DATENMODELL.md`).
 - Quellen mit Textauszug liegen in `quellen/`. Für Fundstellen immer die `.txt` nutzen, die PDF nur für Scans (Anhang).
 - Offene Punkte für Simon: `docs/OFFEN.md`. Neue Unsicherheiten dort ergänzen.
 - Erste Ausbaustufe der Website steht (`index.html`, `assets/`, `impressum.html`, `datenschutz.html`), siehe `README.md`. Ziel und spätere Ausbaustufen: `docs/ZIEL.md`.
@@ -34,7 +34,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 ## Design (aus dem Gymnasium-Vorbild übernommen)
 
 - Klimastreifen nach Ed Hawkins als Leitidee und als schmaler Streifen oben.
-- Farben für die Art des Lehrplanbezugs: **explizit** `#b2182b` (rot), **direkt** `#ef8a62` (orange), **indirekt** `#4f97c7` (blau).
+- Farben für die Art des Lehrplanbezugs als Grünstufen mit gleichmäßigem Helligkeitsabstand (Simon, eigener Kompass, keine Angleichung an das Gymnasium): hell **explizit** `#14663a`, **direkt** `#4aa564`, **indirekt** `#9dd69f`; dunkel umgekehrt, der stärkste Bezug am hellsten (`#74dc9a`, `#3d9e60`, `#2d6844`). Die Klimastreifen oben bleiben rot und blau.
 - Weißer Grund, Schrift Blau-Schwarz `#14202b`, gedämpft `#5b6873`, Linien `#dde3e8`.
 - Atkinson Hyperlegible Next (gut lesbar, variable Schrift), 300 für Titel, 400 bis 700 für Text. Simon hat die Schrift freigegeben („gut lesbar“), sie ersetzt Hanken Grotesk aus dem Vorbild.
 - Ruhig, eine Sache pro Ansicht, große Klickflächen, mobil benutzbar.

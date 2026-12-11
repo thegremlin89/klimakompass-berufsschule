@@ -29,9 +29,11 @@
   --card: light-dark(#ffffff, #1d2731);    /* Karten liegen über den Flächen */
   --chip: light-dark(#eef2f5, #26323e);
   --link: light-dark(#0b5394, #8cc4ff);
-  --ex: #b2182b;
-  --di: #ef8a62;
-  --in: #4f97c7;
+  /* Einstufung als Grünstufen mit gleichmäßigem Helligkeitsabstand: je stärker der Bezug, desto
+     kräftiger. Im Dunkelmodus umgekehrt, der stärkste Bezug ist am hellsten. */
+  --ex: light-dark(#14663a, #74dc9a);
+  --di: light-dark(#4aa564, #3d9e60);
+  --in: light-dark(#9dd69f, #2d6844);
   --ke: light-dark(#c9d1d8, #4a5662);
   --au: light-dark(#eef1f3, #222c36);
   --warn: light-dark(#8a4b00, #ffc26b);
@@ -209,6 +211,8 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .umschalter button { font: inherit; font-size: 15px; font-weight: 600; min-height: 38px; padding: 0 16px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; }
 .umschalter button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
 .tabwrap { overflow-x: auto; }
+.st-titel { font-size: 17px; margin: 14px 0 6px; }
+.st-gs { margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
 .stafel { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; }
 .stafel th, .stafel td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: right; }
 .stafel th:first-child { text-align: left; font-weight: 400; }
@@ -304,7 +308,7 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .baut-l { font-weight: 700; }
 .sdgs { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; }
 .sdgs li { display: flex; gap: 8px; align-items: center; }
-.sdgn { flex: 0 0 30px; height: 30px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; background: #3f7e44; font-size: 14px; }
+.sdgn { flex: 0 0 30px; height: 30px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; background: #5b6873; font-size: 14px; }
 .sdgn.s1{background:#e5243b}.sdgn.s2{background:#a57b1e}.sdgn.s3{background:#3f7d2c}.sdgn.s4{background:#c5192d}.sdgn.s5{background:#d6301d}.sdgn.s6{background:#1a7a93}.sdgn.s7{background:#946c09}.sdgn.s8{background:#a21942}.sdgn.s9{background:#c4561b}.sdgn.s10{background:#dd1367}.sdgn.s11{background:#a86a0f}.sdgn.s12{background:#9a7322}.sdgn.s13{background:#3f7e44}.sdgn.s14{background:#0a77b5}.sdgn.s15{background:#3d8a2a}.sdgn.s16{background:#00689d}.sdgn.s17{background:#19486a}
 .spaeter { margin-top: 30px; }
 .spaeter ul { padding-left: 20px; }

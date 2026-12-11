@@ -35,7 +35,7 @@
       "id": "10",
       "name": "Jahrgangsstufe 10",
       "ausbildungsjahr": "1. Ausbildungsjahr",
-      "hinweis": "Lernfelder 1 bis 4 im gemeinsamen Lehrplan für das Berufsfeld Elektrotechnik. Dieser Lehrplan liegt noch nicht vor."
+      "hinweis": "Lernfelder 1 bis 4 im gemeinsamen Lehrplan für das Berufsfeld Elektrotechnik."
     },
     {
       "id": "11",
@@ -118,50 +118,6 @@
     }
   ],
   "lernfelder": [
-    {
-      "nr": 1,
-      "titel": "Elektrotechnische Systeme analysieren und Funktionen prüfen",
-      "jgst": "10",
-      "fach": null,
-      "stunden": null,
-      "ausstehend": true,
-      "bezuege": [],
-      "ideen": [],
-      "hinweis": "Lehrplan Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch. Titel nach KMK-Rahmenlehrplan, gegen Original prüfen."
-    },
-    {
-      "nr": 2,
-      "titel": "Elektrische Installationen planen und ausführen",
-      "jgst": "10",
-      "fach": null,
-      "stunden": null,
-      "ausstehend": true,
-      "bezuege": [],
-      "ideen": [],
-      "hinweis": "Lehrplan Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch. Titel nach KMK-Rahmenlehrplan, gegen Original prüfen."
-    },
-    {
-      "nr": 3,
-      "titel": "Steuerungen analysieren und anpassen",
-      "jgst": "10",
-      "fach": null,
-      "stunden": null,
-      "ausstehend": true,
-      "bezuege": [],
-      "ideen": [],
-      "hinweis": "Lehrplan Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch. Titel nach KMK-Rahmenlehrplan, gegen Original prüfen."
-    },
-    {
-      "nr": 4,
-      "titel": "Informationstechnische Systeme bereitstellen",
-      "jgst": "10",
-      "fach": null,
-      "stunden": null,
-      "ausstehend": true,
-      "bezuege": [],
-      "ideen": [],
-      "hinweis": "Lehrplan Jgst. 10 (Berufsfeld Elektrotechnik) fehlt noch. Titel nach KMK-Rahmenlehrplan, gegen Original prüfen."
-    },
     {
       "nr": 5,
       "titel": "Elektroenergieversorgung und Sicherheit von Betriebsmitteln gewährleisten",
