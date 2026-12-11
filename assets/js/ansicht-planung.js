@@ -1,7 +1,7 @@
 // Jahresplanung pro Beruf und Jahrgangsstufe. Gespeichert nur im Browser (localStorage).
 import { beruf } from './daten.js';
 import { esc, badge, lfKey, lfStufe } from './hilfen.js';
-import { nichtGefunden } from './ansicht-beruf.js';
+import { nichtGefunden, berufKopf } from './ansicht-beruf.js';
 
 const MONATE = ['Sep', 'Okt', 'Nov', 'Dez', 'Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul'];
 const MONATE_LANG = ['September', 'Oktober', 'November', 'Dezember', 'Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli'];
@@ -57,7 +57,7 @@ function vorschlag(lfs) {
 export async function planungAnsicht(main, r) {
   const daten = await beruf(r.id);
   if (!daten) return nichtGefunden(main, r.id);
-  const { beruf: b } = daten;
+  const { beruf: b, feld, eintrag } = daten;
 
   const mitInhalt = b.jahrgangsstufen.filter((j) => b.lernfelder.some((lf) => lf.jgst === j.id && !lf.ausstehend));
   const jgst = b.jahrgangsstufen.find((j) => j.id === r.jgst) || mitInhalt[0] || b.jahrgangsstufen[0];
@@ -136,47 +136,58 @@ export async function planungAnsicht(main, r) {
   };
 
   main.innerHTML = `<div class="wrap planung">
-    <nav class="brot noprint" aria-label="Pfad"><a href="#/">Alle Berufe</a> <span aria-hidden="true">›</span> <a href="#/beruf/${esc(b.id)}">${esc(b.name)}</a> <span aria-hidden="true">›</span> <span>Jahresplanung</span></nav>
-    <p class="kicker">${esc(b.name)}</p>
-    <h1>Jahresplanung ${esc(jgst.name)}</h1>
-    <p class="druck-only druck-kopf" id="druckkopf">${kopfzeileDruck()}</p>
-
-    <div class="noprint">
-      <nav class="reiter" aria-label="Jahrgangsstufe">
-        ${b.jahrgangsstufen.map((j) => `<a href="#/beruf/${esc(b.id)}/planung/${esc(j.id)}"${j === jgst ? ' aria-current="page"' : ''}>${esc(j.name.replace('Jahrgangsstufe', 'Jgst.'))}</a>`).join('')}
-      </nav>
-      <div class="pl-kopf">
-        <label>Schuljahr <input data-kopf="schuljahr" value="${esc(plan.kopf.schuljahr)}" inputmode="numeric"></label>
-        <label>Klasse <input data-kopf="klasse" value="${esc(plan.kopf.klasse || '')}"></label>
-        <label>Lehrkraft <input data-kopf="lehrkraft" value="${esc(plan.kopf.lehrkraft || '')}"></label>
-        <label>Unterrichtsform
-          <select data-kopf="form">
-            <option value="teilzeit"${plan.kopf.form === 'teilzeit' ? ' selected' : ''}>Teilzeit</option>
-            <option value="block"${plan.kopf.form === 'block' ? ' selected' : ''}>Block</option>
-          </select>
-        </label>
+    <div class="kopfzeile">
+      <div>${berufKopf(b, feld, eintrag)}</div>
+      <div class="aktionen noprint">
+        <a class="knopf haupt" href="#/beruf/${esc(b.id)}">Verlauf</a>
+        <button type="button" class="knopf" id="drucken">Planung drucken</button>
       </div>
-      <p class="klein">Bei Blockunterricht die Monate der Blockwochen wählen und die Wochen in der Notiz festhalten. Die Planung bleibt nur in diesem Browser auf diesem Gerät, es wird nichts übertragen.</p>
-      <div class="aktionen">
-        <button type="button" class="knopf haupt" id="drucken">Drucken (A4 quer)</button>
-        <button type="button" class="knopf" id="vorschlag">Zeiträume vorschlagen</button>
-        <button type="button" class="knopf leise" id="leeren">Planung leeren</button>
-      </div>
-      <p class="speicher" id="speicherstatus" role="status"></p>
     </div>
+    <p class="lead noprint">Lernfelder einer Jahrgangsstufe auf die Monate des Schuljahrs verteilen und Unterrichtsideen auswählen. Die Planung bleibt nur in diesem Browser auf diesem Gerät, es wird nichts übertragen.</p>
 
-    <section aria-labelledby="h-zeit" class="pl-zeitplan">
-      <h2 id="h-zeit" class="noprint">Zeitplan</h2>
-      <div class="tabwrap" id="gantt">${gantt()}</div>
-    </section>
+    <section class="pl-bereich" aria-labelledby="h-plan">
+      <div class="verlauf-kopf">
+        <h2 id="h-plan">Jahresplanung ${esc(jgst.name)}</h2>
+      </div>
+      <p class="druck-only druck-kopf" id="druckkopf">${kopfzeileDruck()}</p>
+      <div class="noprint">
+        <nav class="reiter" aria-label="Jahrgangsstufe">
+          ${b.jahrgangsstufen.map((j) => `<a href="#/beruf/${esc(b.id)}/planung/${esc(j.id)}"${j === jgst ? ' aria-current="page"' : ''}>${esc(j.name.replace('Jahrgangsstufe', 'Jgst.'))}</a>`).join('')}
+        </nav>
+        <div class="kasten pl-rahmen">
+          <div class="pl-kopf">
+            <label>Schuljahr <input data-kopf="schuljahr" value="${esc(plan.kopf.schuljahr)}" inputmode="numeric"></label>
+            <label>Klasse <input data-kopf="klasse" value="${esc(plan.kopf.klasse || '')}"></label>
+            <label>Lehrkraft <input data-kopf="lehrkraft" value="${esc(plan.kopf.lehrkraft || '')}"></label>
+            <label>Unterrichtsform
+              <select data-kopf="form">
+                <option value="teilzeit"${plan.kopf.form === 'teilzeit' ? ' selected' : ''}>Teilzeit</option>
+                <option value="block"${plan.kopf.form === 'block' ? ' selected' : ''}>Block</option>
+              </select>
+            </label>
+          </div>
+          <p class="klein">Bei Blockunterricht die Monate der Blockwochen wählen und die Wochen in der Notiz festhalten.</p>
+          <div class="aktionen">
+            <button type="button" class="knopf" id="vorschlag">Zeiträume vorschlagen</button>
+            <button type="button" class="knopf leise" id="leeren">Planung leeren</button>
+          </div>
+          <p class="speicher" id="speicherstatus" role="status"></p>
+        </div>
+      </div>
 
-    <section aria-labelledby="h-lf" class="noprint">
-      <h2 id="h-lf">Lernfelder planen</h2>
+      <div class="pl-zeitplan">
+        <h3 class="noprint">Zeitplan</h3>
+        <div class="tabwrap" id="gantt">${gantt()}</div>
+      </div>
+
+      <div class="noprint">
+      <h3>Lernfelder planen</h3>
       ${lfs.some((lf) => lf.ausstehend) ? '<p class="klein">Grau markierte Lernfelder sind noch ohne Lehrplantext, lassen sich aber schon einplanen.</p>' : ''}
       <ol class="pl-liste">${lfs.map(lfZeile).join('')}</ol>
-    </section>
+      </div>
 
-    <section class="druck-only" id="druckliste">${druckliste()}</section>
+      <div class="druck-only" id="druckliste">${druckliste()}</div>
+    </section>
   </div>`;
 
   const aktualisieren = () => {

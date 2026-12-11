@@ -32,6 +32,22 @@ function nav(r) {
     links.push([`#/beruf/${r.id}/planung`, 'Jahresplanung', r.ansicht === 'planung']);
   }
   el.innerHTML = `<ul>${links.map(([href, t, on]) => `<li><a href="${href}"${on ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul>`;
+  berufInKopf(r);
+}
+
+// Gewählter Beruf neben der Marke, damit klar ist, wozu Verlauf und Jahresplanung gehören.
+async function berufInKopf(r) {
+  const el = document.getElementById('brand-beruf');
+  if (!r.id) return (el.hidden = true);
+  try {
+    const b = (await verzeichnis()).berufe.find((x) => x.id === r.id);
+    if (!b || route().id !== r.id) return;
+    el.textContent = b.name;
+    el.href = `#/beruf/${r.id}`;
+    el.hidden = false;
+  } catch {
+    el.hidden = true;
+  }
 }
 
 async function render() {
@@ -63,7 +79,8 @@ async function render() {
     letzteRoute = schluessel;
   }
   const h1 = main.querySelector('h1');
-  document.title = h1 && r.ansicht !== 'start' ? `${h1.textContent.trim()} | Klimakompass Berufsschule` : 'Klimakompass Berufsschule';
+  const teil = { beruf: 'Verlauf', planung: 'Jahresplanung' }[r.ansicht];
+  document.title = h1 && r.ansicht !== 'start' ? [teil, h1.textContent.trim(), 'Klimakompass Berufsschule'].filter(Boolean).join(' | ') : 'Klimakompass Berufsschule';
 }
 
 window.addEventListener('hashchange', render);
