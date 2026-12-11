@@ -21,9 +21,11 @@ const FRAGEN = [
   ['Stehen die Unterrichtsideen im Lehrplan?',
     `<p>Nein. Die Unterrichtsideen sind Vorschläge. Sie knüpfen an einen Bezug im Lehrplan an und bauen im Verlauf der Ausbildung aufeinander auf. Jede Idee lässt sich als eigenes Blatt drucken.</p>`],
   ['Was lässt sich drucken?',
-    `<p>Die Übersicht eines Berufs, jede Unterrichtsidee als eigenes Blatt und die Jahresplanung einer Jahrgangsstufe (A4 quer). Der jeweilige Druckknopf steht in der Ansicht.</p>`],
-  ['Wo wird die Jahresplanung gespeichert?',
-    `<p>Nur im Browser auf dem verwendeten Gerät (localStorage). Es wird nichts übertragen. „Planung leeren“ entfernt die Eingaben wieder. Einzelheiten stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>`],
+    `<p>Die Übersicht eines Berufs, jede Unterrichtsidee als eigenes Blatt und die Jahresplanung einer Jahrgangsstufe (A4 quer). Der jeweilige Druckknopf steht in der Ansicht.</p>
+     <p>Mehrere Ideen lassen sich mit „Merken“ sammeln und auf der Seite <a href="#/merkliste">Merkliste</a> gemeinsam drucken, je Idee ein Blatt.</p>
+     <p>Öffnet sich auf einem Mobilgerät kein Druckfenster, ist die Seite meist in einer App geöffnet (zum Beispiel aus einem Messenger). Dann hilft es, die Seite im Browser (Safari oder Chrome) zu öffnen. Auf der Merkliste druckt auch der Befehl „Drucken“ aus dem Menü des Browsers die richtigen Blätter.</p>`],
+  ['Wo werden Jahresplanung und Merkliste gespeichert?',
+    `<p>Nur im Browser auf dem verwendeten Gerät (localStorage). Es wird nichts übertragen. „Planung leeren“ und „Liste leeren“ entfernen die Einträge wieder. Einzelheiten stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>`],
   ['Was gilt für alle Berufe?',
     `<p>Rechtsgrundlagen in Bayern, der Bildungsauftrag der Berufsschule, die Standardberufsbildposition „Umweltschutz und Nachhaltigkeit“ und die allgemeinbildenden Fächer stehen einmal auf der Startseite unter <a href="#/?abschnitt=alle-berufe">Für alle Berufe</a>.</p>`],
   ['Welche Berufe sind erfasst?',

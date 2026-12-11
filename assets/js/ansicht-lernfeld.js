@@ -4,6 +4,7 @@ import { beruf, lfNummern, lfTeile } from './daten.js';
 import { esc, badge, bezugHtml, lfStufe, pruefHinweis, sdgListe, staerkste, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
 import { nichtGefunden } from './ansicht-beruf.js';
 import { filterLeiste, filterVerbinden } from './filter.js';
+import { merkKnopf, merkSchluessel } from './merkliste.js';
 
 const lfTitel = (b, nr) => b.lernfelder.find((x) => x.nr === nr)?.titel || '';
 const lfLink = (b, nr, zusatz = '') => `<a href="#/beruf/${esc(b.id)}/lf/${nr}">LF ${nr}${zusatz}</a>`;
@@ -51,7 +52,7 @@ function ideeHtml(b, lf, i, n) {
       ${ausarbeitung(i)}
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `${lfLink(b, x)} <span class="klein">${esc(lfTitel(b, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
-      <p class="idee-akt noprint"><button type="button" class="knopf klein-k" data-druck="${esc(`${lf.nr}|${lf.teil || 0}|${n}`)}">Diese Idee drucken</button></p>
+      <p class="idee-akt noprint">${merkKnopf(merkSchluessel('beruf', b.id, lf.nr, lf.teil, i.titel))}<button type="button" class="knopf klein-k" data-druck="${esc(`${lf.nr}|${lf.teil || 0}|${n}`)}">Diese Idee drucken</button></p>
     </div>
   </details>`;
 }
@@ -80,7 +81,7 @@ function bezuegeMitIdeen(b, lf) {
 }
 
 // Druckblatt einer Unterrichtsidee: alles, was die Lehrkraft im Unterricht braucht, auf einer Seite.
-function ideeBlatt(b, lf, i) {
+export function ideeBlatt(b, lf, i) {
   // Quelle des Lernfelds: das längste Kürzel, mit dem die Fundstelle beginnt (zum Beispiel "LPR 10" vor "LPR").
   const lpr = b.quellen
     .filter((q) => q.kuerzel && (lf.fundstelle || '').startsWith(q.kuerzel))

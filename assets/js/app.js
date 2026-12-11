@@ -7,6 +7,8 @@ import { lernfeldAnsicht } from './ansicht-lernfeld.js';
 import { planungAnsicht } from './ansicht-planung.js';
 import { faqAnsicht } from './ansicht-faq.js';
 import { fachAnsicht, modulAnsicht } from './ansicht-fach.js';
+import { merklisteAnsicht } from './ansicht-merkliste.js';
+import { merkLesen, merkUmschalten, merkAktualisieren } from './merkliste.js';
 
 // Klimastreifen nach Ed Hawkins (Farbskala von kalt nach warm).
 const STREIFEN = ['#08306b', '#08519c', '#2171b5', '#4292c6', '#6baed6', '#9ecae1', '#c6dbef', '#deebf7', '#fee0d2', '#fcbba1', '#fc9272', '#fb6a4a', '#ef3b2c', '#cb181d', '#a50f15', '#67000d'];
@@ -24,6 +26,7 @@ function route() {
     return { ansicht: 'beruf', id: t[1] };
   }
   if (t[0] === 'faq') return { ansicht: 'faq' };
+  if (t[0] === 'merkliste') return { ansicht: 'merkliste' };
   if (t[0] === 'fach' && t[1]) return t[2] === 'modul' && t[3] ? { ansicht: 'modul', fach: t[1], modul: t[3] } : { ansicht: 'fach', fach: t[1] };
   return { ansicht: 'start', q: new URLSearchParams(h.split('?')[1] || '') };
 }
@@ -31,7 +34,12 @@ function route() {
 function nav(r) {
   const el = document.getElementById('hauptnav');
   const liste = (links) => `<ul>${links.map(([href, t, on]) => `<li><a href="${href}"${on ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul>`;
-  el.innerHTML = liste([['#/', 'Alle Berufe', r.ansicht === 'start'], ['#/faq', 'FAQ', r.ansicht === 'faq']]);
+  const n = merkLesen().length;
+  el.innerHTML = liste([
+    ['#/', 'Alle Berufe', r.ansicht === 'start'],
+    ['#/faq', 'FAQ', r.ansicht === 'faq'],
+    ['#/merkliste', `<span aria-hidden="true">★</span> Merkliste${n ? ` <span class="merk-zahl">${n}</span>` : ''}`, r.ansicht === 'merkliste']
+  ]);
   kontextLeiste(r, liste);
 }
 
@@ -76,6 +84,8 @@ async function render() {
     else if (r.ansicht === 'faq') faqAnsicht(main);
     else if (r.ansicht === 'fach') await fachAnsicht(main, r);
     else if (r.ansicht === 'modul') await modulAnsicht(main, r);
+    else if (r.ansicht === 'merkliste') await merklisteAnsicht(main);
+    merkAktualisieren(main);
   } catch (e) {
     console.error(e);
     const lokal = location.protocol === 'file:';
@@ -105,6 +115,22 @@ async function render() {
 }
 
 window.addEventListener('hashchange', render);
+// Merken-Knöpfe in allen Ansichten.
+main.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-merk]');
+  if (b) merkUmschalten(b.dataset.merk);
+});
+// Änderung der Merkliste: Knöpfe und Zähler aktualisieren, die Merkliste selbst neu zeichnen.
+window.addEventListener('merkliste', () => {
+  merkAktualisieren(main);
+  const r = route();
+  if (r.ansicht === 'merkliste') render();
+  else nav(r);
+});
+// Merkliste in einem anderen Tab geändert.
+window.addEventListener('storage', (e) => {
+  if (e.key === 'bne-kompass-merkliste') window.dispatchEvent(new Event('merkliste'));
+});
 render();
 
 verzeichnis()

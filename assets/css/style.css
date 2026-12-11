@@ -331,7 +331,15 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .idee[open] .idee-t::before { content: "▾ "; }
 .idee-d { font-size: 14px; color: var(--mute); }
 .idee-body { margin-top: 8px; }
-.idee-akt { margin: 14px 0 0; }
+.idee-akt { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.knopf.merk[aria-pressed="true"] { background: var(--soft); border-color: var(--ink); }
+.merk-zahl { display: inline-block; min-width: 1.5em; padding: 0 6px; margin-left: 4px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: 13px; line-height: 1.5; text-align: center; }
+.merk-liste { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; max-width: 900px; }
+.merk-k { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+.merk-text { display: flex; flex-direction: column; gap: 2px; flex: 1 1 280px; }
+.merk-text a { font-weight: 700; font-size: 17px; }
+.nur-touch { display: none; }
+@media (pointer: coarse) { .nur-touch { display: block; } }
 .knopf.klein-k { min-height: 40px; font-size: 14px; padding: 4px 14px; }
 .punkte { margin: 4px 0 10px; padding-left: 20px; }
 .ablauf { list-style: none; padding: 0; margin: 4px 0 12px; display: grid; gap: 8px; }
@@ -497,6 +505,11 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 @media print {
   body.druck-blatt > *:not(#druckblatt) { display: none !important; }
   body.druck-blatt #druckblatt { display: block; }
+  /* Merkliste: nur die Blätter, jedes auf eigener Seite */
+  body[data-ansicht="merkliste"] .merk-seite > *:not(.merk-blaetter) { display: none !important; }
+  body[data-ansicht="merkliste"] main, body[data-ansicht="merkliste"] .merk-seite { padding: 0 !important; margin: 0 !important; }
+  .merk-blaetter .blatt { break-after: page; }
+  .merk-blaetter .blatt:last-child { break-after: auto; }
   /* Blatt füllt genau eine A4-Seite, das Notizfeld nimmt den übrigen Platz ein. */
   .blatt { font-size: 11pt; line-height: 1.45; color: #000; display: flex; flex-direction: column; height: 270mm; }
   .blatt h1 { font-size: 20pt; font-weight: 600; margin: 8px 0 10px; color: #000; }

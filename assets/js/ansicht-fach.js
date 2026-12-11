@@ -2,6 +2,7 @@
 // Detailansicht eines Moduls mit Bezügen und druckbaren Unterrichtsideen.
 import { fach } from './daten.js';
 import { filterPanel, filterLeiste, filterVerbinden } from './filter.js';
+import { merkKnopf, merkSchluessel } from './merkliste.js';
 import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
 
 const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
@@ -115,12 +116,12 @@ function ideeHtml(f, m, i, n) {
       ${ausarbeitung(i)}
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `<a href="${modulLink(f, x)}">Modul ${esc(x)}</a> <span class="klein">${esc(modulTitel(f, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
-      <p class="idee-akt noprint"><button type="button" class="knopf klein-k" data-druck="${n}">Diese Idee drucken</button></p>
+      <p class="idee-akt noprint">${merkKnopf(merkSchluessel('fach', f.id, m.nr, 0, i.titel))}<button type="button" class="knopf klein-k" data-druck="${n}">Diese Idee drucken</button></p>
     </div>
   </details>`;
 }
 
-function ideeBlatt(f, m, i) {
+export function ideeBlatt(f, m, i) {
   const q = f.quellen[0];
   const zugeordnet = m.bezuege.filter((x) => (i.zu || []).includes(x.thema));
   const bz = zugeordnet.length ? zugeordnet : m.bezuege;

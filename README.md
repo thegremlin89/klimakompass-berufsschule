@@ -11,6 +11,7 @@ Für Lehrkräfte an bayerischen Berufsschulen. Ein Projekt von Simon Dümig.
 - **Berufsauswahl** mit Suche und Filter nach Berufsfeld.
 - **Verlauf** pro Beruf: Jahrgangsstufen nebeneinander, darin die Lernfelder nach Unterrichtsfach. Farbe und Wort zeigen den stärksten BNE-Bezug (explizit, direkt, indirekt, kein Bezug, ausstehend). Dazu Einleitung, übergreifende Bezüge, Stundentafel (Teilzeit und Block) und die Bezüge, die für alle Berufe gelten.
 - **Lernfeld**: Kompetenz, alle Bezüge mit Fundstelle, Unterrichtsideen mit Verweisen auf frühere Lernfelder, SDGs.
+- **Merkliste** für Unterrichtsideen, gesammelt druckbar (je Idee ein A4-Blatt), gespeichert nur im eigenen Browser.
 - **Jahresplanung** pro Jahrgangsstufe: Zeiträume, Unterrichtsideen und Notizen, gespeichert nur im eigenen Browser, Druck auf A4 quer.
 - **Übersicht drucken** (A4) für jeden Beruf.
 
