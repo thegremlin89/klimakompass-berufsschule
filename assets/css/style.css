@@ -186,7 +186,8 @@ main:focus, h1:focus { outline: none; }
 .bk-hinweis { font-size: 14px; color: var(--mute); }
 .bkarte .pfeil { position: absolute; right: 16px; top: 18px; font-size: 20px; color: var(--mute); }
 .bkarte.aus > div { background: var(--soft); color: var(--mute); }
-.gem-recht { margin-top: 16px; }
+.gem-recht { margin-top: 40px; padding-top: 4px; border-top: 1px solid var(--line); }
+.gem-recht h3 { margin: 16px 0 12px; }
 .leer { padding: 18px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--mute); }
 
 /* Berufskopf */

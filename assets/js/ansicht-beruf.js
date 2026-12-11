@@ -147,10 +147,13 @@ export function gemeinsamHtml(g) {
   return `<section class="gemeinsam" id="alle-berufe" aria-labelledby="h-gem">
     <h2 id="h-gem">Für alle Berufe</h2>
     <ul class="bliste">${(g.allgemeinbildung || []).map(karte).join('')}</ul>
-    ${recht.length ? `<details class="kasten gem-recht">
-      <summary><span class="sum-t">Rechtsgrundlagen in Bayern</span><span class="sum-s">Bayerische Verfassung und Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen ${badge(staerkste(recht))}</span></summary>
-      <ul class="bezuege">${recht.map((x) => bezugHtml(x)).join('')}</ul>
-    </details>` : ''}
+    ${recht.length ? `<div class="gem-recht">
+      <h3>Rechtsgrundlagen in Bayern</h3>
+      <details class="kasten">
+        <summary><span class="sum-t">Bayerische Verfassung und BayEUG</span><span class="sum-s">BayEUG: Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen ${badge(staerkste(recht))}</span></summary>
+        <ul class="bezuege">${recht.map((x) => bezugHtml(x)).join('')}</ul>
+      </details>
+    </div>` : ''}
   </section>`;
 }
 
