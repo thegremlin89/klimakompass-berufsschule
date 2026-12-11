@@ -48,5 +48,8 @@ Geprüft gegen `quellen/elektroniker-betriebstechnik_lpr-bayern-2018.txt` und de
 
 ## Gemeinsam
 
+- [ ] **Rechtsgrundlagen prüfen** (2026-12-11 ergänzt): Art. 131 Abs. 2 und Art. 141 Abs. 1 der Bayerischen Verfassung sowie Art. 1 Abs. 1 und Art. 2 Abs. 1 BayEUG stehen wörtlich (gekürzt mit […]) auf der Startseite. Abgerufen von gesetze-bayern.de, Wortlaut in `quellen/rechtsgrundlagen-bayern.txt`. Art. 141 richtet sich nicht ausdrücklich an die Schule, das ist auf der Seite vermerkt. Passt die Auswahl, fehlt etwas (zum Beispiel aus der BSO)?
+- [ ] **Bildungsauftrag der Berufsschule:** Wortlaut gegen die LPR Elektroniker/-in für Betriebstechnik (S. 1) geprüft. Die Behauptung „gleichlautend in allen LPR“ ist entfernt, weil der Plan der Jgst. 10 (2003) anders formuliert ist.
+
 - [ ] **Standardberufsbildposition „Umweltschutz und Nachhaltigkeit“:** Wortlaut der sechs Lernziele gegen die BIBB-Empfehlung prüfen (`geprueft: false`).
 - [ ] **Allgemeinbildende Fächer:** Lehrpläne für Politik und Gesellschaft, Deutsch, Religionslehre, Ethik und Sport an der Berufsschule liefern.

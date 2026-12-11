@@ -1,5 +1,5 @@
 // Verlaufsansicht eines Berufs: Jahrgangsstufen als Spalten, Lernfelder nach Fach gruppiert.
-import { beruf, gemeinsam, lfTeile } from './daten.js';
+import { beruf, lfTeile } from './daten.js';
 import { esc, badge, bezugHtml, legende, lfStufe, pruefHinweis, staerkste, zahl, STUFE_INFO, druckeAnsicht } from './hilfen.js';
 
 const stundentafelForm = { wert: 'teilzeit' };
@@ -52,17 +52,20 @@ function spalte(b, j) {
   }
   const fachName = (id) => b.faecher.find((f) => f.id === id)?.name || 'Unterrichtsfach noch offen';
   const stunden = lfs.reduce((s, lf) => s + (lf.stunden || 0), 0);
-  return `<section class="spalte" aria-labelledby="h-j-${esc(j.id.replace('/', '-'))}">
-    <div class="sp-kopf">
-      <h3 id="h-j-${esc(j.id.replace('/', '-'))}">${esc(j.name)}</h3>
-      <p>${esc(j.ausbildungsjahr || '')}${stunden ? ` · ${stunden} Std.` : ''}</p>
-      ${j.hinweis ? `<p class="sp-hinweis">${esc(j.hinweis)}</p>` : ''}
-    </div>
+  // Auf schmalen Bildschirmen stehen die Jahrgangsstufen untereinander und sind anfangs zugeklappt.
+  const offen = !window.matchMedia('(max-width: 960px)').matches;
+  const anzahl = lfs.length;
+  return `<details class="spalte"${offen ? ' open' : ''}>
+    <summary class="sp-kopf">
+      <h3>${esc(j.name)}</h3>
+      <span class="sp-zeile">${esc(j.ausbildungsjahr || '')}${stunden ? ` · ${stunden} Std.` : ''}${anzahl ? ` · ${anzahl} ${anzahl === 1 ? 'Lernfeldeintrag' : 'Lernfeldeinträge'}` : ''}</span>
+    </summary>
+    ${j.hinweis ? `<p class="sp-hinweis">${esc(j.hinweis)}</p>` : ''}
     ${gruppen.length ? gruppen.map((g) => `<div class="fachgruppe">
       <h4>${esc(fachName(g.key))}</h4>
       <ol class="lfliste">${g.lfs.map((lf) => lfKarte(b, lf)).join('')}</ol>
     </div>`).join('') : '<p class="klein">Keine Lernfelder erfasst.</p>'}
-  </section>`;
+  </details>`;
 }
 
 // Kleiner Klimastreifen des Berufs: ein Feld pro Lernfeldeintrag in Plan-Reihenfolge.
@@ -127,48 +130,46 @@ function stundentafel(t, gs) {
   </details>`;
 }
 
-export function gemeinsamHtml(g, b) {
+// Grundlagen für alle Berufe (Startseite).
+export function gemeinsamHtml(g) {
   const sbp = g.standardberufsbildposition;
-  const sbpGilt = b.standardberufsbildposition_nachhaltigkeit;
-  return `<section class="gemeinsam" aria-labelledby="h-gem">
+  const recht = g.rechtsgrundlagen || [];
+  const kasten = (titel, unter, inhalt) => `<details class="kasten">
+    <summary><span class="sum-t">${titel}</span><span class="sum-s">${unter}</span></summary>
+    ${inhalt}
+  </details>`;
+  return `<section class="gemeinsam" id="alle-berufe" aria-labelledby="h-gem">
     <h2 id="h-gem">Für alle Berufe</h2>
-    <p class="lead-k">Diese Bezüge gelten für jeden Ausbildungsberuf und stehen deshalb bei jedem Beruf.</p>
-    <div class="gem-grid">
-      ${g.bildungsauftrag ? `<article class="kasten offen">
-        <h3>Bildungsauftrag der Berufsschule</h3>
-        <ul class="bezuege">${bezugHtml({ thema: 'Ökologische Verantwortung', ...g.bildungsauftrag })}</ul>
-      </article>` : ''}
-      ${sbp ? `<article class="kasten offen">
-        <h3>Standardberufsbildposition „${esc(sbp.titel)}“</h3>
-        <p class="klein">${sbpGilt
-          ? 'Die Ausbildungsordnung dieses Berufs enthält diese Position.'
-          : 'Die Ausbildungsordnung dieses Berufs ist älter und enthält die Position noch nicht. Die Lernziele zeigen trotzdem, was heute in neu geordneten Berufen verlangt ist.'}
-          ${esc(sbp.gilt_fuer || '')}</p>
+    <p class="lead-k">Diese Grundlagen gelten für jeden Ausbildungsberuf in Bayern.</p>
+    <div class="gem-liste">
+      ${recht.length ? kasten('Rechtsgrundlagen in Bayern', `Bayerische Verfassung und Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen ${badge(staerkste(recht))}`,
+        `<ul class="bezuege">${recht.map((x) => bezugHtml(x)).join('')}</ul>`) : ''}
+      ${g.bildungsauftrag ? kasten('Bildungsauftrag der Berufsschule', `Einführung der Lehrplanrichtlinien ${badge(g.bildungsauftrag.stufe)}`,
+        `<ul class="bezuege">${bezugHtml({ thema: 'Ökologische Verantwortung', ...g.bildungsauftrag })}</ul>`) : ''}
+      ${sbp ? kasten(`Standardberufsbildposition „${esc(sbp.titel)}“`, 'Lernziele in neu geordneten Ausbildungsordnungen',
+        `<p class="klein">${esc(sbp.gilt_fuer || '')}</p>
         <ol class="lernziele">${sbp.lernziele.map((z) => `<li>${esc(z)}</li>`).join('')}</ol>
         ${sbp.quelle?.titel ? `<p class="fund">Quelle: ${esc(sbp.quelle.titel)}</p>` : ''}
-        ${sbp.geprueft === false || sbp.hinweis ? pruefHinweis(sbp.hinweis || 'Wortlaut noch nicht geprüft.') : ''}
-      </article>` : ''}
-      <article class="kasten offen">
-        <h3>Allgemeinbildende Fächer</h3>
-        <ul class="allg">${(g.allgemeinbildung || []).map((f) => `<li>
+        ${sbp.geprueft === false || sbp.hinweis ? pruefHinweis(sbp.hinweis || 'Wortlaut noch nicht geprüft.') : ''}`) : ''}
+      ${kasten('Allgemeinbildende Fächer', 'Politik und Gesellschaft, Deutsch, Religionslehre, Ethik, Sport',
+        `<ul class="allg">${(g.allgemeinbildung || []).map((f) => `<li>
           <div class="allg-kopf"><strong>${esc(f.fach)}</strong>${f.bezuege?.length ? badge(staerkste(f.bezuege)) : ''}</div>
-          ${f.bezuege?.length ? `<ul class="bezuege">${f.bezuege.map(bezugHtml).join('')}</ul>` : ''}
+          ${f.bezuege?.length ? `<ul class="bezuege">${f.bezuege.map((x) => bezugHtml(x)).join('')}</ul>` : ''}
           ${f.hinweis ? `<p class="klein">${esc(f.hinweis)}</p>` : ''}
-        </li>`).join('')}</ul>
-      </article>
+        </li>`).join('')}</ul>`)}
     </div>
   </section>`;
 }
 
 function quellenHtml(b) {
-  return `<section class="quellen" aria-labelledby="h-q">
-    <h2 id="h-q">Quellen</h2>
+  return `<details class="kasten quellen">
+    <summary><span class="sum-t">Quellen</span><span class="sum-s">${b.quellen.length} ${b.quellen.length === 1 ? 'Lehrplan oder Ordnung' : 'Lehrpläne und Ordnungen'}, aus denen die Angaben stammen</span></summary>
     <ul>${b.quellen.map((q) => `<li><span class="kuerzel">${esc(q.kuerzel || '')}</span> <span>${q.url ? `<a href="${esc(q.url)}" rel="noopener">${esc(q.titel)}</a>` : esc(q.titel)}${q.stand ? `, Stand ${esc(q.stand)}` : ''}${q.herausgeber ? `, ${esc(q.herausgeber)}` : ''}</span></li>`).join('')}</ul>
-  </section>`;
+  </details>`;
 }
 
 export async function berufAnsicht(main, r) {
-  const [daten, g] = await Promise.all([beruf(r.id), gemeinsam()]);
+  const daten = await beruf(r.id);
   if (!daten) return nichtGefunden(main, r.id);
   const { beruf: b, feld, eintrag } = daten;
   const ueb = b.uebergreifend || [];
@@ -203,7 +204,7 @@ export async function berufAnsicht(main, r) {
       </div>
     </section>
 
-    ${gemeinsamHtml(g, b)}
+    <p class="verweis-alle noprint">Grundlagen für alle Berufe (Bayerische Verfassung, BayEUG, Bildungsauftrag der Berufsschule, Standardberufsbildposition und allgemeinbildende Fächer) stehen auf der <a href="#/?abschnitt=alle-berufe">Startseite</a>.</p>
     ${quellenHtml(b)}
   </div>`;
 

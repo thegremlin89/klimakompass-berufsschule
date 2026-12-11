@@ -58,7 +58,8 @@ export function bezugHtml(b, zusatz = '') {
   return `<li class="bezug st-${b.stufe}">
     <div class="bz-kopf">${badge(b.stufe)}<strong>${esc(b.thema)}</strong></div>
     <p class="bz-text">${text}${b.zitat ? '' : ' <span class="sinn">(sinngemäß)</span>'}</p>
-    ${b.fundstelle ? `<p class="fund">Fundstelle: ${esc(b.fundstelle)}</p>` : ''}
+    ${b.anmerkung ? `<p class="klein bz-anm">${esc(b.anmerkung)}</p>` : ''}
+    ${b.fundstelle ? `<p class="fund">Fundstelle: ${b.url ? `<a href="${esc(b.url)}" rel="noopener">${esc(b.fundstelle)}</a>` : esc(b.fundstelle)}</p>` : ''}
     ${pruefHinweis(b.hinweis)}
     ${typeof zusatz === 'string' ? zusatz : ''}
   </li>`;

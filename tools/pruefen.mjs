@@ -258,6 +258,10 @@ function gemeinsamPruefen() {
     text(g.bildungsauftrag, 'text', 'bildungsauftrag');
     text(g.bildungsauftrag, 'fundstelle', 'bildungsauftrag');
   }
+  liste(g, 'rechtsgrundlagen', '', false).forEach((x, k) => {
+    bezug(x, `rechtsgrundlagen[${k}]`);
+    if (x.url && !/^https:\/\//.test(x.url)) F(`rechtsgrundlagen[${k}]`, '"url" muss mit https:// beginnen.');
+  });
   const s = g.standardberufsbildposition;
   if (!s) F('', '"standardberufsbildposition" fehlt.');
   else {

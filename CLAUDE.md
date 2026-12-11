@@ -42,7 +42,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 
 ## Inhaltliche Regeln (wichtig)
 
-- **Nur gelieferte Quellen.** Inhalte kommen ausschließlich aus den Plänen, die Simon hochgeladen hat (`quellen/`). Andere Quellen (andere Lehrpläne, BIBB, KMK, Internet, eigenes Wissen über Plantexte, Zahlen wie CO₂-Faktoren) nur nach Rückfrage bei Simon.
+- **Nur gelieferte Quellen.** Inhalte kommen ausschließlich aus den Plänen, die Simon hochgeladen hat (`quellen/`). Von Simon zusätzlich freigegeben: Bayerische Verfassung und BayEUG (Wortlaut von gesetze-bayern.de in `quellen/rechtsgrundlagen-bayern.txt`). Andere Quellen (andere Lehrpläne, BIBB, KMK, Internet, eigenes Wissen über Plantexte, Zahlen wie CO₂-Faktoren) nur nach Rückfrage bei Simon.
 - **Nichts erfinden.** Jeder Bezug muss sich auf eine Stelle im gelieferten Plan zurückführen lassen (Lernfeld, Seite oder Wortlaut). Fehlt etwas im Plan, wird es nicht hineingedeutet.
 - Einstufung jedes Bezugs:
   - **explizit**: Der Plan nennt Klima, Klimaschutz, Nachhaltigkeit, Umweltschutz, Energieeffizienz, Ressourcenschonung oder Ähnliches wörtlich.
@@ -50,7 +50,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
   - **indirekt**: Ein Anknüpfungspunkt, an dem die Lehrkraft Klimabildung sinnvoll einbauen kann.
 - Zitate aus dem Plan kurz halten und als Zitat kennzeichnen, sonst sinngemäß wiedergeben.
 - **Chronologie**: Lernfelder in der Reihenfolge des Rahmenlehrplans, gruppiert nach Ausbildungsjahr bzw. Jahrgangsstufe (in Bayern meist 10 bis 12 oder 13). Unterrichtsideen bauen aufeinander auf und verweisen auf frühere Lernfelder.
-- Die Standardberufsbildposition **"Umweltschutz und Nachhaltigkeit"** (in allen seit August 2021 neu geordneten oder modernisierten Ausbildungsordnungen) und die allgemeinbildenden Fächer (Deutsch, Politik und Gesellschaft, Religionslehre bzw. Ethik, Sport) stehen einmal in `data/gemeinsam.json` und werden bei jedem Beruf mit angezeigt.
+- Die Standardberufsbildposition **"Umweltschutz und Nachhaltigkeit"** (in allen seit August 2021 neu geordneten oder modernisierten Ausbildungsordnungen) und die allgemeinbildenden Fächer (Deutsch, Politik und Gesellschaft, Religionslehre bzw. Ethik, Sport) stehen einmal in `data/gemeinsam.json` und werden auf der Startseite unter „Für alle Berufe“ angezeigt (der Verlauf jedes Berufs verweist darauf).
 - SDG-Bezüge nur, wenn sie wirklich passen (vor allem 4, 7, 9, 11, 12, 13).
 - Bei Unsicherheit im Feld `hinweis` vermerken und Simon fragen, statt zu raten.
 

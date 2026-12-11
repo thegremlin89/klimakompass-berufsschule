@@ -78,6 +78,9 @@ async function render() {
     window.scrollTo(0, 0);
     letzteRoute = schluessel;
   }
+  // Sprung zu einem Abschnitt der Startseite, zum Beispiel #/?abschnitt=alle-berufe.
+  const abschnitt = r.ansicht === 'start' && r.q.get('abschnitt');
+  if (abschnitt) main.querySelector(`#${CSS.escape(abschnitt)}`)?.scrollIntoView({ block: 'start' });
   const h1 = main.querySelector('h1');
   const teil = { beruf: 'Verlauf', planung: 'Jahresplanung' }[r.ansicht];
   document.title = h1 && r.ansicht !== 'start' ? [teil, h1.textContent.trim(), 'Klimakompass Berufsschule'].filter(Boolean).join(' | ') : 'Klimakompass Berufsschule';

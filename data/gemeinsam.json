@@ -4,9 +4,44 @@
     "stufe": "explizit",
     "text": "Die Berufsschule befähigt zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung.",
     "zitat": false,
-    "fundstelle": "Einführung der bayerischen Lehrplanrichtlinien, Abschnitt 1 (gleichlautend in allen LPR)",
-    "hinweis": "Gelesen in der LPR Elektroniker/-in für Betriebstechnik, S. 1."
+    "fundstelle": "LPR Elektroniker/-in für Betriebstechnik (2018) S. 1, Bildungs- und Erziehungsauftrag der Berufsschule",
+    "hinweis": "Bisher nur in dieser LPR gelesen. Bei weiteren Berufen gegen den jeweiligen Plan prüfen."
   },
+  "rechtsgrundlagen": [
+    {
+      "stufe": "explizit",
+      "thema": "Bayerische Verfassung, Art. 131 Abs. 2",
+      "text": "Oberste Bildungsziele sind […] Aufgeschlossenheit für alles Wahre, Gute und Schöne und Verantwortungsbewußtsein für Natur und Umwelt.",
+      "zitat": true,
+      "fundstelle": "Verfassung des Freistaates Bayern, Art. 131 Abs. 2 (Text gilt ab 01.01.2020)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-131"
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Bayerische Verfassung, Art. 141 Abs. 1",
+      "text": "Der Schutz der natürlichen Lebensgrundlagen ist, auch eingedenk der Verantwortung für die kommenden Generationen, der besonderen Fürsorge jedes einzelnen und der staatlichen Gemeinschaft anvertraut. […] Mit Naturgütern ist schonend und sparsam umzugehen.",
+      "zitat": true,
+      "fundstelle": "Verfassung des Freistaates Bayern, Art. 141 Abs. 1 Satz 1 und 3 (Text gilt ab 01.01.2020)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-141",
+      "anmerkung": "Der Artikel richtet sich an jeden Einzelnen und an die staatliche Gemeinschaft, nicht ausdrücklich an die Schule. Satz 4 nennt als Aufgabe des Staates unter anderem einen möglichst sparsamen Umgang mit Energie."
+    },
+    {
+      "stufe": "explizit",
+      "thema": "BayEUG, Art. 1 Abs. 1",
+      "text": "Oberste Bildungsziele sind […] Aufgeschlossenheit für alles Wahre, Gute und Schöne und Verantwortungsbewusstsein für Natur, Umwelt, Artenschutz und Artenvielfalt.",
+      "zitat": true,
+      "fundstelle": "Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen, Art. 1 Abs. 1 Satz 3 (Text gilt ab 02.10.2026)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayEUG-1"
+    },
+    {
+      "stufe": "explizit",
+      "thema": "BayEUG, Art. 2 Abs. 1",
+      "text": "Die Schulen haben insbesondere die Aufgabe, […] Verantwortungsbewusstsein für die Umwelt und Verständnis für die Zusammenhänge nachhaltiger Entwicklung, gesunder Ernährung und verantwortungsvoller landwirtschaftlicher Erzeugung zu wecken.",
+      "zitat": true,
+      "fundstelle": "Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen, Art. 2 Abs. 1 (Text gilt ab 02.10.2026)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayEUG-2"
+    }
+  ],
   "standardberufsbildposition": {
     "titel": "Umweltschutz und Nachhaltigkeit",
     "gilt_ab": "2021-08-01",

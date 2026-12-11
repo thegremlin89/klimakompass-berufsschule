@@ -1,5 +1,6 @@
 // Startseite: Berufsauswahl mit Suche und Filter nach Berufsfeld.
-import { verzeichnis } from './daten.js';
+import { verzeichnis, gemeinsam } from './daten.js';
+import { gemeinsamHtml } from './ansicht-beruf.js';
 import { esc, legende } from './hilfen.js';
 
 const zustand = { q: '', feld: '' };
@@ -24,7 +25,7 @@ function karte(b, feldName) {
 }
 
 export async function startAnsicht(main) {
-  const vz = await verzeichnis();
+  const [vz, g] = await Promise.all([verzeichnis(), gemeinsam()]);
   const felder = new Map(vz.berufsfelder.map((f) => [f.id, f.name]));
   const sichtbar = vz.berufe.slice().sort((a, b) => a.name.localeCompare(b.name, 'de'));
   const erfasst = sichtbar.filter((b) => b.status !== 'geplant' && b.datei).length;
@@ -59,6 +60,8 @@ export async function startAnsicht(main) {
       <ul class="bliste" id="bliste">${sichtbar.map((b) => karte(b, felder.get(b.berufsfeld) || '')).join('')}</ul>
       <p class="leer" id="leer" hidden>Kein Beruf gefunden. Bisher ${erfasst === 1 ? 'ist ein Beruf' : `sind ${erfasst} Berufe`} erfasst, weitere folgen nach und nach.</p>
     </section>
+
+    ${gemeinsamHtml(g)}
 
   </div>`;
 

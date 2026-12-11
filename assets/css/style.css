@@ -74,6 +74,7 @@ abbr { text-decoration: none; }
 .wrap { max-width: 1240px; margin: 0 auto; padding: 0 max(4vw, 16px); }
 .klein { font-size: 14px; color: var(--mute); }
 .lead { color: var(--text); font-size: 19px; max-width: 70ch; margin-bottom: 18px; }
+@media screen and (max-width: 560px) { .lead { font-size: 16px; line-height: 1.55; } }
 .lead-k { color: var(--mute); margin-top: -4px; }
 .kicker { font-size: 14px; font-weight: 600; color: var(--mute); text-transform: uppercase; letter-spacing: .05em; margin: 0 0 6px; }
 
@@ -241,10 +242,14 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .spalten { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
 @media screen and (max-width: 960px) { .spalten { grid-template-columns: 1fr; } }
 .spalte { background: var(--soft); border-radius: var(--radius); padding: 14px; }
-.sp-kopf { margin-bottom: 12px; }
+.sp-kopf { display: block; cursor: pointer; list-style: none; min-height: 44px; }
+.sp-kopf::-webkit-details-marker { display: none; }
+.spalte[open] > .sp-kopf { margin-bottom: 12px; }
 .sp-kopf h3 { margin: 0 0 2px; font-size: 22px; }
-.sp-kopf p { margin: 0; font-size: 14px; color: var(--mute); }
-.sp-kopf .sp-hinweis { margin-top: 6px; }
+.sp-kopf h3::before { content: "▸ "; color: var(--mute); font-size: .8em; }
+.spalte[open] > .sp-kopf h3::before { content: "▾ "; }
+.sp-zeile { display: block; font-size: 14px; color: var(--mute); }
+.sp-hinweis { margin: -4px 0 12px; font-size: 14px; color: var(--mute); }
 .fachgruppe { margin-top: 18px; }
 .fachgruppe h4 { margin-top: 0; }
 .lfliste { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
@@ -268,6 +273,10 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 
 /* Gemeinsam und Quellen */
 .gemeinsam { margin-top: 44px; border-top: 2px solid var(--ink); padding-top: 4px; }
+.gem-liste { display: grid; gap: 10px; max-width: 900px; }
+.bz-anm { margin: 4px 0 0; }
+.verweis-alle { margin: 32px 0 12px; font-size: 15px; color: var(--mute); }
+.quellen { margin-top: 12px; }
 .gem-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start; }
 @media screen and (max-width: 960px) { .gem-grid { grid-template-columns: 1fr; } }
 .kasten.offen h3 { margin-top: 2px; }
