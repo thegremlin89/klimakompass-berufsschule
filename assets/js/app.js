@@ -30,32 +30,35 @@ function route() {
 
 function nav(r) {
   const el = document.getElementById('hauptnav');
-  const links = [['#/', 'Alle Berufe', r.ansicht === 'start'], ['#/faq', 'FAQ', r.ansicht === 'faq']];
-  if (r.id) {
-    links.push([`#/beruf/${r.id}`, 'Verlauf', r.ansicht === 'beruf' || r.ansicht === 'lf']);
-    links.push([`#/beruf/${r.id}/planung`, 'Jahresplanung', r.ansicht === 'planung']);
-  }
-  el.innerHTML = `<ul>${links.map(([href, t, on]) => `<li><a href="${href}"${on ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul>`;
-  berufInKopf(r);
+  const liste = (links) => `<ul>${links.map(([href, t, on]) => `<li><a href="${href}"${on ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul>`;
+  el.innerHTML = liste([['#/', 'Alle Berufe', r.ansicht === 'start'], ['#/faq', 'FAQ', r.ansicht === 'faq']]);
+  kontextLeiste(r, liste);
 }
 
-// Gewählter Beruf neben der Marke, damit klar ist, wozu Verlauf und Jahresplanung gehören.
-async function berufInKopf(r) {
-  const el = document.getElementById('brand-beruf');
-  if (r.fach) {
-    const f = (await gemeinsam().catch(() => null))?.allgemeinbildung?.find((x) => x.id === r.fach);
-    if (!f || route().fach !== r.fach) return (el.hidden = !f);
-    el.textContent = f.fach;
-    el.href = `#/fach/${r.fach}`;
-    return (el.hidden = false);
-  }
-  if (!r.id) return (el.hidden = true);
-  try {
-    const b = (await verzeichnis()).berufe.find((x) => x.id === r.id);
-    if (!b || route().id !== r.id) return;
-    el.textContent = b.name;
-    el.href = `#/beruf/${r.id}`;
+// Zweite Zeile im Kopf: gewählter Beruf oder gewähltes Fach mit den zugehörigen Seiten.
+// So ist klar, dass Verlauf und Jahresplanung zu diesem Beruf gehören.
+async function kontextLeiste(r, liste) {
+  const el = document.getElementById('kontext');
+  const zeigen = (name, href, links) => {
+    el.setAttribute('aria-label', name);
+    el.innerHTML = `<div class="wrap kx-zeile"><a class="kx-name" href="${href}">${esc(name)}</a>${links.length ? liste(links) : ''}</div>`;
     el.hidden = false;
+  };
+  if (!r.id && !r.fach) return (el.hidden = true);
+  try {
+    if (r.fach) {
+      const f = (await gemeinsam()).allgemeinbildung.find((x) => x.id === r.fach);
+      if (route().fach !== r.fach) return;
+      if (!f) return (el.hidden = true);
+      return zeigen(f.fach, `#/fach/${r.fach}`, [[`#/fach/${r.fach}`, 'Module', true]]);
+    }
+    const b = (await verzeichnis()).berufe.find((x) => x.id === r.id);
+    if (route().id !== r.id) return;
+    if (!b) return (el.hidden = true);
+    zeigen(b.name, `#/beruf/${r.id}`, [
+      [`#/beruf/${r.id}`, 'Verlauf', r.ansicht === 'beruf' || r.ansicht === 'lf'],
+      [`#/beruf/${r.id}/planung`, 'Jahresplanung', r.ansicht === 'planung']
+    ]);
   } catch {
     el.hidden = true;
   }

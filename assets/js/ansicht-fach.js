@@ -62,16 +62,12 @@ export async function fachAnsicht(main, r) {
   if (!f) return nichtGefunden(main, `Zum Fach „${r.fach}“ gibt es noch keine Daten.`);
   const ueb = f.uebergreifend || [];
   main.innerHTML = `<div class="wrap beruf-seite fach-seite">
-    <div class="kopfzeile">
-      <div>
-        <p class="kicker">${esc(f.art || 'Unterrichtsfach')} · Jahrgangsstufen ${esc(f.jahrgangsstufen.map((j) => j.id).join(', '))}</p>
-        <h1>${esc(f.name)}</h1>
-      </div>
-      <div class="aktionen noprint">
-        <button type="button" class="knopf" id="drucken">Übersicht drucken</button>
-      </div>
-    </div>
+    <p class="kicker">${esc(f.art || 'Unterrichtsfach')} · Jahrgangsstufen ${esc(f.jahrgangsstufen.map((j) => j.id).join(', '))}</p>
+    <h1>${esc(f.name)}</h1>
     ${f.einleitung ? `<p class="lead">${esc(f.einleitung)}</p>` : ''}
+    <div class="aktionen noprint">
+      <button type="button" class="knopf" id="drucken">Übersicht drucken</button>
+    </div>
 
     <div class="vorab">
       ${f.planhinweise?.length ? `<details class="kasten">

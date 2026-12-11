@@ -177,14 +177,12 @@ export async function berufAnsicht(main, r) {
   const ueb = b.uebergreifend || [];
 
   main.innerHTML = `<div class="wrap beruf-seite">
-    <div class="kopfzeile">
-      <div>${berufKopf(b, feld, eintrag)}</div>
-      <div class="aktionen noprint">
-        <a class="knopf haupt" href="#/beruf/${esc(b.id)}/planung">Jahresplanung</a>
-        <button type="button" class="knopf" id="drucken">Übersicht drucken</button>
-      </div>
-    </div>
+    ${berufKopf(b, feld, eintrag)}
     ${b.einleitung ? `<p class="lead">${esc(b.einleitung)}</p>` : ''}
+    <div class="aktionen noprint">
+      <a class="knopf haupt" href="#/beruf/${esc(b.id)}/planung">Jahresplanung</a>
+      <button type="button" class="knopf" id="drucken">Übersicht drucken</button>
+    </div>
 
     <div class="vorab">${stundentafel(b.stundentafel, b.grundstufe)}</div>
 

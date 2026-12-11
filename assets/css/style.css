@@ -87,14 +87,22 @@ abbr { text-decoration: none; }
 .top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; min-height: 60px; }
 .brand { font-size: 20px; font-weight: 300; color: var(--ink); text-decoration: none; padding: 10px 0; }
 .brand b { font-weight: 700; }
-.marke { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; }
-.brand-beruf { font-size: 17px; font-weight: 600; color: var(--ink); text-decoration: none; padding: 4px 0 4px 14px; border-left: 2px solid var(--line); line-height: 1.3; }
-.brand-beruf:hover { text-decoration: underline; text-underline-offset: 3px; }
-.brand-beruf[hidden], .filter label[hidden], .fi-status:empty, .bezug[hidden], .filter-leiste[hidden], .fi-weg[hidden] { display: none; }
+.filter label[hidden], .fi-status:empty, .bezug[hidden], .filter-leiste[hidden], .fi-weg[hidden] { display: none; }
+/* Kontextleiste: gewählter Beruf oder Fach mit seinen Seiten */
+.kontext { background: var(--soft); border-top: 1px solid var(--line); }
+.kontext[hidden] { display: none; }
+.kx-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; min-height: 52px; }
+.kx-name { font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; padding: 8px 0; }
+.kx-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+.kontext ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+.kontext ul a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px; border-bottom: 3px solid transparent; }
+.kontext ul a:hover { color: var(--ink); border-bottom-color: var(--line); }
+.kontext ul a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
 @media screen and (max-width: 560px) {
-  .marke { flex-direction: column; align-items: flex-start; gap: 0; }
-  .brand { padding: 10px 0 2px; }
-  .brand-beruf { border-left: 0; padding: 0 0 6px; font-size: 16px; }
+  .kx-zeile { gap: 0; }
+  .kx-name { flex-basis: 100%; padding: 10px 0 0; }
+  .kontext ul a:first-child { padding-left: 0; }
+  .kontext li:first-child a { padding-left: 0; }
 }
 #hauptnav ul { display: flex; flex-wrap: wrap; gap: 4px; list-style: none; margin: 0; padding: 0; }
 #hauptnav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; color: var(--mute); text-decoration: none; font-weight: 600; font-size: 15px; }
@@ -435,7 +443,7 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 @media print {
   :root { color-scheme: light; }
   body { font-size: 10pt; line-height: 1.35; }
-  .top, .foot, .noprint, .skip, .leg-mini { display: none !important; }
+  .top, .kontext, .foot, .noprint, .skip, .leg-mini { display: none !important; }
   .stripes { height: 4px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   main { padding: 6mm 0 0; }
   .wrap { max-width: none; padding: 0; }
@@ -449,7 +457,7 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
   .kasten { padding: 6px 10px; }
   .beruf-seite { display: flex; flex-direction: column; }
   .beruf-seite > * { order: 2; }
-  .beruf-seite > .kopfzeile, .beruf-seite > .lead, .beruf-seite > .bstreifen { order: 0; }
+  .beruf-seite > .kicker, .beruf-seite > h1, .beruf-seite > .status-zeile, .beruf-seite > .druck-filter, .beruf-seite > .lead { order: 0; }
   .beruf-seite > .verlauf { order: 1; }
   .beruf-seite > .vorab { margin-top: 14px; }
   .umschalter { display: none; }
