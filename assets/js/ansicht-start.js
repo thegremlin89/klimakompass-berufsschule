@@ -35,6 +35,13 @@ export async function startAnsicht(main) {
       <p class="lead">Der Klimakompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Klimaschutz, Umweltschutz und Nachhaltigkeit im Lehrplan eines Ausbildungsberufs verankert sind, in welcher Reihenfolge sie in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>
     </section>
 
+    <details class="kasten so">
+      <summary><span class="sum-t">Aufbau des Klimakompasses</span><span class="sum-s">Lernfelder, Farben der Einstufung und Unterrichtsideen</span></summary>
+      <p>Jeder Beruf zeigt seine Lernfelder in der Reihenfolge der Ausbildung, nach Jahrgangsstufe und Unterrichtsfach. Farbe und Bezeichnung geben den stärksten Klimabezug eines Lernfelds an. Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und Unterrichtsideen, die aufeinander aufbauen.</p>
+      ${legende()}
+      <p class="klein">Jeder Bezug ist auf eine Stelle im Lehrplan zurückgeführt. Die Unterrichtsideen sind Vorschläge und stehen nicht im Lehrplan.</p>
+    </details>
+
     <section aria-labelledby="h-wahl" class="wahl">
       <h2 id="h-wahl">Beruf wählen</h2>
       <div class="filter">
@@ -53,12 +60,6 @@ export async function startAnsicht(main) {
       <p class="leer" id="leer" hidden>Kein Beruf gefunden. Bisher ${erfasst === 1 ? 'ist ein Beruf' : `sind ${erfasst} Berufe`} erfasst, weitere folgen nach und nach.</p>
     </section>
 
-    <section aria-labelledby="h-so" class="so">
-      <h2 id="h-so">Aufbau des Klimakompasses</h2>
-      <p>Jeder Beruf zeigt seine Lernfelder in der Reihenfolge der Ausbildung, nach Jahrgangsstufe und Unterrichtsfach. Farbe und Bezeichnung geben den stärksten Klimabezug eines Lernfelds an. Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und Unterrichtsideen, die aufeinander aufbauen.</p>
-      ${legende()}
-      <p class="klein">Jeder Bezug ist auf eine Stelle im Lehrplan zurückgeführt. Die Unterrichtsideen sind Vorschläge und stehen nicht im Lehrplan.</p>
-    </section>
   </div>`;
 
   const q = main.querySelector('#q');

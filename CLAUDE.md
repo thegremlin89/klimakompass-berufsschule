@@ -34,7 +34,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 ## Design (aus dem Gymnasium-Vorbild übernommen)
 
 - Klimastreifen nach Ed Hawkins als Leitidee und als schmaler Streifen oben.
-- Farben für die Art des Lehrplanbezugs als Grünstufen mit gleichmäßigem Helligkeitsabstand (Simon, eigener Kompass, keine Angleichung an das Gymnasium): hell **explizit** `#14663a`, **direkt** `#4aa564`, **indirekt** `#9dd69f`; dunkel umgekehrt, der stärkste Bezug am hellsten (`#74dc9a`, `#3d9e60`, `#2d6844`). Die Klimastreifen oben bleiben rot und blau.
+- Farben für die Art des Lehrplanbezugs als Grünstufen mit gleichmäßigem Helligkeitsabstand (Simon, eigener Kompass, keine Angleichung an das Gymnasium): hell **explizit** `#14663a`, **direkt** `#4aa564`, **indirekt** `#bfd46b` (Gelbgrün, damit es sich im Farbton von direkt abhebt); dunkel umgekehrt, der stärkste Bezug am hellsten (`#74dc9a`, `#3d9e60`, `#5c7024`). Die Klimastreifen oben bleiben rot und blau.
 - Weißer Grund, Schrift Blau-Schwarz `#14202b`, gedämpft `#5b6873`, Linien `#dde3e8`.
 - Atkinson Hyperlegible Next (gut lesbar, variable Schrift), 300 für Titel, 400 bis 700 für Text. Simon hat die Schrift freigegeben („gut lesbar“), sie ersetzt Hanken Grotesk aus dem Vorbild.
 - Ruhig, eine Sache pro Ansicht, große Klickflächen, mobil benutzbar.

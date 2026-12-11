@@ -33,7 +33,7 @@
      kräftiger. Im Dunkelmodus umgekehrt, der stärkste Bezug ist am hellsten. */
   --ex: light-dark(#14663a, #74dc9a);
   --di: light-dark(#4aa564, #3d9e60);
-  --in: light-dark(#9dd69f, #2d6844);
+  --in: light-dark(#bfd46b, #5c7024);
   --ke: light-dark(#c9d1d8, #4a5662);
   --au: light-dark(#eef1f3, #222c36);
   --warn: light-dark(#8a4b00, #ffc26b);
@@ -168,7 +168,8 @@ main:focus, h1:focus { outline: none; }
 .bkarte .pfeil { position: absolute; right: 16px; top: 18px; font-size: 20px; color: var(--mute); }
 .bkarte.aus > div { background: var(--soft); color: var(--mute); }
 .leer { padding: 18px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--mute); }
-.so { max-width: 900px; margin-top: 44px; padding-top: 6px; border-top: 1px solid var(--line); }
+.so { max-width: 900px; margin: 4px 0 8px; }
+.so p:first-of-type { margin-top: 0; }
 
 /* Berufskopf */
 .kopfzeile { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 24px; margin-bottom: 10px; }
