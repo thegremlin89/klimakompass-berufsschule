@@ -1,4 +1,4 @@
-/* Klimakompass Berufsschule
+/* BNE-Kompass Berufsschule
    Leitidee: Klimastreifen nach Ed Hawkins. Farbe zeigt die Art des Lehrplanbezugs,
    ein Wort daneben sagt dasselbe (Farbe nie als einzige Information).
    Ruhig, eine Sache pro Ansicht, große Klickflächen, mobil benutzbar. */
@@ -90,7 +90,7 @@ abbr { text-decoration: none; }
 .marke { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; }
 .brand-beruf { font-size: 17px; font-weight: 600; color: var(--ink); text-decoration: none; padding: 4px 0 4px 14px; border-left: 2px solid var(--line); line-height: 1.3; }
 .brand-beruf:hover { text-decoration: underline; text-underline-offset: 3px; }
-.brand-beruf[hidden] { display: none; }
+.brand-beruf[hidden], .bezug[hidden], .filter-leiste[hidden], .fi-weg[hidden] { display: none; }
 @media screen and (max-width: 560px) {
   .marke { flex-direction: column; align-items: flex-start; gap: 0; }
   .brand { padding: 10px 0 2px; }
@@ -328,6 +328,33 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 @media screen and (max-width: 560px) { .ablauf li { grid-template-columns: 1fr; gap: 2px; } }
 .baut { font-size: 15px; }
 .baut-l { font-weight: 700; }
+/* SDGs am Bezug und Filter nach Dimension und SDG */
+.bz-sdg { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0 0; font-size: 13px; color: var(--mute); }
+.bz-sdg-l { font-weight: 700; letter-spacing: .04em; }
+.bz-sdg-n { border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; color: var(--text); white-space: nowrap; }
+.filter-bne { border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; margin: 4px 0 14px; background: var(--bg); }
+.fi-kopf { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.fi-l { font-weight: 700; font-size: 15px; color: var(--ink); }
+.fi-dims { display: flex; flex-wrap: wrap; gap: 8px; }
+.fi-dim-k { font: inherit; font-size: 15px; font-weight: 600; min-height: 40px; padding: 6px 14px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--bg); color: var(--text); cursor: pointer; }
+.fi-dim-k:hover { border-color: var(--ink); }
+.fi-dim-k[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.fi-weg { font: inherit; font-size: 14px; background: none; border: 0; color: var(--link, #0b5cad); text-decoration: underline; cursor: pointer; padding: 6px; }
+.fi-mehr { margin-top: 10px; }
+.fi-mehr > summary { cursor: pointer; font-size: 15px; color: var(--link, #0b5cad); }
+.fi-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 6px 14px; margin: 10px 0 6px; }
+.fi-sdg { display: flex; gap: 8px; align-items: center; font-size: 14px; cursor: pointer; min-height: 36px; }
+.fi-sdg input { width: 18px; height: 18px; flex: 0 0 auto; }
+.fi-sdg .sdgn { flex-basis: 26px; height: 26px; font-size: 13px; }
+.fi-dim { color: var(--mute); font-size: 12.5px; white-space: nowrap; }
+.fi-status { margin: 8px 0 0; }
+.lfk.gedimmt { opacity: .38; }
+.lfk.gedimmt:hover, .lfk.gedimmt:focus-within { opacity: .8; }
+.sp-treffer { font-weight: 700; color: var(--ink); }
+.filter-leiste { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; margin: 0 0 16px; font-size: 15px; }
+.filter-leiste .fi-weg { color: inherit; text-decoration: none; }
+.druck-filter { font-size: 10pt; }
+
 .sdgs { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; }
 .sdgs li { display: flex; gap: 8px; align-items: center; }
 .sdgn { flex: 0 0 30px; height: 30px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; background: #5b6873; font-size: 14px; }
@@ -428,6 +455,7 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
   .spalte { padding: 6px; background: none; border: 1px solid #ccc; }
   .fachgruppe, .sp-kopf + .fachgruppe, .sp-hinweis + .fachgruppe { margin-top: 10px; }
   .fachgruppe h4 { font-size: 9pt; margin-bottom: 4px; }
+  .lfk.gedimmt { opacity: .35; }
   .lfk > a { min-height: 0; padding: 4px 6px 4px 8px; border-left-width: 5px; }
   .lfk-titel { font-size: 9pt; }
   .lfk-teil, .lfk-fuss, .lfk-nr { font-size: 8pt; }

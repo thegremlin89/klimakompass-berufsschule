@@ -5,7 +5,8 @@
     "text": "Die Berufsschule befähigt zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung.",
     "zitat": false,
     "fundstelle": "LPR Elektroniker/-in für Betriebstechnik (2018) S. 1, Bildungs- und Erziehungsauftrag der Berufsschule",
-    "hinweis": "Bisher nur in dieser LPR gelesen. Bei weiteren Berufen gegen den jeweiligen Plan prüfen."
+    "hinweis": "Bisher nur in dieser LPR gelesen. Bei weiteren Berufen gegen den jeweiligen Plan prüfen.",
+    "sdg": [4, 8, 12]
   },
   "rechtsgrundlagen": [
     {
@@ -14,7 +15,8 @@
       "text": "Oberste Bildungsziele sind […] Aufgeschlossenheit für alles Wahre, Gute und Schöne und Verantwortungsbewußtsein für Natur und Umwelt.",
       "zitat": true,
       "fundstelle": "Verfassung des Freistaates Bayern, Art. 131 Abs. 2 (Text gilt ab 01.01.2020)",
-      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-131"
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-131",
+      "sdg": [4, 15]
     },
     {
       "stufe": "explizit",
@@ -23,7 +25,8 @@
       "zitat": true,
       "fundstelle": "Verfassung des Freistaates Bayern, Art. 141 Abs. 1 Satz 1 und 3 (Text gilt ab 01.01.2020)",
       "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf-141",
-      "anmerkung": "Der Artikel richtet sich an jeden Einzelnen und an die staatliche Gemeinschaft, nicht ausdrücklich an die Schule. Satz 4 nennt als Aufgabe des Staates unter anderem einen möglichst sparsamen Umgang mit Energie."
+      "anmerkung": "Der Artikel richtet sich an jeden Einzelnen und an die staatliche Gemeinschaft, nicht ausdrücklich an die Schule. Satz 4 nennt als Aufgabe des Staates unter anderem einen möglichst sparsamen Umgang mit Energie.",
+      "sdg": [13, 14, 15]
     },
     {
       "stufe": "explizit",
@@ -31,7 +34,8 @@
       "text": "Oberste Bildungsziele sind […] Aufgeschlossenheit für alles Wahre, Gute und Schöne und Verantwortungsbewusstsein für Natur, Umwelt, Artenschutz und Artenvielfalt.",
       "zitat": true,
       "fundstelle": "Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen, Art. 1 Abs. 1 Satz 3 (Text gilt ab 02.10.2026)",
-      "url": "https://www.gesetze-bayern.de/Content/Document/BayEUG-1"
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayEUG-1",
+      "sdg": [4, 15]
     },
     {
       "stufe": "explizit",
@@ -39,7 +43,8 @@
       "text": "Die Schulen haben insbesondere die Aufgabe, […] Verantwortungsbewusstsein für die Umwelt und Verständnis für die Zusammenhänge nachhaltiger Entwicklung, gesunder Ernährung und verantwortungsvoller landwirtschaftlicher Erzeugung zu wecken.",
       "zitat": true,
       "fundstelle": "Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen, Art. 2 Abs. 1 (Text gilt ab 02.10.2026)",
-      "url": "https://www.gesetze-bayern.de/Content/Document/BayEUG-2"
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayEUG-2",
+      "sdg": [2, 3, 4, 12]
     }
   ],
   "standardberufsbildposition": {
@@ -59,10 +64,37 @@
     "hinweis": "Wortlaut aus dem Gedächtnis übernommen, noch gegen die BIBB-Empfehlung prüfen."
   },
   "allgemeinbildung": [
-    { "fach": "Politik und Gesellschaft", "id": "politik-und-gesellschaft", "datei": "faecher/politik-und-gesellschaft.json", "bezuege": [], "ideen": [], "hinweis": "Lehrplan vom Januar 2021 eingearbeitet." },
-    { "fach": "Deutsch", "bezuege": [], "ideen": [], "hinweis": "Lehrplan noch nicht eingearbeitet." },
-    { "fach": "Religionslehre", "bezuege": [], "ideen": [], "hinweis": "Lehrplan noch nicht eingearbeitet." },
-    { "fach": "Ethik", "bezuege": [], "ideen": [], "hinweis": "Lehrplan noch nicht eingearbeitet." },
-    { "fach": "Sport", "bezuege": [], "ideen": [], "hinweis": "Lehrplan noch nicht eingearbeitet." }
+    {
+      "fach": "Politik und Gesellschaft",
+      "id": "politik-und-gesellschaft",
+      "datei": "faecher/politik-und-gesellschaft.json",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan vom Januar 2021 eingearbeitet."
+    },
+    {
+      "fach": "Deutsch",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan noch nicht eingearbeitet."
+    },
+    {
+      "fach": "Religionslehre",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan noch nicht eingearbeitet."
+    },
+    {
+      "fach": "Ethik",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan noch nicht eingearbeitet."
+    },
+    {
+      "fach": "Sport",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan noch nicht eingearbeitet."
+    }
   ]
 }

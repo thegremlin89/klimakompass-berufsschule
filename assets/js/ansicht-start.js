@@ -32,8 +32,8 @@ export async function startAnsicht(main) {
 
   main.innerHTML = `<div class="wrap">
     <section class="hero">
-      <h1>Klimabildung im Lehrplan der Ausbildungsberufe</h1>
-      <p class="lead">Der Klimakompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Klimaschutz, Umweltschutz und Nachhaltigkeit im Lehrplan eines Ausbildungsberufs verankert sind, in welcher Reihenfolge sie in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen. Aufbau, Farben und Nutzung erklärt die Seite <a href="#/faq">FAQ</a>.</p>
+      <h1>Bildung für nachhaltige Entwicklung im Lehrplan der Ausbildungsberufe</h1>
+      <p class="lead">Der BNE-Kompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Bildung für nachhaltige Entwicklung im Lehrplan eines Ausbildungsberufs verankert ist, ökologisch, sozial und ökonomisch, zugeordnet zu den 17 Zielen für nachhaltige Entwicklung (SDGs). Er zeigt, in welcher Reihenfolge die Themen in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen. Aufbau, Farben und Nutzung erklärt die Seite <a href="#/faq">FAQ</a>.</p>
     </section>
 
 

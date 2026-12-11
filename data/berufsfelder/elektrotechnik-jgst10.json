@@ -42,21 +42,24 @@
       "thema": "Jgst. 10: Umweltbedrohungen und natürliche Lebensgrundlagen",
       "text": "Die Berufsschule weist auf die mit der Berufsausübung verbundenen Umweltbedrohungen hin und zeigt Möglichkeiten zu ihrer Vermeidung auf. Als Kernproblem der Zeit nennt der Plan die Erhaltung der natürlichen Lebensgrundlagen.",
       "zitat": false,
-      "fundstelle": "LPR 10 S. 1, Bildungs- und Erziehungsauftrag"
+      "fundstelle": "LPR 10 S. 1, Bildungs- und Erziehungsauftrag",
+      "sdg": [12, 13, 15]
     },
     {
       "stufe": "explizit",
-      "thema": "Jgst. 10: Ressourceneinsatz und Umweltschutz im Unterricht",
+      "thema": "Jgst. 10: Ressourceneinsatz, Unfallverhütung und Umweltschutz im Unterricht",
       "text": "Im Unterricht ist zu achten auf Sparsamkeit beim Ressourceneinsatz und die gewissenhafte Beachtung aller Maßnahmen, die der Unfallverhütung und dem Umweltschutz dienen.",
       "zitat": false,
-      "fundstelle": "LPR 10 S. 4, Leitgedanken für den Unterricht"
+      "fundstelle": "LPR 10 S. 4, Leitgedanken für den Unterricht",
+      "sdg": [3, 8, 12]
     },
     {
       "stufe": "explizit",
-      "thema": "Jgst. 10: Ökologische Aspekte bei Planung und Durchführung",
+      "thema": "Jgst. 10: Ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte",
       "text": "Die Schülerinnen und Schüler beachten ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte und minimieren durch geeignete Materialien und unter Beachtung von Vorschriften des Umweltschutzes negative Auswirkungen des Arbeitsprozesses auf die Umwelt.",
       "zitat": false,
-      "fundstelle": "LPR 10 S. 6, Berufsbezogene Vorbemerkungen"
+      "fundstelle": "LPR 10 S. 6, Berufsbezogene Vorbemerkungen",
+      "sdg": [3, 8, 12]
     }
   ],
   "lernfelder": [
@@ -75,7 +78,16 @@
           "thema": "Elektrische Grundgrößen und Messverfahren",
           "text": "Bei den elektrischen Grundgrößen und Messverfahren lassen sich Leistungsaufnahme und Energiebedarf von Betriebsmitteln einführen. Darauf bauen die späteren Lernfelder auf.",
           "zitat": false,
-          "fundstelle": "LPR 10 S. 8, Inhalte"
+          "fundstelle": "LPR 10 S. 8, Inhalte",
+          "sdg": [7, 12]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Arbeitsschutz und Gefahren des elektrischen Stromes",
+          "text": "Der Plan nennt als Inhalte Gefahren des elektrischen Stromes, Sicherheitsregeln und Arbeitsschutz sowie Teamarbeit.",
+          "zitat": false,
+          "fundstelle": "LPR 10 S. 8, Inhalte",
+          "sdg": [3, 8]
         }
       ],
       "ideen": [
@@ -86,6 +98,15 @@
           "baut_auf": [],
           "sdg": [7, 12],
           "zu": ["Elektrische Grundgrößen und Messverfahren"]
+        },
+        {
+          "titel": "Gefährdungen an einem Arbeitsplatz der Schulwerkstatt",
+          "beschreibung": "Die Klasse untersucht in Gruppen einen Arbeitsplatz der Schulwerkstatt auf Gefährdungen durch elektrischen Strom und andere Unfallgefahren. Sie ordnet die Gefährdungen den Sicherheitsregeln zu, legt Schutzmaßnahmen fest und hält das Ergebnis als Aushang für den Arbeitsplatz fest.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [3, 8],
+          "zu": ["Arbeitsschutz und Gefahren des elektrischen Stromes"],
+          "ziele": ["Gefahren des elektrischen Stromes benennen", "Sicherheitsregeln auf einen konkreten Arbeitsplatz anwenden"]
         }
       ],
       "hinweis": "Der Plan nummeriert die Lernfelder der Jgst. 10 nicht. Die Nummern 1 bis 4 folgen der Reihenfolge in der Übersicht (LPR 10 S. 5) und schließen an die Nummerierung der Jgst. 11 bis 13 an."
@@ -105,21 +126,24 @@
           "thema": "Komponenten ökologisch auswählen",
           "text": "Sie bemessen die Komponenten und wählen diese unter funktionalen, ökonomischen und ökologischen Aspekten aus.",
           "zitat": true,
-          "fundstelle": "LPR 10 S. 9, Zielformulierung Absatz 2"
+          "fundstelle": "LPR 10 S. 9, Zielformulierung Absatz 2",
+          "sdg": [12]
         },
         {
           "stufe": "direkt",
           "thema": "Energiebedarf",
           "text": "Energiebedarf einer Anlage oder eines Gerätes",
           "zitat": true,
-          "fundstelle": "LPR 10 S. 9, Inhalte"
+          "fundstelle": "LPR 10 S. 9, Inhalte",
+          "sdg": [7]
         },
         {
           "stufe": "indirekt",
           "thema": "Kostenberechnung und Angebot",
           "text": "Bei Kostenberechnung und Angebotserstellung lassen sich neben den Errichtungskosten auch die Energiekosten im Betrieb darstellen.",
           "zitat": false,
-          "fundstelle": "LPR 10 S. 9, Inhalte"
+          "fundstelle": "LPR 10 S. 9, Inhalte",
+          "sdg": [8, 12]
         }
       ],
       "ideen": [
@@ -156,7 +180,8 @@
           "thema": "Sensoren, Aktoren und Betriebswerte",
           "text": "Mit Sensoren, Aktoren und der messtechnischen Erfassung von Betriebswerten lässt sich zeigen, wie eine Steuerung Verbraucher nur bei Bedarf einschaltet.",
           "zitat": false,
-          "fundstelle": "LPR 10 S. 10, Zielformulierung Absatz 4, Inhalte"
+          "fundstelle": "LPR 10 S. 10, Zielformulierung Absatz 4, Inhalte",
+          "sdg": [7, 9]
         }
       ],
       "ideen": [
@@ -186,14 +211,24 @@
           "thema": "Umweltverträglichkeit bei der Auswahl",
           "text": "Hard- und Softwarekomponenten werden unter Berücksichtigung von Funktion, Leistung, Einsatzgebiet, Kompatibilität, Ökonomie und Umweltverträglichkeit ausgewählt und beschafft.",
           "zitat": false,
-          "fundstelle": "LPR 10 S. 11, Zielformulierung Absatz 2"
+          "fundstelle": "LPR 10 S. 11, Zielformulierung Absatz 2",
+          "sdg": [12]
         },
         {
           "stufe": "indirekt",
           "thema": "Beschaffung und Konfiguration",
           "text": "Beschaffungsprozess sowie Installations- und Konfigurationsprozesse bieten einen Anknüpfungspunkt für Energieeinstellungen und die Lebensdauer von Geräten.",
           "zitat": false,
-          "fundstelle": "LPR 10 S. 11, Inhalte"
+          "fundstelle": "LPR 10 S. 11, Inhalte",
+          "sdg": [7, 12]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Ergonomische Arbeitsplatzgestaltung",
+          "text": "Der Plan nennt als Inhalt die ergonomische Arbeitsplatzgestaltung.",
+          "zitat": false,
+          "fundstelle": "LPR 10 S. 11, Inhalte",
+          "sdg": [3, 8]
         }
       ],
       "ideen": [
@@ -212,6 +247,15 @@
           "baut_auf": [1],
           "sdg": [7, 12],
           "zu": ["Beschaffung und Konfiguration"]
+        },
+        {
+          "titel": "Ergonomie eines Bildschirmarbeitsplatzes prüfen",
+          "beschreibung": "Die Klasse prüft einen Bildschirmarbeitsplatz im Klassenraum oder im Betrieb mit einer Checkliste (Sitzhöhe, Bildschirmabstand, Beleuchtung, Blendung, Pausen) und schlägt Verbesserungen vor. Sie begründet, wie ergonomische Gestaltung die Gesundheit über das gesamte Berufsleben schützt.",
+          "dauer": "2 UE",
+          "baut_auf": [1],
+          "sdg": [3, 8],
+          "zu": ["Ergonomische Arbeitsplatzgestaltung"],
+          "material": ["Checkliste Bildschirmarbeitsplatz"]
         }
       ]
     }

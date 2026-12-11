@@ -1,10 +1,10 @@
-# Klimakompass Berufsschule
+# BNE-Kompass Berufsschule
 
 Arbeitsanweisungen für Claude Code in diesem Repository. Das Gesamtziel steht in `docs/ZIEL.md`, das Datenformat in `docs/DATENMODELL.md`.
 
 ## Worum es geht
 
-Ein Nachschlagewerk für Lehrkräfte an bayerischen Berufsschulen: Wo stecken Klimabildung, Umweltschutz und Nachhaltigkeit im Lehrplan eines Ausbildungsberufs, in welcher Reihenfolge kommen sie im Ausbildungsverlauf vor, und wie lässt sich das im Unterricht aufgreifen?
+Ein Nachschlagewerk für Lehrkräfte an bayerischen Berufsschulen: Wo steckt Bildung für nachhaltige Entwicklung (BNE, ökologisch, sozial und ökonomisch, zugeordnet zu den 17 SDGs) im Lehrplan eines Ausbildungsberufs, in welcher Reihenfolge kommen sie im Ausbildungsverlauf vor, und wie lässt sich das im Unterricht aufgreifen?
 
 Herausgeber und Ansprechpartner: Simon Dümig, StR an der Berufsschule 1 Aschaffenburg, Juryvorsitz Klimaschule Bayern. Er liefert nach und nach Rahmenlehrpläne und Ausbildungsordnungen, Claude Code arbeitet sie als neuen Beruf ein. Ziel sind langfristig alle rund 275 Ausbildungsberufe (in Wellen, nicht auf einmal).
 
@@ -16,6 +16,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 - Erstes allgemeinbildendes Fach: Politik und Gesellschaft (Lehrplan Januar 2021, Jgst. 10 bis 12) in `data/faecher/politik-und-gesellschaft.json`, verlinkt über `data/gemeinsam.json` (Startseite, „Für alle Berufe“), eigene Seite `#/fach/politik-und-gesellschaft`.
 - Quellen mit Textauszug liegen in `quellen/`. Für Fundstellen immer die `.txt` nutzen, die PDF nur für Scans (Anhang).
 - Offene Punkte für Simon: `docs/OFFEN.md`. Neue Unsicherheiten dort ergänzen.
+- Name seit Dezember 2026: **BNE-Kompass Berufsschule** (vorher Klimakompass). Repository und Adresse heißen weiter `klimakompass-berufsschule`, damit geteilte Links gültig bleiben.
 - Erste Ausbaustufe der Website steht (`index.html`, `assets/`, `impressum.html`, `datenschutz.html`), siehe `README.md`. Ziel und spätere Ausbaustufen: `docs/ZIEL.md`.
 - `_config.yml` hält `referenz/`, `quellen/`, `docs/`, `tools/` und die Markdown-Dateien aus GitHub Pages heraus. Neue Arbeitsordner dort ergänzen.
 
@@ -43,16 +44,18 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 
 ## Inhaltliche Regeln (wichtig)
 
-- **Nur gelieferte Quellen.** Inhalte kommen ausschließlich aus den Plänen, die Simon hochgeladen hat (`quellen/`). Von Simon zusätzlich freigegeben: Bayerische Verfassung und BayEUG (Wortlaut von gesetze-bayern.de in `quellen/rechtsgrundlagen-bayern.txt`). Andere Quellen (andere Lehrpläne, BIBB, KMK, Internet, eigenes Wissen über Plantexte, Zahlen wie CO₂-Faktoren) nur nach Rückfrage bei Simon.
+- **Nur gelieferte Quellen.** Inhalte kommen ausschließlich aus den Plänen, die Simon hochgeladen hat (`quellen/`). Von Simon zusätzlich freigegeben: Bayerische Verfassung und BayEUG (Wortlaut von gesetze-bayern.de in `quellen/rechtsgrundlagen-bayern.txt`) sowie der SDG-Wedding-Cake (Stockholm Resilience Centre, Rockström und Sukhdev 2016) für die Zuordnung der SDGs zu den Dimensionen (in `assets/js/hilfen.js`, `DIMENSIONEN`). Andere Quellen (andere Lehrpläne, BIBB, KMK, Internet, eigenes Wissen über Plantexte, Zahlen wie CO₂-Faktoren) nur nach Rückfrage bei Simon.
 - **Nichts erfinden.** Jeder Bezug muss sich auf eine Stelle im gelieferten Plan zurückführen lassen (Lernfeld, Seite oder Wortlaut). Fehlt etwas im Plan, wird es nicht hineingedeutet.
+- Gesucht wird **Bildung für nachhaltige Entwicklung in allen drei Dimensionen**, nicht nur Umwelt und Klima: ökologisch (Klima, Umwelt, Ressourcen), sozial (Gesundheit und Arbeitsschutz, Bildung, Gleichberechtigung, Teilhabe, Frieden, Menschenrechte), ökonomisch (menschenwürdige Arbeit, Innovation, nachhaltiger Konsum und Produktion, Ungleichheit).
 - Einstufung jedes Bezugs:
-  - **explizit**: Der Plan nennt Klima, Klimaschutz, Nachhaltigkeit, Umweltschutz, Energieeffizienz, Ressourcenschonung oder Ähnliches wörtlich.
-  - **direkt**: Der Inhalt ist eindeutig klimarelevant, auch ohne das Wort (zum Beispiel Photovoltaik, Wärmepumpe, Lastmanagement, Entsorgung, Lebenszyklus).
-  - **indirekt**: Ein Anknüpfungspunkt, an dem die Lehrkraft Klimabildung sinnvoll einbauen kann.
+  - **explizit**: Der Plan nennt Nachhaltigkeit, Klima- oder Umweltschutz, Energieeffizienz, Ressourcenschonung oder ökologische, soziale oder ökonomische Verantwortung wörtlich.
+  - **direkt**: Der Inhalt ist eindeutig ein Thema nachhaltiger Entwicklung, auch ohne das Wort (zum Beispiel Photovoltaik, Lastmanagement, Entsorgung, Arbeitsschutz, soziale Sicherung, Mitbestimmung, Menschenrechte, Migration).
+  - **indirekt**: Ein Anknüpfungspunkt, an dem die Lehrkraft BNE sinnvoll einbauen kann.
+- **Jeder Bezug erhält `sdg`** (ein oder mehrere SDGs). Daraus ergibt sich die Dimension für den Filter automatisch.
 - Zitate aus dem Plan kurz halten und als Zitat kennzeichnen, sonst sinngemäß wiedergeben.
 - **Chronologie**: Lernfelder in der Reihenfolge des Rahmenlehrplans, gruppiert nach Ausbildungsjahr bzw. Jahrgangsstufe (in Bayern meist 10 bis 12 oder 13). Unterrichtsideen bauen aufeinander auf und verweisen auf frühere Lernfelder.
 - Die Standardberufsbildposition **"Umweltschutz und Nachhaltigkeit"** (in allen seit August 2021 neu geordneten oder modernisierten Ausbildungsordnungen) und die allgemeinbildenden Fächer (Deutsch, Politik und Gesellschaft, Religionslehre bzw. Ethik, Sport) stehen einmal in `data/gemeinsam.json` und werden auf der Startseite unter „Für alle Berufe“ angezeigt (der Verlauf jedes Berufs verweist darauf).
-- SDG-Bezüge nur, wenn sie wirklich passen (vor allem 4, 7, 9, 11, 12, 13).
+- SDGs nur zuordnen, wenn sie wirklich passen. Lieber ein treffendes SDG als viele.
 - Bei Unsicherheit im Feld `hinweis` vermerken und Simon fragen, statt zu raten.
 
 ## Sprache und Stil
@@ -69,8 +72,8 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 ## Arbeitsablauf: neuer Beruf
 
 1. Simon legt den Plan (PDF) in `quellen/` ab oder hängt ihn im Chat an. Mit `pdftotext -layout` einen Textauszug daneben legen. Benennung siehe `quellen/README.md`.
-2. Lernfelder mit Fach, Jahrgangsstufe, Zeitrichtwert und fpL vollständig erfassen, auch solche ohne Klimabezug. Aufgeteilte Lernfelder als zwei Einträge mit `teil`. Stundentafel und berufsbezogene Vorbemerkungen (`uebergreifend`) nicht vergessen.
-3. Bezüge suchen und einstufen, Fundstelle notieren.
+2. Lernfelder mit Fach, Jahrgangsstufe, Zeitrichtwert und fpL vollständig erfassen, auch solche ohne BNE-Bezug. Aufgeteilte Lernfelder als zwei Einträge mit `teil`. Stundentafel und berufsbezogene Vorbemerkungen (`uebergreifend`) nicht vergessen.
+3. Bezüge in allen drei Dimensionen suchen und einstufen, Fundstelle und SDGs notieren.
 4. Zu jedem Bezug mindestens eine Unterrichtsidee (Feld `zu` mit dem Thema des Bezugs), aufbauend. Eine Idee darf zu mehreren Bezügen passen. Jede Idee muss sich als eigenes Blatt drucken lassen und im Unterricht direkt nutzbar sein (optionale Felder `ziele`, `ablauf`, `material`, siehe Datenmodell).
 5. Datei `data/berufe/<id>.json` nach `docs/DATENMODELL.md` anlegen, Eintrag in `data/berufe.json` ergänzen.
 6. `node tools/pruefen.mjs` ausführen (Fehler beheben, Hinweise ansehen), lokal ansehen.

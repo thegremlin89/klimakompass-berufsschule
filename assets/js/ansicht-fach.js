@@ -1,9 +1,13 @@
 // Allgemeinbildendes Fach (zum Beispiel Politik und Gesellschaft): Module nach Jahrgangsstufe,
 // Detailansicht eines Moduls mit Bezügen und druckbaren Unterrichtsideen.
 import { fach } from './daten.js';
+import { filterPanel, filterLeiste, filterVerbinden } from './filter.js';
 import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
 
 const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
+// Alle SDGs der Bezüge eines Eintrags (für den Filter).
+const sdgAttr = (bezuege) => [...new Set((bezuege || []).flatMap((x) => x.sdg || []))].join(',');
+
 const modulLink = (f, nr) => `#/fach/${esc(f.id)}/modul/${esc(nr)}`;
 const modulTitel = (f, nr) => f.module.find((m) => m.nr === nr)?.titel || '';
 const ideeId = (m, n) => `idee-${m.nr.replace(/\./g, '-')}-${n}`;
@@ -17,7 +21,7 @@ function modulKarte(f, m) {
   const ideen = (m.ideen || []).length;
   const fuss = [`${m.stunden} Std.`];
   if (ideen) fuss.push(`${ideen} ${ideen === 1 ? 'Idee' : 'Ideen'}`);
-  return `<li class="lfk st-${st}">
+  return `<li class="lfk st-${st}" data-sdg="${sdgAttr(m.bezuege)}">
     <a href="${modulLink(f, m.nr)}">
       <span class="lfk-nr">Modul ${esc(m.nr)} · ${ART[m.art] || ''}</span>
       <span class="lfk-titel">${esc(m.titel)}</span>
@@ -37,7 +41,7 @@ function spalte(f, j) {
   const mitBezug = ms.filter((m) => m.bezuege?.length).length;
   return `<details class="spalte">
     <summary class="sp-kopf"><h3>${esc(j.name)}</h3>
-      <span class="sp-zeile">${j.stunden ? `${j.stunden} Std. verbindlich · ` : ''}${ms.length} Module, davon ${mitBezug} mit Bezug</span>
+      <span class="sp-zeile">${j.stunden ? `${j.stunden} Std. verbindlich · ` : ''}${ms.length} Module, davon ${mitBezug} mit Bezug<span class="sp-treffer"></span></span>
     </summary>
     ${gruppen.map((g) => `<div class="fachgruppe">
       <h4>${esc(g.name)}</h4>
@@ -85,6 +89,7 @@ export async function fachAnsicht(main, r) {
         <h2 id="h-verlauf">Module nach Jahrgangsstufe</h2>
         <details class="leg-mini noprint"><summary>Erläuterung der Farben</summary>${legende()}</details>
       </div>
+      ${filterPanel('Modulen')}
       <p class="klein noprint">Jede Jahrgangsstufe lässt sich aufklappen. Die Detailansicht eines Moduls enthält die Fundstellen im Lehrplan und druckbare Unterrichtsideen.</p>
       <div class="spalten" style="--n:${f.jahrgangsstufen.length}">
         ${f.jahrgangsstufen.map((j) => spalte(f, j)).join('')}
@@ -94,6 +99,7 @@ export async function fachAnsicht(main, r) {
     ${quellenHtml(f)}
   </div>`;
   main.querySelector('#drucken').addEventListener('click', () => druckeAnsicht(main));
+  filterVerbinden(main);
 }
 
 // Optionale Ausarbeitung einer Idee (ziele, ablauf, material).
@@ -130,7 +136,7 @@ function ideeBlatt(f, m, i) {
   const meta = [`Jahrgangsstufe ${m.jgst}`, ART[m.art], `Zeitrichtwert ${m.stunden} Std.`, i.dauer ? `Umfang der Idee: ${i.dauer}` : ''].filter(Boolean);
   return `<article class="blatt">
     <header class="bl-kopf">
-      <p class="bl-marke">Klimakompass Berufsschule · Unterrichtsidee</p>
+      <p class="bl-marke">BNE-Kompass Berufsschule · Unterrichtsidee</p>
       <p class="bl-beruf">${esc(f.name)}</p>
       <p class="bl-lf">Modul ${esc(m.nr)}: ${esc(m.titel)}</p>
       <p class="bl-meta">${meta.map(esc).join(' · ')}</p>
@@ -143,7 +149,7 @@ function ideeBlatt(f, m, i) {
     ${vorher.length ? `<section><h2>Baut auf</h2><ul class="bl-liste">${vorher.join('')}</ul></section>` : ''}
     ${i.sdg?.length ? `<section><h2>Nachhaltigkeitsziele (SDGs)</h2><p>${i.sdg.map((n) => `${n} ${esc(SDG[n])}`).join(' · ')}</p></section>` : ''}
     <section class="bl-notiz"><h2>Notizen</h2><div class="linien"></div></section>
-    <footer class="bl-fuss">Vorschlag aus dem Klimakompass Berufsschule, nicht Teil des Lehrplans. Bezüge nach: ${esc(q ? `${q.titel} (${q.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
+    <footer class="bl-fuss">Vorschlag aus dem BNE-Kompass Berufsschule, nicht Teil des Lehrplans. Bezüge nach: ${esc(q ? `${q.titel} (${q.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
   </article>`;
 }
 
@@ -203,6 +209,7 @@ export async function modulAnsicht(main, r) {
       <button type="button" class="knopf" id="lf-drucken">Modul drucken</button>
       ${hatIdeen ? '<span class="klein">Einzelne Unterrichtsideen lassen sich direkt bei der Idee drucken.</span>' : ''}
     </div>
+    ${filterLeiste()}
     <section class="teil st-${st}">
       <dl class="meta">${meta.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
       <section class="abschnitt">
@@ -213,7 +220,7 @@ export async function modulAnsicht(main, r) {
       </section>
       ${m.hinweis ? `<p class="anm"><span class="anm-l">Anmerkung:</span> ${esc(m.hinweis)}</p>` : ''}
     </section>
-    <p class="druck-only bl-fuss">Klimakompass Berufsschule. Unterrichtsideen sind Vorschläge und nicht Teil des Lehrplans. Gedruckt am ${heute()}.</p>
+    <p class="druck-only bl-fuss">BNE-Kompass Berufsschule. Unterrichtsideen sind Vorschläge und nicht Teil des Lehrplans. Gedruckt am ${heute()}.</p>
     <nav class="blaettern noprint" aria-label="Module blättern">
       ${vor ? blattLink(f, vor.nr, 'prev') : '<span></span>'}
       ${nach ? blattLink(f, nach.nr, 'next') : '<span></span>'}
@@ -234,4 +241,5 @@ export async function modulAnsicht(main, r) {
   main.querySelectorAll('[data-druck]').forEach((btn) =>
     btn.addEventListener('click', () => druckeBlatt(ideeBlatt(f, m, m.ideen[Number(btn.dataset.druck)])))
   );
+  filterVerbinden(main);
 }

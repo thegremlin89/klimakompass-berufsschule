@@ -1,15 +1,15 @@
-# Klimakompass Berufsschule
+# BNE-Kompass Berufsschule
 
-Wo steckt Klimabildung im Lehrplan meines Ausbildungsberufs, und wie greife ich sie im Unterricht auf? Der Klimakompass zeigt es pro Beruf, Lernfeld für Lernfeld, in der Reihenfolge der Ausbildung.
+Wo steckt Bildung für nachhaltige Entwicklung im Lehrplan meines Ausbildungsberufs, und wie greife ich sie im Unterricht auf? Der BNE-Kompass zeigt es pro Beruf, Lernfeld für Lernfeld, in der Reihenfolge der Ausbildung.
 
-Für Lehrkräfte an bayerischen Berufsschulen. Ein Projekt von Simon Dümig (Berufsschule 1 Aschaffenburg).
+Für Lehrkräfte an bayerischen Berufsschulen. Ein Projekt von Simon Dümig.
 
 **Website:** https://thegremlin89.github.io/klimakompass-berufsschule/
 
 ## Was die Seite kann
 
 - **Berufsauswahl** mit Suche und Filter nach Berufsfeld.
-- **Verlauf** pro Beruf: Jahrgangsstufen nebeneinander, darin die Lernfelder nach Unterrichtsfach. Farbe und Wort zeigen den stärksten Klimabezug (explizit, direkt, indirekt, kein Bezug, ausstehend). Dazu Einleitung, übergreifende Bezüge, Stundentafel (Teilzeit und Block) und die Bezüge, die für alle Berufe gelten.
+- **Verlauf** pro Beruf: Jahrgangsstufen nebeneinander, darin die Lernfelder nach Unterrichtsfach. Farbe und Wort zeigen den stärksten BNE-Bezug (explizit, direkt, indirekt, kein Bezug, ausstehend). Dazu Einleitung, übergreifende Bezüge, Stundentafel (Teilzeit und Block) und die Bezüge, die für alle Berufe gelten.
 - **Lernfeld**: Kompetenz, alle Bezüge mit Fundstelle, Unterrichtsideen mit Verweisen auf frühere Lernfelder, SDGs.
 - **Jahresplanung** pro Jahrgangsstufe: Zeiträume, Unterrichtsideen und Notizen, gespeichert nur im eigenen Browser, Druck auf A4 quer.
 - **Übersicht drucken** (A4) für jeden Beruf.
@@ -41,7 +41,7 @@ Keine externen Dienste, keine Cookies, kein Build-Schritt. Die Seite besteht nur
 Für einen neuen Beruf ändert sich nie der Code, nur die Daten.
 
 1. **Plan ablegen:** Lehrplanrichtlinie (und wenn vorhanden Ausbildungsordnung) als PDF in `quellen/` legen. Benennung siehe `quellen/README.md`. Mit Claude Code geht der Rest so: „Arbeite den Beruf aus `quellen/<datei>.pdf` ein.“ Die Schritte 2 bis 5 erledigt Claude dann nach `CLAUDE.md`.
-2. **Datei anlegen:** `data/berufe/<id>.json`, zum Beispiel `data/berufe/mechatroniker.json`. Am einfachsten eine bestehende Datei kopieren und anpassen. Alle Felder stehen in `docs/DATENMODELL.md`. Alle Lernfelder erfassen, auch die ohne Klimabezug.
+2. **Datei anlegen:** `data/berufe/<id>.json`, zum Beispiel `data/berufe/mechatroniker.json`. Am einfachsten eine bestehende Datei kopieren und anpassen. Alle Felder stehen in `docs/DATENMODELL.md`. Alle Lernfelder erfassen, auch die ohne BNE-Bezug.
 3. **Eintrag im Verzeichnis:** in `data/berufe.json` unter `berufe` ergänzen:
    ```json
    { "id": "mechatroniker", "name": "Mechatroniker/-in", "berufsfeld": "metalltechnik",

@@ -3,9 +3,9 @@
 export const STUFEN = ['explizit', 'direkt', 'indirekt'];
 
 export const STUFE_INFO = {
-  explizit: { name: 'explizit', lang: 'expliziter Bezug', erkl: 'Der Plan nennt Klima, Umweltschutz, Nachhaltigkeit, Energieeffizienz oder Ähnliches wörtlich.' },
-  direkt: { name: 'direkt', lang: 'direkter Bezug', erkl: 'Der Inhalt ist eindeutig klimarelevant, auch ohne das Wort (zum Beispiel Photovoltaik, Lastmanagement, Entsorgung).' },
-  indirekt: { name: 'indirekt', lang: 'indirekter Bezug', erkl: 'Ein Anknüpfungspunkt, an dem sich Klimabildung sinnvoll einbauen lässt.' },
+  explizit: { name: 'explizit', lang: 'expliziter Bezug', erkl: 'Der Plan nennt Nachhaltigkeit, Klima- oder Umweltschutz, Energieeffizienz, Ressourcenschonung oder ökologische, soziale oder ökonomische Verantwortung wörtlich.' },
+  direkt: { name: 'direkt', lang: 'direkter Bezug', erkl: 'Der Inhalt ist eindeutig ein Thema nachhaltiger Entwicklung, auch ohne das Wort (zum Beispiel Photovoltaik, Entsorgung, Arbeitsschutz, soziale Sicherung, Menschenrechte).' },
+  indirekt: { name: 'indirekt', lang: 'indirekter Bezug', erkl: 'Ein Anknüpfungspunkt, an dem sich Bildung für nachhaltige Entwicklung sinnvoll einbauen lässt.' },
   keiner: { name: 'kein Bezug', lang: 'kein Bezug gefunden', erkl: 'Im Lehrplantext wurde kein Anknüpfungspunkt gefunden.' },
   ausstehend: { name: 'ausstehend', lang: 'Lehrplan fehlt noch', erkl: 'Das Lernfeld ist bekannt, der Lehrplantext liegt noch nicht vor.' }
 };
@@ -18,6 +18,15 @@ export const SDG = {
   13: 'Maßnahmen zum Klimaschutz', 14: 'Leben unter Wasser', 15: 'Leben an Land',
   16: 'Frieden, Gerechtigkeit und starke Institutionen', 17: 'Partnerschaften zur Erreichung der Ziele'
 };
+
+// Dimensionen nach dem SDG-Wedding-Cake (Stockholm Resilience Centre, Rockström und Sukhdev 2016).
+// SDG 17 (Partnerschaften) liegt quer über allen drei Ebenen.
+export const DIMENSIONEN = [
+  { id: 'oeko', name: 'ökologisch', lang: 'Biosphäre (ökologisch)', zeichen: '◆', sdg: [6, 13, 14, 15] },
+  { id: 'sozial', name: 'sozial', lang: 'Gesellschaft (sozial)', zeichen: '●', sdg: [1, 2, 3, 4, 5, 7, 11, 16] },
+  { id: 'oekon', name: 'ökonomisch', lang: 'Wirtschaft (ökonomisch)', zeichen: '▲', sdg: [8, 9, 10, 12] }
+];
+export const dimensionVon = (sdg) => DIMENSIONEN.find((d) => d.sdg.includes(sdg)) || null;
 
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ESC[c]);
@@ -51,14 +60,26 @@ export function sdgListe(nrs) {
     .join('')}</ul>`;
 }
 
+// SDGs eines Bezugs als kurze Zeile mit Dimension (Zeichen und Text, nicht nur Farbe).
+export function sdgKurz(nrs) {
+  if (!nrs?.length) return '';
+  return `<p class="bz-sdg"><span class="bz-sdg-l">SDG</span>${nrs
+    .map((n) => {
+      const d = dimensionVon(n);
+      return `<span class="bz-sdg-n" title="${esc(`SDG ${n}: ${SDG[n]}${d ? `, ${d.lang}` : ''}`)}"><span aria-hidden="true">${d ? d.zeichen : '✦'}</span> ${n}<span class="sr"> ${esc(SDG[n])}</span></span>`;
+    })
+    .join('')}</p>`;
+}
+
 // Bezug als Listeneintrag.
 // zusatz: weiteres HTML im Bezug, zum Beispiel die zugehörigen Unterrichtsideen.
 export function bezugHtml(b, zusatz = '') {
   const text = b.zitat ? `<q>${esc(b.text)}</q>` : esc(b.text);
-  return `<li class="bezug st-${b.stufe}">
+  return `<li class="bezug st-${b.stufe}"${b.sdg?.length ? ` data-sdg="${b.sdg.join(',')}"` : ''}>
     <div class="bz-kopf">${badge(b.stufe)}<strong>${esc(b.thema)}</strong></div>
     <p class="bz-text">${text}${b.zitat ? '' : ' <span class="sinn">(sinngemäß)</span>'}</p>
     ${b.anmerkung ? `<p class="klein bz-anm">${esc(b.anmerkung)}</p>` : ''}
+    ${sdgKurz(b.sdg)}
     ${b.fundstelle ? `<p class="fund">Fundstelle: ${b.url ? `<a href="${esc(b.url)}" rel="noopener">${esc(b.fundstelle)}</a>` : esc(b.fundstelle)}</p>` : ''}
     ${pruefHinweis(b.hinweis)}
     ${typeof zusatz === 'string' ? zusatz : ''}

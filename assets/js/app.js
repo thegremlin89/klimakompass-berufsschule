@@ -17,7 +17,7 @@ let letzteRoute = '';
 
 function route() {
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
-  const t = h.split('/').filter(Boolean);
+  const t = h.split('?')[0].split('/').filter(Boolean);
   if (t[0] === 'beruf' && t[1]) {
     if (t[2] === 'lf' && t[3]) return { ansicht: 'lf', id: t[1], nr: Number(t[3]) };
     if (t[2] === 'planung') return { ansicht: 'planung', id: t[1], jgst: t[3] || null };
@@ -98,7 +98,7 @@ async function render() {
   const h1 = main.querySelector('h1');
   const teil = { beruf: 'Verlauf', planung: 'Jahresplanung', faq: 'FAQ' }[r.ansicht];
   const fachName = r.fach && main.querySelector('.druck-beruf')?.textContent;
-  document.title = h1 && r.ansicht !== 'start' ? [teil, r.ansicht === 'faq' ? '' : h1.textContent.trim(), fachName, 'Klimakompass Berufsschule'].filter(Boolean).join(' | ') : 'Klimakompass Berufsschule';
+  document.title = h1 && r.ansicht !== 'start' ? [teil, r.ansicht === 'faq' ? '' : h1.textContent.trim(), fachName, 'BNE-Kompass Berufsschule'].filter(Boolean).join(' | ') : 'BNE-Kompass Berufsschule';
 }
 
 window.addEventListener('hashchange', render);

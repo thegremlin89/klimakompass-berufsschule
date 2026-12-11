@@ -1,17 +1,23 @@
-// FAQ: Aufbau und Bedienung des Klimakompasses als eigene Seite.
+// FAQ: Aufbau und Bedienung des BNE-Kompasses als eigene Seite.
 import { legende } from './hilfen.js';
 
 const FRAGEN = [
-  ['Was zeigt der Klimakompass?',
-    `<p>Der Klimakompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Klimaschutz, Umweltschutz und Nachhaltigkeit im Lehrplan eines Ausbildungsberufs verankert sind, in welcher Reihenfolge sie in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>`],
+  ['Was zeigt der BNE-Kompass?',
+    `<p>Der BNE-Kompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Bildung für nachhaltige Entwicklung im Lehrplan eines Ausbildungsberufs verankert ist, ökologisch, sozial und ökonomisch, zugeordnet zu den 17 Zielen für nachhaltige Entwicklung (SDGs). Er zeigt, in welcher Reihenfolge die Themen in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>`],
   ['Wie ist die Seite eines Berufs aufgebaut?',
     `<p>Unter der Beschreibung des Berufs stehen die Stundentafel und die lernfeldübergreifenden Bezüge aus den Vorbemerkungen der Lehrpläne und aus der Ausbildungsordnung. Darunter folgt der Verlauf der Ausbildung: Die Jahrgangsstufen stehen untereinander und lassen sich einzeln aufklappen. Darin sind die Lernfelder in der Reihenfolge des Lehrplans nach Unterrichtsfach geordnet.</p>
      <p>Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und zu jedem Bezug passende Unterrichtsideen. Mit den Knöpfen am Ende der Detailansicht lässt sich zum vorigen und zum nächsten Lernfeld blättern.</p>`],
   ['Was bedeuten die Farben?',
     `<p>Farbe und Bezeichnung geben die Art des Lehrplanbezugs an. Bei einem Lernfeld steht der stärkste Bezug, den es enthält. Die Bezeichnung steht immer zusätzlich zur Farbe.</p>
      ${legende()}`],
+  ['Was bedeutet Bildung für nachhaltige Entwicklung hier?',
+    `<p>Erfasst werden Lehrplanbezüge zu allen drei Dimensionen nachhaltiger Entwicklung: ökologisch (zum Beispiel Klima- und Umweltschutz, Ressourcen), sozial (zum Beispiel Gesundheit, Arbeitsschutz, Bildung, Gleichberechtigung, Frieden) und ökonomisch (zum Beispiel menschenwürdige Arbeit, Innovation, nachhaltiger Konsum). Jeder Bezug ist einem oder mehreren der 17 Ziele für nachhaltige Entwicklung (SDGs) zugeordnet.</p>
+     <p>Die Zuordnung der SDGs zu den Dimensionen folgt dem SDG-Wedding-Cake des Stockholm Resilience Centre (Rockström und Sukhdev, 2016): ökologisch (Biosphäre) SDG 6, 13, 14, 15; sozial (Gesellschaft) SDG 1, 2, 3, 4, 5, 7, 11, 16; ökonomisch (Wirtschaft) SDG 8, 9, 10, 12. SDG 17 gilt für alle Dimensionen. Nach diesem Modell gehören zum Beispiel Energie (SDG 7) zur sozialen und Konsum und Produktion (SDG 12) zur ökonomischen Dimension.</p>`],
+  ['Wie funktioniert der Filter?',
+    `<p>Auf der Seite eines Berufs oder Fachs lässt sich nach Dimension (ökologisch, sozial, ökonomisch) oder nach einzelnen SDGs filtern. Lernfelder und Module ohne Treffer werden blass dargestellt, die Reihenfolge der Ausbildung bleibt sichtbar. Die Jahrgangsstufen nennen die Zahl der Treffer. In der Detailansicht werden nur die passenden Bezüge angezeigt.</p>
+     <p>Der Filter steht in der Adresse der Seite. Ein gefilterter Link lässt sich weitergeben, und beim Drucken steht der aktive Filter auf dem Blatt.</p>`],
   ['Woher stammen die Inhalte?',
-    `<p>Grundlage sind ausschließlich die bayerischen Lehrpläne und Rahmenlehrpläne sowie die Ausbildungsordnungen der erfassten Berufe, für die Grundlagen aller Berufe außerdem die Bayerische Verfassung und das BayEUG. Jeder Bezug ist auf eine Stelle im jeweiligen Plan zurückgeführt (Lernfeld, Seite oder Wortlaut). Die verwendeten Pläne stehen bei jedem Beruf unter „Quellen“. Maßgeblich sind immer die Lehrpläne selbst.</p>`],
+    `<p>Grundlage sind ausschließlich die bayerischen Lehrpläne und Rahmenlehrpläne sowie die Ausbildungsordnungen der erfassten Berufe, für die Grundlagen aller Berufe außerdem die Bayerische Verfassung und das BayEUG. Die Zuordnung der SDGs zu den Dimensionen folgt dem SDG-Wedding-Cake. Jeder Bezug ist auf eine Stelle im jeweiligen Plan zurückgeführt (Lernfeld, Seite oder Wortlaut). Die verwendeten Pläne stehen bei jedem Beruf unter „Quellen“. Maßgeblich sind immer die Lehrpläne selbst.</p>`],
   ['Stehen die Unterrichtsideen im Lehrplan?',
     `<p>Nein. Die Unterrichtsideen sind Vorschläge. Sie knüpfen an einen Bezug im Lehrplan an und bauen im Verlauf der Ausbildung aufeinander auf. Jede Idee lässt sich als eigenes Blatt drucken.</p>`],
   ['Was lässt sich drucken?',
@@ -27,7 +33,7 @@ const FRAGEN = [
 export function faqAnsicht(main) {
   main.innerHTML = `<div class="wrap faq">
     <h1>Häufige Fragen</h1>
-    <p class="lead">Aufbau des Klimakompasses, Einstufung der Lehrplanbezüge und Hinweise zur Nutzung.</p>
+    <p class="lead">Aufbau des BNE-Kompasses, Einstufung der Lehrplanbezüge und Hinweise zur Nutzung.</p>
     <div class="faq-liste">
       ${FRAGEN.map(([f, a]) => `<details class="kasten">
         <summary><span class="sum-t">${f}</span></summary>

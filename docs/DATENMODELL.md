@@ -7,7 +7,7 @@ Alle Inhalte liegen als JSON in `data/`. Die Seite liest nur diese Dateien, desh
 - Grundlage sind die **Lehrplanrichtlinien (LPR)** des ISB. Sie übernehmen die Lernfelder des KMK-Rahmenlehrplans, ordnen sie aber **Unterrichtsfächern** zu (zum Beispiel Steuerungstechnik) und **Jahrgangsstufen** (10, 11, 12/13).
 - Ein Lernfeld kann auf **zwei Jahrgangsstufen verteilt** sein (beim Elektroniker für Betriebstechnik LF 9 und LF 10). Dann gibt es zwei Einträge mit gleicher `nr` und `teil: 1` bzw. `teil: 2`.
 - Die **Jahrgangsstufe 10** steht oft in einem eigenen Lehrplan für das ganze Berufsfeld. Fehlt er, werden die Lernfelder mit `"ausstehend": true` geführt.
-- Die Reihenfolge der Lernfelder innerhalb einer Jahrgangsstufe ist laut LPR nicht verbindlich. Die Reihenfolge im Array ist die empfohlene Reihenfolge für die Klimabildung.
+- Die Reihenfolge der Lernfelder innerhalb einer Jahrgangsstufe ist laut LPR nicht verbindlich. Die Reihenfolge im Array ist die empfohlene Reihenfolge.
 
 ## `data/berufe.json`: Verzeichnis
 
@@ -156,6 +156,10 @@ Für Fächer mit eigenem Lehrplan über alle Berufe (zuerst Politik und Gesellsc
 Ideen wie beim Lernfeld; `baut_auf` nennt Modulnummern als Text. Adressen: `#/fach/<id>` und `#/fach/<id>/modul/<nr>`.
 
 Felder mit `"geprueft": false` oder einem `hinweis` sind in der Oberfläche dezent als "noch zu prüfen" zu kennzeichnen.
+
+## Bezug: SDGs
+
+Jeder Bezug (in Lernfeldern, Modulen, `uebergreifend`, `rechtsgrundlagen`, `bildungsauftrag`) hat `"sdg": [8, 12]`, eine Liste der passenden Ziele für nachhaltige Entwicklung (1 bis 17). Der Filter auf den Seiten der Berufe und Fächer liest sie. Die Dimension (ökologisch, sozial, ökonomisch) wird nicht gespeichert, sondern über den SDG-Wedding-Cake aus `DIMENSIONEN` in `assets/js/hilfen.js` abgeleitet. Filteradresse: `#/beruf/<id>?sdg=8,10`.
 
 ## Prüfen
 

@@ -49,10 +49,15 @@ Geprüft gegen `quellen/elektroniker-betriebstechnik_lpr-bayern-2018.txt` und de
 ## Politik und Gesellschaft (Lehrplan Januar 2021)
 
 - Modultitel stehen mit Komma statt Gedankenstrich (Stilregel), zum Beispiel „Ausbildung, Gesellschaft, Politik“ für „Ausbildung – Gesellschaft – Politik“. Die Titel folgen der Strukturübersicht S. 15 bis 17; auf den Modulseiten weichen einzelne leicht ab (10.1.3 „Tarifvertragliche Regelungen …“).
-- 12.3.4 Migration und Integration: Bezug „Ursachen von Migration“ (indirekt). Der Plan nennt Umweltursachen dort nicht. Behalten oder streichen?
-- 10.2.1 Wandel der Arbeitswelt: Bezug „Technologischer Wandel im eigenen Beruf“ (indirekt) als einziger Anknüpfungspunkt in Jgst. 10. Passt das?
+- BNE-Erweiterung (Dezember 2026): soziale und ökonomische Bezüge in 10.1.1 bis 10.1.4, 10.2.2, 10.3.1, 10.5.2, 11.1.2, 11.1.6, 11.3.1, 11.4.3, 12.1.6, 12.3.1 bis 12.3.4 ergänzt. 12.3.4 jetzt direkt (SDG 10, 16). Bitte die SDG-Zuordnungen stichprobenartig prüfen.
+- Nicht aufgenommen, aber denkbar: 10.4.x Recht (SDG 16), 11.2.x Gemeinde, Föderalismus, Gesetzgebung, 11.5.x EU, 12.1.2 Verbraucherschutz und Verschuldung. Soll das dazu?
 - Nicht aufgenommen: 10.3.1 („Verantwortungsbewusstsein in der Nutzung der Ressourcen“ meint dort die Sozialversicherung).
-- Ideen: Beispiele wie Radwege, Grünflächen, Energieversorgung (11.4.3) oder Entsorgungsvorschriften (12.1.6) sind Vorschläge, nicht aus dem Plan.
+
+## Elektroniker/-in für Betriebstechnik und Jgst. 10: BNE-Erweiterung
+
+- Neu: Arbeitsschutz und Gefahren des elektrischen Stromes (LF 1), ergonomische Arbeitsplatzgestaltung (LF 4), Schutz gegen elektrischen Schlag und Unfallverhütung (LF 5), Arbeits- und Gesundheitsschutz bei der Prüfung (LF 6), Arbeitsschutz an automatisierten Anlagen (LF 11), Zusammenarbeit mit Menschen aus anderen Kulturkreisen (übergreifend, indirekt).
+- Übergreifende Bezüge erweitert: „ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte“ jetzt vollständig, Arbeitssicherheit und Gesundheitsschutz als durchgängiges Ziel.
+- Nicht aufgenommen: Datenschutz und Informationssicherheit (durchgängiges Ziel laut LPR S. 7), Brandschutz (LF 9). Gehört das für BNE dazu?
 
 ## Gemeinsam
 

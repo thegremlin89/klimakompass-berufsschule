@@ -86,6 +86,8 @@ function bezug(b, ort) {
   if (b.zitat !== undefined && typeof b.zitat !== 'boolean') F(ort, '"zitat" muss true oder false sein.');
   if (!istText(b.fundstelle)) F(ort, 'Feld "fundstelle" fehlt. Jeder Bezug braucht eine Stelle im Plan.');
   if (b.zitat && b.text && b.text.length > 300) W(ort, 'Zitat ist sehr lang. Zitate kurz halten.');
+  if (b.sdg === undefined) W(ort, 'hat kein "sdg" (Ziele für nachhaltige Entwicklung, für den Filter).');
+  else if (!Array.isArray(b.sdg) || !b.sdg.length || b.sdg.some((s) => !Number.isInteger(s) || s < 1 || s > 17)) F(ort, '"sdg" muss eine Liste von Zahlen 1 bis 17 sein.');
 }
 
 function idee(i, ort, nrs, reihenfolge, eigenePos) {

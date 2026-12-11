@@ -86,35 +86,47 @@
       ]
     }
   },
-  "einleitung": "Elektronikerinnen und Elektroniker für Betriebstechnik versorgen Anlagen mit Energie, bauen Antriebe ein, automatisieren Anlagen und halten sie in Stand. Bei diesen Tätigkeiten beeinflussen sie, wie viel Energie ein Betrieb verbraucht. Der Lehrplan nennt Umweltschutz als durchgängiges Ziel aller Lernfelder und verlangt in mehreren Lernfeldern ausdrücklich eine Bewertung nach ökologischen Aspekten. Die stärksten Ansatzpunkte sind die Energieversorgung (LF 5 und 10), Antriebe (LF 8 und 11), Gebäudetechnik mit Lastmanagement (LF 9) und das Abschlussprojekt (LF 12).",
+  "einleitung": "Elektronikerinnen und Elektroniker für Betriebstechnik versorgen Anlagen mit Energie, bauen Antriebe ein, automatisieren Anlagen und halten sie in Stand. Bei diesen Tätigkeiten beeinflussen sie, wie viel Energie ein Betrieb verbraucht. Der Lehrplan nennt Arbeitssicherheit, Gesundheits- und Umweltschutz als durchgängige Ziele aller Lernfelder und verlangt in mehreren Lernfeldern ausdrücklich eine Bewertung nach ökologischen Aspekten. Die stärksten Ansatzpunkte sind die Energieversorgung (LF 5 und 10), Antriebe (LF 8 und 11), Gebäudetechnik mit Lastmanagement (LF 9) und das Abschlussprojekt (LF 12).",
   "uebergreifend": [
     {
       "stufe": "explizit",
-      "thema": "Umweltschutz in allen Lernfeldern",
+      "thema": "Arbeitssicherheit, Gesundheits- und Umweltschutz in allen Lernfeldern",
       "text": "Kompetenzen in Arbeitssicherheit, Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder.",
       "zitat": false,
-      "fundstelle": "LPR S. 7, Berufsbezogene Vorbemerkungen"
+      "fundstelle": "LPR S. 7, Berufsbezogene Vorbemerkungen",
+      "sdg": [3, 8, 12]
     },
     {
       "stufe": "explizit",
-      "thema": "Ökologische Aspekte bei Planung und Durchführung",
-      "text": "Die Schülerinnen und Schüler beachten ökologische Aspekte und minimieren durch geeignete Materialien, verantwortungsbewusstes Handeln und Umweltschutzvorschriften die negativen Auswirkungen des Arbeitsprozesses auf die Umwelt.",
+      "thema": "Ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte",
+      "text": "Die Schülerinnen und Schüler beachten ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte und minimieren durch geeignete Materialien, verantwortungsbewusstes Handeln und Umweltschutzvorschriften die negativen Auswirkungen des Arbeitsprozesses auf die Umwelt.",
       "zitat": false,
-      "fundstelle": "LPR S. 8, Berufsbezogene Vorbemerkungen"
+      "fundstelle": "LPR S. 8, Berufsbezogene Vorbemerkungen",
+      "sdg": [3, 8, 12]
+    },
+    {
+      "stufe": "indirekt",
+      "thema": "Zusammenarbeit mit Menschen aus anderen Kulturkreisen",
+      "text": "Die Schülerinnen und Schüler arbeiten und kommunizieren inner- und außerbetrieblich sowie interdisziplinär mit anderen Personen, auch aus anderen Kulturkreisen, und arbeiten teamorientiert.",
+      "zitat": false,
+      "fundstelle": "LPR S. 8, Berufsbezogene Vorbemerkungen",
+      "sdg": [4, 10]
     },
     {
       "stufe": "explizit",
       "thema": "Nachhaltigkeit in der Ausbildungsordnung",
       "text": "Bei der Vermittlung ist der Nachhaltigkeitsaspekt zu berücksichtigen.",
       "zitat": true,
-      "fundstelle": "AO § 3 Abs. 2"
+      "fundstelle": "AO § 3 Abs. 2",
+      "sdg": [4, 12]
     },
     {
       "stufe": "explizit",
       "thema": "Kernqualifikation Umweltschutz",
       "text": "Umweltschutz ist eine der gemeinsamen Kernqualifikationen aller industriellen Elektroberufe, die während der gesamten Ausbildung vermittelt werden.",
       "zitat": false,
-      "fundstelle": "AO § 3 Abs. 2 Nr. 1 b in Verbindung mit § 11 Abs. 1 Nr. 4"
+      "fundstelle": "AO § 3 Abs. 2 Nr. 1 b in Verbindung mit § 11 Abs. 1 Nr. 4",
+      "sdg": [12]
     }
   ],
   "lernfelder": [
@@ -133,21 +145,32 @@
           "thema": "Energieversorgung ökologisch bewerten",
           "text": "Möglichkeiten der Elektroenergieversorgung werden nach funktionalen, ökonomischen und ökologischen Aspekten analysiert und klassifiziert.",
           "zitat": false,
-          "fundstelle": "LPR S. 10, Zielformulierung Absatz 1"
+          "fundstelle": "LPR S. 10, Zielformulierung Absatz 1",
+          "sdg": [7, 13]
         },
         {
           "stufe": "explizit",
           "thema": "Umweltverträglichkeit",
           "text": "Umweltverträglichkeit",
           "zitat": true,
-          "fundstelle": "LPR S. 10, Inhalte"
+          "fundstelle": "LPR S. 10, Inhalte",
+          "sdg": [12, 13]
         },
         {
           "stufe": "indirekt",
           "thema": "Netze und Spannungsebenen",
           "text": "Spannungsebenen, Wechsel- und Drehstromsystem und Netzsysteme bieten einen Anknüpfungspunkt für die Herkunft der elektrischen Energie und die Veränderung der Netze durch erneuerbare Energien.",
           "zitat": false,
-          "fundstelle": "LPR S. 10, Inhalte"
+          "fundstelle": "LPR S. 10, Inhalte",
+          "sdg": [7, 9]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Schutz gegen elektrischen Schlag, Arbeitsschutz und Unfallverhütung",
+          "text": "Die Schülerinnen und Schüler kontrollieren bei Errichtung, Inbetriebnahme und Instandhaltung die Einhaltung von Normen, Vorschriften und Regeln zum Schutz gegen elektrischen Schlag, zum Arbeitsschutz und zur Unfallverhütung.",
+          "zitat": false,
+          "fundstelle": "LPR S. 10, Zielformulierung Absatz 3",
+          "sdg": [3, 8]
         }
       ],
       "ideen": [
@@ -166,6 +189,15 @@
           "baut_auf": [],
           "sdg": [7],
           "zu": ["Netze und Spannungsebenen"]
+        },
+        {
+          "titel": "Schutzmaßnahmen in einer Werkstattinstallation prüfen",
+          "beschreibung": "Die Klasse prüft die Schutzmaßnahmen einer Werkstatt- oder Modellinstallation und dokumentiert die Ergebnisse in einem Prüfprotokoll. An einem Fallbeispiel, das die Lehrkraft vorgibt, erörtert sie, welche Folgen eine fehlende Prüfung für Beschäftigte und Betrieb haben kann.",
+          "dauer": "4 UE",
+          "baut_auf": [1],
+          "sdg": [3, 8],
+          "zu": ["Schutz gegen elektrischen Schlag, Arbeitsschutz und Unfallverhütung"],
+          "ziele": ["Schutzmaßnahmen prüfen und protokollieren", "Bedeutung der Prüfung für den Arbeitsschutz begründen"]
         }
       ]
     },
@@ -184,14 +216,24 @@
           "thema": "Umweltschutz bei Instandsetzung",
           "text": "Bei Änderung und Instandsetzung beachten die Schülerinnen und Schüler die Bestimmungen des Arbeits- und Umweltschutzes.",
           "zitat": false,
-          "fundstelle": "LPR S. 12, Zielformulierung Absatz 5"
+          "fundstelle": "LPR S. 12, Zielformulierung Absatz 5",
+          "sdg": [12]
         },
         {
           "stufe": "indirekt",
           "thema": "Instandsetzung und Ressourcenschonung",
           "text": "Instandsetzung von Geräten und Baugruppen ist ein Anknüpfungspunkt für Ressourcenschonung und Kreislaufwirtschaft.",
           "zitat": false,
-          "fundstelle": "LPR S. 12, Zielformulierung Absatz 1 und 4"
+          "fundstelle": "LPR S. 12, Zielformulierung Absatz 1 und 4",
+          "sdg": [12]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Arbeitsschutz und Gesundheitsschutz bei der Prüfung",
+          "text": "Der Plan nennt als Inhalte Arbeitsschutz und Gesundheitsschutz sowie Prüfvorschriften und Prüfprotokolle.",
+          "zitat": false,
+          "fundstelle": "LPR S. 12, Inhalte",
+          "sdg": [3, 8]
         }
       ],
       "ideen": [
@@ -202,6 +244,14 @@
           "baut_auf": [],
           "sdg": [12],
           "zu": ["Instandsetzung und Ressourcenschonung", "Umweltschutz bei Instandsetzung"]
+        },
+        {
+          "titel": "Prüfung ortsveränderlicher Geräte im Betrieb",
+          "beschreibung": "Die Klasse prüft ortsveränderliche elektrische Geräte aus der Schule nach den Prüfvorschriften und erstellt Prüfprotokolle. Sie stellt dar, wie die wiederkehrende Prüfung Beschäftigte schützt, und vergleicht das Vorgehen mit der Praxis in den Ausbildungsbetrieben.",
+          "dauer": "4 UE",
+          "baut_auf": [5],
+          "sdg": [3, 8],
+          "zu": ["Arbeitsschutz und Gesundheitsschutz bei der Prüfung"]
         }
       ]
     },
@@ -220,7 +270,8 @@
           "thema": "Energiesparfunktionen in Steuerungen",
           "text": "Das Anpassen von Steuerungen an veränderte Anforderungen und die Fehlersuche mit prozessbezogenen Daten erlauben es, Energiesparfunktionen wie Abschalten im Leerlauf als Anforderung aufzunehmen.",
           "zitat": false,
-          "fundstelle": "LPR S. 14, Zielformulierung Absatz 1, Inhalte"
+          "fundstelle": "LPR S. 14, Zielformulierung Absatz 1, Inhalte",
+          "sdg": [7, 12]
         }
       ],
       "ideen": [
@@ -249,21 +300,24 @@
           "thema": "Antriebe ökologisch auswählen",
           "text": "Geräte, Baugruppen und Schutzeinrichtungen werden unter funktionalen, ökonomischen und ökologischen Aspekten ausgewählt und dimensioniert.",
           "zitat": false,
-          "fundstelle": "LPR S. 15, Zielformulierung Absatz 3"
+          "fundstelle": "LPR S. 15, Zielformulierung Absatz 3",
+          "sdg": [7, 13]
         },
         {
           "stufe": "explizit",
           "thema": "Umweltschutz bei Antrieben",
           "text": "Bei Errichtung und Betrieb elektrischer Antriebe beachten die Schülerinnen und Schüler die Bestimmungen des Arbeits- und Umweltschutzes.",
           "zitat": false,
-          "fundstelle": "LPR S. 15, Zielformulierung Absatz 5"
+          "fundstelle": "LPR S. 15, Zielformulierung Absatz 5",
+          "sdg": [12]
         },
         {
           "stufe": "direkt",
           "thema": "Drehzahlsteuerung",
           "text": "Drehzahlsteuerung, Anlass- und Bremsverfahren sowie die Wahl der Maschine beeinflussen den Energiebedarf eines Antriebs.",
           "zitat": false,
-          "fundstelle": "LPR S. 15, Inhalte"
+          "fundstelle": "LPR S. 15, Inhalte",
+          "sdg": [7, 9]
         }
       ],
       "ideen": [
@@ -309,14 +363,16 @@
           "thema": "Umweltverträglichkeit von Entscheidungen",
           "text": "Die Schülerinnen und Schüler überprüfen ihre Entscheidungen auf Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit.",
           "zitat": false,
-          "fundstelle": "LPR S. 13, Zielformulierung Absatz 1"
+          "fundstelle": "LPR S. 13, Zielformulierung Absatz 1",
+          "sdg": [8, 12]
         },
         {
           "stufe": "direkt",
           "thema": "Beleuchtung",
           "text": "Die Inhalte nennen Licht- und Beleuchtungstechnik. Auswahl und Steuerung der Beleuchtung beeinflussen den Bedarf an elektrischer Energie in Gebäuden.",
           "zitat": false,
-          "fundstelle": "LPR S. 13, Inhalte"
+          "fundstelle": "LPR S. 13, Inhalte",
+          "sdg": [7, 11]
         }
       ],
       "ideen": [
@@ -347,14 +403,16 @@
           "thema": "Umweltschutzbestimmungen",
           "text": "Bei Montage und Installation berücksichtigen die Schülerinnen und Schüler insbesondere Sicherheitsregeln, Unfallverhütungsvorschriften und Umweltschutzbestimmungen.",
           "zitat": false,
-          "fundstelle": "LPR S. 11, Zielformulierung Absatz 2"
+          "fundstelle": "LPR S. 11, Zielformulierung Absatz 2",
+          "sdg": [12]
         },
         {
           "stufe": "explizit",
-          "thema": "Ökologische Bewertung der Arbeit",
+          "thema": "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit",
           "text": "Arbeitsabläufe und Arbeitsergebnisse werden nach ökonomischen, ökologischen und sicherheitstechnischen Aspekten kontrolliert und bewertet.",
           "zitat": false,
-          "fundstelle": "LPR S. 11, Zielformulierung Absatz 3"
+          "fundstelle": "LPR S. 11, Zielformulierung Absatz 3",
+          "sdg": [8, 12]
         }
       ],
       "ideen": [
@@ -364,7 +422,7 @@
           "dauer": "2 UE",
           "baut_auf": [2],
           "sdg": [12],
-          "zu": ["Ökologische Bewertung der Arbeit", "Umweltschutzbestimmungen"]
+          "zu": ["Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit", "Umweltschutzbestimmungen"]
         }
       ],
       "hinweis": "Kurzer Einstieg (12 Std.) in Jgst. 11, Schwerpunkt in Jgst. 12/13. Weitere Unterrichtsideen stehen bei Teil 2."
@@ -385,21 +443,24 @@
           "thema": "Umweltverträglichkeit von Entscheidungen",
           "text": "Die Schülerinnen und Schüler überprüfen ihre Entscheidungen auf Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit.",
           "zitat": false,
-          "fundstelle": "LPR S. 17, Zielformulierung Absatz 1"
+          "fundstelle": "LPR S. 17, Zielformulierung Absatz 1",
+          "sdg": [8, 12]
         },
         {
           "stufe": "direkt",
           "thema": "Lastmanagement",
           "text": "Lastmanagement",
           "zitat": true,
-          "fundstelle": "LPR S. 17, Inhalte"
+          "fundstelle": "LPR S. 17, Inhalte",
+          "sdg": [7, 11]
         },
         {
           "stufe": "direkt",
           "thema": "Gebäudesystemtechnik und Visualisierung",
           "text": "Gebäudesystemtechnik mit Visualisierung stellt Verbräuche dar und ermöglicht eine bedarfsgerechte Steuerung von Beleuchtung, Heizung und weiteren Verbrauchern.",
           "zitat": false,
-          "fundstelle": "LPR S. 17, Inhalte"
+          "fundstelle": "LPR S. 17, Inhalte",
+          "sdg": [7, 11]
         }
       ],
       "ideen": [
@@ -438,42 +499,48 @@
           "thema": "Umweltschutzbestimmungen",
           "text": "Bei Montage und Installation berücksichtigen die Schülerinnen und Schüler insbesondere Sicherheitsregeln, Unfallverhütungsvorschriften und Umweltschutzbestimmungen.",
           "zitat": false,
-          "fundstelle": "LPR S. 16, Zielformulierung Absatz 2"
+          "fundstelle": "LPR S. 16, Zielformulierung Absatz 2",
+          "sdg": [12]
         },
         {
           "stufe": "explizit",
-          "thema": "Ökologische Bewertung der Arbeit",
+          "thema": "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit",
           "text": "Arbeitsabläufe und Arbeitsergebnisse werden nach ökonomischen, ökologischen und sicherheitstechnischen Aspekten kontrolliert und bewertet.",
           "zitat": false,
-          "fundstelle": "LPR S. 16, Zielformulierung Absatz 3"
+          "fundstelle": "LPR S. 16, Zielformulierung Absatz 3",
+          "sdg": [8, 12]
         },
         {
           "stufe": "explizit",
           "thema": "Recycling und Entsorgung",
           "text": "Recycling und Entsorgung",
           "zitat": true,
-          "fundstelle": "LPR S. 16, Inhalte"
+          "fundstelle": "LPR S. 16, Inhalte",
+          "sdg": [12]
         },
         {
           "stufe": "direkt",
           "thema": "Dezentrale und intelligente Energieversorgung",
           "text": "Dezentrale und intelligente Energieversorgungssysteme",
           "zitat": true,
-          "fundstelle": "LPR S. 16, Inhalte"
+          "fundstelle": "LPR S. 16, Inhalte",
+          "sdg": [7, 13]
         },
         {
           "stufe": "direkt",
           "thema": "Kompensation",
           "text": "Blindleistungskompensation senkt Leitungsverluste und entlastet das Netz.",
           "zitat": false,
-          "fundstelle": "LPR S. 16, Inhalte"
+          "fundstelle": "LPR S. 16, Inhalte",
+          "sdg": [7, 9]
         },
         {
           "stufe": "indirekt",
           "thema": "Messwerterfassung",
           "text": "Messwert- und Datenerfassung, Verarbeitung und Auswertung sind die Grundlage für ein Energiemonitoring.",
           "zitat": false,
-          "fundstelle": "LPR S. 16, Inhalte"
+          "fundstelle": "LPR S. 16, Inhalte",
+          "sdg": [7, 9]
         }
       ],
       "ideen": [
@@ -483,7 +550,10 @@
           "dauer": "8 UE",
           "baut_auf": [5],
           "sdg": [7, 13],
-          "zu": ["Dezentrale und intelligente Energieversorgung", "Ökologische Bewertung der Arbeit"]
+          "zu": [
+            "Dezentrale und intelligente Energieversorgung",
+            "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit"
+          ]
         },
         {
           "titel": "Blindleistungskompensation bewerten",
@@ -491,7 +561,11 @@
           "dauer": "3 UE",
           "baut_auf": [8],
           "sdg": [7, 9],
-          "zu": ["Kompensation", "Messwerterfassung", "Ökologische Bewertung der Arbeit"]
+          "zu": [
+            "Kompensation",
+            "Messwerterfassung",
+            "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit"
+          ]
         },
         {
           "titel": "Entsorgungskonzept für eine Schaltanlage",
@@ -519,21 +593,32 @@
           "thema": "Umrichtergespeiste Antriebe",
           "text": "Umrichtergespeiste Antriebe ermöglichen es, die Leistung von Antrieben an den tatsächlichen Bedarf anzupassen.",
           "zitat": false,
-          "fundstelle": "LPR S. 19, Inhalte"
+          "fundstelle": "LPR S. 19, Inhalte",
+          "sdg": [7, 9]
         },
         {
           "stufe": "direkt",
           "thema": "Datenanalyse",
           "text": "Datennutzung, Datenanalyse und Datenverarbeitung ermöglichen es, Energieverbräuche einer Anlage zu erfassen und zu optimieren.",
           "zitat": false,
-          "fundstelle": "LPR S. 19, Inhalte"
+          "fundstelle": "LPR S. 19, Inhalte",
+          "sdg": [9]
         },
         {
           "stufe": "indirekt",
           "thema": "Kontinuierliche Verbesserung",
           "text": "Der kontinuierliche Verbesserungsprozess lässt sich mit Energiekennzahlen als Ziel verbinden.",
           "zitat": false,
-          "fundstelle": "LPR S. 19, Inhalte"
+          "fundstelle": "LPR S. 19, Inhalte",
+          "sdg": [9, 12]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Arbeitsschutz an automatisierten Anlagen",
+          "text": "Die Schülerinnen und Schüler wenden Normen, Vorschriften und Regeln für Errichtung und Betrieb automatisierter Anlagen sowie Bestimmungen des Arbeitsschutzes an und dokumentieren deren Einhaltung.",
+          "zitat": false,
+          "fundstelle": "LPR S. 18, Zielformulierung",
+          "sdg": [3, 8]
         }
       ],
       "ideen": [
@@ -552,6 +637,14 @@
           "baut_auf": [7, 10],
           "sdg": [9, 12],
           "zu": ["Kontinuierliche Verbesserung", "Datenanalyse"]
+        },
+        {
+          "titel": "Sicherheitsfunktionen einer automatisierten Anlage dokumentieren",
+          "beschreibung": "Die Klasse untersucht eine automatisierte Anlage aus Schule oder Betrieb auf Sicherheitsfunktionen wie Not-Halt, Schutztüren und Lichtvorhänge. Sie dokumentiert deren Funktion und Prüfung und erläutert, wie sie Beschäftigte bei Betrieb und Instandhaltung schützen.",
+          "dauer": "3 UE",
+          "baut_auf": [7, 8],
+          "sdg": [3, 8],
+          "zu": ["Arbeitsschutz an automatisierten Anlagen"]
         }
       ],
       "hinweis": "Kein ausdrücklicher Umweltbezug in der Zielformulierung. Die Einstufung als direkt beruht auf den Inhalten Umrichter und Datenanalyse."
@@ -571,14 +664,16 @@
           "thema": "Recycling und Umweltverträglichkeit im Projekt",
           "text": "Die Schülerinnen und Schüler beachten bei der Projektrealisierung Recyclingmöglichkeiten und Umweltverträglichkeiten.",
           "zitat": false,
-          "fundstelle": "LPR S. 20, Zielformulierung Absatz 3"
+          "fundstelle": "LPR S. 20, Zielformulierung Absatz 3",
+          "sdg": [12]
         },
         {
           "stufe": "indirekt",
           "thema": "Anlagen- und Produktgestaltung",
           "text": "Anlagen- und Produktgestaltung sowie Wirtschaftlichkeit sind Anknüpfungspunkte für Ökodesign und Lebenszyklusdenken.",
           "zitat": false,
-          "fundstelle": "LPR S. 20, Inhalte"
+          "fundstelle": "LPR S. 20, Inhalte",
+          "sdg": [9, 12]
         }
       ],
       "ideen": [
@@ -607,14 +702,16 @@
           "thema": "Instandhaltungskonzepte",
           "text": "Instandhaltungskonzepte bestimmen, wie lange Anlagen effizient laufen und wann sie ersetzt werden.",
           "zitat": false,
-          "fundstelle": "LPR S. 21, Inhalte"
+          "fundstelle": "LPR S. 21, Inhalte",
+          "sdg": [9, 12]
         },
         {
           "stufe": "indirekt",
           "thema": "Kundenberatung",
           "text": "Bei Kundenberatung und Einweisung in veränderte Anlagen können Energiesparmöglichkeiten vermittelt werden.",
           "zitat": false,
-          "fundstelle": "LPR S. 21, Zielformulierung Absatz 3, Inhalte"
+          "fundstelle": "LPR S. 21, Zielformulierung Absatz 3, Inhalte",
+          "sdg": [7, 12]
         }
       ],
       "ideen": [

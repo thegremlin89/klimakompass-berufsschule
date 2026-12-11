@@ -1,8 +1,12 @@
 // Verlaufsansicht eines Berufs: Jahrgangsstufen als Spalten, Lernfelder nach Fach gruppiert.
 import { beruf, lfTeile } from './daten.js';
+import { filterPanel, filterVerbinden } from './filter.js';
 import { esc, badge, bezugHtml, legende, lfStufe, pruefHinweis, staerkste, zahl, STUFE_INFO, druckeAnsicht } from './hilfen.js';
 
 const stundentafelForm = { wert: 'teilzeit' };
+// Alle SDGs der Bezüge eines Eintrags (für den Filter).
+const sdgAttr = (bezuege) => [...new Set((bezuege || []).flatMap((x) => x.sdg || []))].join(',');
+
 
 export function nichtGefunden(main, id) {
   main.innerHTML = `<div class="wrap"><h1>Beruf nicht gefunden</h1><p>Zu „${esc(id)}“ gibt es noch keine Daten.</p><p><a href="#/">Zur Berufsauswahl</a></p></div>`;
@@ -30,7 +34,7 @@ function lfKarte(b, lf) {
   const fuss = [];
   if (lf.stunden) fuss.push(`${lf.stunden} Std.`);
   if (ideen) fuss.push(`${ideen} ${ideen === 1 ? 'Idee' : 'Ideen'}`);
-  return `<li class="lfk st-${st}${lf.teil ? ' geteilt' : ''}" data-nr="${lf.nr}">
+  return `<li class="lfk st-${st}${lf.teil ? ' geteilt' : ''}" data-nr="${lf.nr}" data-sdg="${sdgAttr(lf.bezuege)}">
     <a href="#/beruf/${esc(b.id)}/lf/${lf.nr}">
       <span class="lfk-nr">LF ${lf.nr}</span>
       <span class="lfk-titel">${esc(lf.titel)}</span>
@@ -57,7 +61,7 @@ function spalte(b, j) {
   return `<details class="spalte">
     <summary class="sp-kopf">
       <h3>${esc(j.name)}</h3>
-      <span class="sp-zeile">${esc(j.ausbildungsjahr || '')}${stunden ? ` · ${stunden} Std.` : ''}${anzahl ? ` · ${anzahl} ${anzahl === 1 ? 'Lernfeldeintrag' : 'Lernfeldeinträge'}` : ''}</span>
+      <span class="sp-zeile">${esc(j.ausbildungsjahr || '')}${stunden ? ` · ${stunden} Std.` : ''}${anzahl ? ` · ${anzahl} ${anzahl === 1 ? 'Lernfeldeintrag' : 'Lernfeldeinträge'}` : ''}<span class="sp-treffer"></span></span>
     </summary>
     ${j.hinweis ? `<p class="sp-hinweis">${esc(j.hinweis)}</p>` : ''}
     ${gruppen.length ? gruppen.map((g) => `<div class="fachgruppe">
@@ -197,6 +201,7 @@ export async function berufAnsicht(main, r) {
         <details class="leg-mini noprint"><summary>Erläuterung der Farben</summary>${legende()}</details>
       </div>
       ${berufsstreifen(b)}
+      ${filterPanel('Lernfeldeinträgen')}
       <p class="klein noprint">Jede Jahrgangsstufe lässt sich aufklappen. Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und druckbare Unterrichtsideen.</p>
       <div class="spalten" style="--n:${b.jahrgangsstufen.length}">
         ${b.jahrgangsstufen.map((j) => spalte(b, j)).join('')}
@@ -225,4 +230,5 @@ export async function berufAnsicht(main, r) {
   });
 
   main.querySelector('#drucken').addEventListener('click', () => druckeAnsicht(main));
+  filterVerbinden(main);
 }
