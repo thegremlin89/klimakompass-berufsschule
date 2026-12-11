@@ -6,6 +6,16 @@ import { nichtGefunden } from './ansicht-beruf.js';
 
 const lfTitel = (b, nr) => b.lernfelder.find((x) => x.nr === nr)?.titel || '';
 const lfLink = (b, nr, zusatz = '') => `<a href="#/beruf/${esc(b.id)}/lf/${nr}">LF ${nr}${zusatz}</a>`;
+// Blätterknopf zum vorherigen oder nächsten Lernfeld (Pfeil, Nummer, Titel; Titel auf schmalen Bildschirmen ausgeblendet).
+function blattLink(b, nr, rel) {
+  const vor = rel === 'prev';
+  const art = vor ? 'Vorheriges Lernfeld' : 'Nächstes Lernfeld';
+  return `<a href="#/beruf/${esc(b.id)}/lf/${nr}" rel="${rel}" class="${vor ? 'zurueck' : 'weiter'}" aria-label="${esc(`${art}: LF ${nr} ${lfTitel(b, nr)}`)}">
+    <span class="bl-pfeil" aria-hidden="true">${vor ? '←' : '→'}</span>
+    <span class="bl-text"><span class="bl-art">${art}</span><span class="bl-lf">LF ${nr}</span><span class="bl-titel">${esc(lfTitel(b, nr))}</span></span>
+  </a>`;
+}
+
 const fachName = (b, id) => b.faecher.find((f) => f.id === id)?.name || '';
 const jgName = (b, id) => b.jahrgangsstufen.find((j) => j.id === id)?.name || `Jgst. ${id}`;
 
@@ -168,8 +178,8 @@ export async function lernfeldAnsicht(main, r) {
     ${spaet.length ? `<section class="spaeter"><h2>Wird später aufgegriffen</h2><ul>${spaet.map((s) => `<li>${lfLink(b, s.lf.nr, s.lf.teil ? ` (Teil ${s.lf.teil})` : '')}: ${esc(s.idee.titel)}</li>`).join('')}</ul></section>` : ''}
     <p class="druck-only bl-fuss">Klimakompass Berufsschule. Unterrichtsideen sind Vorschläge und nicht Teil des Lehrplans. Gedruckt am ${heute()}.</p>
     <nav class="blaettern noprint" aria-label="Lernfelder blättern">
-      ${vor != null ? `<a href="#/beruf/${esc(b.id)}/lf/${vor}" rel="prev"><span>Vorheriges Lernfeld</span>LF ${vor}: ${esc(lfTitel(b, vor))}</a>` : '<span></span>'}
-      ${nach != null ? `<a href="#/beruf/${esc(b.id)}/lf/${nach}" rel="next" class="nach"><span>Nächstes Lernfeld</span>LF ${nach}: ${esc(lfTitel(b, nach))}</a>` : '<span></span>'}
+      ${vor != null ? blattLink(b, vor, 'prev') : '<span></span>'}
+      ${nach != null ? blattLink(b, nach, 'next') : '<span></span>'}
     </nav>
     <p class="noprint"><a href="#/beruf/${esc(b.id)}">Zurück zum Verlauf: ${esc(b.name)}</a></p>
   </div>`;

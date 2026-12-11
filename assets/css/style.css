@@ -327,11 +327,15 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .spaeter { margin-top: 30px; }
 .spaeter ul { padding-left: 20px; }
 .blaettern { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 36px 0 14px; }
-.blaettern a { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--ink); font-weight: 600; min-height: 64px; }
-.blaettern a:hover { border-color: var(--ink); }
-.blaettern a span { font-size: 13px; color: var(--mute); font-weight: 400; }
-.blaettern .nach { text-align: right; }
-@media screen and (max-width: 560px) { .blaettern { grid-template-columns: 1fr; } .blaettern .nach { text-align: left; } }
+.blaettern a { --bl: color-mix(in srgb, var(--ex) 12%, var(--card)); display: flex; align-items: center; gap: 12px; padding: 12px 16px; border: 1.5px solid color-mix(in srgb, var(--ex) 45%, var(--line)); border-radius: 10px; background: var(--bl); text-decoration: none; color: var(--ink); min-height: 64px; }
+.blaettern a:hover { border-color: var(--ex); background: color-mix(in srgb, var(--ex) 20%, var(--card)); }
+.blaettern .weiter { flex-direction: row-reverse; text-align: right; }
+.bl-pfeil { flex: 0 0 auto; font-size: 26px; line-height: 1; font-weight: 700; color: var(--ex); }
+.bl-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.bl-art { font-size: 13px; color: var(--mute); }
+.bl-lf { font-weight: 700; font-size: 17px; }
+.bl-titel { font-weight: 600; font-size: 15px; line-height: 1.35; }
+@media screen and (max-width: 560px) { .bl-titel { display: none; } .blaettern a { padding: 10px 12px; gap: 10px; } }
 
 /* Jahresplanung */
 .reiter { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 18px; }
