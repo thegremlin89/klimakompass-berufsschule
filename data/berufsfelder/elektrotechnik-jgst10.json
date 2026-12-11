@@ -81,7 +81,7 @@
       "ideen": [
         {
           "titel": "Leistungsaufnahme von Geräten messen",
-          "beschreibung": "Die Klasse misst Spannung, Strom und Leistungsaufnahme ausgewählter Geräte im Betrieb und im Bereitschaftsbetrieb und hält die Werte in einem Messprotokoll fest. Die Messwerte dienen in LF 2 als Grundlage für die Ermittlung des Energiebedarfs.",
+          "beschreibung": "Die Klasse misst Spannung, Stromstärke und Leistungsaufnahme ausgewählter Geräte im Betrieb und im Bereitschaftsbetrieb und hält die Werte in einem Messprotokoll fest. Die Messwerte dienen in LF 2 als Grundlage für die Ermittlung des Energiebedarfs.",
           "dauer": "3 UE",
           "baut_auf": [],
           "sdg": [7, 12]

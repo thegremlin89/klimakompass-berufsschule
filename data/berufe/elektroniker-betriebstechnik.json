@@ -152,7 +152,7 @@
       ],
       "ideen": [
         {
-          "titel": "Strommix und CO₂-Emissionen je Kilowattstunde",
+          "titel": "Erzeugungsmix und CO₂-Emissionen je Kilowattstunde",
           "beschreibung": "Die Klasse vergleicht Kraftwerksarten nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) und berechnet, wie viel CO₂ der Jahresverbrauch einer Maschine aus dem Ausbildungsbetrieb verursacht. Das Ergebnis dient als Bezugsgröße für alle späteren Lernfelder.",
           "dauer": "4 UE",
           "baut_auf": [],
@@ -160,7 +160,7 @@
         },
         {
           "titel": "Spannungsebenen und Einspeisung erneuerbarer Energien",
-          "beschreibung": "Die Spannungsebenen werden als Weg des Stroms dargestellt, ergänzt um Einspeisepunkte für Wind und Photovoltaik. Daran lässt sich erläutern, dass Energie in heutigen Netzen in beide Richtungen fließt.",
+          "beschreibung": "Die Spannungsebenen werden als Übertragungsweg der elektrischen Energie dargestellt, ergänzt um Einspeisepunkte für Wind und Photovoltaik. Daran lässt sich erläutern, dass Energie in heutigen Netzen in beide Richtungen fließt.",
           "dauer": "2 UE",
           "baut_auf": [],
           "sdg": [7]
@@ -265,7 +265,7 @@
       "ideen": [
         {
           "titel": "Lebenszykluskosten eines Motors",
-          "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffung gegen Stromkosten und CO₂. Die Klasse ermittelt, welchen Anteil Anschaffung und Energiekosten an den Gesamtkosten haben.",
+          "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffungskosten gegen Energiekosten und CO₂-Emissionen. Die Klasse ermittelt, welchen Anteil Anschaffung und Energiekosten an den Gesamtkosten haben.",
           "dauer": "3 UE",
           "baut_auf": [5],
           "sdg": [7, 9, 13]
@@ -300,7 +300,7 @@
         {
           "stufe": "direkt",
           "thema": "Beleuchtung",
-          "text": "Die Inhalte nennen Licht- und Beleuchtungstechnik. Auswahl und Steuerung der Beleuchtung beeinflussen den Stromverbrauch von Gebäuden.",
+          "text": "Die Inhalte nennen Licht- und Beleuchtungstechnik. Auswahl und Steuerung der Beleuchtung beeinflussen den Bedarf an elektrischer Energie in Gebäuden.",
           "zitat": false,
           "fundstelle": "LPR S. 13, Inhalte"
         }
