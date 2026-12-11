@@ -73,6 +73,21 @@ export function legende() {
 // Zahlen deutsch formatieren (1,5 statt 1.5).
 export const zahl = (n) => (n == null ? '' : String(n).replace('.', ','));
 
+// Druckt und räumt danach auf. Am Computer wartet window.print(), bis der Druckdialog
+// geschlossen ist. Auf Mobilgeräten (iOS, Android) kehrt es sofort zurück, und "afterprint"
+// kommt zu früh: Würde dann sofort aufgeräumt, druckt das Gerät die falsche Ansicht.
+// Deshalb wird dort erst bei der nächsten Bedienung der Seite aufgeräumt.
+function druckenUndAufraeumen(aufraeumen) {
+  const start = performance.now();
+  window.print();
+  if (performance.now() - start > 500) return aufraeumen();
+  const einmal = () => {
+    ['pointerdown', 'keydown', 'hashchange'].forEach((t) => window.removeEventListener(t, einmal, true));
+    aufraeumen();
+  };
+  ['pointerdown', 'keydown', 'hashchange'].forEach((t) => window.addEventListener(t, einmal, true));
+}
+
 // Druckt ein eigenes Blatt (zum Beispiel eine Unterrichtsidee), ohne die übrige Seite.
 export function druckeBlatt(html) {
   document.getElementById('druckblatt')?.remove();
@@ -81,21 +96,18 @@ export function druckeBlatt(html) {
   el.innerHTML = html;
   document.body.append(el);
   document.body.classList.add('druck-blatt');
-  const aufraeumen = () => {
+  druckenUndAufraeumen(() => {
+    if (!el.isConnected) return; // inzwischen durch ein neues Blatt ersetzt
     document.body.classList.remove('druck-blatt');
     el.remove();
-    window.removeEventListener('afterprint', aufraeumen);
-  };
-  window.addEventListener('afterprint', aufraeumen);
-  window.print();
+  });
 }
 
 // Druckt die aktuelle Ansicht mit allen aufgeklappten Abschnitten.
 export function druckeAnsicht(wurzel) {
   const zustand = [...wurzel.querySelectorAll('details')].map((d) => [d, d.open]);
   zustand.forEach(([d]) => (d.open = true));
-  window.print();
-  zustand.forEach(([d, o]) => (d.open = o));
+  druckenUndAufraeumen(() => zustand.forEach(([d, o]) => (d.open = o)));
 }
 
 export const heute = () => new Date().toLocaleDateString('de-DE');

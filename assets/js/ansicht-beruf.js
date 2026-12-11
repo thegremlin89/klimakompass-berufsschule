@@ -1,6 +1,6 @@
 // Verlaufsansicht eines Berufs: Jahrgangsstufen als Spalten, Lernfelder nach Fach gruppiert.
 import { beruf, gemeinsam, lfTeile } from './daten.js';
-import { esc, badge, bezugHtml, legende, lfStufe, pruefHinweis, staerkste, zahl, STUFE_INFO } from './hilfen.js';
+import { esc, badge, bezugHtml, legende, lfStufe, pruefHinweis, staerkste, zahl, STUFE_INFO, druckeAnsicht } from './hilfen.js';
 
 const stundentafelForm = { wert: 'teilzeit' };
 
@@ -225,10 +225,5 @@ export async function berufAnsicht(main, r) {
     li.addEventListener('focusout', () => an(false));
   });
 
-  main.querySelector('#drucken').addEventListener('click', () => {
-    const offen = [...main.querySelectorAll('details')].map((d) => [d, d.open]);
-    offen.forEach(([d]) => (d.open = true));
-    window.print();
-    offen.forEach(([d, o]) => (d.open = o));
-  });
+  main.querySelector('#drucken').addEventListener('click', () => druckeAnsicht(main));
 }
