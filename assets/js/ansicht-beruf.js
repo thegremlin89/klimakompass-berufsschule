@@ -133,33 +133,24 @@ function stundentafel(t, gs) {
   </details>`;
 }
 
-// Grundlagen für alle Berufe (Startseite).
+// Für alle Berufe (Startseite): allgemeinbildende Fächer als Karten wie die Berufe, darunter die Rechtsgrundlagen.
 export function gemeinsamHtml(g) {
-  const sbp = g.standardberufsbildposition;
   const recht = g.rechtsgrundlagen || [];
-  const kasten = (titel, unter, inhalt) => `<details class="kasten">
-    <summary><span class="sum-t">${titel}</span><span class="sum-s">${unter}</span></summary>
-    ${inhalt}
-  </details>`;
+  const karte = (f) => {
+    const inhalt = `<span class="bk-feld">Allgemeinbildendes Fach</span>
+      <strong>${esc(f.fach)}</strong>
+      ${f.datei ? (f.hinweis ? `<span class="bk-hinweis">${esc(f.hinweis)}</span>` : '') : '<span class="status status-geplant">Lehrplan folgt</span>'}`;
+    return f.datei
+      ? `<li class="bkarte"><a href="#/fach/${esc(f.id)}">${inhalt}<span class="pfeil" aria-hidden="true">→</span></a></li>`
+      : `<li class="bkarte aus"><div>${inhalt}</div></li>`;
+  };
   return `<section class="gemeinsam" id="alle-berufe" aria-labelledby="h-gem">
     <h2 id="h-gem">Für alle Berufe</h2>
-    <div class="gem-liste">
-      ${recht.length ? kasten('Rechtsgrundlagen in Bayern', `Bayerische Verfassung und Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen ${badge(staerkste(recht))}`,
-        `<ul class="bezuege">${recht.map((x) => bezugHtml(x)).join('')}</ul>`) : ''}
-      ${g.bildungsauftrag ? kasten('Bildungsauftrag der Berufsschule', `Einführung der Lehrplanrichtlinien ${badge(g.bildungsauftrag.stufe)}`,
-        `<ul class="bezuege">${bezugHtml({ thema: 'Ökologische Verantwortung', ...g.bildungsauftrag })}</ul>`) : ''}
-      ${sbp ? kasten(`Standardberufsbildposition „${esc(sbp.titel)}“`, 'Lernziele in neu geordneten Ausbildungsordnungen',
-        `<p class="klein">${esc(sbp.gilt_fuer || '')}</p>
-        <ol class="lernziele">${sbp.lernziele.map((z) => `<li>${esc(z)}</li>`).join('')}</ol>
-        ${sbp.quelle?.titel ? `<p class="fund">Quelle: ${esc(sbp.quelle.titel)}</p>` : ''}
-        ${sbp.geprueft === false || sbp.hinweis ? pruefHinweis(sbp.hinweis || 'Wortlaut noch nicht geprüft.') : ''}`) : ''}
-      ${kasten('Allgemeinbildende Fächer', 'Politik und Gesellschaft, Deutsch, Religionslehre, Ethik, Sport',
-        `<ul class="allg">${(g.allgemeinbildung || []).map((f) => `<li>
-          <div class="allg-kopf"><strong>${f.datei ? `<a href="#/fach/${esc(f.id)}">${esc(f.fach)}</a>` : esc(f.fach)}</strong>${f.bezuege?.length ? badge(staerkste(f.bezuege)) : ''}</div>
-          ${f.bezuege?.length ? `<ul class="bezuege">${f.bezuege.map((x) => bezugHtml(x)).join('')}</ul>` : ''}
-          ${f.hinweis ? `<p class="klein">${esc(f.hinweis)}${f.datei ? ` <a href="#/fach/${esc(f.id)}">Module, Bezüge und Unterrichtsideen</a>` : ''}</p>` : ''}
-        </li>`).join('')}</ul>`)}
-    </div>
+    <ul class="bliste">${(g.allgemeinbildung || []).map(karte).join('')}</ul>
+    ${recht.length ? `<details class="kasten gem-recht">
+      <summary><span class="sum-t">Rechtsgrundlagen in Bayern</span><span class="sum-s">Bayerische Verfassung und Bayerisches Gesetz über das Erziehungs- und Unterrichtswesen ${badge(staerkste(recht))}</span></summary>
+      <ul class="bezuege">${recht.map((x) => bezugHtml(x)).join('')}</ul>
+    </details>` : ''}
   </section>`;
 }
 

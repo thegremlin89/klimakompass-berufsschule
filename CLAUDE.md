@@ -54,7 +54,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 - **Jeder Bezug erhält `sdg`** (ein oder mehrere SDGs). Daraus ergibt sich die Dimension für den Filter automatisch.
 - Zitate aus dem Plan kurz halten und als Zitat kennzeichnen, sonst sinngemäß wiedergeben.
 - **Chronologie**: Lernfelder in der Reihenfolge des Rahmenlehrplans, gruppiert nach Ausbildungsjahr bzw. Jahrgangsstufe (in Bayern meist 10 bis 12 oder 13). Unterrichtsideen bauen aufeinander auf und verweisen auf frühere Lernfelder.
-- Die Standardberufsbildposition **"Umweltschutz und Nachhaltigkeit"** (in allen seit August 2021 neu geordneten oder modernisierten Ausbildungsordnungen) und die allgemeinbildenden Fächer (Deutsch, Politik und Gesellschaft, Religionslehre bzw. Ethik, Sport) stehen einmal in `data/gemeinsam.json` und werden auf der Startseite unter „Für alle Berufe“ angezeigt (der Verlauf jedes Berufs verweist darauf).
+- Die Standardberufsbildposition **"Umweltschutz und Nachhaltigkeit"** (in allen seit August 2021 neu geordneten oder modernisierten Ausbildungsordnungen) und die allgemeinbildenden Fächer (Deutsch, Politik und Gesellschaft, Religionslehre bzw. Ethik, Sport) stehen einmal in `data/gemeinsam.json`. Auf der Startseite unter „Für alle Berufe“ erscheinen die allgemeinbildenden Fächer als Karten (wie die Berufe) und die Rechtsgrundlagen. Bildungsauftrag und Standardberufsbildposition bleiben in den Daten, werden aber seit Dezember 2026 auf Wunsch von Simon nicht angezeigt.
 - SDGs nur zuordnen, wenn sie wirklich passen. Lieber ein treffendes SDG als viele.
 - Bei Unsicherheit im Feld `hinweis` vermerken und Simon fragen, statt zu raten.
 

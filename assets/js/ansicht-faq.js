@@ -27,7 +27,7 @@ const FRAGEN = [
   ['Wo werden Jahresplanung und Merkliste gespeichert?',
     `<p>Nur im Browser auf dem verwendeten Gerät (localStorage). Es wird nichts übertragen. „Planung leeren“ und „Liste leeren“ entfernen die Einträge wieder. Einzelheiten stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>`],
   ['Was gilt für alle Berufe?',
-    `<p>Rechtsgrundlagen in Bayern, der Bildungsauftrag der Berufsschule, die Standardberufsbildposition „Umweltschutz und Nachhaltigkeit“ und die allgemeinbildenden Fächer stehen einmal auf der Startseite unter <a href="#/?abschnitt=alle-berufe">Für alle Berufe</a>.</p>`],
+    `<p>Die allgemeinbildenden Fächer (Politik und Gesellschaft, Deutsch, Religionslehre, Ethik, Sport) und die Rechtsgrundlagen in Bayern stehen einmal auf der Startseite unter <a href="#/?abschnitt=alle-berufe">Für alle Berufe</a>.</p>`],
   ['Welche Berufe sind erfasst?',
     `<p>Die Berufe werden nach und nach ergänzt. Der aktuelle Stand steht in der <a href="#/">Liste aller Berufe</a>.</p>`]
 ];

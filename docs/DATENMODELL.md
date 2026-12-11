@@ -135,7 +135,7 @@ Wirkung: Ist beim Berufsfeld in `berufe.json` eine `grundstufe` eingetragen, ers
 
 - `bildungsauftrag`: Bezug aus der allgemeinen Einführung aller bayerischen LPR.
 - `rechtsgrundlagen[]`: Bezüge wie bei einem Lernfeld (`stufe`, `thema`, `text`, `zitat`, `fundstelle`), zusätzlich `url` (Link auf den Gesetzestext) und `anmerkung` (Einordnung). Derzeit Art. 131 und 141 der Bayerischen Verfassung sowie Art. 1 und 2 BayEUG, Wortlaut in `quellen/rechtsgrundlagen-bayern.txt`.
-- Die Inhalte von `gemeinsam.json` stehen auf der Startseite (Abschnitt „Für alle Berufe“), nicht mehr bei jedem Beruf.
+- Aus `gemeinsam.json` zeigt die Startseite (Abschnitt „Für alle Berufe“) die allgemeinbildenden Fächer als Karten und die Rechtsgrundlagen. `bildungsauftrag` und `standardberufsbildposition` werden derzeit nicht angezeigt.
 - `standardberufsbildposition`: Titel, Lernziele, `gilt_fuer`, `geprueft`.
 - `allgemeinbildung[]`: je Fach `fach`, `bezuege`, `ideen`, `hinweis`. Liegt der Lehrplan des Fachs vor, zusätzlich `id` und `datei` (Pfad unter `data/`); das Fach erhält dann eine eigene Seite `#/fach/<id>`.
 
