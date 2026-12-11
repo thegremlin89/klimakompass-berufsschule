@@ -199,6 +199,7 @@ details.kasten[open] > summary { margin-bottom: 10px; }
 details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--line)); }
 
 .bezuege { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.bezuege:has(.bz-ideen) { gap: 26px; }
 .bezug { border-left: 5px solid var(--ke); padding: 6px 0 6px 14px; }
 .bezug.st-explizit { border-color: var(--ex); }
 .bezug.st-direkt { border-color: var(--di); }
@@ -206,6 +207,9 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .bz-kopf { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-bottom: 4px; }
 .bz-kopf strong { font-size: 17px; }
 .bz-text { margin: 0; }
+.bz-ideen { display: grid; gap: 8px; margin: 12px 0 4px; }
+.bz-ideen-l { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
+.idee-verweis { margin: 0; font-size: 15px; color: var(--mute); }
 
 .umschalter { display: inline-flex; border: 1.5px solid var(--ink); border-radius: 999px; padding: 2px; margin: 0 0 10px; }
 .umschalter button { font: inherit; font-size: 15px; font-weight: 600; min-height: 38px; padding: 0 16px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; }

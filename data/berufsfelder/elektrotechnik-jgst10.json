@@ -84,7 +84,8 @@
           "beschreibung": "Die Klasse misst Spannung, Stromstärke und Leistungsaufnahme ausgewählter Geräte im Betrieb und im Bereitschaftsbetrieb und hält die Werte in einem Messprotokoll fest. Die Messwerte dienen in LF 2 als Grundlage für die Ermittlung des Energiebedarfs.",
           "dauer": "3 UE",
           "baut_auf": [],
-          "sdg": [7, 12]
+          "sdg": [7, 12],
+          "zu": ["Elektrische Grundgrößen und Messverfahren"]
         }
       ],
       "hinweis": "Der Plan nummeriert die Lernfelder der Jgst. 10 nicht. Die Nummern 1 bis 4 folgen der Reihenfolge in der Übersicht (LPR 10 S. 5) und schließen an die Nummerierung der Jgst. 11 bis 13 an."
@@ -127,14 +128,16 @@
           "beschreibung": "Für einen Installationsauftrag (zum Beispiel einen Werkstattraum) ermittelt die Klasse den Energiebedarf der Verbraucher aus den Betriebsmittelkenndaten und den Messwerten aus LF 1. Sie stellt den jährlichen Energiebedarf und die Energiekosten im Angebot für den Kunden dar.",
           "dauer": "4 UE",
           "baut_auf": [1],
-          "sdg": [7, 12]
+          "sdg": [7, 12],
+          "zu": ["Energiebedarf", "Kostenberechnung und Angebot"]
         },
         {
           "titel": "Betriebsmittel nach ökologischen Aspekten auswählen",
           "beschreibung": "Für zwei technisch gleichwertige Betriebsmittel (zum Beispiel Leuchten) vergleicht die Klasse Kenndaten, Kosten, Energiebedarf, Lebensdauer und Entsorgung. Sie begründet die Auswahl nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) gegenüber dem Kunden.",
           "dauer": "3 UE",
           "baut_auf": [],
-          "sdg": [12]
+          "sdg": [12],
+          "zu": ["Komponenten ökologisch auswählen"]
         }
       ]
     },
@@ -162,7 +165,8 @@
           "beschreibung": "Bei der Anpassung einer Steuerung nach Vorgabe nimmt die Klasse eine bedarfsgerechte Abschaltung eines Aktors über einen Sensor auf. Sie erfasst die Betriebswerte vor und nach der Änderung mit den Messverfahren aus LF 1 und dokumentiert die Veränderung.",
           "dauer": "3 UE",
           "baut_auf": [1],
-          "sdg": [7, 9]
+          "sdg": [7, 9],
+          "zu": ["Sensoren, Aktoren und Betriebswerte"]
         }
       ],
       "hinweis": "Die Zielformulierung nennt bei der Bewertung von Steuerungstechniken ökonomische und sicherheitstechnische, aber keine ökologischen Aspekte."
@@ -198,14 +202,16 @@
           "beschreibung": "Die Klasse wählt für ein Pflichtenheft Hard- und Softwarekomponenten aus und bewertet sie in einer Bewertungsmatrix nach den Kriterien des Lehrplans, darunter Umweltverträglichkeit. Dazu gehören Leistungsaufnahme, Reparierbarkeit und Rücknahme durch den Hersteller.",
           "dauer": "4 UE",
           "baut_auf": [],
-          "sdg": [12]
+          "sdg": [12],
+          "zu": ["Umweltverträglichkeit bei der Auswahl", "Beschaffung und Konfiguration"]
         },
         {
           "titel": "Energieeinstellungen eines Arbeitsplatzrechners",
           "beschreibung": "Die Klasse konfiguriert die Energieoptionen eines Arbeitsplatzrechners und misst die Leistungsaufnahme in den Betriebszuständen mit den Messverfahren aus LF 1. Sie dokumentiert die empfohlenen Einstellungen für die Übergabe an den Kunden.",
           "dauer": "2 UE",
           "baut_auf": [1],
-          "sdg": [7, 12]
+          "sdg": [7, 12],
+          "zu": ["Beschaffung und Konfiguration"]
         }
       ]
     }

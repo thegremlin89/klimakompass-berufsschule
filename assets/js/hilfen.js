@@ -52,13 +52,15 @@ export function sdgListe(nrs) {
 }
 
 // Bezug als Listeneintrag.
-export function bezugHtml(b) {
+// zusatz: weiteres HTML im Bezug, zum Beispiel die zugehörigen Unterrichtsideen.
+export function bezugHtml(b, zusatz = '') {
   const text = b.zitat ? `<q>${esc(b.text)}</q>` : esc(b.text);
   return `<li class="bezug st-${b.stufe}">
     <div class="bz-kopf">${badge(b.stufe)}<strong>${esc(b.thema)}</strong></div>
     <p class="bz-text">${text}${b.zitat ? '' : ' <span class="sinn">(sinngemäß)</span>'}</p>
     ${b.fundstelle ? `<p class="fund">Fundstelle: ${esc(b.fundstelle)}</p>` : ''}
     ${pruefHinweis(b.hinweis)}
+    ${typeof zusatz === 'string' ? zusatz : ''}
   </li>`;
 }
 

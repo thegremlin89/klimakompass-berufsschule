@@ -33,7 +33,7 @@ function ausarbeitung(i) {
 
 function ideeHtml(b, lf, i, n) {
   const bauen = i.baut_auf || [];
-  return `<details class="idee"${n === 0 ? ' open' : ''}>
+  return `<details class="idee" id="${esc(ideeId(lf, n))}">
     <summary><span class="idee-t">${esc(i.titel)}</span>${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}</summary>
     <div class="idee-body">
       <p>${esc(i.beschreibung)}</p>
@@ -45,9 +45,38 @@ function ideeHtml(b, lf, i, n) {
   </details>`;
 }
 
+const ideeId = (lf, n) => `idee-${lf.nr}-${lf.teil || 0}-${n}`;
+
+// Bezüge mit den zugehörigen Unterrichtsideen (Feld "zu" der Idee nennt das Thema des Bezugs).
+// Passt eine Idee zu mehreren Bezügen, steht sie beim ersten vollständig, bei den weiteren als Verweis.
+function bezuegeMitIdeen(b, lf) {
+  const ideen = (lf.ideen || []).map((i, n) => ({ i, n }));
+  const gezeigt = new Set();
+  const liste = lf.bezuege.map((bz) => {
+    const passend = ideen.filter(({ i }) => (i.zu || []).includes(bz.thema));
+    const teile = passend.map(({ i, n }) => {
+      if (gezeigt.has(n)) return `<p class="idee-verweis">Siehe Unterrichtsidee oben: <a href="#${esc(ideeId(lf, n))}" data-idee="${esc(ideeId(lf, n))}">${esc(i.titel)}</a></p>`;
+      gezeigt.add(n);
+      return ideeHtml(b, lf, i, n);
+    });
+    const zusatz = teile.length
+      ? `<div class="bz-ideen"><p class="bz-ideen-l">${passend.length === 1 ? 'Unterrichtsidee' : 'Unterrichtsideen'}</p>${teile.join('')}</div>`
+      : '';
+    return bezugHtml(bz, zusatz);
+  });
+  const rest = ideen.filter(({ n }) => !gezeigt.has(n));
+  return { bezuege: `<ul class="bezuege">${liste.join('')}</ul>`, rest };
+}
+
 // Druckblatt einer Unterrichtsidee: alles, was die Lehrkraft im Unterricht braucht, auf einer Seite.
 function ideeBlatt(b, lf, i) {
-  const lpr = b.quellen.find((q) => q.kuerzel === 'LPR');
+  // Quelle des Lernfelds: das längste Kürzel, mit dem die Fundstelle beginnt (zum Beispiel "LPR 10" vor "LPR").
+  const lpr = b.quellen
+    .filter((q) => q.kuerzel && (lf.fundstelle || '').startsWith(q.kuerzel))
+    .sort((x, y) => y.kuerzel.length - x.kuerzel.length)[0];
+  // Auf dem Blatt stehen die Bezüge, denen die Idee zugeordnet ist (sonst alle des Lernfelds).
+  const zugeordnet = (lf.bezuege || []).filter((x) => (i.zu || []).includes(x.thema));
+  const bezuegeIdee = zugeordnet.length ? zugeordnet : lf.bezuege || [];
   const vorher = (i.baut_auf || []).map((nr) => {
     const ideen = lfTeile(b, nr).flatMap((t) => t.ideen || []).map((x) => x.titel);
     return `<li><b>LF ${nr}</b> ${esc(lfTitel(b, nr))}${ideen.length ? `<br><span class="klein">Ideen dort: ${ideen.map(esc).join(', ')}</span>` : ''}</li>`;
@@ -67,7 +96,7 @@ function ideeBlatt(b, lf, i) {
     </header>
     <h1>${esc(i.titel)}</h1>
     <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i)}</section>
-    ${lf.bezuege?.length ? `<section><h2>Bezug zum Lehrplan</h2><ul class="bl-bezuege">${lf.bezuege
+    ${bezuegeIdee.length ? `<section><h2>Bezug zum Lehrplan</h2><ul class="bl-bezuege">${bezuegeIdee
       .map((x) => `<li><span class="bl-st">${esc(STUFE_INFO[x.stufe].name)}</span><span><b>${esc(x.thema)}:</b> ${x.zitat ? `„${esc(x.text)}“` : esc(x.text)} <span class="klein">(${esc(x.fundstelle || '')})</span></span></li>`)
       .join('')}</ul></section>` : ''}
     ${vorher.length ? `<section><h2>Baut auf</h2><ul class="bl-liste">${vorher.join('')}</ul></section>` : ''}
@@ -88,16 +117,18 @@ function teilHtml(b, lf, mehrteilig) {
   ];
   const st = lfStufe(lf);
   const H = mehrteilig ? 'h3' : 'h2';
+  const bz = lf.bezuege?.length ? bezuegeMitIdeen(b, lf) : null;
+  const restIdeen = bz ? bz.rest : (lf.ideen || []).map((i, n) => ({ i, n }));
   const abschnitt = (titel, inhalt) => `<section class="abschnitt"><${H}>${titel}</${H}>${inhalt}</section>`;
   return `<section class="teil st-${st}">
     ${mehrteilig ? `<h2 class="teil-h">Teil ${lf.teil}: ${esc(jg?.name || lf.jgst)} ${badge(st)}</h2>` : ''}
     <dl class="meta">${meta.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
     ${lf.ausstehend ? `<p class="hinweis-aus"><b>Lehrplantext folgt.</b> ${esc(STUFE_INFO.ausstehend.erkl)}</p>` : ''}
     ${lf.kompetenz ? abschnitt('Kompetenzbeschreibung', `<p class="kompetenz">${esc(lf.kompetenz)} <span class="sinn">(sinngemäß)</span></p>`) : ''}
-    ${lf.bezuege?.length
-      ? abschnitt('Bezüge im Lehrplan', `<ul class="bezuege">${lf.bezuege.map(bezugHtml).join('')}</ul>`)
+    ${bz ? abschnitt(bz.rest.length < (lf.ideen || []).length ? 'Bezüge im Lehrplan und Unterrichtsideen' : 'Bezüge im Lehrplan',
+        `${bz.rest.length < (lf.ideen || []).length ? `<p class="klein">Unter jedem Bezug stehen passende Unterrichtsideen. Sie sind Vorschläge, nicht aus dem Lehrplan, und bauen auf früheren Lernfeldern auf.<span class="noprint"> Jede Idee lässt sich einzeln als Blatt drucken.</span></p>` : ''}${bz.bezuege}`)
       : lf.ausstehend ? '' : abschnitt('Bezüge im Lehrplan', '<p class="klein">Im Lehrplantext dieses Lernfelds wurde kein Anknüpfungspunkt gefunden. Die übergreifenden Bezüge gelten trotzdem.</p>')}
-    ${lf.ideen?.length ? abschnitt('Unterrichtsideen', `<p class="klein">Vorschläge, nicht aus dem Lehrplan. Sie bauen auf früheren Lernfeldern auf.<span class="noprint"> Jede Idee lässt sich einzeln als Blatt drucken.</span></p><div class="ideen">${lf.ideen.map((i, n) => ideeHtml(b, lf, i, n)).join('')}</div>`) : ''}
+    ${restIdeen.length ? abschnitt(bz && restIdeen.length < lf.ideen.length ? 'Weitere Unterrichtsideen' : 'Unterrichtsideen', `<p class="klein">Vorschläge, nicht aus dem Lehrplan. Sie bauen auf früheren Lernfeldern auf.<span class="noprint"> Jede Idee lässt sich einzeln als Blatt drucken.</span></p><div class="ideen">${restIdeen.map(({ i, n }) => ideeHtml(b, lf, i, n)).join('')}</div>`) : ''}
     ${lf.hinweis ? (lf.ausstehend ? pruefHinweis(lf.hinweis) : `<p class="anm"><span class="anm-l">Anmerkung:</span> ${esc(lf.hinweis)}</p>`) : ''}
   </section>`;
 }
@@ -143,6 +174,16 @@ export async function lernfeldAnsicht(main, r) {
     <p class="noprint"><a href="#/beruf/${esc(b.id)}">Zurück zum Verlauf: ${esc(b.name)}</a></p>
   </div>`;
 
+  main.querySelectorAll('[data-idee]').forEach((a) =>
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const ziel = main.querySelector(`#${a.dataset.idee}`);
+      if (!ziel) return;
+      ziel.open = true;
+      ziel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      ziel.querySelector('summary').focus({ preventScroll: true });
+    })
+  );
   main.querySelector('#lf-drucken').addEventListener('click', () => druckeAnsicht(main));
   main.querySelectorAll('[data-druck]').forEach((btn) =>
     btn.addEventListener('click', () => {

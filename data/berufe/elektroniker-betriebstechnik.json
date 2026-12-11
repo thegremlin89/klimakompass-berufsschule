@@ -156,14 +156,16 @@
           "beschreibung": "Die Klasse vergleicht Kraftwerksarten nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) und berechnet, wie viel CO₂ der Jahresverbrauch einer Maschine aus dem Ausbildungsbetrieb verursacht. Das Ergebnis dient als Bezugsgröße für alle späteren Lernfelder.",
           "dauer": "4 UE",
           "baut_auf": [],
-          "sdg": [7, 13]
+          "sdg": [7, 13],
+          "zu": ["Energieversorgung ökologisch bewerten", "Umweltverträglichkeit"]
         },
         {
           "titel": "Spannungsebenen und Einspeisung erneuerbarer Energien",
           "beschreibung": "Die Spannungsebenen werden als Übertragungsweg der elektrischen Energie dargestellt, ergänzt um Einspeisepunkte für Wind und Photovoltaik. Daran lässt sich erläutern, dass Energie in heutigen Netzen in beide Richtungen fließt.",
           "dauer": "2 UE",
           "baut_auf": [],
-          "sdg": [7]
+          "sdg": [7],
+          "zu": ["Netze und Spannungsebenen"]
         }
       ]
     },
@@ -198,7 +200,8 @@
           "beschreibung": "Für eine defekte Baugruppe vergleicht die Klasse Instandsetzung und Austausch nach Kosten, Ausfallzeit und Materialaufwand. Sie hält fest, welche Bauteile bei einem Austausch entsorgt würden.",
           "dauer": "2 UE",
           "baut_auf": [],
-          "sdg": [12]
+          "sdg": [12],
+          "zu": ["Instandsetzung und Ressourcenschonung", "Umweltschutz bei Instandsetzung"]
         }
       ]
     },
@@ -226,7 +229,8 @@
           "beschreibung": "Eine Übungssteuerung (zum Beispiel ein Förderband) erhält als zusätzliche Kundenanforderung eine Leerlaufabschaltung über Zeitfunktion. Mit dem CO₂-Faktor aus LF 5 schätzt die Klasse die Einsparung pro Jahr ab.",
           "dauer": "4 UE",
           "baut_auf": [5],
-          "sdg": [7, 12]
+          "sdg": [7, 12],
+          "zu": ["Energiesparfunktionen in Steuerungen"]
         }
       ]
     },
@@ -257,7 +261,7 @@
         {
           "stufe": "direkt",
           "thema": "Drehzahlsteuerung",
-          "text": "Drehzahlsteuerung, Anlass- und Bremsverfahren sowie die Wahl der Maschine bestimmen den Energiebedarf eines Antriebs maßgeblich.",
+          "text": "Drehzahlsteuerung, Anlass- und Bremsverfahren sowie die Wahl der Maschine beeinflussen den Energiebedarf eines Antriebs.",
           "zitat": false,
           "fundstelle": "LPR S. 15, Inhalte"
         }
@@ -268,14 +272,24 @@
           "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffungskosten gegen Energiekosten und CO₂-Emissionen. Die Klasse ermittelt, welchen Anteil Anschaffung und Energiekosten an den Gesamtkosten haben.",
           "dauer": "3 UE",
           "baut_auf": [5],
-          "sdg": [7, 9, 13]
+          "sdg": [7, 9, 13],
+          "zu": ["Antriebe ökologisch auswählen"]
         },
         {
           "titel": "Drosselung und Drehzahlsteuerung im Vergleich",
           "beschreibung": "Am Beispiel eines Lüfters oder einer Pumpe vergleicht die Klasse Drosselung und Drehzahlsteuerung. Die Messwerte aus dem fachpraktischen Teil werden in LF 11 bei umrichtergespeisten Antrieben wieder aufgegriffen.",
           "dauer": "4 UE",
           "baut_auf": [],
-          "sdg": [7, 9]
+          "sdg": [7, 9],
+          "zu": ["Drehzahlsteuerung"]
+        },
+        {
+          "titel": "Checkliste Umweltschutz für einen Antrieb",
+          "beschreibung": "Für die Errichtung eines Antriebs im Ausbildungsbetrieb stellt die Klasse aus Herstellerunterlagen und betrieblichen Anweisungen zusammen, welche Regelungen zum Umweltschutz bei Errichtung und Betrieb gelten (zum Beispiel Umgang mit Schmierstoffen, Verpackung, Entsorgung ausgebauter Motoren). Das Ergebnis ist eine Checkliste für die Montage.",
+          "dauer": "2 UE",
+          "baut_auf": [6],
+          "sdg": [12],
+          "zu": ["Umweltschutz bei Antrieben"]
         }
       ]
     },
@@ -311,7 +325,8 @@
           "beschreibung": "Die Klasse misst Beleuchtungsstärke und Leistungsaufnahme der vorhandenen Beleuchtung, vergleicht mit einer LED-Lösung mit Präsenzmelder und bewertet nach den drei Kriterien des Lehrplans (Durchführbarkeit, Wirtschaftlichkeit, Umweltverträglichkeit).",
           "dauer": "4 UE",
           "baut_auf": [5],
-          "sdg": [7, 11]
+          "sdg": [7, 11],
+          "zu": ["Beleuchtung", "Umweltverträglichkeit von Entscheidungen"]
         }
       ],
       "hinweis": "Das Lernfeld ist auf Jgst. 11 (24 Std.) und Jgst. 12/13 (56 Std.) aufgeteilt, Zielformulierung und Inhalte sind gleich."
@@ -342,8 +357,17 @@
           "fundstelle": "LPR S. 11, Zielformulierung Absatz 3"
         }
       ],
-      "ideen": [],
-      "hinweis": "Kurzer Einstieg (12 Std.) in Jgst. 11, Schwerpunkt in Jgst. 12/13. Unterrichtsideen siehe dort."
+      "ideen": [
+        {
+          "titel": "Montage einer Unterverteilung ökologisch bewerten",
+          "beschreibung": "Nach der Montage einer Unterverteilung im fachpraktischen Unterricht bewertet die Klasse Arbeitsablauf und Arbeitsergebnis nach den drei Aspekten des Lehrplans (ökonomisch, ökologisch, sicherheitstechnisch). Für den ökologischen Teil erfasst sie Leitungsreste, Verpackung und deren Trennung und leitet Verbesserungen für den nächsten Auftrag ab.",
+          "dauer": "2 UE",
+          "baut_auf": [2],
+          "sdg": [12],
+          "zu": ["Ökologische Bewertung der Arbeit", "Umweltschutzbestimmungen"]
+        }
+      ],
+      "hinweis": "Kurzer Einstieg (12 Std.) in Jgst. 11, Schwerpunkt in Jgst. 12/13. Weitere Unterrichtsideen stehen bei Teil 2."
     },
     {
       "nr": 9,
@@ -384,14 +408,16 @@
           "beschreibung": "Anhand eines Lastgangs (Schule oder Ausbildungsbetrieb) plant die Klasse ein Lastmanagement. Sie ermittelt, welche Verbraucher sich in Zeiten mit hohem Ertrag der PV-Anlage aus LF 10 verschieben lassen, und setzt das Ergebnis als Szenario in der Gebäudesystemtechnik um.",
           "dauer": "6 UE",
           "baut_auf": [5, 10],
-          "sdg": [7, 11, 13]
+          "sdg": [7, 11, 13],
+          "zu": ["Lastmanagement", "Umweltverträglichkeit von Entscheidungen"]
         },
         {
           "titel": "Verbrauchsanzeige in der Visualisierung",
           "beschreibung": "Die Klasse ergänzt eine Visualisierung um eine Verbrauchsanzeige pro Raum. Die Lichtmessung aus Jgst. 11 dient als Vergleichswert.",
           "dauer": "4 UE",
           "baut_auf": [9],
-          "sdg": [7, 12]
+          "sdg": [7, 12],
+          "zu": ["Gebäudesystemtechnik und Visualisierung"]
         }
       ],
       "hinweis": "Zweiter Teil des Lernfelds 9."
@@ -456,21 +482,24 @@
           "beschreibung": "Die Klasse plant eine Photovoltaikanlage mit Speicher als Kundenauftrag: Einbindung in die Niederspannungsschaltanlage, Schutzeinrichtungen, erwartete Erträge und CO₂-Einsparung mit dem Faktor aus LF 5.",
           "dauer": "8 UE",
           "baut_auf": [5],
-          "sdg": [7, 13]
+          "sdg": [7, 13],
+          "zu": ["Dezentrale und intelligente Energieversorgung", "Ökologische Bewertung der Arbeit"]
         },
         {
           "titel": "Blindleistungskompensation bewerten",
           "beschreibung": "Mit Messwerten einer Maschine aus LF 8 berechnet die Klasse Verluste mit und ohne Kompensation und bewertet die Maßnahme ökonomisch und ökologisch.",
           "dauer": "3 UE",
           "baut_auf": [8],
-          "sdg": [7, 9]
+          "sdg": [7, 9],
+          "zu": ["Kompensation", "Messwerterfassung", "Ökologische Bewertung der Arbeit"]
         },
         {
           "titel": "Entsorgungskonzept für eine Schaltanlage",
           "beschreibung": "Beim Rückbau einer Anlage erstellt die Klasse ein Entsorgungskonzept. Sie ordnet die Bauteile nach Elektroaltgeräten, Wertstoffen und gefährlichen Stoffen (zum Beispiel ältere Kondensatoren).",
           "dauer": "2 UE",
           "baut_auf": [6],
-          "sdg": [12]
+          "sdg": [12],
+          "zu": ["Recycling und Entsorgung", "Umweltschutzbestimmungen"]
         }
       ],
       "hinweis": "Zweiter Teil des Lernfelds 10."
@@ -513,14 +542,16 @@
           "beschreibung": "Die Klasse liest Leistungs- und Energiewerte aus einem Umrichter über das Bussystem aus und vergleicht sie mit den Messungen zur Drehzahlsteuerung aus LF 8.",
           "dauer": "6 UE",
           "baut_auf": [8],
-          "sdg": [7, 9]
+          "sdg": [7, 9],
+          "zu": ["Umrichtergespeiste Antriebe", "Datenanalyse"]
         },
         {
           "titel": "Kontinuierliche Verbesserung mit Energiekennzahl",
           "beschreibung": "Für eine automatisierte Anlage legt die Klasse eine Kennzahl fest (zum Beispiel kWh pro gefertigtem Teil), sammelt Verbesserungsvorschläge und bewertet sie nach Aufwand und Wirkung.",
           "dauer": "4 UE",
           "baut_auf": [7, 10],
-          "sdg": [9, 12]
+          "sdg": [9, 12],
+          "zu": ["Kontinuierliche Verbesserung", "Datenanalyse"]
         }
       ],
       "hinweis": "Kein ausdrücklicher Umweltbezug in der Zielformulierung. Die Einstufung als direkt beruht auf den Inhalten Umrichter und Datenanalyse."
@@ -556,7 +587,8 @@
           "beschreibung": "Jedes Projekt enthält einen Abschnitt zu Energiebedarf, CO₂-Emissionen und Recycling der geplanten Anlage. Die Klasse nutzt dafür die Methoden aus den früheren Lernfeldern: CO₂-Faktor (LF 5), Lebenszykluskosten (LF 8), Entsorgungskonzept (LF 10), Energiekennzahl (LF 11).",
           "dauer": "im Projekt",
           "baut_auf": [5, 8, 10, 11],
-          "sdg": [9, 12, 13]
+          "sdg": [9, 12, 13],
+          "zu": ["Recycling und Umweltverträglichkeit im Projekt", "Anlagen- und Produktgestaltung"]
         }
       ]
     },
@@ -591,7 +623,16 @@
           "beschreibung": "Für eine ältere Anlage im Betrieb erarbeitet die Klasse einen Änderungsvorschlag (zum Beispiel neue Antriebe oder LED) und präsentiert ihn als Kundenberatung mit Einsparung und Amortisation.",
           "dauer": "4 UE",
           "baut_auf": [8, 9, 11],
-          "sdg": [9, 12, 13]
+          "sdg": [9, 12, 13],
+          "zu": ["Kundenberatung", "Instandhaltungskonzepte"]
+        },
+        {
+          "titel": "Instandhaltungsstrategien im Vergleich",
+          "beschreibung": "Für eine Anlage im Ausbildungsbetrieb vergleicht die Klasse ausfallbedingte, vorbeugende und zustandsorientierte Instandhaltung nach Ausfallzeit, Materialeinsatz und Lebensdauer der Komponenten. Sie legt fest, bei welcher Instandhaltungsmaßnahme der Austausch gegen effizientere Komponenten geprüft wird.",
+          "dauer": "3 UE",
+          "baut_auf": [6],
+          "sdg": [9, 12],
+          "zu": ["Instandhaltungskonzepte"]
         }
       ],
       "hinweis": "Kein ausdrücklicher Umweltbezug im Lernfeld. Die durchgängigen Ziele (LPR S. 7) gelten trotzdem."

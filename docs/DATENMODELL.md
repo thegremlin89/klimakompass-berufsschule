@@ -78,6 +78,7 @@ Optional:
       "beschreibung": "Was die Klasse tut und was sie dabei lernt.",
       "dauer": "8 UE",
       "baut_auf": [5],
+      "zu": ["Energiesparfunktionen in Steuerungen"],
       "sdg": [7, 13]
     }
   ],
@@ -106,6 +107,7 @@ Regeln:
 - `teil`: nur bei aufgeteilten Lernfeldern.
 - `ausstehend: true`: Lernfeld bekannt, Lehrplantext fehlt noch. Dann keine Bezüge.
 - `baut_auf`: Lernfeldnummern desselben Berufs. Die Oberfläche verlinkt sie.
+- `zu`: Themen (`thema`) der Bezüge desselben Lernfeldeintrags, zu denen die Idee ein Beispiel ist. Die Idee steht dann in der Detailansicht direkt unter dem Bezug (bei mehreren Bezügen unter dem ersten, bei den übrigen als Verweis), und ihr Druckblatt nennt nur diese Bezüge. Jeder Bezug soll mindestens eine Idee haben. Die Themen eines Eintrags müssen dafür eindeutig sein. Ideen ohne `zu` stehen unter „Weitere Unterrichtsideen“.
 - Lernfelder ohne Bezug trotzdem aufführen, mit leerem `bezuege`.
 - Die stärkste Stufe eines Lernfelds (für die Farbe) berechnet der Code.
 
@@ -139,4 +141,4 @@ Felder mit `"geprueft": false` oder einem `hinweis` sind in der Oberfläche deze
 
 ## Prüfen
 
-`node tools/pruefen.mjs` im Hauptordner prüft alle Dateien gegen dieses Modell: Pflichtfelder, gültige Stufen, Fächer und Jahrgangsstufen, Verweise in `baut_auf`, SDG-Nummern, aufgeteilte Lernfelder, Gedankenstriche. **Fehler** müssen behoben werden, **Hinweise** sind zum Nachsehen (zum Beispiel fehlende URLs oder eine Idee, die auf ein späteres Lernfeld verweist).
+`node tools/pruefen.mjs` im Hauptordner prüft alle Dateien gegen dieses Modell: Pflichtfelder, gültige Stufen, Fächer und Jahrgangsstufen, Verweise in `baut_auf` und `zu`, Bezüge ohne Unterrichtsidee, SDG-Nummern, aufgeteilte Lernfelder, Gedankenstriche. **Fehler** müssen behoben werden, **Hinweise** sind zum Nachsehen (zum Beispiel fehlende URLs oder eine Idee, die auf ein späteres Lernfeld verweist).

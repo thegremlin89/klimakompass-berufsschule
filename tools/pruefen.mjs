@@ -133,6 +133,17 @@ function lernfelder(lfs, ort0, { jgstIds, fachIds, nrsAlle }) {
     if (lf.teil !== undefined && (!Number.isInteger(lf.teil) || lf.teil < 1)) F(ort, '"teil" muss 1, 2, ... sein.');
     liste(lf, 'bezuege', ort).forEach((b, k) => bezug(b, `${ort}.bezuege[${k}]`));
     liste(lf, 'ideen', ort).forEach((d, k) => idee(d, `${ort}.ideen[${k}]`, nrsAlle, erstePos, i));
+    // Zuordnung der Ideen zu den Bezügen desselben Eintrags (Feld "zu" mit dem Thema des Bezugs).
+    const themen = (lf.bezuege || []).map((b) => b?.thema);
+    if (new Set(themen).size !== themen.length) F(ort, 'zwei Bezüge haben dasselbe "thema". Für "zu" müssen die Themen eindeutig sein.');
+    const zugeordnet = new Set();
+    (lf.ideen || []).forEach((d, k) => {
+      const o = `${ort}.ideen[${k}]`;
+      const zu = liste(d, 'zu', o, false);
+      zu.forEach((t, n) => { if (!themen.includes(t)) F(`${o}.zu[${n}]`, `kein Bezug mit dem Thema ${JSON.stringify(t)} in diesem Lernfeld.`); else zugeordnet.add(t); });
+      if (themen.length && !zu.length) W(o, `Idee "${d?.titel}" ist keinem Bezug zugeordnet (Feld "zu").`);
+    });
+    if ((lf.ideen || []).length) for (const t of themen) if (!zugeordnet.has(t)) W(ort, `Bezug "${t}" hat keine Unterrichtsidee.`);
     if (lf.hinweis !== undefined && typeof lf.hinweis !== 'string') F(ort, '"hinweis" muss Text sein.');
   });
   // Aufgeteilte Lernfelder: Teile vollständig und mit gleichem Titel.
