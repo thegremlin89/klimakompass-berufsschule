@@ -21,16 +21,6 @@ function blattLink(b, nr, rel) {
 const fachName = (b, id) => b.faecher.find((f) => f.id === id)?.name || '';
 const jgName = (b, id) => b.jahrgangsstufen.find((j) => j.id === id)?.name || `Jgst. ${id}`;
 
-// Wo wird dieses Lernfeld später in Unterrichtsideen aufgegriffen?
-function spaeter(b, nr) {
-  const treffer = [];
-  for (const lf of b.lernfelder) {
-    if (lf.nr === nr) continue;
-    for (const i of lf.ideen || []) if ((i.baut_auf || []).includes(nr)) treffer.push({ lf, idee: i });
-  }
-  return treffer;
-}
-
 // Optionale Ausarbeitung einer Idee (ziele, ablauf, material), siehe docs/DATENMODELL.md.
 function ausarbeitung(i) {
   let h = '';
@@ -160,7 +150,6 @@ export async function lernfeldAnsicht(main, r) {
   const nach = nrs[pos + 1];
   const mehrteilig = teile.length > 1;
   const stGesamt = teile.every((t) => t.ausstehend) ? 'ausstehend' : staerkste(teile.flatMap((t) => t.bezuege || []));
-  const spaet = spaeter(b, r.nr);
   const hatIdeen = teile.some((t) => t.ideen?.length);
 
   main.innerHTML = `<div class="wrap lf-seite">
@@ -177,7 +166,6 @@ export async function lernfeldAnsicht(main, r) {
     ${filterLeiste()}
     ${mehrteilig ? `<p class="teil-info"><span aria-hidden="true">⇄</span> Dieses Lernfeld ist auf ${teile.map((t) => `Jgst. ${esc(t.jgst)} (${t.stunden || '?'} Std.)`).join(' und ')} verteilt. Beide Teile stehen hier untereinander.</p>` : ''}
     ${teile.map((t) => teilHtml(b, t, mehrteilig)).join('')}
-    ${spaet.length ? `<section class="spaeter"><h2>Wird später aufgegriffen</h2><ul>${spaet.map((s) => `<li>${lfLink(b, s.lf.nr, s.lf.teil ? ` (Teil ${s.lf.teil})` : '')}: ${esc(s.idee.titel)}</li>`).join('')}</ul></section>` : ''}
     <p class="druck-only bl-fuss">BNE-Kompass Berufsschule. Unterrichtsideen sind Vorschläge und nicht Teil des Lehrplans. Gedruckt am ${heute()}.</p>
     <nav class="blaettern noprint" aria-label="Lernfelder blättern">
       ${vor != null ? blattLink(b, vor, 'prev') : '<span></span>'}

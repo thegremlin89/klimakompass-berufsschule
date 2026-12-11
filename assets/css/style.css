@@ -381,8 +381,6 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .sdgs li { display: flex; gap: 8px; align-items: center; }
 .sdgn { flex: 0 0 30px; height: 30px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; background: #5b6873; font-size: 14px; }
 .sdgn.s1{background:#e5243b}.sdgn.s2{background:#a57b1e}.sdgn.s3{background:#3f7d2c}.sdgn.s4{background:#c5192d}.sdgn.s5{background:#d6301d}.sdgn.s6{background:#1a7a93}.sdgn.s7{background:#946c09}.sdgn.s8{background:#a21942}.sdgn.s9{background:#c4561b}.sdgn.s10{background:#dd1367}.sdgn.s11{background:#a86a0f}.sdgn.s12{background:#9a7322}.sdgn.s13{background:#3f7e44}.sdgn.s14{background:#0a77b5}.sdgn.s15{background:#3d8a2a}.sdgn.s16{background:#00689d}.sdgn.s17{background:#19486a}
-.spaeter { margin-top: 30px; }
-.spaeter ul { padding-left: 20px; }
 .blaettern { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 36px 0 14px; }
 .blaettern a { --bl: color-mix(in srgb, var(--ex) 12%, var(--card)); display: flex; align-items: center; gap: 12px; padding: 12px 16px; border: 1.5px solid color-mix(in srgb, var(--ex) 45%, var(--line)); border-radius: 10px; background: var(--bl); text-decoration: none; color: var(--ink); min-height: 64px; }
 .blaettern a:hover { border-color: var(--ex); background: color-mix(in srgb, var(--ex) 20%, var(--card)); }
@@ -542,5 +540,4 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
   .lf-seite .idee-t { font-size: 11pt; }
   .lf-seite .teil + .teil { break-before: page; margin-top: 0; border: 0; }
   .lf-seite .idee { border-left-width: 3px; }
-  .lf-seite .spaeter { break-inside: avoid; }
 }
