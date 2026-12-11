@@ -33,10 +33,9 @@ export async function startAnsicht(main) {
   main.innerHTML = `<div class="wrap">
     <section class="hero">
       <h1>Klimabildung im Lehrplan der Ausbildungsberufe</h1>
-      <p class="lead">Der Klimakompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Klimaschutz, Umweltschutz und Nachhaltigkeit im Lehrplan eines Ausbildungsberufs verankert sind, in welcher Reihenfolge sie in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>
+      <p class="lead">Der Klimakompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Klimaschutz, Umweltschutz und Nachhaltigkeit im Lehrplan eines Ausbildungsberufs verankert sind, in welcher Reihenfolge sie in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen. Aufbau, Farben und Nutzung erklärt die Seite <a href="#/faq">FAQ</a>.</p>
     </section>
 
-    <p class="klein faq-hinweis">Aufbau, Farben und Nutzung erklärt die Seite <a href="#/faq">FAQ</a>.</p>
 
     <section aria-labelledby="h-wahl" class="wahl">
       <h2 id="h-wahl">Beruf wählen</h2>

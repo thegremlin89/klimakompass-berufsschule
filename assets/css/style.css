@@ -246,8 +246,9 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .spalte[open] > .sp-kopf h3::before { content: "▾ "; }
 .sp-zeile { display: block; font-size: 14px; color: var(--mute); }
 .sp-hinweis { margin: -4px 0 12px; font-size: 14px; color: var(--mute); }
-.fachgruppe { margin-top: 18px; }
-.fachgruppe h4 { margin-top: 0; }
+.fachgruppe { margin-top: 32px; }
+.sp-kopf + .fachgruppe, .sp-hinweis + .fachgruppe { margin-top: 20px; }
+.fachgruppe h4 { margin: 0 0 10px; font-size: 15.5px; }
 .lfliste { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 .lfk > a {
   display: flex; flex-direction: column; gap: 4px;
@@ -274,7 +275,6 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .faq-liste { display: grid; gap: 12px; max-width: 900px; margin-top: 24px; }
 .faq-a { max-width: 70ch; }
 .faq-a p:first-child { margin-top: 0; }
-.faq-hinweis { margin: 4px 0 8px; }
 .quellen { margin-top: 32px; }
 .gem-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start; }
 @media screen and (max-width: 960px) { .gem-grid { grid-template-columns: 1fr; } }
@@ -426,6 +426,8 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
   details > summary .sum-t::before { content: "" !important; }
   .spalten { grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 6px; }
   .spalte { padding: 6px; background: none; border: 1px solid #ccc; }
+  .fachgruppe, .sp-kopf + .fachgruppe, .sp-hinweis + .fachgruppe { margin-top: 10px; }
+  .fachgruppe h4 { font-size: 9pt; margin-bottom: 4px; }
   .lfk > a { min-height: 0; padding: 4px 6px 4px 8px; border-left-width: 5px; }
   .lfk-titel { font-size: 9pt; }
   .lfk-teil, .lfk-fuss, .lfk-nr { font-size: 8pt; }
