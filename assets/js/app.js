@@ -1,11 +1,12 @@
 // Einstieg: Klimastreifen zeichnen, Hash-Routen auswerten, Ansicht rendern.
-import { verzeichnis, Ladefehler } from './daten.js';
+import { verzeichnis, gemeinsam, Ladefehler } from './daten.js';
 import { esc } from './hilfen.js';
 import { startAnsicht } from './ansicht-start.js';
 import { berufAnsicht } from './ansicht-beruf.js';
 import { lernfeldAnsicht } from './ansicht-lernfeld.js';
 import { planungAnsicht } from './ansicht-planung.js';
 import { faqAnsicht } from './ansicht-faq.js';
+import { fachAnsicht, modulAnsicht } from './ansicht-fach.js';
 
 // Klimastreifen nach Ed Hawkins (Farbskala von kalt nach warm).
 const STREIFEN = ['#08306b', '#08519c', '#2171b5', '#4292c6', '#6baed6', '#9ecae1', '#c6dbef', '#deebf7', '#fee0d2', '#fcbba1', '#fc9272', '#fb6a4a', '#ef3b2c', '#cb181d', '#a50f15', '#67000d'];
@@ -23,6 +24,7 @@ function route() {
     return { ansicht: 'beruf', id: t[1] };
   }
   if (t[0] === 'faq') return { ansicht: 'faq' };
+  if (t[0] === 'fach' && t[1]) return t[2] === 'modul' && t[3] ? { ansicht: 'modul', fach: t[1], modul: t[3] } : { ansicht: 'fach', fach: t[1] };
   return { ansicht: 'start', q: new URLSearchParams(h.split('?')[1] || '') };
 }
 
@@ -40,6 +42,13 @@ function nav(r) {
 // Gewählter Beruf neben der Marke, damit klar ist, wozu Verlauf und Jahresplanung gehören.
 async function berufInKopf(r) {
   const el = document.getElementById('brand-beruf');
+  if (r.fach) {
+    const f = (await gemeinsam().catch(() => null))?.allgemeinbildung?.find((x) => x.id === r.fach);
+    if (!f || route().fach !== r.fach) return (el.hidden = !f);
+    el.textContent = f.fach;
+    el.href = `#/fach/${r.fach}`;
+    return (el.hidden = false);
+  }
   if (!r.id) return (el.hidden = true);
   try {
     const b = (await verzeichnis()).berufe.find((x) => x.id === r.id);
@@ -62,6 +71,8 @@ async function render() {
     else if (r.ansicht === 'lf') await lernfeldAnsicht(main, r);
     else if (r.ansicht === 'planung') await planungAnsicht(main, r);
     else if (r.ansicht === 'faq') faqAnsicht(main);
+    else if (r.ansicht === 'fach') await fachAnsicht(main, r);
+    else if (r.ansicht === 'modul') await modulAnsicht(main, r);
   } catch (e) {
     console.error(e);
     const lokal = location.protocol === 'file:';
@@ -86,7 +97,8 @@ async function render() {
   if (abschnitt) main.querySelector(`#${CSS.escape(abschnitt)}`)?.scrollIntoView({ block: 'start' });
   const h1 = main.querySelector('h1');
   const teil = { beruf: 'Verlauf', planung: 'Jahresplanung', faq: 'FAQ' }[r.ansicht];
-  document.title = h1 && r.ansicht !== 'start' ? [teil, r.ansicht === 'faq' ? '' : h1.textContent.trim(), 'Klimakompass Berufsschule'].filter(Boolean).join(' | ') : 'Klimakompass Berufsschule';
+  const fachName = r.fach && main.querySelector('.druck-beruf')?.textContent;
+  document.title = h1 && r.ansicht !== 'start' ? [teil, r.ansicht === 'faq' ? '' : h1.textContent.trim(), fachName, 'Klimakompass Berufsschule'].filter(Boolean).join(' | ') : 'Klimakompass Berufsschule';
 }
 
 window.addEventListener('hashchange', render);

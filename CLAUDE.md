@@ -13,6 +13,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 ## Stand
 
 - Erster Beruf erfasst: `data/berufe/elektroniker-betriebstechnik.json` (Jgst. 11 bis 13 aus der bayerischen LPR 2018). Die Jgst. 10 ist bei allen Elektroberufen gleich und steht als eigener Lehrplan in `data/berufsfelder/elektrotechnik-jgst10.json` (Grundstufe, siehe `docs/DATENMODELL.md`).
+- Erstes allgemeinbildendes Fach: Politik und Gesellschaft (Lehrplan Januar 2021, Jgst. 10 bis 12) in `data/faecher/politik-und-gesellschaft.json`, verlinkt über `data/gemeinsam.json` (Startseite, „Für alle Berufe“), eigene Seite `#/fach/politik-und-gesellschaft`.
 - Quellen mit Textauszug liegen in `quellen/`. Für Fundstellen immer die `.txt` nutzen, die PDF nur für Scans (Anhang).
 - Offene Punkte für Simon: `docs/OFFEN.md`. Neue Unsicherheiten dort ergänzen.
 - Erste Ausbaustufe der Website steht (`index.html`, `assets/`, `impressum.html`, `datenschutz.html`), siehe `README.md`. Ziel und spätere Ausbaustufen: `docs/ZIEL.md`.

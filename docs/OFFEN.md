@@ -46,6 +46,14 @@ Geprüft gegen `quellen/elektroniker-betriebstechnik_lpr-bayern-2018.txt` und de
 - [ ] **Vorbemerkungen S. 8:** Der Plan nennt „ökonomische, ökologische und gesellschaftliche Aspekte“. Im JSON (`uebergreifend`, sinngemäß) steht nur „ökologische Aspekte“. Inhaltlich nicht falsch, aber verkürzt.
 - [ ] **Reihenfolge der Unterrichtsideen:** Die Idee „Lastspitzen kappen“ (LF 9 Teil 2) verweist auf die PV-Anlage aus LF 10. Die steht aber erst in LF 10 Teil 2, der im Verlauf nach LF 9 Teil 2 kommt. Entweder die Reihenfolge der Lernfelder in Jgst. 12/13 tauschen (LF 10 vor LF 9, laut LPR ist die Reihenfolge nicht verbindlich) oder die Idee anpassen.
 
+## Politik und Gesellschaft (Lehrplan Januar 2021)
+
+- Modultitel stehen mit Komma statt Gedankenstrich (Stilregel), zum Beispiel „Ausbildung, Gesellschaft, Politik“ für „Ausbildung – Gesellschaft – Politik“. Die Titel folgen der Strukturübersicht S. 15 bis 17; auf den Modulseiten weichen einzelne leicht ab (10.1.3 „Tarifvertragliche Regelungen …“).
+- 12.3.4 Migration und Integration: Bezug „Ursachen von Migration“ (indirekt). Der Plan nennt Umweltursachen dort nicht. Behalten oder streichen?
+- 10.2.1 Wandel der Arbeitswelt: Bezug „Technologischer Wandel im eigenen Beruf“ (indirekt) als einziger Anknüpfungspunkt in Jgst. 10. Passt das?
+- Nicht aufgenommen: 10.3.1 („Verantwortungsbewusstsein in der Nutzung der Ressourcen“ meint dort die Sozialversicherung).
+- Ideen: Beispiele wie Radwege, Grünflächen, Energieversorgung (11.4.3) oder Entsorgungsvorschriften (12.1.6) sind Vorschläge, nicht aus dem Plan.
+
 ## Gemeinsam
 
 - [ ] **Rechtsgrundlagen prüfen** (2026-12-11 ergänzt): Art. 131 Abs. 2 und Art. 141 Abs. 1 der Bayerischen Verfassung sowie Art. 1 Abs. 1 und Art. 2 Abs. 1 BayEUG stehen wörtlich (gekürzt mit […]) auf der Startseite. Abgerufen von gesetze-bayern.de, Wortlaut in `quellen/rechtsgrundlagen-bayern.txt`. Art. 141 richtet sich nicht ausdrücklich an die Schule, das ist auf der Seite vermerkt. Passt die Auswahl, fehlt etwas (zum Beispiel aus der BSO)?

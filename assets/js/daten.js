@@ -58,3 +58,11 @@ export function lfNummern(b) {
 }
 
 export const lfTeile = (b, nr) => b.lernfelder.filter((lf) => lf.nr === nr);
+
+// Allgemeinbildendes Fach mit eigenem Lehrplan (Eintrag in gemeinsam.json mit "id" und "datei").
+export async function fach(id) {
+  const g = await gemeinsam();
+  const eintrag = (g.allgemeinbildung || []).find((f) => f.id === id && f.datei);
+  if (!eintrag) return null;
+  return laden(eintrag.datei);
+}

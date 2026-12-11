@@ -137,7 +137,23 @@ Wirkung: Ist beim Berufsfeld in `berufe.json` eine `grundstufe` eingetragen, ers
 - `rechtsgrundlagen[]`: Bezüge wie bei einem Lernfeld (`stufe`, `thema`, `text`, `zitat`, `fundstelle`), zusätzlich `url` (Link auf den Gesetzestext) und `anmerkung` (Einordnung). Derzeit Art. 131 und 141 der Bayerischen Verfassung sowie Art. 1 und 2 BayEUG, Wortlaut in `quellen/rechtsgrundlagen-bayern.txt`.
 - Die Inhalte von `gemeinsam.json` stehen auf der Startseite (Abschnitt „Für alle Berufe“), nicht mehr bei jedem Beruf.
 - `standardberufsbildposition`: Titel, Lernziele, `gilt_fuer`, `geprueft`.
-- `allgemeinbildung[]`: je Fach `fach`, `bezuege`, `ideen`, `hinweis`.
+- `allgemeinbildung[]`: je Fach `fach`, `bezuege`, `ideen`, `hinweis`. Liegt der Lehrplan des Fachs vor, zusätzlich `id` und `datei` (Pfad unter `data/`); das Fach erhält dann eine eigene Seite `#/fach/<id>`.
+
+## `data/faecher/<id>.json`: allgemeinbildendes Fach
+
+Für Fächer mit eigenem Lehrplan über alle Berufe (zuerst Politik und Gesellschaft). Statt Lernfeldern gibt es Module.
+
+| Feld | Inhalt |
+|---|---|
+| `id`, `name`, `art` | wie in `gemeinsam.json`, `art` zum Beispiel „Allgemeinbildendes Fach“ |
+| `einleitung` | kurzer Überblick für die Kopfzeile |
+| `planhinweise[]` | Hinweise des Lehrplans zu Stundenumfang, Pflicht- und Wahlmodulen, Reihenfolge |
+| `quellen[]` | wie beim Beruf |
+| `uebergreifend[]` | Bezüge aus Einführung und Fachprofil |
+| `jahrgangsstufen[]` | `id`, `name`, `stunden` (verbindliche Stunden je Jahrgangsstufe) |
+| `module[]` | `nr` (Text, zum Beispiel „12.2.1“), `titel`, `jgst`, `bereich` (Lebensbereich), `art` (`P` oder `W`), `stunden`, `fundstelle`, `bezuege[]`, `ideen[]`, optional `hinweis` |
+
+Ideen wie beim Lernfeld; `baut_auf` nennt Modulnummern als Text. Adressen: `#/fach/<id>` und `#/fach/<id>/modul/<nr>`.
 
 Felder mit `"geprueft": false` oder einem `hinweis` sind in der Oberfläche dezent als "noch zu prüfen" zu kennzeichnen.
 

@@ -1,0 +1,1053 @@
+{
+  "id": "politik-und-gesellschaft",
+  "name": "Politik und Gesellschaft",
+  "art": "Allgemeinbildendes Fach",
+  "einleitung": "Politik und Gesellschaft wird in allen Ausbildungsberufen in den Jahrgangsstufen 10 bis 12 unterrichtet. Der Lehrplan gliedert sich in Module mit Pflichtmodulen (P) und Wahlmodulen (W). In der Jahrgangsstufe 12 bildet der Lebensbereich „Natürliche Lebensgrundlagen und ihre nachhaltige Erhaltung“ einen eigenen Schwerpunkt. Weitere Bezüge stehen im Wertetableau und in den Modulen zu Staat, Wirtschaft und internationalen Beziehungen.",
+  "planhinweise": [
+    "Je Jahrgangsstufe 38 Stunden verbindlich: 36 Stunden Pflichtmodule und 2 Stunden Wahlmodule (Einführung, S. 6).",
+    "Die Reihenfolge der Module innerhalb einer Jahrgangsstufe ist nicht verbindlich (S. 6).",
+    "Zu den Pflichtmodulen wählt die Lehrkraft ein zweistündiges oder zwei einstündige Wahlmodule (S. 6)."
+  ],
+  "quellen": [
+    {
+      "kuerzel": "LP PuG",
+      "titel": "Lehrplan für die Berufsschule und Berufsfachschule, Unterrichtsfach Politik und Gesellschaft, Jahrgangsstufen 10 bis 12",
+      "stand": "Januar 2021",
+      "herausgeber": "ISB / StMUK"
+    }
+  ],
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Ökologische Verantwortung",
+      "text": "Die Berufsschule befähigt „zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung“.",
+      "zitat": true,
+      "fundstelle": "LP PuG (2021) S. 4, Bildungs- und Erziehungsauftrag"
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Nachhaltige Lebensweise im Wertetableau",
+      "text": "Unter den Verfassungswerten nach Art. 131 BV führt das Wertetableau den Bereich „Nachhaltige Lebensweise“ mit der Verfassungsnorm „Verantwortungsbewusstsein für Natur und Umwelt“.",
+      "zitat": true,
+      "fundstelle": "LP PuG (2021) S. 11, Wertetableau II a"
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Schutz der natürlichen Lebensgrundlagen",
+      "text": "Das Wertetableau nennt den Schutz der natürlichen Lebensgrundlagen (Art. 20 a GG) als Verfassungswert. Die Module 12.1.9, 12.2.1 und 12.2.2 greifen ihn auf.",
+      "zitat": false,
+      "fundstelle": "LP PuG (2021) S. 12, Wertetableau II b"
+    }
+  ],
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "stunden": 38
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "stunden": 38
+    },
+    {
+      "id": "12",
+      "name": "Jahrgangsstufe 12",
+      "stunden": 38
+    }
+  ],
+  "module": [
+    {
+      "nr": "10.0.0",
+      "titel": "Ausbildung, Gesellschaft, Politik",
+      "jgst": "10",
+      "bereich": "Ausbildung und Beruf",
+      "art": "P",
+      "stunden": 1,
+      "fundstelle": "LP PuG (2021) S. 19",
+      "bezuege": []
+    },
+    {
+      "nr": "10.1.1",
+      "titel": "Duales Ausbildungssystem, Berufsausbildungsvertrag, Jugendarbeitsschutzgesetz",
+      "jgst": "10",
+      "bereich": "Ausbildung und Beruf",
+      "art": "P",
+      "stunden": 4,
+      "fundstelle": "LP PuG (2021) S. 20",
+      "bezuege": []
+    },
+    {
+      "nr": "10.1.2",
+      "titel": "Arbeitsvertrag, Kündigung, Schutzbestimmungen",
+      "jgst": "10",
+      "bereich": "Ausbildung und Beruf",
+      "art": "P",
+      "stunden": 4,
+      "fundstelle": "LP PuG (2021) S. 21",
+      "bezuege": []
+    },
+    {
+      "nr": "10.1.3",
+      "titel": "Tarifliche Regelungen und ihr Zustandekommen",
+      "jgst": "10",
+      "bereich": "Ausbildung und Beruf",
+      "art": "P",
+      "stunden": 4,
+      "fundstelle": "LP PuG (2021) S. 22",
+      "bezuege": []
+    },
+    {
+      "nr": "10.1.4",
+      "titel": "Betriebsverfassungsrecht bzw. Personalvertretungsrecht",
+      "jgst": "10",
+      "bereich": "Ausbildung und Beruf",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 23",
+      "bezuege": []
+    },
+    {
+      "nr": "10.2.1",
+      "titel": "Wandel der Arbeitswelt, Arbeitslosigkeit",
+      "jgst": "10",
+      "bereich": "Arbeitswelt im Wandel",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 24",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Technologischer Wandel im eigenen Beruf",
+          "text": "Der Plan sieht vor, Arbeitssituationen im Wandel der Zeit zu vergleichen, zum Beispiel durch technologischen und betriebsorganisatorischen Wandel. Neue Anforderungen an Energieeinsatz und Umweltschutz im Ausbildungsberuf lassen sich als Beispiel einbeziehen.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 24"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Wandel des eigenen Ausbildungsberufs",
+          "zu": [
+            "Technologischer Wandel im eigenen Beruf"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "beschreibung": "Die Lernenden befragen eine erfahrene Fachkraft im Ausbildungsbetrieb, wie sich Tätigkeiten, Werkzeuge und Materialien seit deren Ausbildung verändert haben. Im Unterricht ordnen sie die Antworten nach Ursachen (zum Beispiel Digitalisierung, neue Vorschriften, Energie- und Umweltanforderungen) und leiten ab, welche Qualifikationen sie selbst künftig benötigen.",
+          "ziele": [
+            "Entwicklungen in der Arbeitswelt an einem Beispiel darstellen",
+            "Schlüsse für die eigene berufliche Zukunft ziehen"
+          ],
+          "material": [
+            "Leitfaden für die Befragung"
+          ],
+          "sdg": [
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.2.2",
+      "titel": "Lebenslanges Lernen, Arbeiten in Europa",
+      "jgst": "10",
+      "bereich": "Arbeitswelt im Wandel",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 25",
+      "bezuege": []
+    },
+    {
+      "nr": "10.3.1",
+      "titel": "Grundzüge des Systems der sozialen Sicherung",
+      "jgst": "10",
+      "bereich": "Soziale Sicherung",
+      "art": "P",
+      "stunden": 6,
+      "fundstelle": "LP PuG (2021) S. 26",
+      "bezuege": []
+    },
+    {
+      "nr": "10.3.2",
+      "titel": "Individualversicherungen",
+      "jgst": "10",
+      "bereich": "Soziale Sicherung",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 27",
+      "bezuege": []
+    },
+    {
+      "nr": "10.4.1",
+      "titel": "Ordnungsfunktionen des Rechts",
+      "jgst": "10",
+      "bereich": "Recht",
+      "art": "P",
+      "stunden": 1,
+      "fundstelle": "LP PuG (2021) S. 28",
+      "bezuege": []
+    },
+    {
+      "nr": "10.4.2",
+      "titel": "Rechts-, Geschäfts-, Deliktsfähigkeit und Strafmündigkeit",
+      "jgst": "10",
+      "bereich": "Recht",
+      "art": "W",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 29",
+      "bezuege": []
+    },
+    {
+      "nr": "10.4.3",
+      "titel": "Straf- und Zivilrecht, Besonderheiten des Jugendstrafrechts",
+      "jgst": "10",
+      "bereich": "Recht",
+      "art": "P",
+      "stunden": 3,
+      "fundstelle": "LP PuG (2021) S. 30",
+      "bezuege": []
+    },
+    {
+      "nr": "10.5.1",
+      "titel": "Rollenerwartungen und Konfliktverhalten",
+      "jgst": "10",
+      "bereich": "Soziale Beziehungen",
+      "art": "W",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 31",
+      "bezuege": []
+    },
+    {
+      "nr": "10.5.2",
+      "titel": "Familie und Gesellschaft",
+      "jgst": "10",
+      "bereich": "Soziale Beziehungen",
+      "art": "W",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 32",
+      "bezuege": []
+    },
+    {
+      "nr": "10.5.3",
+      "titel": "Rechtsbeziehungen in der Familie",
+      "jgst": "10",
+      "bereich": "Soziale Beziehungen",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 33",
+      "bezuege": []
+    },
+    {
+      "nr": "11.1.1",
+      "titel": "Staatsaufgaben",
+      "jgst": "11",
+      "bereich": "Staatsziele und Staatsordnung",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 34",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Schutz der natürlichen Lebensgrundlagen als Staatsaufgabe",
+          "text": "Unter den Staatsaufgaben nennt der Plan neben Sicherheit, Rechtsordnung und sozialen Mindeststandards den „Schutz der natürlichen Lebensgrundlagen“.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 34"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Staatsaufgaben gewichten",
+          "zu": [
+            "Schutz der natürlichen Lebensgrundlagen als Staatsaufgabe"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "beschreibung": "Die Lernenden ordnen die im Plan genannten Staatsaufgaben nach ihrer Bedeutung für das eigene Leben und begründen ihre Reihenfolge. An einem Beispiel aus der Gemeinde oder der Region untersuchen sie, wo der Schutz der natürlichen Lebensgrundlagen mit der Förderung wirtschaftlicher Entwicklung in Konflikt gerät, und formulieren einen Kompromissvorschlag.",
+          "ziele": [
+            "Staatsaufgaben benennen und ihre Notwendigkeit begründen",
+            "Zielkonflikte zwischen Staatsaufgaben an einem Beispiel darstellen"
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "dauer": "10 Min.",
+              "text": "Kartenabfrage: Was soll der Staat für mich leisten?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "dauer": "20 Min.",
+              "text": "Zuordnung der Antworten zu den Staatsaufgaben des Plans, Rangfolge in Gruppen."
+            },
+            {
+              "phase": "Vertiefung",
+              "dauer": "15 Min.",
+              "text": "Fallbeispiel aus der Region: Konflikt zwischen Umweltschutz und wirtschaftlicher Entwicklung, Kompromissvorschlag."
+            }
+          ],
+          "sdg": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.1.2",
+      "titel": "Menschenbild und Grundrechte im Grundgesetz",
+      "jgst": "11",
+      "bereich": "Staatsziele und Staatsordnung",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 35",
+      "bezuege": []
+    },
+    {
+      "nr": "11.1.3",
+      "titel": "Staatsorganisation im Grundgesetz",
+      "jgst": "11",
+      "bereich": "Staatsziele und Staatsordnung",
+      "art": "P",
+      "stunden": 4,
+      "fundstelle": "LP PuG (2021) S. 36",
+      "bezuege": []
+    },
+    {
+      "nr": "11.1.4",
+      "titel": "Das Grundgesetz und die Weimarer Reichsverfassung (WRV) im Vergleich",
+      "jgst": "11",
+      "bereich": "Staatsziele und Staatsordnung",
+      "art": "W",
+      "stunden": 1,
+      "fundstelle": "LP PuG (2021) S. 37",
+      "bezuege": []
+    },
+    {
+      "nr": "11.1.5",
+      "titel": "Totalitäre Systeme",
+      "jgst": "11",
+      "bereich": "Staatsziele und Staatsordnung",
+      "art": "W",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 38",
+      "bezuege": []
+    },
+    {
+      "nr": "11.1.6",
+      "titel": "Aktuelle Gefahren für die Demokratie",
+      "jgst": "11",
+      "bereich": "Staatsziele und Staatsordnung",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 39",
+      "bezuege": []
+    },
+    {
+      "nr": "11.2.1",
+      "titel": "Politische Gemeinde",
+      "jgst": "11",
+      "bereich": "Politischer Entscheidungsprozess",
+      "art": "P",
+      "stunden": 1,
+      "fundstelle": "LP PuG (2021) S. 40",
+      "bezuege": []
+    },
+    {
+      "nr": "11.2.2",
+      "titel": "Föderalismus",
+      "jgst": "11",
+      "bereich": "Politischer Entscheidungsprozess",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 41",
+      "bezuege": []
+    },
+    {
+      "nr": "11.2.3",
+      "titel": "Entstehung eines Bundesgesetzes und oberste Bundesorgane",
+      "jgst": "11",
+      "bereich": "Politischer Entscheidungsprozess",
+      "art": "P",
+      "stunden": 6,
+      "fundstelle": "LP PuG (2021) S. 42",
+      "bezuege": []
+    },
+    {
+      "nr": "11.3.1",
+      "titel": "Demokratie und Wahlen",
+      "jgst": "11",
+      "bereich": "Repräsentation und Wahl",
+      "art": "P",
+      "stunden": 3,
+      "fundstelle": "LP PuG (2021) S. 43",
+      "bezuege": []
+    },
+    {
+      "nr": "11.3.2",
+      "titel": "Ziele und Vorstellungen der Parteien",
+      "jgst": "11",
+      "bereich": "Repräsentation und Wahl",
+      "art": "W",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 44",
+      "bezuege": []
+    },
+    {
+      "nr": "11.3.3",
+      "titel": "Medien in der Demokratie",
+      "jgst": "11",
+      "bereich": "Repräsentation und Wahl",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 45",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Verlässliche Informationen zu Umweltthemen",
+          "text": "Der Plan verlangt Strategien zur Identifizierung verlässlicher Informationen und ihrer Quellen. Berichte über Klima und Umwelt eignen sich als Übungsmaterial.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 45"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Quellenprüfung an Meldungen zum Klimawandel",
+          "zu": [
+            "Verlässliche Informationen zu Umweltthemen"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "beschreibung": "Die Lernenden prüfen mehrere Beiträge zum Klimawandel aus klassischen und neuen Medien mit den Regeln des seriösen Journalismus aus dem Plan (zwei unabhängige Quellen, Trennung von Information und Meinung). Sie halten fest, woran sich verlässliche Beiträge erkennen lassen. Die Beiträge wählt die Lehrkraft aktuell aus.",
+          "ziele": [
+            "Regeln des seriösen Journalismus anwenden",
+            "Information und Meinung unterscheiden"
+          ],
+          "sdg": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.4.1",
+      "titel": "Akzeptanz der Politik",
+      "jgst": "11",
+      "bereich": "Politik und Partizipation",
+      "art": "P",
+      "stunden": 1,
+      "fundstelle": "LP PuG (2021) S. 46",
+      "bezuege": []
+    },
+    {
+      "nr": "11.4.2",
+      "titel": "Pluralistische Ordnung",
+      "jgst": "11",
+      "bereich": "Politik und Partizipation",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 47",
+      "bezuege": []
+    },
+    {
+      "nr": "11.4.3",
+      "titel": "Partizipation an der politischen Willensbildung",
+      "jgst": "11",
+      "bereich": "Politik und Partizipation",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 48",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Beteiligung an kommunalen Umweltfragen",
+          "text": "Als Formen der Teilnahme an der politischen Willensbildung nennt der Plan unter anderem das Engagement in Bürgerinitiativen und Bürgerbegehren. Ein Umwelt- oder Klimathema der eigenen Gemeinde bietet einen Anlass, diese Formen zu vergleichen.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 48"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Beteiligungsformen an einem kommunalen Umweltthema vergleichen",
+          "zu": [
+            "Beteiligung an kommunalen Umweltfragen"
+          ],
+          "dauer": "2 Unterrichtsstunden",
+          "baut_auf": [
+            "11.2.1"
+          ],
+          "beschreibung": "Ausgehend von einem aktuellen Umwelt- oder Klimathema der Gemeinde (zum Beispiel Radwege, Grünflächen, Energieversorgung) vergleichen die Lernenden die im Plan genannten Formen der Beteiligung: Meinungsäußerung, Mitwirkung in Schule und Betrieb, Wahlen, Bürgerinitiative, Bürgerbegehren und Mandat. Sie schätzen Aufwand und Erfolgsaussichten ein und entwerfen einen eigenen Beteiligungsschritt.",
+          "ziele": [
+            "Beteiligungsformen unterscheiden",
+            "Erfolgsaussichten des eigenen Engagements realistisch einschätzen"
+          ],
+          "sdg": [
+            11,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.5.1",
+      "titel": "Entstehung und Entwicklung der EU",
+      "jgst": "11",
+      "bereich": "Deutschland in Europa",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 49",
+      "bezuege": []
+    },
+    {
+      "nr": "11.5.2",
+      "titel": "Organisations- und Entscheidungsstrukturen der EU",
+      "jgst": "11",
+      "bereich": "Deutschland in Europa",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 50",
+      "bezuege": []
+    },
+    {
+      "nr": "11.5.3",
+      "titel": "Zukunftsperspektiven der EU",
+      "jgst": "11",
+      "bereich": "Deutschland in Europa",
+      "art": "W",
+      "stunden": 1,
+      "fundstelle": "LP PuG (2021) S. 51",
+      "bezuege": []
+    },
+    {
+      "nr": "12.1.1",
+      "titel": "Bedürfnisse und Bedarf",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 52",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltigkeit als Einflussfaktor des Konsums",
+          "text": "Bei den Einflussfaktoren auf Bedürfnisse, Bedarf und Konsum nennt der Plan als Beispiel „Nachhaltigkeit“.",
+          "zitat": true,
+          "fundstelle": "LP PuG (2021) S. 52"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Kaufentscheidung mit Nachhaltigkeit als Kriterium",
+          "zu": [
+            "Nachhaltigkeit als Einflussfaktor des Konsums"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "beschreibung": "Die Lernenden planen eine größere Anschaffung (zum Beispiel ein Smartphone oder ein Fahrrad) mit einem festen Budget. Sie gewichten die Einflussfaktoren des Plans, darunter Kaufkraft, Einkommen, soziales Umfeld und Nachhaltigkeit, und vergleichen anschließend, wie stark Nachhaltigkeit ihre Entscheidung tatsächlich bestimmt hat.",
+          "ziele": [
+            "Einflussfaktoren auf Konsumentscheidungen benennen",
+            "die eigene Gewichtung von Nachhaltigkeit reflektieren"
+          ],
+          "sdg": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.1.2",
+      "titel": "Verträge und Verpflichtungen aus Verträgen, Verbraucherschutz, Verschuldung",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 53",
+      "bezuege": []
+    },
+    {
+      "nr": "12.1.3",
+      "titel": "Unternehmensziele",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 54",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ökologische Verantwortung von Unternehmen",
+          "text": "Der Plan nennt unter den Werten des Moduls „soziale und ökologische Verantwortung“. Unternehmerische Entscheidungen stehen im Spannungsfeld unterschiedlicher Interessen.",
+          "zitat": true,
+          "fundstelle": "LP PuG (2021) S. 54"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Zielkonflikte im Ausbildungsbetrieb",
+          "zu": [
+            "Ökologische Verantwortung von Unternehmen"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "beschreibung": "Die Lernenden sammeln Ziele ihres Ausbildungsbetriebs (Gewinn, Sicherheit der Arbeitsplätze, ökologische Verantwortung) und stellen in einer Matrix dar, wo sie sich ergänzen und wo sie in Konflikt stehen. An einer konkreten Entscheidung aus dem Betrieb (zum Beispiel Anschaffung einer Maschine) diskutieren sie, wie das Unternehmen abwägen kann.",
+          "ziele": [
+            "erwerbs- und gemeinwirtschaftliche Ziele unterscheiden",
+            "Zielkonflikte an einem Beispiel aus der Arbeitswelt darstellen"
+          ],
+          "sdg": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.1.4",
+      "titel": "Rechtsformen der Unternehmen",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "W",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 55",
+      "bezuege": []
+    },
+    {
+      "nr": "12.1.5",
+      "titel": "Zentralverwaltungswirtschaft",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 56",
+      "bezuege": []
+    },
+    {
+      "nr": "12.1.6",
+      "titel": "Soziale Marktwirtschaft",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 57",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Staatliche Rahmensetzung in der Marktwirtschaft",
+          "text": "Der Plan nennt staatliche Regelungen und Eingriffe im sozialen und wirtschaftlichen Bereich als Kennzeichen der sozialen Marktwirtschaft. Umweltauflagen lassen sich als Beispiel solcher Eingriffe einbeziehen.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 57"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Umweltauflagen als staatlicher Eingriff",
+          "zu": [
+            "Staatliche Rahmensetzung in der Marktwirtschaft"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "baut_auf": [
+            "12.1.3"
+          ],
+          "beschreibung": "Die Lernenden untersuchen eine Umweltvorschrift, die ihren Ausbildungsberuf betrifft (zum Beispiel zur Entsorgung von Abfällen), und ordnen sie als staatliche Regelung im wirtschaftlichen Bereich ein. Sie erörtern, welche Folgen ein Markt ohne diese Regelung für Umwelt, Unternehmen und Verbraucher hätte.",
+          "ziele": [
+            "Merkmale der sozialen Marktwirtschaft benennen",
+            "die Notwendigkeit staatlicher Rahmengesetzgebung begründen"
+          ],
+          "sdg": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.1.7",
+      "titel": "Geldwert",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 58",
+      "bezuege": []
+    },
+    {
+      "nr": "12.1.8",
+      "titel": "Bruttoinlandsprodukt und Konjunkturverlauf",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 59",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Grenzen des Bruttoinlandsprodukts als Wohlstandsmaß",
+          "text": "Der Plan sieht vor, das Bruttoinlandsprodukt als Maßstab für gesellschaftlichen Wohlstand zu diskutieren und alternative Wohlstandsmessung zu betrachten. Umweltzustand und Ressourcenverbrauch sind mögliche Gesichtspunkte dieser Diskussion.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 59"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Wohlstand ohne Umweltkosten messen",
+          "zu": [
+            "Grenzen des Bruttoinlandsprodukts als Wohlstandsmaß"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "beschreibung": "Die Lernenden sammeln Beispiele für wirtschaftliche Leistungen, die das Bruttoinlandsprodukt erhöhen, ohne den Wohlstand zu verbessern (zum Beispiel die Beseitigung von Umweltschäden). Anschließend entwickeln sie Kriterien, die ein Wohlstandsmaß zusätzlich berücksichtigen sollte, und vergleichen sie mit einem Ansatz der alternativen Wohlstandsmessung, den die Lehrkraft auswählt.",
+          "ziele": [
+            "das Bruttoinlandsprodukt als Messgröße erklären",
+            "Grenzen dieser Messgröße begründen"
+          ],
+          "sdg": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.1.9",
+      "titel": "Hauptziele der Wirtschaftspolitik",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 3,
+      "fundstelle": "LP PuG (2021) S. 60",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschutz als Ziel der Wirtschaftspolitik",
+          "text": "Der Plan nennt als Verfassungswert „Verantwortung gegenüber Natur und Umwelt“ (Art. 131 BV) und als Werte unter anderem den Schutz der natürlichen Lebensgrundlagen. Inhalt ist die Erweiterung des Magischen Vierecks zum Magischen Vieleck.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 60"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Magisches Vieleck mit Umweltziel",
+          "zu": [
+            "Umweltschutz als Ziel der Wirtschaftspolitik"
+          ],
+          "dauer": "2 Unterrichtsstunden",
+          "baut_auf": [
+            "12.1.8"
+          ],
+          "beschreibung": "Ausgehend vom Magischen Viereck ergänzen die Lernenden die Ziele Schutz der natürlichen Lebensgrundlagen und gerechte Einkommensverteilung. In Gruppen untersuchen sie, wo das Umweltziel mit Wachstum und hohem Beschäftigungsstand harmoniert und wo es in Konflikt gerät. Eine aktuelle wirtschaftspolitische Maßnahme wird anschließend daraufhin bewertet.",
+          "ziele": [
+            "Ziele der Wirtschaftspolitik nennen",
+            "Zielkonflikte und Zielharmonien begründen"
+          ],
+          "ablauf": [
+            {
+              "phase": "Wiederholung",
+              "dauer": "15 Min.",
+              "text": "Magisches Viereck und seine Bestimmungsgrößen."
+            },
+            {
+              "phase": "Erweiterung",
+              "dauer": "30 Min.",
+              "text": "Ergänzung zum Magischen Vieleck, Zielbeziehungen in einer Tabelle."
+            },
+            {
+              "phase": "Anwendung",
+              "dauer": "45 Min.",
+              "text": "Bewertung einer aktuellen Maßnahme, kurze Präsentation der Gruppen."
+            }
+          ],
+          "sdg": [
+            8,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.1.10",
+      "titel": "Eurozone und Europäische Zentralbank",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 61",
+      "bezuege": []
+    },
+    {
+      "nr": "12.1.11",
+      "titel": "Außenhandel und Globalisierung",
+      "jgst": "12",
+      "bereich": "Wirtschaft und Wirtschaftspolitik",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 62",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Auswirkungen der Globalisierung",
+          "text": "Der Plan sieht vor, Chancen und Risiken der Globalisierung zu diskutieren. Transportwege und Produktionsbedingungen sind ökologische Gesichtspunkte dieser Diskussion.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 62"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Lieferkette eines Produkts aus dem Berufsalltag",
+          "zu": [
+            "Auswirkungen der Globalisierung"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "beschreibung": "Die Lernenden verfolgen die Herkunft eines Produkts oder Werkstoffs aus ihrem Ausbildungsberuf und stellen die Stationen auf einer Karte dar. Sie ordnen Chancen und Risiken der Globalisierung zu, auch ökologische (Transportwege, Produktionsbedingungen), und beziehen sie auf die eigene Lebenssituation.",
+          "ziele": [
+            "globale Zusammenhänge an einem Beispiel darstellen",
+            "Chancen und Risiken der Globalisierung abwägen"
+          ],
+          "sdg": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.2.1",
+      "titel": "Zentrale Umweltprobleme und Ansätze zu ihrer Lösung",
+      "jgst": "12",
+      "bereich": "Natürliche Lebensgrundlagen und ihre nachhaltige Erhaltung",
+      "art": "P",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 63",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Begrenzte Ressourcen und Belastbarkeit von Ökosystemen",
+          "text": "Der Plan verlangt, dass sich die Lernenden bewusst werden, dass Ressourcen und die Belastbarkeit von Ökosystemen begrenzt sind und dass sie Betroffene, Leidtragende und Handelnde zugleich sind. Als Werte nennt er Verantwortung für heutige und nachfolgende Generationen und reflektierten Konsum.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 63"
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Klimawandel, Folgen und Lösungsansätze",
+          "text": "Als Beispiele für zentrale Umweltprobleme nennt der Plan den „weltweiten Klimawandel“, als Folgen unter anderem den Anstieg des Meeresspiegels und die Erwärmung der Atmosphäre (CO₂), als Lösungsansätze sparsamen Gebrauch von Ressourcen, Vermeidung vor Entsorgung und nachhaltiges Wirtschaften.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 63"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Wirkungskette Ursache, Folge, Lösungsansatz",
+          "zu": [
+            "Klimawandel, Folgen und Lösungsansätze"
+          ],
+          "dauer": "2 Unterrichtsstunden",
+          "beschreibung": "Die Lernenden erstellen in Gruppen zu einem Umweltproblem aus dem Plan (Klimawandel oder Verschmutzung von Luft, Wasser, Boden) eine Wirkungskette aus Ursachen, Folgen und Lösungsansätzen. Jede Gruppe ergänzt, welche Lösungsansätze in ihrem Ausbildungsberuf eine Rolle spielen. Zum Abschluss ordnen sie die Lösungsansätze danach, ob sie als Wähler, als Verbraucher oder im Beruf wirken.",
+          "ziele": [
+            "Zusammenhänge zentraler Umweltprobleme darstellen",
+            "Lösungsansätze als Wähler, Verbraucher und Berufstätige unterscheiden"
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "dauer": "10 Min.",
+              "text": "Bild oder kurze Meldung zu einer Folge des Klimawandels."
+            },
+            {
+              "phase": "Gruppenarbeit",
+              "dauer": "45 Min.",
+              "text": "Wirkungskette auf Plakat: Ursachen, Folgen, Lösungsansätze, Bezug zum Ausbildungsberuf."
+            },
+            {
+              "phase": "Galerie",
+              "dauer": "20 Min.",
+              "text": "Rundgang und Ergänzungen der anderen Gruppen."
+            },
+            {
+              "phase": "Sicherung",
+              "dauer": "15 Min.",
+              "text": "Lösungsansätze nach Wähler, Verbraucher, Beruf ordnen."
+            }
+          ],
+          "material": [
+            "Plakate und Stifte",
+            "von der Lehrkraft ausgewählte aktuelle Materialien zu Klimawandel und Umweltbelastung"
+          ],
+          "sdg": [
+            12,
+            13
+          ]
+        },
+        {
+          "titel": "Betroffene, Leidtragende und Handelnde",
+          "zu": [
+            "Begrenzte Ressourcen und Belastbarkeit von Ökosystemen"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "baut_auf": [
+            "12.1.1"
+          ],
+          "beschreibung": "Die Lernenden notieren zu einem Umweltproblem, in welcher Rolle sie selbst betroffen sind, wo sie Leidtragende und wo Handelnde sind. In einer Diskussion zur Verantwortung für nachfolgende Generationen begründen sie eine eigene Position und knüpfen an die Konsumentscheidungen aus Modul 12.1.1 an.",
+          "ziele": [
+            "die eigene Rolle bei Umweltproblemen reflektieren",
+            "Verantwortung für nachfolgende Generationen begründen"
+          ],
+          "sdg": [
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.2.2",
+      "titel": "Individuelle Handlungsmöglichkeiten",
+      "jgst": "12",
+      "bereich": "Natürliche Lebensgrundlagen und ihre nachhaltige Erhaltung",
+      "art": "W",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 64",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Individuelle Beiträge zum Umweltschutz",
+          "text": "Der Plan nennt als individuelle Beiträge zum Schutz natürlicher Ressourcen zum Beispiel Recycling, Müllvermeidung, regionalen und saisonalen Einkauf, ökologisch und ökonomisch sinnvolle Kaufentscheidungen und die Bereitschaft zum Verzicht.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 64"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Alltagsverhalten auf Nachhaltigkeit prüfen",
+          "zu": [
+            "Individuelle Beiträge zum Umweltschutz"
+          ],
+          "dauer": "2 Unterrichtsstunden",
+          "baut_auf": [
+            "12.2.1"
+          ],
+          "beschreibung": "Die Lernenden führen eine Woche lang ein kurzes Protokoll zu Einkauf, Abfall und Wegen. Im Unterricht ordnen sie ihre Einträge den Beiträgen aus dem Plan zu, wählen eine Änderung aus, die ohne großen Aufwand möglich ist, und begründen sie. Die Ergebnisse der Klasse werden zusammengeführt, um die Wirkung vieler kleiner Beiträge darzustellen.",
+          "ziele": [
+            "individuelle Beiträge zum Umweltschutz benennen",
+            "das eigene Alltagsverhalten kritisch hinterfragen"
+          ],
+          "material": [
+            "Protokollvorlage für eine Woche"
+          ],
+          "sdg": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.3.1",
+      "titel": "Internationale Konflikte, Ursachen und Lösungsansätze",
+      "jgst": "12",
+      "bereich": "Internationale Beziehungen",
+      "art": "P",
+      "stunden": 3,
+      "fundstelle": "LP PuG (2021) S. 65",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Ressourcen als Konfliktursache",
+          "text": "Unter den offenen und verdeckten Ursachen gewaltsamer Konflikte nennt der Plan als Beispiel Ressourcen.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 65"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Konfliktanalyse mit Ressourcenbezug",
+          "zu": [
+            "Ressourcen als Konfliktursache"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "beschreibung": "An einem aktuellen Konflikt, den die Lehrkraft auswählt, arbeiten die Lernenden die Ursachen heraus und prüfen, welche Rolle Ressourcen wie Wasser, Land oder Rohstoffe spielen. Sie stellen Bezüge zu Deutschland her und schlagen Maßnahmen der Friedenssicherung vor.",
+          "ziele": [
+            "Ursachen internationaler Konflikte herausarbeiten",
+            "Bezüge zu Deutschland herstellen"
+          ],
+          "sdg": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.3.2",
+      "titel": "Supranationale Organisationen",
+      "jgst": "12",
+      "bereich": "Internationale Beziehungen",
+      "art": "P",
+      "stunden": 4,
+      "fundstelle": "LP PuG (2021) S. 66",
+      "bezuege": []
+    },
+    {
+      "nr": "12.3.3",
+      "titel": "Ungleiche Verteilung existenzieller Möglichkeiten und Entwicklungszusammenarbeit",
+      "jgst": "12",
+      "bereich": "Internationale Beziehungen",
+      "art": "P",
+      "stunden": 3,
+      "fundstelle": "LP PuG (2021) S. 67",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ökologische Ursachen ungleicher Entwicklung",
+          "text": "Als Ursachen defizitärer Entwicklung nennt der Plan historische, ökonomische, „ökologische“, soziokulturelle und politische Ursachen. Die Lernenden sollen feststellen, dass diese auch mit der persönlichen Lebensweise zusammenhängen.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 67"
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Eigene Lebensweise und weltweite Lebenschancen",
+          "zu": [
+            "Ökologische Ursachen ungleicher Entwicklung"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "baut_auf": [
+            "12.1.11",
+            "12.2.1"
+          ],
+          "beschreibung": "Die Lernenden ordnen Ursachen defizitärer Entwicklung den Bereichen des Plans zu und markieren, welche mit der Lebensweise in Deutschland zusammenhängen, zum Beispiel über Konsum, Rohstoffbedarf oder Umweltbelastungen. Sie bewerten anschließend ein Projekt der Entwicklungszusammenarbeit daraufhin, ob es ökologische Ursachen berücksichtigt.",
+          "ziele": [
+            "Merkmale und Ursachen defizitärer Entwicklung benennen",
+            "Zusammenhänge mit der eigenen Lebensweise darstellen"
+          ],
+          "sdg": [
+            10,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.3.4",
+      "titel": "Migration und Integration",
+      "jgst": "12",
+      "bereich": "Internationale Beziehungen",
+      "art": "W",
+      "stunden": 2,
+      "fundstelle": "LP PuG (2021) S. 68 f.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Ursachen von Migration",
+          "text": "Der Plan sieht vor, Ursachen von Migration als Push- und Pull-Faktoren zu beschreiben. Umweltveränderungen lassen sich als ein möglicher Faktor einbeziehen.",
+          "zitat": false,
+          "fundstelle": "LP PuG (2021) S. 68",
+          "hinweis": "Der Plan nennt Umweltursachen bei der Migration nicht ausdrücklich. Bitte prüfen, ob der Bezug erhalten bleiben soll."
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Push- und Pull-Faktoren ordnen",
+          "zu": [
+            "Ursachen von Migration"
+          ],
+          "dauer": "1 Unterrichtsstunde",
+          "baut_auf": [
+            "12.3.3"
+          ],
+          "beschreibung": "Die Lernenden ordnen Fallbeschreibungen, die die Lehrkraft zusammenstellt, nach Push- und Pull-Faktoren. Eine der Beschreibungen enthält Umweltveränderungen im Herkunftsland. Die Lernenden prüfen, welcher Schutz in diesem Fall nach dem Asylrecht und der Genfer Flüchtlingskonvention in Betracht kommt.",
+          "ziele": [
+            "Ursachen von Migration beschreiben",
+            "Schutzformen nach Asylrecht und Genfer Flüchtlingskonvention unterscheiden"
+          ],
+          "sdg": [
+            10
+          ]
+        }
+      ]
+    }
+  ]
+}

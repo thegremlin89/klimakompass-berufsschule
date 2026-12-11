@@ -269,11 +269,61 @@ function gemeinsamPruefen() {
     liste(s, 'lernziele', 'standardberufsbildposition').forEach((z, k) => { if (!istText(z)) F(`standardberufsbildposition.lernziele[${k}]`, 'muss Text sein.'); });
     if (s.geprueft === false) W('standardberufsbildposition', 'noch nicht geprüft ("geprueft": false).');
   }
+  const faecher = [];
   liste(g, 'allgemeinbildung', '').forEach((f, k) => {
     const o = `allgemeinbildung[${k}]`;
     text(f, 'fach', o);
+    if (f.datei !== undefined) {
+      if (!istText(f.id) || !ID.test(f.id)) F(o, 'Mit "datei" braucht das Fach eine "id" aus Kleinbuchstaben, Ziffern und Bindestrichen.');
+      else faecher.push(f);
+    }
     liste(f, 'bezuege', o).forEach((x, n) => bezug(x, `${o}.bezuege[${n}]`));
     liste(f, 'ideen', o, false).forEach((x, n) => idee(x, `${o}.ideen[${n}]`, new Set(), null, 0));
+  });
+  return faecher;
+}
+
+// Allgemeinbildendes Fach mit eigenem Lehrplan (data/faecher/<id>.json), Module statt Lernfelder.
+function fachPruefen(eintrag) {
+  const f = lesen(join(DATA, eintrag.datei));
+  if (!f) return;
+  stil(f, '');
+  if (f.id !== eintrag.id) F('id', `muss "${eintrag.id}" sein wie in gemeinsam.json.`);
+  text(f, 'name', '');
+  liste(f, 'quellen', '').forEach((q, k) => text(q, 'titel', `quellen[${k}]`));
+  liste(f, 'uebergreifend', '', false).forEach((x, k) => bezug(x, `uebergreifend[${k}]`));
+  const jg = new Set(liste(f, 'jahrgangsstufen', '').map((j, k) => (text(j, 'id', `jahrgangsstufen[${k}]`), text(j, 'name', `jahrgangsstufen[${k}]`), j.id)));
+  const module = liste(f, 'module', '');
+  const nrs = new Set();
+  const pos = new Map();
+  module.forEach((m, k) => {
+    const o = `module[${k}] (${m.nr || '?'})`;
+    if (text(m, 'nr', o)) {
+      if (nrs.has(m.nr)) F(o, `Modul ${m.nr} doppelt.`);
+      nrs.add(m.nr);
+      pos.set(m.nr, k);
+    }
+    text(m, 'titel', o);
+    text(m, 'bereich', o);
+    text(m, 'fundstelle', o);
+    if (!jg.has(m.jgst)) F(o, `"jgst" ${JSON.stringify(m.jgst)} steht nicht in "jahrgangsstufen".`);
+    if (!['P', 'W'].includes(m.art)) F(o, '"art" muss P (Pflichtmodul) oder W (Wahlmodul) sein.');
+    zahl(m, 'stunden', o, { pflicht: true });
+  });
+  module.forEach((m, k) => {
+    const o = `module[${k}] (${m.nr || '?'})`;
+    const bz = liste(m, 'bezuege', o);
+    bz.forEach((x, n) => bezug(x, `${o}.bezuege[${n}]`));
+    const themen = new Set(bz.map((x) => x.thema));
+    const ideen = liste(m, 'ideen', o, false);
+    ideen.forEach((i, n) => {
+      const oi = `${o}.ideen[${n}]`;
+      idee(i, oi, nrs, pos, k);
+      const zu = liste(i, 'zu', oi, false);
+      if (!zu.length) W(oi, 'hat kein "zu" (Thema des Bezugs).');
+      zu.forEach((t) => { if (!themen.has(t)) F(oi, `"zu" nennt "${t}", diesen Bezug gibt es im Modul nicht.`); });
+    });
+    bz.forEach((x) => { if (!ideen.some((i) => (i.zu || []).includes(x.thema))) W(o, `Bezug "${x.thema}" hat keine Unterrichtsidee.`); });
   });
 }
 
@@ -315,7 +365,7 @@ if (vz) {
   datei = 'data/berufe';
   for (const f of readdirSync(join(DATA, 'berufe'))) if (f.endsWith('.json') && !dateien.has(`berufe/${f}`)) W(f, 'liegt in data/berufe/, steht aber nicht in berufe.json.');
 }
-gemeinsamPruefen();
+(gemeinsamPruefen() || []).forEach(fachPruefen);
 
 for (const w of warnungen) console.log(`  Hinweis  ${w}`);
 for (const f of fehler) console.log(`  FEHLER   ${f}`);

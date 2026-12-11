@@ -59,7 +59,7 @@
     "hinweis": "Wortlaut aus dem Gedächtnis übernommen, noch gegen die BIBB-Empfehlung prüfen."
   },
   "allgemeinbildung": [
-    { "fach": "Politik und Gesellschaft", "bezuege": [], "ideen": [], "hinweis": "Lehrplan noch nicht eingearbeitet." },
+    { "fach": "Politik und Gesellschaft", "id": "politik-und-gesellschaft", "datei": "faecher/politik-und-gesellschaft.json", "bezuege": [], "ideen": [], "hinweis": "Lehrplan vom Januar 2021 eingearbeitet." },
     { "fach": "Deutsch", "bezuege": [], "ideen": [], "hinweis": "Lehrplan noch nicht eingearbeitet." },
     { "fach": "Religionslehre", "bezuege": [], "ideen": [], "hinweis": "Lehrplan noch nicht eingearbeitet." },
     { "fach": "Ethik", "bezuege": [], "ideen": [], "hinweis": "Lehrplan noch nicht eingearbeitet." },

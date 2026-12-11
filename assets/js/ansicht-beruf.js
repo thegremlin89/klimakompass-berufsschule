@@ -152,9 +152,9 @@ export function gemeinsamHtml(g) {
         ${sbp.geprueft === false || sbp.hinweis ? pruefHinweis(sbp.hinweis || 'Wortlaut noch nicht geprüft.') : ''}`) : ''}
       ${kasten('Allgemeinbildende Fächer', 'Politik und Gesellschaft, Deutsch, Religionslehre, Ethik, Sport',
         `<ul class="allg">${(g.allgemeinbildung || []).map((f) => `<li>
-          <div class="allg-kopf"><strong>${esc(f.fach)}</strong>${f.bezuege?.length ? badge(staerkste(f.bezuege)) : ''}</div>
+          <div class="allg-kopf"><strong>${f.datei ? `<a href="#/fach/${esc(f.id)}">${esc(f.fach)}</a>` : esc(f.fach)}</strong>${f.bezuege?.length ? badge(staerkste(f.bezuege)) : ''}</div>
           ${f.bezuege?.length ? `<ul class="bezuege">${f.bezuege.map((x) => bezugHtml(x)).join('')}</ul>` : ''}
-          ${f.hinweis ? `<p class="klein">${esc(f.hinweis)}</p>` : ''}
+          ${f.hinweis ? `<p class="klein">${esc(f.hinweis)}${f.datei ? ` <a href="#/fach/${esc(f.id)}">Module, Bezüge und Unterrichtsideen</a>` : ''}</p>` : ''}
         </li>`).join('')}</ul>`)}
     </div>
   </section>`;

@@ -455,7 +455,8 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 @media print {
   body.druck-blatt > *:not(#druckblatt) { display: none !important; }
   body.druck-blatt #druckblatt { display: block; }
-  .blatt { font-size: 11pt; line-height: 1.45; color: #000; }
+  /* Blatt füllt genau eine A4-Seite, das Notizfeld nimmt den übrigen Platz ein. */
+  .blatt { font-size: 11pt; line-height: 1.45; color: #000; display: flex; flex-direction: column; height: 270mm; }
   .blatt h1 { font-size: 20pt; font-weight: 600; margin: 8px 0 10px; color: #000; }
   .blatt h2 { font-size: 11pt; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin: 14px 0 4px; padding-top: 6px; border-top: 1px solid #bbb; color: #000; }
   .blatt h4 { color: #333; margin: 8px 0 2px; }
@@ -472,8 +473,8 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
   .bl-st { font-weight: 700; font-size: 9pt; text-transform: uppercase; letter-spacing: .03em; padding-top: 1px; }
   .bl-liste li { margin-bottom: 3px; }
   .blatt .ablauf li { grid-template-columns: 35mm 1fr; border-color: #ccc; }
-  .bl-notiz { break-inside: avoid; }
-  .linien { height: 48mm; background: repeating-linear-gradient(to bottom, transparent 0, transparent 7.6mm, #999 7.6mm, #999 7.9mm); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bl-notiz { break-inside: avoid; flex: 1 1 0; min-height: 0; overflow: hidden; display: flex; flex-direction: column; }
+  .linien { flex: 1 1 0; min-height: 0; background: repeating-linear-gradient(to bottom, transparent 0, transparent 7.6mm, #999 7.6mm, #999 7.9mm); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .bl-fuss { margin-top: 10px; padding-top: 4px; border-top: 1px solid #bbb; font-size: 8.5pt; color: #444; }
   /* Lernfeld-Ansicht */
   .lf-seite .druck-beruf { font-size: 10pt; color: #444; margin: 0 0 4px; }
