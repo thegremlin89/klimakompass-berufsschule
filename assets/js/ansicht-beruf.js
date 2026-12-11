@@ -52,10 +52,9 @@ function spalte(b, j) {
   }
   const fachName = (id) => b.faecher.find((f) => f.id === id)?.name || 'Unterrichtsfach noch offen';
   const stunden = lfs.reduce((s, lf) => s + (lf.stunden || 0), 0);
-  // Auf schmalen Bildschirmen stehen die Jahrgangsstufen untereinander und sind anfangs zugeklappt.
-  const offen = !window.matchMedia('(max-width: 960px)').matches;
+  // Jahrgangsstufen stehen untereinander und sind anfangs zugeklappt.
   const anzahl = lfs.length;
-  return `<details class="spalte"${offen ? ' open' : ''}>
+  return `<details class="spalte">
     <summary class="sp-kopf">
       <h3>${esc(j.name)}</h3>
       <span class="sp-zeile">${esc(j.ausbildungsjahr || '')}${stunden ? ` · ${stunden} Std.` : ''}${anzahl ? ` · ${anzahl} ${anzahl === 1 ? 'Lernfeldeintrag' : 'Lernfeldeinträge'}` : ''}</span>
@@ -183,14 +182,13 @@ export async function berufAnsicht(main, r) {
       </div>
     </div>
     ${b.einleitung ? `<p class="lead">${esc(b.einleitung)}</p>` : ''}
-    ${berufsstreifen(b)}
 
     <div class="vorab">
+      ${stundentafel(b.stundentafel, b.grundstufe)}
       ${ueb.length ? `<details class="kasten" id="uebergreifend">
-        <summary><span class="sum-t">Gilt für alle Lernfelder</span><span class="sum-s">${ueb.length} übergreifende ${ueb.length === 1 ? 'Bezug' : 'Bezüge'} aus Lehrplänen und Ausbildungsordnung ${badge(staerkste(ueb))}</span></summary>
+        <summary><span class="sum-t">Lernfeldübergreifende Bezüge</span><span class="sum-s">${ueb.length} ${ueb.length === 1 ? 'Bezug' : 'Bezüge'} aus Vorbemerkungen der Lehrpläne und aus der Ausbildungsordnung, gültig für den gesamten Unterricht ${badge(staerkste(ueb))}</span></summary>
         <ul class="bezuege">${ueb.map(bezugHtml).join('')}</ul>
       </details>` : ''}
-      ${stundentafel(b.stundentafel, b.grundstufe)}
     </div>
 
     <section class="verlauf" aria-labelledby="h-verlauf">
@@ -198,13 +196,13 @@ export async function berufAnsicht(main, r) {
         <h2 id="h-verlauf">Verlauf der Ausbildung</h2>
         <details class="leg-mini noprint"><summary>Erläuterung der Farben</summary>${legende()}</details>
       </div>
-      <p class="klein noprint">Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und druckbare Unterrichtsideen.</p>
+      ${berufsstreifen(b)}
+      <p class="klein noprint">Jede Jahrgangsstufe lässt sich aufklappen. Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und druckbare Unterrichtsideen.</p>
       <div class="spalten" style="--n:${b.jahrgangsstufen.length}">
         ${b.jahrgangsstufen.map((j) => spalte(b, j)).join('')}
       </div>
     </section>
 
-    <p class="verweis-alle noprint">Grundlagen für alle Berufe (Bayerische Verfassung, BayEUG, Bildungsauftrag der Berufsschule, Standardberufsbildposition und allgemeinbildende Fächer) stehen auf der <a href="#/?abschnitt=alle-berufe">Startseite</a>.</p>
     ${quellenHtml(b)}
   </div>`;
 

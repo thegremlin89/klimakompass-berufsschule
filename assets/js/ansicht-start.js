@@ -1,7 +1,7 @@
 // Startseite: Berufsauswahl mit Suche und Filter nach Berufsfeld.
 import { verzeichnis, gemeinsam } from './daten.js';
 import { gemeinsamHtml } from './ansicht-beruf.js';
-import { esc, legende } from './hilfen.js';
+import { esc } from './hilfen.js';
 
 const zustand = { q: '', feld: '' };
 
@@ -36,12 +36,7 @@ export async function startAnsicht(main) {
       <p class="lead">Der Klimakompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Klimaschutz, Umweltschutz und Nachhaltigkeit im Lehrplan eines Ausbildungsberufs verankert sind, in welcher Reihenfolge sie in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>
     </section>
 
-    <details class="kasten so">
-      <summary><span class="sum-t">Aufbau des Klimakompasses</span><span class="sum-s">Lernfelder, Farben der Einstufung und Unterrichtsideen</span></summary>
-      <p>Jeder Beruf zeigt seine Lernfelder in der Reihenfolge der Ausbildung, nach Jahrgangsstufe und Unterrichtsfach. Farbe und Bezeichnung geben den stärksten Klimabezug eines Lernfelds an. Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und Unterrichtsideen, die aufeinander aufbauen.</p>
-      ${legende()}
-      <p class="klein">Jeder Bezug ist auf eine Stelle im Lehrplan zurückgeführt. Die Unterrichtsideen sind Vorschläge und stehen nicht im Lehrplan.</p>
-    </details>
+    <p class="klein faq-hinweis">Aufbau, Farben und Nutzung erklärt die Seite <a href="#/faq">FAQ</a>.</p>
 
     <section aria-labelledby="h-wahl" class="wahl">
       <h2 id="h-wahl">Beruf wählen</h2>

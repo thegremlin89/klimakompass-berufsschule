@@ -5,6 +5,7 @@ import { startAnsicht } from './ansicht-start.js';
 import { berufAnsicht } from './ansicht-beruf.js';
 import { lernfeldAnsicht } from './ansicht-lernfeld.js';
 import { planungAnsicht } from './ansicht-planung.js';
+import { faqAnsicht } from './ansicht-faq.js';
 
 // Klimastreifen nach Ed Hawkins (Farbskala von kalt nach warm).
 const STREIFEN = ['#08306b', '#08519c', '#2171b5', '#4292c6', '#6baed6', '#9ecae1', '#c6dbef', '#deebf7', '#fee0d2', '#fcbba1', '#fc9272', '#fb6a4a', '#ef3b2c', '#cb181d', '#a50f15', '#67000d'];
@@ -21,12 +22,13 @@ function route() {
     if (t[2] === 'planung') return { ansicht: 'planung', id: t[1], jgst: t[3] || null };
     return { ansicht: 'beruf', id: t[1] };
   }
+  if (t[0] === 'faq') return { ansicht: 'faq' };
   return { ansicht: 'start', q: new URLSearchParams(h.split('?')[1] || '') };
 }
 
 function nav(r) {
   const el = document.getElementById('hauptnav');
-  const links = [['#/', 'Alle Berufe', r.ansicht === 'start']];
+  const links = [['#/', 'Alle Berufe', r.ansicht === 'start'], ['#/faq', 'FAQ', r.ansicht === 'faq']];
   if (r.id) {
     links.push([`#/beruf/${r.id}`, 'Verlauf', r.ansicht === 'beruf' || r.ansicht === 'lf']);
     links.push([`#/beruf/${r.id}/planung`, 'Jahresplanung', r.ansicht === 'planung']);
@@ -59,6 +61,7 @@ async function render() {
     else if (r.ansicht === 'beruf') await berufAnsicht(main, r);
     else if (r.ansicht === 'lf') await lernfeldAnsicht(main, r);
     else if (r.ansicht === 'planung') await planungAnsicht(main, r);
+    else if (r.ansicht === 'faq') faqAnsicht(main);
   } catch (e) {
     console.error(e);
     const lokal = location.protocol === 'file:';
@@ -82,8 +85,8 @@ async function render() {
   const abschnitt = r.ansicht === 'start' && r.q.get('abschnitt');
   if (abschnitt) main.querySelector(`#${CSS.escape(abschnitt)}`)?.scrollIntoView({ block: 'start' });
   const h1 = main.querySelector('h1');
-  const teil = { beruf: 'Verlauf', planung: 'Jahresplanung' }[r.ansicht];
-  document.title = h1 && r.ansicht !== 'start' ? [teil, h1.textContent.trim(), 'Klimakompass Berufsschule'].filter(Boolean).join(' | ') : 'Klimakompass Berufsschule';
+  const teil = { beruf: 'Verlauf', planung: 'Jahresplanung', faq: 'FAQ' }[r.ansicht];
+  document.title = h1 && r.ansicht !== 'start' ? [teil, r.ansicht === 'faq' ? '' : h1.textContent.trim(), 'Klimakompass Berufsschule'].filter(Boolean).join(' | ') : 'Klimakompass Berufsschule';
 }
 
 window.addEventListener('hashchange', render);
