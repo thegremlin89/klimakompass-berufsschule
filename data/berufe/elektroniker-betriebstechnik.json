@@ -2220,14 +2220,14 @@
           },
           "gestaltungskompetenz": [
             {
-              "nr": 10,
+              "nr": 3,
               "stufe": "ueberpruefbar",
-              "lern": "Die Lernenden wenden die Methoden selbstständig im eigenen Projekt an. Überprüfbar über den Projektbericht."
+              "lern": "Technische, wirtschaftliche und ökologische Gesichtspunkte werden in einer Bilanz verbunden. Überprüfbar über den Projektbericht."
             },
             {
-              "nr": 3,
+              "nr": 10,
               "stufe": "gefoerdert",
-              "lern": "Technische, wirtschaftliche und ökologische Gesichtspunkte werden in einer Bilanz verbunden."
+              "lern": "Die Lernenden wenden die Methoden selbstständig im eigenen Projekt an."
             }
           ]
         }

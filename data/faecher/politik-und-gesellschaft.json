@@ -104,17 +104,76 @@
       "ideen": [
         {
           "titel": "Jugendarbeitsschutz im eigenen Ausbildungsalltag",
+          "beschreibung": "Die Lernenden vergleichen ihre tatsächlichen Arbeits- und Pausenzeiten in der Ausbildung mit zentralen Regelungen des Jugendarbeitsschutzgesetzes. Sie formulieren, warum der Gesetzgeber Jugendliche besonders schützt, und halten fest, an wen sie sich bei Verstößen wenden können.",
+          "dauer": "1 Unterrichtsstunde",
+          "sdg": [
+            8
+          ],
           "zu": [
             "Schutz Jugendlicher in Ausbildung und Arbeit"
           ],
-          "dauer": "1 Unterrichtsstunde",
-          "beschreibung": "Die Lernenden vergleichen ihre tatsächlichen Arbeits- und Pausenzeiten in der Ausbildung mit zentralen Regelungen des Jugendarbeitsschutzgesetzes. Sie formulieren, warum der Gesetzgeber Jugendliche besonders schützt, und halten fest, an wen sie sich bei Verstößen wenden können.",
+          "leitfrage": "Werden die Regeln des Jugendarbeitsschutzgesetzes im eigenen Ausbildungsalltag eingehalten?",
           "ziele": [
-            "zentrale Regelungen des Jugendarbeitsschutzgesetzes anwenden",
-            "den Schutz des schwächeren Vertragspartners begründen"
+            "Die Lernenden wenden zentrale Regelungen des Jugendarbeitsschutzgesetzes (Arbeitszeit, Pausen, Freizeit, Berufsschulzeiten, Urlaub) auf Arbeitssituationen an.",
+            "Die Lernenden begründen den besonderen Schutz Jugendlicher als Schutz des schwächeren Vertragspartners.",
+            "Die Lernenden benennen Ansprechpartner bei Verstößen."
           ],
-          "sdg": [
-            8
+          "erfolgskriterien": [
+            "Ich kann prüfen, ob eine Arbeitswoche den Regeln des Jugendarbeitsschutzgesetzes entspricht.",
+            "Ich kann erklären, warum Jugendliche besonders geschützt werden.",
+            "Ich weiß, an wen ich mich bei einem Verstoß wenden kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden notieren anonym ihre Arbeitszeiten und Pausen einer typischen Woche einschließlich Berufsschultag. Hinweis: Das Gesetz gilt für Personen unter 18 Jahren. Volljährige bearbeiten eine Fallbeschreibung oder ihre Zeiten aus dem ersten Ausbildungsjahr."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit einem Auszug aus dem Jugendarbeitsschutzgesetz prüfen die Paare ihre Wochen und zwei vorbereitete Fälle: tägliche und wöchentliche Arbeitszeit, Ruhepausen, Freizeit zwischen zwei Arbeitstagen, Anrechnung des Berufsschultags, Urlaub. Sie markieren Verstöße und nennen die verletzte Regel."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Fälle werden besprochen. Die Klasse formuliert, warum der Gesetzgeber Jugendliche besonders schützt, und hält Ansprechpartner fest (Ausbildende, Jugend- und Auszubildendenvertretung, Betriebsrat, Kammer, Gewerbeaufsicht)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Zwei Paare nennen, wie ein Berufsschultag mit mehr als fünf Unterrichtsstunden auf die Arbeitszeit angerechnet wird.",
+            "dann": "Ist die Regel unklar, den Paragrafen gemeinsam lesen und an einem Wochenplan an der Tafel anwenden."
+          },
+          "ergebnis": "Geprüfte Wochenpläne und eine Liste von Ansprechpartnern bei Verstößen.",
+          "material": {
+            "vorhanden": [
+              "Gesetzestext oder Auszug aus dem Jugendarbeitsschutzgesetz (aktuelle Fassung)"
+            ],
+            "vorbereiten": [
+              "Zwei Fallbeschreibungen mit Wochenplänen",
+              "Vorlage Wochenplan"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der Berufsschultag ist Freizeit und muss im Betrieb nachgearbeitet werden.",
+              "klaerung": "Die Teilnahme am Berufsschulunterricht gehört zur Ausbildung. Für Jugendliche wird ein Berufsschultag mit mehr als fünf Unterrichtsstunden von mindestens je 45 Minuten einmal in der Woche mit acht Stunden auf die Arbeitszeit angerechnet. Eine Beschäftigung im Betrieb an diesem Tag ist dann nicht zulässig."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein 17-jähriger Auszubildender arbeitet montags bis donnerstags je 8,5 Stunden mit 30 Minuten Pause und hat freitags Berufsschule mit sechs Unterrichtsstunden. Danach soll er noch drei Stunden in den Betrieb. Prüfen Sie die Woche nach dem Jugendarbeitsschutzgesetz.",
+            "erwartung": "Arbeitszeit ohne Pausen 8 Stunden täglich, das ist zulässig. Bei mehr als sechs Stunden Arbeitszeit sind 60 Minuten Ruhepausen vorgeschrieben, 30 Minuten reichen nicht. Der Berufsschultag mit sechs Unterrichtsstunden wird mit acht Stunden angerechnet, eine Beschäftigung im Betrieb danach ist unzulässig. Mit 4 · 8 + 8 = 40 Stunden ist die wöchentliche Höchstarbeitszeit bereits erreicht, drei weitere Stunden würden sie überschreiten."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden begründen den Schutz des schwächeren Vertragspartners mit Gerechtigkeitsvorstellungen. Überprüfbar über die Aufgabe."
+            }
           ]
         }
       ]
@@ -143,21 +202,80 @@
       "ideen": [
         {
           "titel": "Schutzbestimmungen an Fallbeispielen anwenden",
-          "zu": [
-            "Schutzbestimmungen im Arbeitsrecht"
-          ],
+          "beschreibung": "Die Lernenden bearbeiten kurze Fälle zu Kündigung, Schwangerschaft, Überstunden und Urlaub. Sie ordnen jedem Fall die passende Schutzbestimmung zu und beurteilen, ob die Arbeitnehmerin oder der Arbeitnehmer geschützt ist. Abschließend diskutieren sie, welche Bedeutung diese Regelungen für menschenwürdige Arbeit haben.",
           "dauer": "1 Unterrichtsstunde",
           "baut_auf": [
             "10.1.1"
           ],
-          "beschreibung": "Die Lernenden bearbeiten kurze Fälle zu Kündigung, Schwangerschaft, Überstunden und Urlaub. Sie ordnen jedem Fall die passende Schutzbestimmung zu und beurteilen, ob die Arbeitnehmerin oder der Arbeitnehmer geschützt ist. Abschließend diskutieren sie, welche Bedeutung diese Regelungen für menschenwürdige Arbeit haben.",
-          "ziele": [
-            "Schutzbestimmungen im Arbeitsrecht unterscheiden",
-            "Kündigungsfälle rechtlich einordnen"
-          ],
           "sdg": [
             5,
             8
+          ],
+          "zu": [
+            "Schutzbestimmungen im Arbeitsrecht"
+          ],
+          "leitfrage": "Wann schützt das Arbeitsrecht Beschäftigte, und wo endet dieser Schutz?",
+          "ziele": [
+            "Die Lernenden ordnen Fällen die passende Schutzbestimmung zu (Kündigungsschutz, Mutterschutz, Arbeitszeit, Urlaub, Elternzeit).",
+            "Die Lernenden prüfen die Wirksamkeit einer Kündigung anhand von Form, Frist und Kündigungsgrund.",
+            "Die Lernenden erläutern die Bedeutung von Schutzbestimmungen für menschenwürdige Arbeit."
+          ],
+          "erfolgskriterien": [
+            "Ich kann zu einem Fall die passende Schutzbestimmung finden.",
+            "Ich kann prüfen, ob eine Kündigung wirksam ist.",
+            "Ich kann erklären, warum Schutzbestimmungen für faire Arbeit wichtig sind."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Kurze Fallschilderung: Eine Kollegin erhält nach der Mitteilung ihrer Schwangerschaft eine Kündigung per Textnachricht. Ist das zulässig? Spontane Einschätzungen werden gesammelt."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe bearbeitet zwei Fälle (Kündigung in und nach der Probezeit einer Ausbildung, Kündigung während der Schwangerschaft, Anordnung von Überstunden, Urlaubsverweigerung, Elternzeit). Mit Auszügen aus den Gesetzen prüfen sie Form, Frist, Grund und Schutzbestimmung und notieren das Ergebnis."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Ergebnisse werden in einer Übersicht zusammengeführt. Abschlussfrage: Welche Bedeutung haben diese Regelungen für menschenwürdige Arbeit, und wer ist schlechter geschützt (zum Beispiel in Kleinbetrieben oder in befristeten Verträgen)?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt für ihren ersten Fall die Formvorschrift der Kündigung.",
+            "dann": "Wird die Schriftform nicht erkannt, gemeinsam den Paragrafen zur Schriftform lesen und klären, warum eine Textnachricht nicht genügt."
+          },
+          "ergebnis": "Übersicht der Schutzbestimmungen mit Fallentscheidungen.",
+          "material": {
+            "vorhanden": [
+              "Gesetzesauszüge (BGB, KSchG, MuSchG, BBiG, BUrlG, ArbZG, BEEG) in aktueller Fassung"
+            ],
+            "vorbereiten": [
+              "Fallkarten",
+              "Vorlage Übersicht"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine Kündigung ist wirksam, sobald der Arbeitgeber sie ausspricht, egal in welcher Form.",
+              "klaerung": "Die Kündigung eines Arbeitsverhältnisses bedarf der Schriftform mit eigenhändiger Unterschrift. Eine Kündigung per E-Mail oder Textnachricht ist unwirksam. Bei Auszubildenden ist nach der Probezeit eine Kündigung durch den Betrieb nur aus wichtigem Grund möglich."
+            }
+          ],
+          "aufgabe": {
+            "text": "Einer Auszubildenden im zweiten Ausbildungsjahr wird mündlich gekündigt, weil der Betrieb weniger Aufträge hat. Prüfen Sie die Kündigung nach Form und Grund.",
+            "erwartung": "Form: Kündigung muss schriftlich erfolgen, mündlich unwirksam. Grund: Nach der Probezeit kann der Betrieb ein Ausbildungsverhältnis nur aus wichtigem Grund kündigen, Auftragsmangel ist in der Regel kein wichtiger Grund. Kündigung unwirksam. Gute Antworten nennen Ansprechpartner (Kammer, Betriebsrat)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Fälle mit rechtlichen Maßstäben für faire Arbeitsbedingungen. Überprüfbar über die Aufgabe."
+            }
           ]
         }
       ]
@@ -186,35 +304,83 @@
       "ideen": [
         {
           "titel": "Tarifverhandlung als Rollenspiel",
+          "beschreibung": "Die Lernenden übernehmen die Rollen von Gewerkschaft und Arbeitgeberverband und verhandeln nach festen Regeln über Entgelt und Arbeitszeit. Eine Beobachtergruppe protokolliert Mittel und Strategien. In der Auswertung beurteilen sie, wie das Ergebnis Beschäftigte, Unternehmen und Gemeinwohl berührt.",
+          "dauer": "2 Unterrichtsstunden",
+          "sdg": [
+            8,
+            10
+          ],
           "zu": [
             "Tarifautonomie und faire Arbeitsbedingungen"
           ],
-          "dauer": "2 Unterrichtsstunden",
-          "beschreibung": "Die Lernenden übernehmen die Rollen von Gewerkschaft und Arbeitgeberverband und verhandeln nach festen Regeln über Entgelt und Arbeitszeit. Eine Beobachtergruppe protokolliert Mittel und Strategien. In der Auswertung beurteilen sie, wie das Ergebnis Beschäftigte, Unternehmen und Gemeinwohl berührt.",
+          "leitfrage": "Wie kommen Löhne und Arbeitszeiten ohne staatliche Festlegung zustande?",
           "ziele": [
-            "Ablauf von Tarifverhandlungen darstellen",
-            "Vorteile friedlicher Konfliktlösung begründen"
+            "Die Lernenden stellen Ablauf und Mittel einer Tarifverhandlung dar (Verhandlung, Schlichtung, Urabstimmung, Streik, Aussperrung, Friedenspflicht).",
+            "Die Lernenden vertreten in einem Rollenspiel die Interessen einer Tarifpartei und suchen einen Kompromiss.",
+            "Die Lernenden begründen die Vorteile der friedlichen Konfliktlösung durch die Tarifpartner und beurteilen die Folgen eines Abschlusses für Beschäftigte, Unternehmen und Gemeinwohl."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Ablauf einer Tarifverhandlung in der richtigen Reihenfolge darstellen.",
+            "Ich kann die Interessen meiner Rolle mit Argumenten vertreten.",
+            "Ich kann erklären, warum Tarifautonomie zu einem friedlichen Interessenausgleich beiträgt."
           ],
           "ablauf": [
             {
               "phase": "Vorbereitung",
-              "dauer": "25 Min.",
-              "text": "Rollenkarten, Interessen und Ziele der Tarifpartner."
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Klasse wird in Gewerkschaft, Arbeitgeberverband und Beobachtergruppe geteilt. Mit Rollenkarten (wirtschaftliche Lage, Preisentwicklung, Fachkräftemangel, Wettbewerb) erarbeiten die Parteien Forderung, Mindestziel und Argumente. Die Beobachtenden erhalten einen Beobachtungsbogen."
             },
             {
               "phase": "Verhandlung",
-              "dauer": "40 Min.",
-              "text": "Zwei Verhandlungsrunden, Beobachtergruppe protokolliert."
+              "min": 40,
+              "sozialform": "Rollenspiel",
+              "text": "Zwei Verhandlungsrunden mit Beratungspause. Scheitert die zweite Runde, schlichtet die Lehrkraft mit einem Vorschlag. Die Beobachtenden protokollieren Argumente, Zugeständnisse und Strategien."
             },
             {
               "phase": "Auswertung",
-              "dauer": "25 Min.",
-              "text": "Ergebnis, Kompromisse und Folgen für die Beteiligten."
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Beobachtenden berichten. Die Klasse ordnet das Rollenspiel in den realen Ablauf ein (Friedenspflicht, Urabstimmung, Streik) und beurteilt das Ergebnis aus Sicht der Beschäftigten, der Unternehmen und des Gemeinwohls. Abschluss: Warum regelt nicht der Staat die Löhne?"
             }
           ],
-          "sdg": [
-            8,
-            10
+          "zwischencheck": {
+            "phase": "Vorbereitung",
+            "text": "Jede Partei nennt Forderung und Mindestziel.",
+            "dann": "Sind Forderung und Mindestziel identisch oder unrealistisch, gemeinsam besprechen, warum Verhandlungen Spielraum für Kompromisse benötigen."
+          },
+          "ergebnis": "Verhandlungsergebnis, Beobachtungsprotokoll und Ablaufschema einer Tarifverhandlung.",
+          "material": {
+            "vorhanden": [
+              "Lehrbuch oder Informationstext zu Tarifautonomie und Ablauf von Tarifverhandlungen"
+            ],
+            "vorbereiten": [
+              "Rollenkarten für beide Tarifparteien mit Kennzahlen (Beispielwerte)",
+              "Beobachtungsbogen",
+              "Schlichtungsvorschlag als Reserve"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der Staat legt fest, wie viel in einer Branche verdient wird.",
+              "klaerung": "Nach dem Grundgesetz handeln Gewerkschaften und Arbeitgeberverbände Tarifverträge ohne staatliche Einmischung aus (Tarifautonomie). Der Staat setzt nur Untergrenzen, etwa den gesetzlichen Mindestlohn."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ordnen Sie die Schritte einer Tarifauseinandersetzung in die richtige Reihenfolge und erläutern Sie, welche Bedeutung die Friedenspflicht hat: Streik, Verhandlungen, Urabstimmung, Ablauf des Tarifvertrags, Schlichtung, neuer Tarifvertrag.",
+            "erwartung": "Ablauf des Tarifvertrags, Verhandlungen, (Scheitern), Schlichtung, Urabstimmung, Streik, erneute Verhandlungen und Urabstimmung über das Ergebnis, neuer Tarifvertrag. Friedenspflicht: Während der Laufzeit eines Tarifvertrags sind Arbeitskämpfe über die geregelten Inhalte unzulässig, das schafft Planungssicherheit."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erleben im Rollenspiel einen kollektiven Aushandlungsprozess."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Interessen von Beschäftigten, Unternehmen und Gemeinwohl ab. Überprüfbar über die Auswertung."
+            }
           ]
         }
       ]
@@ -243,21 +409,80 @@
       "ideen": [
         {
           "titel": "Mitbestimmung im Ausbildungsbetrieb erkunden",
-          "zu": [
-            "Mitbestimmung im Betrieb"
-          ],
+          "beschreibung": "Die Lernenden erkunden, ob es in ihrem Ausbildungsbetrieb einen Betriebsrat und eine Jugend- und Auszubildendenvertretung gibt und welche Themen dort behandelt werden. Im Unterricht vergleichen sie die Ergebnisse mit den gesetzlichen Rechten und sammeln Anliegen, die sie selbst einbringen könnten.",
           "dauer": "1 Unterrichtsstunde",
           "baut_auf": [
             "10.1.3"
           ],
-          "beschreibung": "Die Lernenden erkunden, ob es in ihrem Ausbildungsbetrieb einen Betriebsrat und eine Jugend- und Auszubildendenvertretung gibt und welche Themen dort behandelt werden. Im Unterricht vergleichen sie die Ergebnisse mit den gesetzlichen Rechten und sammeln Anliegen, die sie selbst einbringen könnten.",
-          "ziele": [
-            "Rechte der Arbeitnehmervertretung benennen",
-            "gesetzliche Regelungen mit der betrieblichen Realität vergleichen"
-          ],
           "sdg": [
             8,
             16
+          ],
+          "zu": [
+            "Mitbestimmung im Betrieb"
+          ],
+          "leitfrage": "Wie können Beschäftigte und Auszubildende im eigenen Betrieb mitbestimmen?",
+          "ziele": [
+            "Die Lernenden benennen Aufgaben und Rechte von Betriebsrat und Jugend- und Auszubildendenvertretung (Information, Anhörung, Mitwirkung, Mitbestimmung).",
+            "Die Lernenden vergleichen die gesetzlichen Regelungen mit der Situation in ihren Ausbildungsbetrieben.",
+            "Die Lernenden formulieren ein eigenes Anliegen, das sie über die Arbeitnehmervertretung einbringen könnten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, wann ein Betrieb einen Betriebsrat und eine Jugend- und Auszubildendenvertretung wählen kann.",
+            "Ich kann Beispiele für Mitbestimmungsrechte nennen.",
+            "Ich kann ein Anliegen so formulieren, dass es die Vertretung aufgreifen kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Kurze Umfrage: Wer hat im Betrieb einen Betriebsrat oder eine Jugend- und Auszubildendenvertretung? Die Ergebnisse der vorbereitenden Erkundung (Arbeitsauftrag aus der Vorwoche) werden an der Tafel gesammelt."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit einem Auszug aus dem Betriebsverfassungsgesetz (im öffentlichen Dienst Personalvertretungsrecht) ordnen die Paare Beispiele den Stufen Information, Anhörung, Mitwirkung und Mitbestimmung zu (zum Beispiel Arbeitszeit, Pausenregelung, Kündigung, Betriebsänderung, Ausbildungsfragen). Sie vergleichen mit den Ergebnissen der Erkundung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt Anliegen von Auszubildenden (zum Beispiel Ausbildungsplan, Werkzeug, Arbeitszeiten, Übernahme) und ordnet zu, wer sie aufgreifen kann. Für Betriebe ohne Vertretung werden andere Wege besprochen (Ausbildende, Kammer, Gewerkschaft)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Zwei Paare nennen ein Beispiel für echte Mitbestimmung.",
+            "dann": "Werden Anhörung und Mitbestimmung verwechselt, am Beispiel Kündigung (Anhörung) und Arbeitszeitregelung (Mitbestimmung) den Unterschied klären."
+          },
+          "ergebnis": "Übersicht der Beteiligungsrechte und Liste von Anliegen mit Ansprechpartnern.",
+          "material": {
+            "vorhanden": [
+              "Auszug aus dem Betriebsverfassungsgesetz (aktuelle Fassung)"
+            ],
+            "vorbereiten": [
+              "Arbeitsauftrag zur Erkundung im Betrieb (eine Woche vorher)",
+              "Beispielkarten für die Zuordnung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der Betriebsrat kann jede Kündigung verhindern.",
+              "klaerung": "Bei Kündigungen muss der Betriebsrat angehört werden, ohne Anhörung ist eine Kündigung unwirksam. Er kann widersprechen, die Kündigung aber in der Regel nicht verhindern. Echte Mitbestimmung besteht etwa bei Arbeitszeitregelungen und Pausen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Betrieb mit 40 Beschäftigten, darunter sechs Auszubildende unter 25 Jahren, hat keinen Betriebsrat. Die Auszubildenden möchten eine Jugend- und Auszubildendenvertretung wählen. Ist das möglich? Begründen Sie.",
+            "erwartung": "Eine Jugend- und Auszubildendenvertretung setzt einen Betriebsrat voraus. Zuerst müsste also ein Betriebsrat gewählt werden, was bei mindestens fünf ständigen wahlberechtigten Beschäftigten möglich ist. Danach kann die Jugend- und Auszubildendenvertretung gewählt werden, da mindestens fünf Auszubildende unter 25 Jahren beschäftigt sind."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden lernen Wege kennen, an Entscheidungen im Betrieb teilzuhaben."
+            }
           ]
         }
       ]
@@ -287,21 +512,77 @@
       "ideen": [
         {
           "titel": "Wandel des eigenen Ausbildungsberufs",
-          "zu": [
-            "Technologischer Wandel im eigenen Beruf"
-          ],
-          "dauer": "1 Unterrichtsstunde",
           "beschreibung": "Die Lernenden befragen eine erfahrene Fachkraft im Ausbildungsbetrieb, wie sich Tätigkeiten, Werkzeuge und Materialien seit deren Ausbildung verändert haben. Im Unterricht ordnen sie die Antworten nach Ursachen (zum Beispiel Digitalisierung, neue Vorschriften, Energie- und Umweltanforderungen) und leiten ab, welche Qualifikationen sie selbst künftig benötigen.",
-          "ziele": [
-            "Entwicklungen in der Arbeitswelt an einem Beispiel darstellen",
-            "Schlüsse für die eigene berufliche Zukunft ziehen"
-          ],
-          "material": [
-            "Leitfaden für die Befragung"
-          ],
+          "dauer": "1 Unterrichtsstunde",
           "sdg": [
             4,
             8
+          ],
+          "zu": [
+            "Technologischer Wandel im eigenen Beruf"
+          ],
+          "leitfrage": "Wie hat sich der eigene Ausbildungsberuf verändert, und welche Qualifikationen werden künftig gebraucht?",
+          "ziele": [
+            "Die Lernenden stellen Veränderungen von Tätigkeiten, Werkzeugen und Materialien in ihrem Ausbildungsberuf an Beispielen dar.",
+            "Die Lernenden ordnen die Veränderungen Ursachen zu (technologischer und betriebsorganisatorischer Wandel, Digitalisierung, Vorschriften, Energie- und Umweltanforderungen).",
+            "Die Lernenden leiten Qualifikationen ab, die sie künftig benötigen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Veränderungen in meinem Beruf beschreiben.",
+            "Ich kann jeder Veränderung eine Ursache zuordnen.",
+            "Ich kann begründen, welche Kenntnisse ich mir zusätzlich aneignen sollte."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden berichten kurz aus ihren Befragungen einer erfahrenen Fachkraft im Ausbildungsbetrieb (Arbeitsauftrag mit Leitfaden aus der Vorwoche). Auffällige Antworten werden notiert."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Gruppen aus gleichen oder ähnlichen Berufen ordnen die Antworten in einer Tabelle nach Ursachen. Sie markieren Veränderungen, die mit Energie, Umwelt und Klimaschutz zu tun haben, und leiten Qualifikationen ab, die heute und künftig gefragt sind."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen je eine Veränderung und eine Qualifikation vor. Abschluss: Welche Folgen hat der Wandel für Beschäftigte, die sich nicht weiterbilden? Überleitung zu Modul 10.2.2."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt eine Veränderung und deren Ursache.",
+            "dann": "Werden nur Werkzeuge ohne Ursache genannt, gemeinsam an einem Beispiel fragen, warum sich das Werkzeug verändert hat."
+          },
+          "ergebnis": "Tabelle mit Veränderungen, Ursachen und künftigen Qualifikationen je Beruf.",
+          "material": {
+            "vorhanden": [
+              "Antworten aus der Befragung im Betrieb"
+            ],
+            "vorbereiten": [
+              "Leitfaden für die Befragung (eine Woche vorher ausgeben)",
+              "Vorlage Tabelle"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mit dem Abschluss der Ausbildung ist das Lernen für den Beruf abgeschlossen.",
+              "klaerung": "Technische und rechtliche Anforderungen verändern sich laufend, zum Beispiel durch Digitalisierung oder neue Energie- und Umweltvorschriften. Wer im Beruf bleibt, muss sich regelmäßig weiterbilden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie eine Veränderung in Ihrem Ausbildungsberuf, nennen Sie ihre Ursache und leiten Sie eine Qualifikation ab, die Sie künftig benötigen.",
+            "erwartung": "Konkrete Veränderung aus dem Beruf, nachvollziehbare Ursache (technologisch, organisatorisch, rechtlich, ökologisch) und eine passende Qualifikation mit Begründung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen ab, wie sich ihr Beruf weiterentwickelt. Überprüfbar über die Aufgabe."
+            }
           ]
         }
       ]
@@ -329,17 +610,77 @@
       "ideen": [
         {
           "titel": "Persönlicher Bildungsweg nach der Ausbildung",
+          "beschreibung": "Die Lernenden stellen für sich zwei mögliche Wege nach der Ausbildung dar, zum Beispiel Meister- oder Technikerschule, Studium oder Arbeit im Ausland. Sie recherchieren Voraussetzungen und Fördermöglichkeiten und präsentieren einen Weg als Zeitstrahl.",
+          "dauer": "1 Unterrichtsstunde",
+          "sdg": [
+            4
+          ],
           "zu": [
             "Lebenslanges Lernen"
           ],
-          "dauer": "1 Unterrichtsstunde",
-          "beschreibung": "Die Lernenden stellen für sich zwei mögliche Wege nach der Ausbildung dar, zum Beispiel Meister- oder Technikerschule, Studium oder Arbeit im Ausland. Sie recherchieren Voraussetzungen und Fördermöglichkeiten und präsentieren einen Weg als Zeitstrahl.",
+          "leitfrage": "Welche Wege stehen nach der Ausbildung offen, und wie lassen sie sich finanzieren?",
           "ziele": [
-            "Wege und Abschlüsse im beruflichen Schulsystem benennen",
-            "Fördermöglichkeiten für Fortbildung finden"
+            "Die Lernenden benennen Wege und Abschlüsse im beruflichen Schulsystem und in der Fortbildung (zum Beispiel Meisterschule, Fachschule für Technik, Berufsoberschule, Studium).",
+            "Die Lernenden recherchieren Voraussetzungen und Fördermöglichkeiten für einen Weg.",
+            "Die Lernenden stellen einen persönlichen Bildungsweg als Zeitstrahl dar."
           ],
-          "sdg": [
-            4
+          "erfolgskriterien": [
+            "Ich kann drei Wege nach der Ausbildung nennen.",
+            "Ich kann für einen Weg Voraussetzungen und Förderung angeben.",
+            "Ich kann einen möglichen Bildungsweg für mich darstellen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt eine Übersicht des beruflichen Bildungssystems in Bayern. Die Lernenden markieren, wo sie stehen."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden wählen zwei Wege, recherchieren mit vorbereiteten Informationsquellen Voraussetzungen, Dauer, Abschluss und Fördermöglichkeiten (zum Beispiel Aufstiegs-BAföG, Weiterbildungsstipendium, Meisterbonus) und stellen einen davon als Zeitstrahl dar."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Lernenden stellen sich ihre Zeitstrahlen gegenseitig vor und ergänzen offene Fragen. Ein Hinweis auf Beratungsstellen (Kammern, Agentur für Arbeit, Schulberatung) schließt ab."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Drei Lernende nennen für ihren Weg die Zugangsvoraussetzung.",
+            "dann": "Werden Voraussetzungen ungenau angegeben, gemeinsam an einem Beispiel die offizielle Informationsseite lesen."
+          },
+          "ergebnis": "Zeitstrahl eines persönlichen Bildungswegs mit Voraussetzungen und Förderung.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang oder ausgedruckte Informationen"
+            ],
+            "vorbereiten": [
+              "Übersicht des beruflichen Bildungssystems in Bayern",
+              "Liste offizieller Informationsquellen zu Fortbildung und Förderung (aktuell prüfen)",
+              "Vorlage Zeitstrahl"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ohne Abitur ist ein Studium nicht möglich.",
+              "klaerung": "Beruflich Qualifizierte können unter bestimmten Voraussetzungen auch ohne Abitur studieren, zum Beispiel mit Meister- oder Technikerabschluss oder über die Berufsoberschule. Die genauen Regeln stehen in den Hochschulgesetzen der Länder."
+            }
+          ],
+          "aufgabe": {
+            "text": "Stellen Sie einen Weg nach der Ausbildung mit Voraussetzungen, Dauer, Abschluss und einer Fördermöglichkeit dar.",
+            "erwartung": "Vollständige und zutreffende Angaben zu einem realistischen Weg, Quelle der Information genannt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen ihren eigenen Bildungsweg."
+            }
           ]
         }
       ]
@@ -369,22 +710,91 @@
       "ideen": [
         {
           "titel": "Solidaritätsprinzip der Sozialversicherung",
-          "zu": [
-            "Solidarität und Verantwortung in der sozialen Sicherung"
-          ],
-          "dauer": "2 Unterrichtsstunden",
           "beschreibung": "Die Lernenden ermitteln anhand ihrer Ausbildungsvergütung die Beiträge zur Sozialversicherung und ordnen sie den Versicherungszweigen zu. An Fallbeispielen (Krankheit, Arbeitslosigkeit, Pflege) stellen sie dar, wer Leistungen erhält und wer sie finanziert. Abschließend erörtern sie, wie sich eine sich wandelnde Gesellschaft auf das System auswirkt.",
-          "ziele": [
-            "Prinzipien der sozialen Sicherung erklären",
-            "Grenzen des Systems beschreiben"
-          ],
-          "material": [
-            "eigene Entgeltabrechnung (ohne persönliche Daten) oder Musterabrechnung"
-          ],
+          "dauer": "2 Unterrichtsstunden",
           "sdg": [
             1,
             3,
             10
+          ],
+          "zu": [
+            "Solidarität und Verantwortung in der sozialen Sicherung"
+          ],
+          "leitfrage": "Wer zahlt in die Sozialversicherung ein, wer erhält Leistungen, und wie lange trägt dieses System noch?",
+          "ziele": [
+            "Die Lernenden ordnen die Beiträge ihrer Ausbildungsvergütung den Zweigen der Sozialversicherung zu.",
+            "Die Lernenden erklären Solidaritäts-, Versicherungs- und Generationenprinzip an Fallbeispielen.",
+            "Die Lernenden beschreiben Grenzen des Systems, insbesondere durch den demografischen Wandel."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die fünf Zweige der Sozialversicherung nennen.",
+            "Ich kann an einem Beispiel erklären, was Solidarität in der Sozialversicherung bedeutet.",
+            "Ich kann beschreiben, warum der demografische Wandel die Rentenversicherung belastet."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Eine Musterabrechnung einer Ausbildungsvergütung wird gezeigt. Frage: Wohin geht der Unterschied zwischen Brutto und Netto, und was bekomme ich dafür?"
+            },
+            {
+              "phase": "Erarbeitung 1",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen mit den Beitragssätzen des laufenden Jahres die Beiträge zu Kranken-, Pflege-, Renten- und Arbeitslosenversicherung und ordnen zu, wer die Unfallversicherung trägt. Sie notieren die Leistungen jedes Zweigs."
+            },
+            {
+              "phase": "Erarbeitung 2",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "An drei Fallbeispielen (Krankheit eines Auszubildenden, Arbeitslosigkeit eines Familienvaters, Pflegebedürftigkeit einer Rentnerin) stellen die Gruppen dar, wer Leistungen erhält und wer sie finanziert. Sie erklären, warum die Leistung der Krankenversicherung nicht von der Höhe der Beiträge abhängt (Solidaritätsprinzip)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Mit einer Grafik zur Altersstruktur erörtert die Klasse, wie sich eine alternde Gesellschaft auf die Rentenversicherung auswirkt, und sammelt diskutierte Lösungsansätze. Die Lehrkraft achtet darauf, unterschiedliche Positionen darzustellen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung 1",
+            "text": "Zwei Paare nennen den Beitrag zur Rentenversicherung für die Musterabrechnung.",
+            "dann": "Wird der volle Beitragssatz statt des Arbeitnehmeranteils verwendet, die Aufteilung zwischen Betrieb und Beschäftigten an der Tafel klären."
+          },
+          "ergebnis": "Übersicht der Zweige mit Beiträgen und Leistungen, Fallanalysen und eine Sammlung von Lösungsansätzen.",
+          "material": {
+            "vorhanden": [
+              "Lehrbuch"
+            ],
+            "vorbereiten": [
+              "Musterabrechnung einer Ausbildungsvergütung ohne persönliche Daten",
+              "Beitragssätze des laufenden Jahres (aktuell prüfen)",
+              "Fallbeispiele",
+              "Grafik zur Altersstruktur der Bevölkerung (aktuelle Quelle, zum Beispiel Statistisches Bundesamt)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Die eingezahlten Rentenbeiträge werden für einen selbst angespart.",
+              "klaerung": "Die gesetzliche Rentenversicherung arbeitet im Umlageverfahren. Die Beiträge der heute Beschäftigten finanzieren die heutigen Renten. Im Gegenzug erwerben die Beschäftigten Ansprüche, die von künftigen Beitragszahlenden finanziert werden (Generationenvertrag)."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie an einem Beispiel aus der Krankenversicherung das Solidaritätsprinzip und nennen Sie eine Grenze des Systems.",
+            "erwartung": "Beispiel: Beiträge richten sich nach dem Einkommen, Leistungen nach dem Bedarf, Gesunde tragen Kranke, Gutverdienende tragen Geringverdienende mit. Grenze: steigende Kosten durch medizinischen Fortschritt und alternde Bevölkerung, Beitragsbemessungsgrenze, Belastung der Beitragszahlenden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erkennen Solidarität mit Kranken, Arbeitslosen und Pflegebedürftigen als Grundlage des Systems."
+            },
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden nutzen Vorstellungen von Gerechtigkeit zwischen Generationen zur Beurteilung. Überprüfbar über die Aufgabe."
+            }
           ]
         }
       ]
@@ -463,18 +873,83 @@
       "ideen": [
         {
           "titel": "Geschlechterrollen und Vereinbarkeit von Familie und Beruf",
-          "zu": [
-            "Gleichberechtigung und Schutz von Kindern in der Familie"
-          ],
-          "dauer": "1 Unterrichtsstunde",
           "beschreibung": "Die Lernenden untersuchen, wie sich Erwerbsarbeit und Familienarbeit in Beispielfamilien verteilen. Sie ordnen Unterstützungsangebote wie Elterngeld, Elternzeit und Kinderbetreuung zu und beurteilen, inwieweit sie gleiche Rechte und Pflichten beider Partner fördern.",
-          "ziele": [
-            "Problemlagen familiären Zusammenlebens erkennen",
-            "staatliche Unterstützung für Familien beurteilen"
-          ],
+          "dauer": "1 Unterrichtsstunde",
           "sdg": [
             1,
             5
+          ],
+          "zu": [
+            "Gleichberechtigung und Schutz von Kindern in der Familie"
+          ],
+          "leitfrage": "Wie verteilen sich Erwerbsarbeit und Familienarbeit, und fördern staatliche Angebote gleiche Rechte und Pflichten beider Partner?",
+          "ziele": [
+            "Die Lernenden beschreiben die Verteilung von Erwerbs- und Familienarbeit in Beispielfamilien.",
+            "Die Lernenden ordnen Unterstützungsangebote (Elterngeld, Elternzeit, Kinderbetreuung) zu.",
+            "Die Lernenden beurteilen, inwieweit diese Angebote gleiche Rechte und Pflichten beider Partner fördern."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Unterschiede in der Aufteilung von Erwerbs- und Familienarbeit beschreiben.",
+            "Ich kann Elterngeld, Elternzeit und Kinderbetreuung unterscheiden.",
+            "Ich kann eine begründete Einschätzung abgeben, ob ein Angebot die Gleichberechtigung fördert."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Eine Grafik zur Verteilung der unbezahlten Sorgearbeit zwischen Frauen und Männern (aktuelle Quelle, zum Beispiel Statistisches Bundesamt) wird gezeigt. Die Lernenden beschreiben, was ihnen auffällt."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen untersuchen drei Beispielfamilien mit unterschiedlichen Modellen (traditionell, Teilzeit beider Partner, Alleinerziehende) und ordnen jeder Familie passende Unterstützungsangebote zu. Sie prüfen, welche Regelungen eine partnerschaftliche Aufteilung begünstigen (zum Beispiel Partnermonate beim Elterngeld)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Einschätzung vor. Die Klasse sammelt, was Betriebe zur Vereinbarkeit beitragen können. Die Lehrkraft achtet darauf, dass unterschiedliche Familienmodelle respektiert werden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe erklärt den Unterschied zwischen Elterngeld und Elternzeit.",
+            "dann": "Werden beide gleichgesetzt, an der Tafel festhalten: Elternzeit ist die Freistellung von der Arbeit, Elterngeld ist die finanzielle Leistung."
+          },
+          "ergebnis": "Zuordnung der Angebote zu Familienmodellen und eine begründete Einschätzung zur Gleichberechtigung.",
+          "material": {
+            "vorhanden": [
+              "Lehrbuch"
+            ],
+            "vorbereiten": [
+              "Grafik zur Verteilung der Sorgearbeit (aktuelle Quelle)",
+              "Beschreibungen von drei Beispielfamilien",
+              "Informationsblatt zu Elterngeld, Elternzeit und Kinderbetreuung (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Elternzeit können nur Mütter nehmen.",
+              "klaerung": "Beide Elternteile haben Anspruch auf Elternzeit und können Elterngeld beziehen, auch gleichzeitig oder abwechselnd. Partnermonate sollen eine Beteiligung beider Elternteile fördern."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beurteilen Sie an einer Beispielfamilie, ob die staatlichen Angebote eine gleichberechtigte Aufteilung von Erwerbs- und Familienarbeit fördern.",
+            "erwartung": "Beschreibung der Aufteilung, Zuordnung passender Angebote, begründetes Urteil mit Pro und Contra (zum Beispiel Partnermonate fördern Beteiligung, Einkommensunterschiede und Betreuungsangebot begrenzen die Wirkung)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Regelungen nach dem Maßstab gleicher Rechte und Pflichten. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren eigene und fremde Vorstellungen von Familie und Rollenverteilung."
+            }
           ]
         }
       ]
@@ -514,34 +989,76 @@
       "ideen": [
         {
           "titel": "Staatsaufgaben gewichten",
+          "beschreibung": "Die Lernenden ordnen die im Plan genannten Staatsaufgaben nach ihrer Bedeutung für das eigene Leben und begründen ihre Reihenfolge. An einem Beispiel aus der Gemeinde oder der Region untersuchen sie, wo der Schutz der natürlichen Lebensgrundlagen mit der Förderung wirtschaftlicher Entwicklung in Konflikt gerät, und formulieren einen Kompromissvorschlag.",
+          "dauer": "1 Unterrichtsstunde",
+          "sdg": [
+            16
+          ],
           "zu": [
             "Schutz der natürlichen Lebensgrundlagen als Staatsaufgabe"
           ],
-          "dauer": "1 Unterrichtsstunde",
-          "beschreibung": "Die Lernenden ordnen die im Plan genannten Staatsaufgaben nach ihrer Bedeutung für das eigene Leben und begründen ihre Reihenfolge. An einem Beispiel aus der Gemeinde oder der Region untersuchen sie, wo der Schutz der natürlichen Lebensgrundlagen mit der Förderung wirtschaftlicher Entwicklung in Konflikt gerät, und formulieren einen Kompromissvorschlag.",
+          "leitfrage": "Welche Aufgaben soll der Staat übernehmen, und was geschieht, wenn Umweltschutz und wirtschaftliche Entwicklung in Konflikt geraten?",
           "ziele": [
-            "Staatsaufgaben benennen und ihre Notwendigkeit begründen",
-            "Zielkonflikte zwischen Staatsaufgaben an einem Beispiel darstellen"
+            "Die Lernenden benennen die im Plan genannten Staatsaufgaben, darunter den Schutz der natürlichen Lebensgrundlagen.",
+            "Die Lernenden begründen eine Rangfolge der Staatsaufgaben für das eigene Leben.",
+            "Die Lernenden stellen an einem regionalen Beispiel einen Zielkonflikt zwischen Staatsaufgaben dar und formulieren einen Kompromiss."
+          ],
+          "erfolgskriterien": [
+            "Ich kann fünf Staatsaufgaben nennen.",
+            "Ich kann meine Rangfolge begründen.",
+            "Ich kann an einem Beispiel einen Zielkonflikt zwischen Umweltschutz und Wirtschaft beschreiben."
           ],
           "ablauf": [
             {
               "phase": "Einstieg",
-              "dauer": "10 Min.",
-              "text": "Kartenabfrage: Was soll der Staat für mich leisten?"
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Kartenabfrage: Was soll der Staat für mich leisten? Die Karten werden an der Tafel gesammelt."
             },
             {
               "phase": "Erarbeitung",
-              "dauer": "20 Min.",
-              "text": "Zuordnung der Antworten zu den Staatsaufgaben des Plans, Rangfolge in Gruppen."
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ordnen die Karten den Staatsaufgaben des Plans zu (Sicherheit, Rechtsordnung, soziale Mindeststandards, Bildung, Infrastruktur, Schutz der natürlichen Lebensgrundlagen) und legen eine Rangfolge fest. Sie begründen die ersten drei Plätze."
             },
             {
               "phase": "Vertiefung",
-              "dauer": "15 Min.",
-              "text": "Fallbeispiel aus der Region: Konflikt zwischen Umweltschutz und wirtschaftlicher Entwicklung, Kompromissvorschlag."
+              "min": 15,
+              "sozialform": "Gruppenarbeit",
+              "text": "An einem Fallbeispiel aus der Region (zum Beispiel Ausweisung eines Gewerbegebiets auf einer Grünfläche) stellen die Gruppen dar, welche Staatsaufgaben in Konflikt geraten, und formulieren einen Kompromissvorschlag."
             }
           ],
-          "sdg": [
-            16
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt ihren ersten Platz mit Begründung.",
+            "dann": "Fehlt der Schutz der natürlichen Lebensgrundlagen in allen Rangfolgen, kurz fragen, welche Aufgabe die Voraussetzung für alle anderen schafft. Die Rangfolgen werden nicht bewertet."
+          },
+          "ergebnis": "Begründete Rangfolgen der Staatsaufgaben und Kompromissvorschläge zum Fallbeispiel.",
+          "material": {
+            "vorhanden": [
+              "Moderationskarten",
+              "Lehrbuch"
+            ],
+            "vorbereiten": [
+              "Fallbeispiel aus der Region mit Positionen der Beteiligten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Umweltschutz ist eine private Angelegenheit und keine Aufgabe des Staates.",
+              "klaerung": "Das Grundgesetz verpflichtet den Staat in Art. 20a, die natürlichen Lebensgrundlagen auch in Verantwortung für die künftigen Generationen zu schützen. Die Bayerische Verfassung enthält vergleichbare Bestimmungen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie einen Zielkonflikt zwischen dem Schutz der natürlichen Lebensgrundlagen und einer anderen Staatsaufgabe und formulieren Sie einen Kompromiss.",
+            "erwartung": "Konkretes Beispiel, beide Staatsaufgaben benannt, Interessen der Beteiligten dargestellt, Kompromiss, der beide Ziele teilweise berücksichtigt (zum Beispiel Gewerbegebiet auf bereits versiegelter Fläche, Ausgleichsflächen, Auflagen)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Zielkonflikte zwischen Staatsaufgaben und entwickeln Kompromisse. Überprüfbar über die Aufgabe."
+            }
           ]
         }
       ]
@@ -571,19 +1088,78 @@
       "ideen": [
         {
           "titel": "Grundrechte im Berufsalltag",
-          "zu": [
-            "Menschenwürde, Gleichheit und Grundrechte"
-          ],
-          "dauer": "1 Unterrichtsstunde",
           "beschreibung": "Die Lernenden ordnen Situationen aus Ausbildung und Alltag (zum Beispiel Bewerbung, Kleidervorschriften, Meinungsäußerung im Betrieb) den Grundrechten der Artikel 1 bis 19 GG zu. Sie prüfen, wo Gleichbehandlung und Diskriminierungsverbot berührt sind und wo Grundrechte an Grenzen stoßen.",
-          "ziele": [
-            "Inhalte und Funktionen der Grundrechte erklären",
-            "Grenzen der Freiheit des Einzelnen erkennen"
-          ],
+          "dauer": "1 Unterrichtsstunde",
           "sdg": [
             5,
             10,
             16
+          ],
+          "zu": [
+            "Menschenwürde, Gleichheit und Grundrechte"
+          ],
+          "leitfrage": "Wo begegnen mir Grundrechte im Berufsalltag, und wo stoßen sie an Grenzen?",
+          "ziele": [
+            "Die Lernenden ordnen Situationen aus Ausbildung und Alltag den Grundrechten der Artikel 1 bis 19 GG zu.",
+            "Die Lernenden prüfen, wo Gleichbehandlung und Diskriminierungsverbot berührt sind.",
+            "Die Lernenden erklären an Beispielen, dass Grundrechte durch die Rechte anderer begrenzt werden."
+          ],
+          "erfolgskriterien": [
+            "Ich kann einer Situation das passende Grundrecht zuordnen.",
+            "Ich kann erkennen, wann eine Ungleichbehandlung eine Diskriminierung sein kann.",
+            "Ich kann erklären, warum Grundrechte Grenzen haben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Situation: Ein Betrieb lehnt eine Bewerbung mit der Begründung ab, man suche einen jungen Mann. Ist das erlaubt?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ordnen acht Situationskarten (Bewerbung, Kleidervorschriften, Kopftuch, Meinungsäußerung über den Betrieb in sozialen Medien, Berufswahl, Durchsuchung des Spinds, Streikteilnahme, Religionsausübung in der Pause) den Grundrechten zu und prüfen, welches Recht welches andere Recht begrenzt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Ausgewählte Fälle werden besprochen. Die Klasse hält fest: Grundrechte schützen vor allem gegenüber dem Staat, im Arbeitsleben wirken sie über Gesetze wie das Allgemeine Gleichbehandlungsgesetz. Die Menschenwürde nach Art. 1 GG ist unantastbar."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Zwei Paare nennen zu einer Karte das Grundrecht und das begrenzende Recht.",
+            "dann": "Werden Grundrechte als grenzenlos verstanden, am Beispiel der Meinungsfreiheit und des Schutzes der Ehre gemeinsam die Abwägung durchführen."
+          },
+          "ergebnis": "Zuordnung der Situationen zu Grundrechten und ihren Grenzen.",
+          "material": {
+            "vorhanden": [
+              "Grundgesetz (Textausgabe)"
+            ],
+            "vorbereiten": [
+              "Situationskarten",
+              "Auszug aus dem Allgemeinen Gleichbehandlungsgesetz"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Meinungsfreiheit bedeutet, dass man alles sagen darf.",
+              "klaerung": "Die Meinungsfreiheit findet ihre Schranken in den allgemeinen Gesetzen, im Jugendschutz und im Recht der persönlichen Ehre (Art. 5 Abs. 2 GG). Beleidigungen oder Volksverhetzung sind nicht geschützt."
+            }
+          ],
+          "aufgabe": {
+            "text": "Prüfen Sie, ob die Ablehnung einer Bewerberin mit der Begründung, man suche einen jungen Mann, zulässig ist. Nennen Sie die rechtlichen Grundlagen.",
+            "erwartung": "Unzulässig: Benachteiligung wegen des Geschlechts und des Alters, Verstoß gegen das Allgemeine Gleichbehandlungsgesetz, das den Gleichheitsgrundsatz aus Art. 3 GG im Arbeitsleben umsetzt. Die Bewerberin kann Entschädigung verlangen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden nutzen Gleichheit und Menschenwürde als Maßstab zur Beurteilung von Situationen. Überprüfbar über die Aufgabe."
+            }
           ]
         }
       ]
@@ -641,17 +1217,81 @@
       "ideen": [
         {
           "titel": "Gefahren für die Demokratie erkennen",
+          "beschreibung": "Die Lernenden untersuchen Beispiele extremistischer Aussagen und Aktionsformen, die die Lehrkraft auswählt, und ordnen sie den Merkmalen aus dem Plan zu. Sie formulieren, welche Grundwerte jeweils angegriffen werden und wie sie im privaten und beruflichen Umfeld reagieren können.",
+          "dauer": "1 Unterrichtsstunde",
+          "sdg": [
+            16
+          ],
           "zu": [
             "Schutz der Demokratie"
           ],
-          "dauer": "1 Unterrichtsstunde",
-          "beschreibung": "Die Lernenden untersuchen Beispiele extremistischer Aussagen und Aktionsformen, die die Lehrkraft auswählt, und ordnen sie den Merkmalen aus dem Plan zu. Sie formulieren, welche Grundwerte jeweils angegriffen werden und wie sie im privaten und beruflichen Umfeld reagieren können.",
+          "leitfrage": "Woran erkennt man Angriffe auf die Demokratie, und wie kann man im Alltag reagieren?",
           "ziele": [
-            "Merkmale extremistischer Bestrebungen erkennen",
-            "eigene Handlungsmöglichkeiten benennen"
+            "Die Lernenden ordnen Beispiele extremistischer Aussagen und Aktionsformen den Merkmalen aus dem Plan zu.",
+            "Die Lernenden benennen die Grundwerte, die jeweils angegriffen werden.",
+            "Die Lernenden entwickeln Handlungsmöglichkeiten für das private und berufliche Umfeld."
           ],
-          "sdg": [
-            16
+          "erfolgskriterien": [
+            "Ich kann Merkmale extremistischer Bestrebungen erkennen.",
+            "Ich kann benennen, welche Grundwerte angegriffen werden.",
+            "Ich kann eine angemessene Reaktion für eine Situation im Betrieb beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft nennt die Grundwerte der freiheitlichen demokratischen Grundordnung (Menschenwürde, Demokratieprinzip, Rechtsstaatlichkeit). Frage: Wie erkennt man, dass jemand diese Werte ablehnt?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen untersuchen von der Lehrkraft ausgewählte Beispiele (Parolen, Symbole, Beiträge in sozialen Medien) aus unterschiedlichen extremistischen Richtungen und ordnen sie den Merkmalen des Plans zu. Sie notieren, welcher Grundwert angegriffen wird. Die Auswahl deckt verschiedene Formen ab und vermeidet eine einseitige Ausrichtung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt Handlungsmöglichkeiten für Situationen im Betrieb und im Freundeskreis (widersprechen, Betroffene unterstützen, melden, Hilfe holen) und ordnet sie nach Aufwand und Risiko. Hinweis auf Beratungsangebote."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt für ein Beispiel den angegriffenen Grundwert.",
+            "dann": "Wird ein Beispiel nur als „radikal“ bezeichnet, gemeinsam klären, dass radikale Kritik in der Demokratie zulässig ist und extremistisch erst die Ablehnung der Grundwerte ist."
+          },
+          "ergebnis": "Zuordnung der Beispiele und eine Sammlung von Handlungsmöglichkeiten.",
+          "material": {
+            "vorhanden": [
+              "Lehrbuch"
+            ],
+            "vorbereiten": [
+              "Ausgewählte, geprüfte Beispiele aus verschiedenen extremistischen Richtungen (zum Beispiel aus Veröffentlichungen der Landeszentrale für politische Bildungsarbeit)",
+              "Liste von Beratungsangeboten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Radikal und extremistisch bedeuten dasselbe.",
+              "klaerung": "Radikale Positionen stellen Verhältnisse grundsätzlich in Frage, bewegen sich aber im Rahmen der Verfassung. Extremistisch sind Bestrebungen, die die freiheitliche demokratische Grundordnung beseitigen wollen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kollege verbreitet in der Pause abwertende Aussagen über eine Personengruppe. Beschreiben Sie, welcher Grundwert berührt ist, und nennen Sie zwei angemessene Reaktionen.",
+            "erwartung": "Berührt ist die Menschenwürde und das Gleichheitsgebot. Reaktionen: sachlich widersprechen, Betroffene unterstützen, Vorgesetzte oder Betriebsrat einbeziehen, bei strafbaren Inhalten melden. Begründung der Wahl nach Situation."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren Leitbilder, die die Demokratie ablehnen, und ihre eigenen Werte. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden zeigen Solidarität mit Betroffenen von Abwertung."
+            }
           ]
         }
       ]
@@ -709,17 +1349,76 @@
       "ideen": [
         {
           "titel": "Wahlprogramme zu einer Zukunftsfrage vergleichen",
+          "beschreibung": "Vor einer anstehenden Wahl vergleichen die Lernenden die Aussagen mehrerer Parteien zu einer Frage, die sie selbst auswählen (zum Beispiel Ausbildung, Wohnen, Klimaschutz). Sie stellen die Positionen neutral gegenüber und begründen, warum die Teilnahme an Wahlen für die eigene Zukunft Bedeutung hat.",
+          "dauer": "1 Unterrichtsstunde",
+          "sdg": [
+            16
+          ],
           "zu": [
             "Freie Wahlen und demokratische Teilhabe"
           ],
-          "dauer": "1 Unterrichtsstunde",
-          "beschreibung": "Vor einer anstehenden Wahl vergleichen die Lernenden die Aussagen mehrerer Parteien zu einer Frage, die sie selbst auswählen (zum Beispiel Ausbildung, Wohnen, Klimaschutz). Sie stellen die Positionen neutral gegenüber und begründen, warum die Teilnahme an Wahlen für die eigene Zukunft Bedeutung hat.",
+          "leitfrage": "Wie unterscheiden sich Parteien in einer Frage, die für die eigene Zukunft wichtig ist?",
           "ziele": [
-            "Funktionen freier Wahlen beschreiben",
-            "politische Positionen sachlich vergleichen"
+            "Die Lernenden beschreiben Funktionen freier Wahlen in der Demokratie.",
+            "Die Lernenden stellen die Positionen mehrerer Parteien zu einer selbst gewählten Frage sachlich und neutral gegenüber.",
+            "Die Lernenden begründen, warum die Teilnahme an Wahlen für die eigene Zukunft Bedeutung hat."
           ],
-          "sdg": [
-            16
+          "erfolgskriterien": [
+            "Ich kann zwei Funktionen von Wahlen nennen.",
+            "Ich kann Positionen aus Wahlprogrammen neutral wiedergeben.",
+            "Ich kann begründen, warum meine Stimme zählt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse wählt eine Frage, die sie betrifft (zum Beispiel Ausbildung, Wohnen, Klimaschutz, Mobilität). Die Lehrkraft erläutert die Regeln: Positionen werden wiedergegeben, nicht bewertet, und die eigene Meinung der Lehrkraft spielt keine Rolle."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe wertet das Wahlprogramm einer Partei zur gewählten Frage aus (Auszug oder Suchfunktion) und fasst die Position in drei Sätzen mit Fundstelle zusammen. Die Ergebnisse werden in eine gemeinsame Tabelle eingetragen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Tabelle wird besprochen: Wo unterscheiden sich die Parteien, wo nicht? Abschluss: Funktionen freier Wahlen und die Frage, wer entscheidet, wenn Erstwählende nicht wählen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe liest ihre Zusammenfassung vor, die anderen prüfen, ob sie wertende Wörter enthält.",
+            "dann": "Enthält eine Zusammenfassung Wertungen, gemeinsam umformulieren und auf die Fundstelle im Programm zurückführen."
+          },
+          "ergebnis": "Neutrale Gegenüberstellung der Positionen zu einer Zukunftsfrage.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Wahlprogramme aller im Parlament vertretenen Parteien oder Auszüge zu mehreren Fragen",
+              "Vorlage Gegenüberstellung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine einzelne Stimme ändert nichts.",
+              "klaerung": "Wahlen werden oft knapp entschieden, und Wahlbeteiligung beeinflusst, welche Gruppen Politik ernst nimmt. Bei geringer Beteiligung junger Menschen haben die Interessen anderer Altersgruppen größeres Gewicht."
+            }
+          ],
+          "aufgabe": {
+            "text": "Stellen Sie die Positionen von zwei Parteien zu einer Frage Ihrer Wahl neutral gegenüber und nennen Sie die Fundstellen.",
+            "erwartung": "Zutreffende, nicht wertende Wiedergabe mit Fundstellen, Unterschiede und Gemeinsamkeiten benannt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden bereiten eine eigene Wahlentscheidung vor."
+            }
           ]
         }
       ]
@@ -758,17 +1457,80 @@
       "ideen": [
         {
           "titel": "Quellenprüfung an Meldungen zum Klimawandel",
+          "beschreibung": "Die Lernenden prüfen mehrere Beiträge zum Klimawandel aus klassischen und neuen Medien mit den Regeln des seriösen Journalismus aus dem Plan (zwei unabhängige Quellen, Trennung von Information und Meinung). Sie halten fest, woran sich verlässliche Beiträge erkennen lassen. Die Beiträge wählt die Lehrkraft aktuell aus.",
+          "dauer": "1 Unterrichtsstunde",
+          "sdg": [
+            4
+          ],
           "zu": [
             "Verlässliche Informationen zu Umweltthemen"
           ],
-          "dauer": "1 Unterrichtsstunde",
-          "beschreibung": "Die Lernenden prüfen mehrere Beiträge zum Klimawandel aus klassischen und neuen Medien mit den Regeln des seriösen Journalismus aus dem Plan (zwei unabhängige Quellen, Trennung von Information und Meinung). Sie halten fest, woran sich verlässliche Beiträge erkennen lassen. Die Beiträge wählt die Lehrkraft aktuell aus.",
+          "leitfrage": "Woran lässt sich erkennen, ob eine Meldung zum Klimawandel verlässlich ist?",
           "ziele": [
-            "Regeln des seriösen Journalismus anwenden",
-            "Information und Meinung unterscheiden"
+            "Die Lernenden wenden Regeln des seriösen Journalismus an (zwei unabhängige Quellen, Trennung von Information und Meinung, Nachvollziehbarkeit).",
+            "Die Lernenden unterscheiden Information und Meinung in Beiträgen aus klassischen und neuen Medien.",
+            "Die Lernenden formulieren Prüffragen für Beiträge zu Umweltthemen."
           ],
-          "sdg": [
-            4
+          "erfolgskriterien": [
+            "Ich kann prüfen, ob ein Beitrag seine Quellen nennt.",
+            "Ich kann Information und Meinung in einem Beitrag unterscheiden.",
+            "Ich kann drei Prüffragen für Meldungen nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Zwei kurze Beiträge zum selben Ereignis werden gezeigt (zum Beispiel ein Bericht einer Nachrichtenredaktion und ein Kurzvideo aus sozialen Medien). Frage: Welchem Beitrag vertraue ich eher, und warum?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare prüfen drei von der Lehrkraft aktuell ausgewählte Beiträge mit einer Checkliste: Wer hat es veröffentlicht? Werden Quellen genannt und sind sie unabhängig? Ist Meinung gekennzeichnet? Lassen sich Zahlen in einer zweiten Quelle bestätigen? Sie bewerten die Verlässlichkeit."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Ergebnisse werden verglichen. Die Klasse formuliert drei Prüffragen für den Alltag. Die Lehrkraft weist darauf hin, dass zum menschengemachten Klimawandel ein breiter wissenschaftlicher Konsens besteht, während über Maßnahmen politisch kontrovers diskutiert wird."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Zwei Paare nennen für einen Beitrag die Quelle einer Zahl.",
+            "dann": "Wird keine Quelle gefunden, gemeinsam vorführen, wie man eine Zahl über eine zweite Quelle prüft."
+          },
+          "ergebnis": "Bewertete Beiträge und drei Prüffragen für Meldungen.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Drei aktuelle Beiträge unterschiedlicher Qualität",
+              "Checkliste zur Quellenprüfung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wenn viele Menschen einen Beitrag teilen, stimmt er wahrscheinlich.",
+              "klaerung": "Die Verbreitung sagt nichts über die Richtigkeit aus. Algorithmen verstärken Beiträge, die Aufmerksamkeit erzeugen. Entscheidend sind überprüfbare Quellen."
+            },
+            {
+              "vorstellung": "In der Wissenschaft ist umstritten, ob der Mensch den Klimawandel verursacht.",
+              "klaerung": "Der menschliche Einfluss auf die Erwärmung ist wissenschaftlich gut belegt und in den Berichten des Weltklimarats zusammengefasst. Kontrovers diskutiert wird, mit welchen Maßnahmen darauf reagiert werden soll."
+            }
+          ],
+          "aufgabe": {
+            "text": "Prüfen Sie einen Beitrag zum Klimawandel mit drei Prüffragen und begründen Sie, ob er verlässlich ist.",
+            "erwartung": "Drei sinnvolle Prüffragen angewendet (Herausgeber, Quellen, Trennung von Information und Meinung, Bestätigung durch zweite Quelle), begründetes Urteil."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden bauen Wissen mit verlässlichen Quellen auf. Überprüfbar über die Aufgabe."
+            }
           ]
         }
       ]
@@ -827,22 +1589,93 @@
       "ideen": [
         {
           "titel": "Beteiligungsformen an einem kommunalen Umweltthema vergleichen",
-          "zu": [
-            "Beteiligung an kommunalen Umweltfragen",
-            "Politische Teilhabe"
-          ],
+          "beschreibung": "Ausgehend von einem aktuellen Umwelt- oder Klimathema der Gemeinde (zum Beispiel Radwege, Grünflächen, Energieversorgung) vergleichen die Lernenden die im Plan genannten Formen der Beteiligung: Meinungsäußerung, Mitwirkung in Schule und Betrieb, Wahlen, Bürgerinitiative, Bürgerbegehren und Mandat. Sie schätzen Aufwand und Erfolgsaussichten ein und entwerfen einen eigenen Beteiligungsschritt.",
           "dauer": "2 Unterrichtsstunden",
           "baut_auf": [
             "11.2.1"
           ],
-          "beschreibung": "Ausgehend von einem aktuellen Umwelt- oder Klimathema der Gemeinde (zum Beispiel Radwege, Grünflächen, Energieversorgung) vergleichen die Lernenden die im Plan genannten Formen der Beteiligung: Meinungsäußerung, Mitwirkung in Schule und Betrieb, Wahlen, Bürgerinitiative, Bürgerbegehren und Mandat. Sie schätzen Aufwand und Erfolgsaussichten ein und entwerfen einen eigenen Beteiligungsschritt.",
-          "ziele": [
-            "Beteiligungsformen unterscheiden",
-            "Erfolgsaussichten des eigenen Engagements realistisch einschätzen"
-          ],
           "sdg": [
             11,
             16
+          ],
+          "zu": [
+            "Beteiligung an kommunalen Umweltfragen",
+            "Politische Teilhabe"
+          ],
+          "leitfrage": "Wie kann ich mich bei einem Umweltthema in meiner Gemeinde wirksam beteiligen?",
+          "ziele": [
+            "Die Lernenden unterscheiden die im Plan genannten Formen der Beteiligung (Meinungsäußerung, Mitwirkung in Schule und Betrieb, Wahlen, Bürgerinitiative, Bürgerbegehren, Mandat).",
+            "Die Lernenden schätzen Aufwand und Erfolgsaussichten der Formen an einem kommunalen Umwelt- oder Klimathema ein.",
+            "Die Lernenden entwerfen einen eigenen Beteiligungsschritt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sechs Formen der Beteiligung nennen und unterscheiden.",
+            "Ich kann Aufwand und Erfolgsaussichten einer Form einschätzen.",
+            "Ich kann einen konkreten Beteiligungsschritt planen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Ein aktuelles Umwelt- oder Klimathema aus einer Gemeinde der Lernenden wird vorgestellt (zum Beispiel Radweg, Grünfläche, Windkraftanlage, Energieversorgung). Die Lernenden notieren, wer darüber entscheidet."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe erarbeitet eine Beteiligungsform (Voraussetzungen, Ablauf, rechtliche Wirkung, Beispiel) mit Informationsmaterial, bei Bürgerbegehren und Bürgerentscheid nach der Bayerischen Gemeindeordnung. Im Gruppenpuzzle wird eine gemeinsame Übersicht erstellt."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ordnen die Formen in einer Matrix nach Aufwand und Erfolgsaussichten für das Einstiegsthema und entwerfen einen eigenen Beteiligungsschritt (zum Beispiel Brief an den Gemeinderat, Teilnahme an einer Bürgerversammlung, Unterschriften sammeln)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihren Schritt vor. Die Klasse diskutiert, was realistisch erreichbar ist und woran Beteiligung scheitern kann. Die Lehrkraft achtet darauf, dass unterschiedliche Positionen zum Thema zulässig sind."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe erklärt den Unterschied zwischen Bürgerbegehren und Bürgerentscheid.",
+            "dann": "Werden beide gleichgesetzt, gemeinsam den Ablauf als Schema darstellen: Das Bürgerbegehren beantragt den Bürgerentscheid."
+          },
+          "ergebnis": "Übersicht der Beteiligungsformen, Aufwand-Erfolg-Matrix und ein geplanter Beteiligungsschritt.",
+          "material": {
+            "vorhanden": [
+              "Lehrbuch"
+            ],
+            "vorbereiten": [
+              "Aktuelles kommunales Umweltthema mit Zeitungsartikel oder Ratsbeschluss",
+              "Informationsblätter zu den Beteiligungsformen (Bayerische Gemeindeordnung, aktuellen Stand prüfen)",
+              "Vorlage Matrix"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Politische Beteiligung ist nur bei Wahlen möglich.",
+              "klaerung": "Neben Wahlen gibt es viele Formen, etwa Bürgerversammlungen, Petitionen, Bürgerinitiativen und in Bayern Bürgerbegehren und Bürgerentscheid, mit denen Bürgerinnen und Bürger direkt über Sachfragen der Gemeinde entscheiden können."
+            }
+          ],
+          "aufgabe": {
+            "text": "Wählen Sie für ein kommunales Umweltthema eine Beteiligungsform, beschreiben Sie den Ablauf und schätzen Sie die Erfolgsaussichten ein.",
+            "erwartung": "Passende Form, korrekter Ablauf mit Voraussetzungen, begründete Einschätzung von Aufwand und Wirkung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen, wie sie an einer kommunalen Entscheidung teilhaben können."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden entwerfen einen Schritt, mit dem sie andere für ein Anliegen gewinnen."
+            }
           ]
         }
       ]
