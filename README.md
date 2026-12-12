@@ -12,7 +12,7 @@ Für Lehrkräfte an bayerischen Berufsschulen. Ein Projekt von Simon Dümig.
 - **Verlauf** pro Beruf: Jahrgangsstufen nebeneinander, darin die Lernfelder nach Unterrichtsfach. Farbe und Wort zeigen den stärksten BNE-Bezug (explizit, direkt, indirekt, kein Bezug, ausstehend). Dazu Einleitung, übergreifende Bezüge, Stundentafel (Teilzeit und Block) und die Bezüge, die für alle Berufe gelten.
 - **Lernfeld**: Kompetenz, alle Bezüge mit Fundstelle, Unterrichtsideen mit Verweisen auf frühere Lernfelder, SDGs.
 - **BNE im Lehrplan als PDF** pro Beruf (`berichte/`, erzeugt mit `node tools/bericht.cjs`).
-- **Musterprompt** zum Weiterentwickeln einer Unterrichtsidee mit einem KI-Sprachmodell (Test).
+- **Musterprompt** zum Weiterentwickeln einer Unterrichtsidee mit einem KI-Sprachmodell, bei jeder Idee.
 - **Änderungen** (`data/aenderungen.json`) mit Version im Fuß der Seite.
 - **Merkliste** für Unterrichtsideen, gesammelt druckbar (je Idee ein A4-Blatt), gespeichert nur im eigenen Browser.
 - **Jahresplanung** pro Jahrgangsstufe: Zeiträume, Unterrichtsideen und Notizen, gespeichert nur im eigenen Browser, Druck auf A4 quer.

@@ -3,6 +3,7 @@
 import { fach } from './daten.js';
 import { filterPanel, filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
+import { musterprompt, promptBox } from './prompt.js';
 import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
 
 const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
@@ -107,6 +108,23 @@ function ausarbeitung(i) {
   return h;
 }
 
+// Musterprompt einer Idee aus den Daten des Moduls. Den Ausbildungsberuf ergänzt die Lehrkraft.
+function ideePrompt(f, m, i) {
+  const zugeordnet = (m.bezuege || []).filter((x) => (i.zu || []).includes(x.thema));
+  return musterprompt({
+    beruf: '',
+    lernfeld: false,
+    jgst: m.jgst,
+    fach: f.name,
+    einheit: `Modul ${m.nr} ${m.titel} (${ART[m.art] || ''}${m.bereich ? `, Lebensbereich ${m.bereich}` : ''})`,
+    stunden: m.stunden,
+    kompetenz: '',
+    bezuege: zugeordnet.length ? zugeordnet : m.bezuege || [],
+    idee: i,
+    vorher: (i.baut_auf || []).map((nr) => `Modul ${nr} ${modulTitel(f, nr)}`)
+  });
+}
+
 function ideeHtml(f, m, i, n) {
   const bauen = i.baut_auf || [];
   return `<details class="idee" id="${esc(ideeId(m, n))}">
@@ -116,6 +134,7 @@ function ideeHtml(f, m, i, n) {
       ${ausarbeitung(i)}
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `<a href="${modulLink(f, x)}">Modul ${esc(x)}</a> <span class="klein">${esc(modulTitel(f, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
+      ${promptBox(ideePrompt(f, m, i))}
       <p class="idee-akt noprint">${merkKnopf(merkSchluessel('fach', f.id, m.nr, 0, i.titel))}<button type="button" class="knopf klein-k" data-druck="${n}">Diese Idee drucken</button></p>
     </div>
   </details>`;

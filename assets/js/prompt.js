@@ -2,11 +2,6 @@
 // Der Prompt wird aus den Daten der Idee zusammengesetzt. Angaben in eckigen Klammern ergänzt die Lehrkraft.
 import { esc, SDG, STUFE_INFO } from './hilfen.js';
 
-// Zunächst nur für einzelne Ideen freigeschaltet (Test). Schlüssel wie in der Merkliste.
-const FREIGEGEBEN = new Set([
-  'beruf|elektroniker-betriebstechnik|5|0|Erzeugungsmix und CO₂-Emissionen je Kilowattstunde'
-]);
-export const promptFreigegeben = (schluessel) => FREIGEGEBEN.has(schluessel);
 
 // k: { beruf, jgst, fach, einheit (Lernfeld oder Modul mit Titel), stunden, kompetenz, bezuege, idee, vorher }
 export function musterprompt(k) {
@@ -15,7 +10,7 @@ export function musterprompt(k) {
   z.push('Du bist eine erfahrene Lehrkraft an einer bayerischen Berufsschule und unterstützt mich bei der Planung einer Unterrichtssequenz zu Bildung für nachhaltige Entwicklung (BNE).');
   z.push('');
   z.push('KONTEXT AUS DEM LEHRPLAN (BNE-Kompass Berufsschule)');
-  z.push(`Ausbildungsberuf: ${k.beruf}`);
+  z.push(`Ausbildungsberuf: ${k.beruf || '[Ausbildungsberuf der Klasse]'}`);
   z.push(`Jahrgangsstufe: ${k.jgst}${k.fach ? `, Unterrichtsfach: ${k.fach}` : ''}`);
   z.push(`${k.einheit}${k.stunden ? ` (Zeitrichtwert ${k.stunden} Stunden)` : ''}`);
   if (k.kompetenz) z.push(`Kompetenzbeschreibung (sinngemäß): ${k.kompetenz}`);
@@ -39,7 +34,9 @@ export function musterprompt(k) {
   z.push('');
   z.push('AUFGABE');
   z.push('Fehlen wichtige Angaben, stelle zuerst höchstens drei kurze Rückfragen. Erstelle danach:');
-  z.push('1. Einen Ablaufvorschlag mit Phasen, Zeiten, Methoden und Sozialformen, handlungsorientiert nach dem Lernfeldkonzept (Informieren, Planen, Entscheiden, Durchführen, Kontrollieren, Bewerten), ausgehend von einer realistischen Situation aus dem Ausbildungsbetrieb.');
+  z.push(k.lernfeld
+    ? '1. Einen Ablaufvorschlag mit Phasen, Zeiten, Methoden und Sozialformen, handlungsorientiert nach dem Lernfeldkonzept (Informieren, Planen, Entscheiden, Durchführen, Kontrollieren, Bewerten), ausgehend von einer realistischen Situation aus dem Ausbildungsbetrieb.'
+    : '1. Einen Ablaufvorschlag mit Phasen, Zeiten, Methoden und Sozialformen, handlungsorientiert und mit Bezug zur Lebens- und Arbeitswelt der Auszubildenden.');
   z.push('2. Ein Arbeitsblatt für die Auszubildenden als druckfertigen Text: Situationsbeschreibung, Aufgaben, Platz für Antworten. Dazu einen Lösungsvorschlag für die Lehrkraft.');
   z.push('3. Eine Differenzierung: eine Variante mit Unterstützung (zum Beispiel sprachliche Hilfen, Teilschritte, Wortspeicher) und eine Variante zur Vertiefung.');
   z.push('4. Einen kurzen Hinweis, wie die ökologische, soziale und ökonomische Perspektive verbunden werden und an welcher Stelle die Auszubildenden eine eigene, begründete Bewertung vornehmen.');
