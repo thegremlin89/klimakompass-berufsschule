@@ -383,6 +383,10 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .im-eh { margin: 4px 0 8px; }
 .im-eh summary { cursor: pointer; font-weight: 600; color: var(--ink); min-height: 32px; }
 h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-left: 6px; }
+/* Abschnitte einer Unterrichtsidee (Bezug zum Lehrplan, Lernziele, Material ...) in Dunkelgrün hervorheben. */
+.idee-body h4 { color: var(--ex); font-size: 15px; font-weight: 800; letter-spacing: .06em; }
+.idee-body h4 a.klein { color: var(--link); }
+.idee-akt-oben { margin: 0 0 14px; }
 .im-gk { list-style: none; padding: 0; margin: 4px 0 8px; display: grid; gap: 8px; }
 .im-gk li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; }
 .im-gk-nr { display: inline-flex; justify-content: center; align-items: center; width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--ink); font-weight: 700; font-size: 14px; color: var(--ink); }
@@ -598,8 +602,8 @@ h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-l
   /* Blatt füllt genau eine A4-Seite, das Notizfeld nimmt den übrigen Platz ein. */
   .blatt { font-size: 11pt; line-height: 1.45; color: #000; display: flex; flex-direction: column; height: 264mm; }
   .blatt h1 { font-size: 20pt; font-weight: 600; margin: 8px 0 10px; color: #000; }
-  .blatt h2 { font-size: 11pt; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin: 14px 0 4px; padding-top: 6px; border-top: 1px solid #bbb; color: #000; }
-  .blatt h4 { color: #333; margin: 8px 0 2px; }
+  .blatt h2 { font-size: 11pt; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin: 14px 0 4px; padding-top: 6px; border-top: 1px solid #bbb; color: #14663a; }
+  .blatt h4 { color: #14663a; font-weight: 800; margin: 8px 0 2px; }
   .blatt b, .blatt strong { color: #000; }
   .blatt .klein { font-size: 9pt; color: #444; }
   .bl-kopf { border-bottom: 2px solid #000; padding-bottom: 6px; }

@@ -27,9 +27,11 @@ const jgName = (b, id) => b.jahrgangsstufen.find((j) => j.id === id)?.name || `J
 function ideeHtml(b, lf, i, n) {
   const bauen = i.baut_auf || [];
   const bzs = ideeBezuege(lf, i);
+  const akt = `<p class="idee-akt noprint">${merkKnopf(merkSchluessel('beruf', b.id, lf.nr, lf.teil, i.titel))}<button type="button" class="knopf klein-k" data-druck="${esc(`${lf.nr}|${lf.teil || 0}|${n}`)}">Diese Idee drucken</button>${pdfKnopf(i)}</p>`;
   return `<details class="idee${ideeAttr(i, bzs)} id="${esc(ideeId(lf, n))}">
     <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span>${ausgearbeitet(i) ? '<span class="idee-tag2">mit Stundenablauf</span>' : ''}<span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span>${ideeBezugKurz(bzs)}<span class="idee-fuss">${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
     <div class="idee-body">
+      ${ausgearbeitet(i) ? akt.replace('class="idee-akt', 'class="idee-akt idee-akt-oben') : ''}
       ${leitfrage(i)}
       <p>${esc(i.beschreibung)}</p>
       ${ideeLehrplan(bzs, (x) => bezugId(lf, x))}
@@ -37,7 +39,7 @@ function ideeHtml(b, lf, i, n) {
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `${lfLink(b, x)} <span class="klein">${esc(lfTitel(b, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
       ${promptBox(ideePrompt(b, lf, i))}
-      <p class="idee-akt noprint">${merkKnopf(merkSchluessel('beruf', b.id, lf.nr, lf.teil, i.titel))}<button type="button" class="knopf klein-k" data-druck="${esc(`${lf.nr}|${lf.teil || 0}|${n}`)}">Diese Idee drucken</button>${pdfKnopf(i)}</p>
+      ${akt}
     </div>
   </details>`;
 }
@@ -122,8 +124,8 @@ function teilHtml(b, lf, mehrteilig) {
     ${mehrteilig ? `<h2 class="teil-h">Teil ${lf.teil}: ${esc(jg?.name || lf.jgst)} ${badge(st)}</h2>` : ''}
     <dl class="meta">${meta.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
     ${lf.ausstehend ? `<p class="hinweis-aus"><b>Lehrplantext folgt.</b> ${esc(STUFE_INFO.ausstehend.erkl)}</p>` : ''}
-    ${ideen.length ? abschnitt('Unterrichtsideen', `<div class="ideen">${ideen.map((i, n) => ideeHtml(b, lf, i, n)).join('')}</div>`, ' ab-ideen') : ''}
     ${lf.kompetenz ? abschnitt('Kompetenzbeschreibung', `<p class="kompetenz">${esc(lf.kompetenz)} <span class="sinn">(sinngemäß)</span></p>`) : ''}
+    ${ideen.length ? abschnitt('Unterrichtsideen', `<div class="ideen">${ideen.map((i, n) => ideeHtml(b, lf, i, n)).join('')}</div>`, ' ab-ideen') : ''}
     ${lehrplan ? abschnitt('Bezüge im Lehrplan', lehrplan) : ''}
     ${lf.hinweis ? (lf.ausstehend ? pruefHinweis(lf.hinweis) : `<p class="anm"><span class="anm-l">Anmerkung:</span> ${esc(lf.hinweis)}</p>`) : ''}
   </section>`;

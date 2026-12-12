@@ -120,9 +120,11 @@ const bezugId = (m, bz) => `bezug-${String(m.nr).replace(/\W/g, '-')}-${m.bezueg
 function ideeHtml(f, m, i, n) {
   const bauen = i.baut_auf || [];
   const bzs = ideeBezuege(m, i);
+  const akt = `<p class="idee-akt noprint">${merkKnopf(merkSchluessel('fach', f.id, m.nr, 0, i.titel))}<button type="button" class="knopf klein-k" data-druck="${n}">Diese Idee drucken</button>${pdfKnopf(i)}</p>`;
   return `<details class="idee${ideeAttr(i, bzs)} id="${esc(ideeId(m, n))}">
     <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span>${ausgearbeitet(i) ? '<span class="idee-tag2">mit Stundenablauf</span>' : ''}<span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span>${ideeBezugKurz(bzs)}<span class="idee-fuss">${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
     <div class="idee-body">
+      ${ausgearbeitet(i) ? akt.replace('class="idee-akt', 'class="idee-akt idee-akt-oben') : ''}
       ${leitfrage(i)}
       <p>${esc(i.beschreibung)}</p>
       ${ideeLehrplan(bzs, (x) => bezugId(m, x))}
@@ -130,7 +132,7 @@ function ideeHtml(f, m, i, n) {
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `<a href="${modulLink(f, x)}">Modul ${esc(x)}</a> <span class="klein">${esc(modulTitel(f, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
       ${promptBox(ideePrompt(f, m, i))}
-      <p class="idee-akt noprint">${merkKnopf(merkSchluessel('fach', f.id, m.nr, 0, i.titel))}<button type="button" class="knopf klein-k" data-druck="${n}">Diese Idee drucken</button>${pdfKnopf(i)}</p>
+      ${akt}
     </div>
   </details>`;
 }
