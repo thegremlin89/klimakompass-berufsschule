@@ -25,7 +25,7 @@ const QUELLEN = [
   ['Nachhaltigkeit, BNE und Handabdruck', [
     'Hauff, V. (Hrsg.) (1987): Unsere gemeinsame Zukunft. Der Brundtland-Bericht der Weltkommission für Umwelt und Entwicklung. Greven: Eggenkamp.',
     'Vare, P.; Scott, W. (2007): Learning for a Change. Exploring the Relationship Between Education and Sustainable Development. Journal of Education for Sustainable Development 1(2), 191 bis 198.',
-    'Germanwatch e. V.: Handabdruck. Ansatz und Materialien zum Handabdruck für nachhaltige Entwicklung (der Ansatz geht auf das Centre for Environment Education in Indien zurück).'
+    `Germanwatch e. V.: Was ist der Handabdruck? ${link('https://www.germanwatch.org/de/handabdruck', 'germanwatch.org/de/handabdruck')} (abgerufen am 12.12.2026). Germanwatch ist eine Nichtregierungsorganisation mit eigenen politischen Positionen.`
   ]],
   ['Gestaltungskompetenz', [
     `de Haan, G.: Die zwölf Teilkompetenzen der Gestaltungskompetenz. ${link('https://www.globaleslernen.de/sites/default/files/files/link-elements/die_zwoelf_kompetenzen_der_bne_de_haan.pdf', 'globaleslernen.de (PDF)')}.`,
