@@ -1,7 +1,8 @@
 {
   "stand": "2026-12-11",
   "berufsfelder": [
-    { "id": "elektrotechnik", "name": "Elektrotechnik", "grundstufe": "berufsfelder/elektrotechnik-jgst10.json" }
+    { "id": "elektrotechnik", "name": "Elektrotechnik", "grundstufe": "berufsfelder/elektrotechnik-jgst10.json" },
+    { "id": "metalltechnik", "name": "Metalltechnik" }
   ],
   "berufe": [
     {
@@ -21,6 +22,15 @@
       "bericht": "berichte/elektroniker-automatisierungstechnik.pdf",
       "status": "in-arbeit",
       "hinweis": "Jgst. 10 (Berufsfeld Elektrotechnik) und Jgst. 11 bis 13 erfasst."
+    },
+    {
+      "id": "anlagenmechaniker-shk",
+      "name": "Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik",
+      "berufsfeld": "metalltechnik",
+      "datei": "berufe/anlagenmechaniker-shk.json",
+      "bericht": "berichte/anlagenmechaniker-shk.pdf",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 13 erfasst. Lernfeldnummern in der Reihenfolge der LPR."
     }
   ]
 }
