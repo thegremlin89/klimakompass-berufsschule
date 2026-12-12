@@ -2,7 +2,7 @@
 // Leitfrage, Lernziele, Erfolgskriterien, Ablauf mit Zwischencheck, Material, Ergebnis,
 // typische Fehlvorstellung, Aufgabenidee mit Erwartungshorizont, Gestaltungskompetenz.
 // Alle Felder sind optional. Ideen ohne Ausarbeitung zeigen nur die Beschreibung.
-import { esc, badge, staerkste, bezugHtml } from './hilfen.js';
+import { esc, badge, staerkste, bezugHtml, SDG } from './hilfen.js';
 
 // Zwölf Teilkompetenzen der Gestaltungskompetenz nach de Haan (Bezeichnungen der BNE-Box der LMU München).
 export const GK = {
@@ -182,4 +182,12 @@ export function zeitansatz(dauer) {
   if (!dauer) return '';
   const m = String(dauer).match(/^(\d+)\s*(UE|Unterrichtsstunden?)\b/);
   return m ? `${dauer} (${Number(m[1]) * 45} Minuten)` : dauer;
+}
+
+/* SDGs einer Idee als schmale Zeile im Kopf (auch eingeklappt sichtbar). */
+export function ideeSdg(nrs) {
+  if (!nrs?.length) return '';
+  return `<span class="idee-sdg"><span class="sr">Nachhaltigkeitsziele: </span>${nrs
+    .map((n) => `<span class="idee-sdg-e"><span class="sdgn s${n}" aria-hidden="true">${n}</span><span><span class="sr">SDG ${n}: </span>${esc(SDG[n] || '')}</span></span>`)
+    .join('')}</span>`;
 }

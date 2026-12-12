@@ -6,7 +6,7 @@ import { nichtGefunden } from './ansicht-beruf.js';
 import { filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
 import { musterprompt, promptBox } from './prompt.js';
-import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden, pdfKnopf, zeitansatz } from './impuls.js';
+import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden, pdfKnopf, zeitansatz, ideeSdg } from './impuls.js';
 
 const lfTitel = (b, nr) => b.lernfelder.find((x) => x.nr === nr)?.titel || '';
 const lfLink = (b, nr, zusatz = '') => `<a href="#/beruf/${esc(b.id)}/lf/${nr}">LF ${nr}${zusatz}</a>`;
@@ -29,7 +29,7 @@ function ideeHtml(b, lf, i, n) {
   const bzs = ideeBezuege(lf, i);
   const akt = `<p class="idee-akt noprint">${merkKnopf(merkSchluessel('beruf', b.id, lf.nr, lf.teil, i.titel))}<button type="button" class="knopf klein-k" data-druck="${esc(`${lf.nr}|${lf.teil || 0}|${n}`)}">Diese Idee drucken</button>${pdfKnopf(i)}</p>`;
   return `<details class="idee${ideeAttr(i, bzs)} id="${esc(ideeId(lf, n))}">
-    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span>${ausgearbeitet(i) ? '<span class="idee-tag2">mit Stundenablauf</span>' : ''}<span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span>${ideeBezugKurz(bzs)}<span class="idee-fuss">${i.dauer ? `<span class="idee-d">Zeitansatz: ${esc(zeitansatz(i.dauer))}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
+    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span>${ausgearbeitet(i) ? '<span class="idee-tag2">mit Stundenablauf</span>' : ''}<span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span>${ideeSdg(i.sdg)}${ideeBezugKurz(bzs)}<span class="idee-fuss">${i.dauer ? `<span class="idee-d">Zeitansatz: ${esc(zeitansatz(i.dauer))}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
     <div class="idee-body">
       ${ausgearbeitet(i) ? akt.replace('class="idee-akt', 'class="idee-akt idee-akt-oben') : ''}
       ${leitfrage(i)}
@@ -37,7 +37,6 @@ function ideeHtml(b, lf, i, n) {
       ${ideeLehrplan(bzs, (x) => bezugId(lf, x))}
       ${ausarbeitung(i, { stunden: lf.stunden })}
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `${lfLink(b, x)} <span class="klein">${esc(lfTitel(b, x))}</span>`).join('<br>')}</p>` : ''}
-      ${sdgListe(i.sdg)}
       ${promptBox(ideePrompt(b, lf, i))}
       ${akt}
     </div>
@@ -92,13 +91,13 @@ export function ideeBlatt(b, lf, i) {
       <p class="bl-meta">${meta.map(esc).join(' · ')}</p>
     </header>
     <h1>${esc(i.titel)}</h1>
+    ${i.sdg?.length ? `<p class="bl-sdg">${i.sdg.map((n) => `SDG ${n} ${esc(SDG[n])}`).join(' · ')}</p>` : ''}
     ${leitfrage(i)}
     ${bezuegeIdee.length ? `<section><h2>Bezug zum Lehrplan</h2><ul class="bl-bezuege">${bezuegeIdee
       .map((x) => `<li><span class="bl-st">${esc(STUFE_INFO[x.stufe].name)}</span><span><b>${esc(x.thema)}:</b> ${x.zitat ? `„${esc(x.text)}“` : esc(x.text)} <span class="klein">(${esc(x.fundstelle || '')})</span></span></li>`)
       .join('')}</ul></section>` : ''}
     <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i, { stunden: lf.stunden, druck: true })}</section>
     ${vorher.length ? `<section><h2>Baut auf</h2><ul class="bl-liste">${vorher.join('')}</ul></section>` : ''}
-    ${i.sdg?.length ? `<section><h2>Nachhaltigkeitsziele (SDGs)</h2><p>${i.sdg.map((n) => `${n} ${esc(SDG[n])}`).join(' · ')}</p></section>` : ''}
     <section class="bl-notiz"><h2>Notizen</h2><div class="linien"></div></section>
     <footer class="bl-fuss">Vorschlag aus „Nachhaltig unterrichten“, nicht Teil des Lehrplans. Bezüge nach: ${esc(lpr ? `${lpr.titel} (${lpr.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
   </article>`;

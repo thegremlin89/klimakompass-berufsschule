@@ -347,7 +347,7 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 /* Lehrplanbezug in der Ideenkarte */
 .idee-lp { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 15px; color: var(--text); }
 .idee-lp-l { color: var(--mute); }
-.idee-bezug { margin: 6px 0 12px; padding: 10px 14px; background: var(--soft); border-radius: 8px; }
+.idee-bezug { margin: 18px 0 24px; padding: 10px 14px; background: var(--soft); border-radius: 8px; }
 .idee-bezug h4 { margin-top: 0; }
 .idee-bezug ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
 .bz-ideen-links { margin: 8px 0 0; font-size: 15px; }
@@ -391,7 +391,11 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .im-eh > p { margin: 0; padding: 4px 12px 12px; }
 h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-left: 6px; }
 /* Abschnitte einer Unterrichtsidee (Bezug zum Lehrplan, Lernziele, Material ...) in Dunkelgrün hervorheben. */
-.idee-body h4 { color: var(--ex); font-size: 15px; font-weight: 800; letter-spacing: .06em; }
+.idee-body h4 { color: var(--ex); font-size: 15px; font-weight: 800; letter-spacing: .06em; margin-top: 28px; }
+.idee-body .im-zwei > div > h4:first-child, .idee-body .idee-bezug h4 { margin-top: 0; }
+.idee-sdg { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; color: var(--text); }
+.idee-sdg-e { display: inline-flex; align-items: center; gap: 6px; }
+.idee-sdg .sdgn { flex-basis: 24px; width: 24px; height: 24px; font-size: 12px; border-radius: 5px; }
 .idee-body h4 a.klein { color: var(--link); }
 .im-gk { list-style: none; padding: 0; margin: 4px 0 22px; display: grid; gap: 8px; }
 .im-gk li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; }
@@ -407,7 +411,7 @@ h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-l
 .idee-body { margin-top: 8px; }
 .idee-akt { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .idee-akt.idee-akt-oben { margin: 4px 0 22px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
-.prompt-box { margin: 14px 0 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); }
+.prompt-box { margin: 22px 0 0; border: 1px solid light-dark(#e8c4c4, #6b3a3a); border-left: 4px solid light-dark(#b23a3a, #e07a7a); border-radius: var(--radius); background: light-dark(#fbeeee, #2e1c1e); }
 .prompt-box > summary { cursor: pointer; padding: 10px 14px; font-weight: 700; color: var(--ink); min-height: 44px; display: flex; align-items: center; gap: 6px; }
 .prompt-box > summary .klein { font-weight: 400; }
 .prompt-inhalt { padding: 0 14px 14px; font-size: 15px; }
@@ -609,6 +613,7 @@ h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-l
   /* Blatt füllt genau eine A4-Seite, das Notizfeld nimmt den übrigen Platz ein. */
   .blatt { font-size: 11pt; line-height: 1.45; color: #000; display: flex; flex-direction: column; height: 264mm; }
   .blatt h1 { font-size: 20pt; font-weight: 600; margin: 8px 0 10px; color: #000; }
+  .bl-sdg { margin: -4px 0 8px; font-size: 10pt; color: #333; }
   .blatt h2 { font-size: 11pt; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin: 14px 0 4px; padding-top: 6px; border-top: 1px solid #bbb; color: #14663a; }
   .blatt h4 { color: #14663a; font-weight: 800; margin: 8px 0 2px; }
   .blatt b, .blatt strong { color: #000; }
