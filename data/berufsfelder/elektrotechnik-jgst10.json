@@ -193,9 +193,79 @@
           "baut_auf": [],
           "sdg": [3, 8],
           "zu": ["Arbeitsschutz und Gefahren des elektrischen Stromes"],
+          "leitfrage": "Welche Gefährdungen bestehen an einem Arbeitsplatz der Schulwerkstatt, und mit welchen Maßnahmen lassen sie sich vermeiden?",
           "ziele": [
-            "Gefahren des elektrischen Stromes benennen",
-            "Sicherheitsregeln auf einen konkreten Arbeitsplatz anwenden"
+            "Die Lernenden beschreiben die Wirkung des elektrischen Stromes auf den menschlichen Körper und nennen die Faktoren, die die Gefährdung bestimmen (Stromstärke, Einwirkdauer, Stromweg).",
+            "Die Lernenden wenden die fünf Sicherheitsregeln in der richtigen Reihenfolge auf einen konkreten Arbeitsauftrag an.",
+            "Die Lernenden ermitteln Gefährdungen an einem Arbeitsplatz und ordnen ihnen Schutzmaßnahmen nach der Rangfolge technisch, organisatorisch, persönlich (TOP) zu."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die fünf Sicherheitsregeln in der richtigen Reihenfolge nennen und an einem Beispiel erklären.",
+            "Ich kann an einem Arbeitsplatz mindestens drei Gefährdungen erkennen und begründen.",
+            "Ich kann zu jeder Gefährdung eine passende Schutzmaßnahme vorschlagen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Foto eines vorbereiteten Arbeitsplatzes mit mehreren Mängeln (zum Beispiel beschädigte Leitung, fehlende Abdeckung, Getränk neben dem Prüfgerät). Die Lernenden notieren in einer Minute, was ihnen auffällt. Die Funde werden gesammelt, aber noch nicht bewertet."
+            },
+            {
+              "phase": "Information",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Mit einem Informationsblatt erarbeiten die Lernenden die Wirkung des elektrischen Stromes auf den Körper, die fünf Sicherheitsregeln und die Rangfolge der Schutzmaßnahmen (technisch vor organisatorisch vor persönlich)."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe untersucht einen Arbeitsplatz der Schulwerkstatt mit einer Checkliste. Sie notiert Gefährdungen durch elektrischen Strom und weitere Unfallgefahren (Stolperstellen, scharfe Kanten, Werkzeuge), bewertet sie nach Schwere und Wahrscheinlichkeit und legt für jede Gefährdung eine Schutzmaßnahme fest."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen gestalten einen Aushang für ihren Arbeitsplatz (Gefährdung, Maßnahme, Verantwortlichkeit) und stellen ihn kurz vor. Abschluss: Warum schützt Arbeitsschutz nicht nur vor Unfällen, sondern auch die Arbeitsfähigkeit über ein ganzes Berufsleben?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Nach zehn Minuten nennt jede Gruppe ihre bisher schwerwiegendste Gefährdung und die geplante Maßnahme.",
+            "dann": "Werden überwiegend persönliche Maßnahmen genannt (Handschuhe, Aufpassen), an der Tafel die Rangfolge TOP wiederholen und gemeinsam für ein Beispiel eine technische Maßnahme suchen."
+          },
+          "ergebnis": "Aushang je Arbeitsplatz mit Gefährdungen, Schutzmaßnahmen und Verantwortlichkeiten.",
+          "material": {
+            "vorhanden": ["Arbeitsplätze der Schulwerkstatt", "Tabellenbuch"],
+            "vorbereiten": [
+              "Foto eines Arbeitsplatzes mit Mängeln",
+              "Informationsblatt zu Wirkung des Stromes, Sicherheitsregeln und TOP-Prinzip",
+              "Checkliste für die Begehung",
+              "Plakate oder Vorlage für den Aushang"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Gefährlich ist vor allem eine hohe Spannung, 230 V sind im Alltag harmlos.",
+              "klaerung": "Entscheidend für die Gefährdung ist der Strom durch den Körper und seine Einwirkdauer. Schon bei Netzspannung können Ströme fließen, die Herzkammerflimmern auslösen. Deshalb gelten die Sicherheitsregeln auch bei Niederspannung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Auszubildende soll an einer Unterverteilung eine Leitung neu anklemmen. Beschreiben Sie die Arbeitsschritte nach den fünf Sicherheitsregeln und nennen Sie zu jedem Schritt eine typische Fehlerquelle.",
+            "erwartung": "1. Freischalten (Fehler: falscher Leitungsschutzschalter). 2. Gegen Wiedereinschalten sichern (Fehler: kein Schloss oder Schild). 3. Spannungsfreiheit allpolig feststellen (Fehler: Prüfer vorher nicht getestet). 4. Erden und kurzschließen (in Niederspannungsanlagen oft nicht erforderlich, Begründung). 5. Benachbarte unter Spannung stehende Teile abdecken (Fehler: Abdeckung vergessen). Gute Antworten nennen die Reihenfolge und begründen Schritt 3 als zentrale Prüfung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen, bewerten sie nach Schwere und Wahrscheinlichkeit und leiten Schutzmaßnahmen ab. Überprüfbar über den Aushang und die Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen untersuchen einen gemeinsamen Arbeitsplatz und legen Verantwortlichkeiten fest."
+            }
           ]
         }
       ],
@@ -243,7 +313,87 @@
           "dauer": "4 UE",
           "baut_auf": [1],
           "sdg": [7, 12],
-          "zu": ["Energiebedarf", "Kostenberechnung und Angebot"]
+          "zu": ["Energiebedarf", "Kostenberechnung und Angebot"],
+          "leitfrage": "Wie viel elektrische Energie benötigt ein Werkstattraum im Jahr, und was kostet das den Kunden?",
+          "ziele": [
+            "Die Lernenden ermitteln aus Bemessungsleistung, Gleichzeitigkeit und Nutzungsdauer den jährlichen Energiebedarf der Verbraucher eines Raums.",
+            "Die Lernenden berechnen die jährlichen Energiekosten und stellen sie übersichtlich in einem Angebot dar.",
+            "Die Lernenden benennen die Verbraucher mit dem größten Anteil am Energiebedarf und schlagen Maßnahmen zur Senkung vor."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Energiebedarf eines Verbrauchers mit W = P · t berechnen.",
+            "Ich kann eine Verbrauchertabelle mit Leistung, Nutzungsdauer und Energiebedarf aufstellen.",
+            "Ich kann einem Kunden erklären, welche Verbraucher die meisten Kosten verursachen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Kundenauftrag als Lernsituation: Ein Kunde lässt einen Werkstattraum installieren und möchte im Angebot auch erfahren, mit welchen Energiekosten im Jahr er rechnen muss. Die Lernenden schätzen den Betrag. Die Schätzungen werden notiert."
+            },
+            {
+              "phase": "Erarbeitung 1",
+              "min": 50,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen eine Verbrauchertabelle (Beleuchtung, Maschinen, Lüftung, Ladegeräte, Bereitschaftsbetrieb) mit Bemessungsleistung aus Kenndaten, geschätzter Nutzungsdauer pro Tag und Arbeitstagen. Wo vorhanden, nutzen sie die Messwerte aus LF 1, insbesondere für den Bereitschaftsbetrieb."
+            },
+            {
+              "phase": "Erarbeitung 2",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen den Energiebedarf je Verbraucher und insgesamt, die jährlichen Energiekosten mit einem vorgegebenen Arbeitspreis (Beispielwert) und den Anteil jedes Verbrauchers in Prozent. Sie stellen die Anteile in einem Diagramm dar."
+            },
+            {
+              "phase": "Vertiefung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Je zwei Paare vergleichen ihre Ergebnisse, klären Abweichungen und suchen zwei Maßnahmen, die den Energiebedarf senken (zum Beispiel Präsenzmelder, effizientere Leuchten, Abschaltung im Bereitschaftsbetrieb). Sie schätzen die Einsparung grob ab."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 45,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person formuliert den Abschnitt „Energiebedarf und Betriebskosten“ für das Angebot: Tabelle, Jahreskosten, zwei Empfehlungen. Zwei Ergebnisse werden vorgestellt und mit den Schätzungen aus dem Einstieg verglichen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung 2",
+            "text": "Nach den ersten Rechnungen nennen drei Paare den Energiebedarf der Beleuchtung pro Jahr mit Einheit.",
+            "dann": "Werden Watt und Kilowattstunden verwechselt oder Wh nicht in kWh umgerechnet, an der Tafel eine Beispielrechnung mit Einheiten vollständig durchführen."
+          },
+          "ergebnis": "Verbrauchertabelle, Diagramm der Anteile und ein Angebotsabschnitt zu Energiebedarf und Betriebskosten.",
+          "material": {
+            "vorhanden": ["Tabellenbuch", "Taschenrechner oder Tabellenkalkulation", "Messprotokolle aus LF 1"],
+            "vorbereiten": [
+              "Grundriss und Ausstattungsliste des Werkstattraums",
+              "Kenndaten der Verbraucher",
+              "Arbeitspreis für elektrische Energie als Beispielwert (aktuellen Wert prüfen)",
+              "Vorlage für den Angebotsabschnitt"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Den größten Anteil am Energiebedarf haben immer die Geräte mit der höchsten Leistung.",
+              "klaerung": "Der Energiebedarf hängt von Leistung und Nutzungsdauer ab. Ein Gerät mit kleiner Leistung, das ständig läuft oder im Bereitschaftsbetrieb bleibt, kann im Jahr mehr Energie benötigen als eine leistungsstarke Maschine, die selten läuft."
+            }
+          ],
+          "aufgabe": {
+            "text": "In einem Werkstattraum sind zwölf Leuchten mit je 36 W an 220 Tagen jeweils 9 Stunden eingeschaltet. Ein Kompressor mit 2,2 kW läuft an denselben Tagen insgesamt 30 Minuten. Berechnen Sie den jährlichen Energiebedarf beider Verbraucher und die Kosten bei 0,25 € je kWh (Beispielwert). Welcher Verbraucher verursacht höhere Kosten?",
+            "erwartung": "Beleuchtung: 12 · 36 W = 432 W; 0,432 kW · 9 h · 220 = 855,4 kWh; ≈ 214 €. Kompressor: 2,2 kW · 0,5 h · 220 = 242 kWh; ≈ 61 €. Die Beleuchtung verursacht trotz kleinerer Einzelleistung etwa das Dreieinhalbfache, weil sie lange eingeschaltet ist. Gute Antworten leiten daraus eine Maßnahme ab (zum Beispiel effizientere Leuchten oder Präsenzmelder)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen aus Kenndaten und Nutzungsdauer den künftigen Energiebedarf und die Betriebskosten ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden formulieren eigenständig Empfehlungen für den Kunden."
+            }
+          ]
         },
         {
           "titel": "Betriebsmittel nach ökologischen Aspekten auswählen",
@@ -251,7 +401,81 @@
           "dauer": "3 UE",
           "baut_auf": [],
           "sdg": [12],
-          "zu": ["Komponenten ökologisch auswählen"]
+          "zu": ["Komponenten ökologisch auswählen"],
+          "leitfrage": "Welche Leuchte sollte der Kunde wählen, wenn neben Funktion und Preis auch die Umwelt zählt?",
+          "ziele": [
+            "Die Lernenden entnehmen Datenblättern die für die Auswahl wichtigen Kenndaten (Lichtstrom, Leistung, Lichtausbeute, Lebensdauer, Schutzart).",
+            "Die Lernenden vergleichen zwei Betriebsmittel nach funktionalen, ökonomischen und ökologischen Kriterien in einer gewichteten Bewertungsmatrix.",
+            "Die Lernenden begründen eine Auswahl gegenüber einem Kunden und benennen dabei Zielkonflikte."
+          ],
+          "erfolgskriterien": [
+            "Ich kann aus einem Datenblatt die Lichtausbeute in lm/W ermitteln.",
+            "Ich kann Kriterien in einer Bewertungsmatrix gewichten und die Gewichtung begründen.",
+            "Ich kann eine Auswahl so begründen, dass ein Kunde sie versteht."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Zwei Leuchten (real oder als Datenblatt) mit ähnlichem Lichtstrom und unterschiedlichem Preis werden gezeigt. Die Lernenden entscheiden spontan, welche sie einbauen würden, und nennen ihren Grund."
+            },
+            {
+              "phase": "Erarbeitung 1",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare entnehmen den Datenblättern Lichtstrom, Leistungsaufnahme, Lebensdauer, Schutzart und Preis, berechnen die Lichtausbeute und die Energiekosten über die Lebensdauer. Ökologische Merkmale (Austauschbarkeit des Leuchtmittels, Reparierbarkeit, Rücknahme, Verpackung) werden aus den Unterlagen ergänzt."
+            },
+            {
+              "phase": "Erarbeitung 2",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen eine Bewertungsmatrix mit den drei Aspekten des Lehrplans: funktional (Lichtstrom, Schutzart), ökonomisch (Anschaffung, Energiekosten) und ökologisch (Energiebedarf, Lebensdauer, Entsorgung). Sie gewichten die Kriterien für einen konkreten Kunden (zum Beispiel Werkstatt oder Büro) und werten aus."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 50,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen präsentieren ihre Empfehlung als kurzes Kundengespräch im Rollenspiel. Die Klasse vergleicht die Gewichtungen: Wie verändert eine andere Gewichtung das Ergebnis? Abschluss: Welche Angaben fehlen in Datenblättern, um ökologisch fundiert zu entscheiden?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung 1",
+            "text": "Jedes Paar nennt die Lichtausbeute beider Leuchten.",
+            "dann": "Werden Leistung und Lichtstrom verwechselt, die Einheiten lm und W an der Tafel gegenüberstellen und die Lichtausbeute als Verhältnis gemeinsam berechnen."
+          },
+          "ergebnis": "Gewichtete Bewertungsmatrix und eine begründete Kundenempfehlung.",
+          "material": {
+            "vorhanden": ["Tabellenbuch", "Taschenrechner"],
+            "vorbereiten": [
+              "Zwei Datenblätter technisch vergleichbarer Leuchten mit Preis",
+              "Vorlage Bewertungsmatrix",
+              "Arbeitspreis für elektrische Energie als Beispielwert",
+              "Rollenkarten für das Kundengespräch"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine Leuchte mit höherer Leistung in Watt ist heller.",
+              "klaerung": "Die Helligkeit beschreibt der Lichtstrom in Lumen. Die Leistung gibt an, wie viel Energie die Leuchte aufnimmt. Effiziente Leuchten erreichen denselben Lichtstrom mit geringerer Leistung, das zeigt die Lichtausbeute in lm/W."
+            }
+          ],
+          "aufgabe": {
+            "text": "Leuchte A: 4000 lm, 40 W, 25.000 h Lebensdauer, 60 €. Leuchte B: 4000 lm, 29 W, 50.000 h Lebensdauer, 85 €, Leuchtmittel austauschbar. Berechnen Sie die Lichtausbeute beider Leuchten und die Energiekosten für 25.000 Betriebsstunden bei 0,25 € je kWh (Beispielwert). Empfehlen Sie eine Leuchte und nennen Sie je ein funktionales, ökonomisches und ökologisches Argument.",
+            "erwartung": "A: 100 lm/W; 40 W · 25.000 h = 1000 kWh, 250 €. B: ≈ 138 lm/W; 29 W · 25.000 h = 725 kWh, ≈ 181 €. B spart ≈ 69 € Energiekosten bei 25 € Mehrpreis und hält doppelt so lange. Empfehlung B. Funktional: gleicher Lichtstrom. Ökonomisch: geringere Gesamtkosten. Ökologisch: geringerer Energiebedarf, längere Lebensdauer, austauschbares Leuchtmittel vermeidet Abfall."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden gewichten funktionale, ökonomische und ökologische Kriterien und benennen den Zielkonflikt zwischen Anschaffungspreis und Umweltwirkung. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden betrachten Kosten und Umweltwirkung über die gesamte Lebensdauer."
+            }
+          ]
         }
       ]
     },
@@ -281,7 +505,84 @@
           "dauer": "3 UE",
           "baut_auf": [1],
           "sdg": [7, 9],
-          "zu": ["Sensoren, Aktoren und Betriebswerte"]
+          "zu": ["Sensoren, Aktoren und Betriebswerte"],
+          "leitfrage": "Wie lässt sich eine bestehende Steuerung so ändern, dass ein Verbraucher nur dann läuft, wenn er gebraucht wird?",
+          "ziele": [
+            "Die Lernenden analysieren eine bestehende Steuerung und beschreiben, wann ein Aktor unnötig eingeschaltet bleibt.",
+            "Die Lernenden ergänzen die Steuerung um einen Sensor, der den Aktor bedarfsgerecht schaltet, und nehmen die Änderung in Betrieb.",
+            "Die Lernenden messen die Betriebswerte vor und nach der Änderung und dokumentieren die Veränderung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, unter welcher Bedingung der Aktor nach der Änderung schaltet.",
+            "Ich kann die Änderung im Schaltplan oder Programm nachvollziehbar dokumentieren.",
+            "Ich kann aus Messwerten abschätzen, wie viel Energie die Änderung einspart."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Ausgangslage: Ein Abluftventilator in der Werkstatt läuft, solange das Licht eingeschaltet ist, auch wenn niemand lötet. Die Lernenden beschreiben, welche Bedingung eigentlich gelten sollte."
+            },
+            {
+              "phase": "Analyse",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare analysieren den vorhandenen Schaltplan oder das Programm, beschreiben die Funktion in Worten und legen fest, welcher Sensor (zum Beispiel Präsenzmelder, Taster mit Nachlaufzeit, Temperaturfühler) den Bedarf erfasst. Sie formulieren die neue Schaltbedingung."
+            },
+            {
+              "phase": "Umsetzung",
+              "min": 55,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ändern die Steuerung am Übungsaufbau (Schützschaltung oder Kleinsteuerung), nehmen sie unter Beachtung der Sicherheitsregeln in Betrieb und prüfen die Funktion. Mit den Messverfahren aus LF 1 erfassen sie Leistungsaufnahme und Laufzeit vor und nach der Änderung in einem typischen Ablauf."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 45,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person dokumentiert die Änderung (geänderter Plan oder Programm, neue Schaltbedingung, Messwerte) und berechnet die Einsparung für ein Jahr unter angenommenen Nutzungszeiten. Abschluss im Plenum: Wo im Betrieb gibt es vergleichbare Verbraucher?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Jedes Paar formuliert die neue Schaltbedingung als Satz mit „Der Ventilator läuft, wenn … und …“.",
+            "dann": "Fehlen Nachlaufzeit oder Ausschaltbedingung, gemeinsam einen Funktionsablauf mit Zeitachse skizzieren."
+          },
+          "ergebnis": "Geänderte und dokumentierte Steuerung mit Messwerten vor und nach der Änderung.",
+          "material": {
+            "vorhanden": [
+              "Übungsaufbauten mit Schützschaltung oder Kleinsteuerung",
+              "Sensoren (Präsenzmelder, Taster, Zeitrelais)",
+              "Messgeräte aus LF 1"
+            ],
+            "vorbereiten": [
+              "Schaltplan oder Programm der Ausgangssteuerung",
+              "Vorlage Änderungsdokumentation",
+              "Annahmen zu Nutzungszeiten für die Jahresrechnung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Kleine Verbraucher lohnen keine Steuerungsänderung.",
+              "klaerung": "Entscheidend ist die Zeit, in der ein Verbraucher ohne Bedarf läuft. Ein kleiner Verbraucher, der jeden Tag Stunden unnötig läuft, kann über ein Jahr einen beachtlichen Energiebedarf verursachen. Die Messung vor und nach der Änderung zeigt das konkret."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Abluftventilator (120 W) läuft an 200 Tagen 8 Stunden. Nach der Änderung läuft er nur noch während der Lötarbeiten plus 5 Minuten Nachlauf, insgesamt 1,5 Stunden am Tag. Berechnen Sie die Einsparung pro Jahr in kWh und beschreiben Sie die neue Schaltbedingung.",
+            "erwartung": "Vorher 0,12 kW · 8 h · 200 = 192 kWh; nachher 0,12 kW · 1,5 h · 200 = 36 kWh; Einsparung 156 kWh pro Jahr. Schaltbedingung: Der Ventilator läuft, wenn die Lötstation eingeschaltet ist (oder der Taster betätigt wurde), und läuft danach 5 Minuten nach."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Steuerungstechnik und Energiemessung, um eine Änderung zu begründen. Überprüfbar über die Dokumentation."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen die Änderung und führen sie eigenständig durch."
+            }
+          ]
         }
       ],
       "hinweis": "Die Zielformulierung nennt bei der Bewertung von Steuerungstechniken ökonomische und sicherheitstechnische, aber keine ökologischen Aspekte."
@@ -328,7 +629,82 @@
           "dauer": "4 UE",
           "baut_auf": [],
           "sdg": [12],
-          "zu": ["Umweltverträglichkeit bei der Auswahl", "Beschaffung und Konfiguration"]
+          "zu": ["Umweltverträglichkeit bei der Auswahl", "Beschaffung und Konfiguration"],
+          "leitfrage": "Welcher Arbeitsplatzrechner erfüllt das Pflichtenheft und ist zugleich umweltverträglich?",
+          "ziele": [
+            "Die Lernenden leiten aus einem Pflichtenheft funktionale Anforderungen an einen Arbeitsplatzrechner ab.",
+            "Die Lernenden vergleichen Angebote nach den Kriterien des Lehrplans Funktion, Leistung, Kompatibilität, Ökonomie und Umweltverträglichkeit in einer gewichteten Bewertungsmatrix.",
+            "Die Lernenden berücksichtigen Leistungsaufnahme, Reparierbarkeit, Updateversorgung und Rücknahme als Merkmale der Umweltverträglichkeit."
+          ],
+          "erfolgskriterien": [
+            "Ich kann aus einem Pflichtenheft Mindestanforderungen ableiten.",
+            "Ich kann Umweltverträglichkeit an mindestens drei überprüfbaren Merkmalen festmachen.",
+            "Ich kann das Ergebnis einer Bewertungsmatrix begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Kundenauftrag: Ein Büro benötigt fünf neue Arbeitsplatzrechner. Das Pflichtenheft wird gelesen. Frage an die Klasse: Woran erkennt man, ob ein Rechner umweltverträglich ist? Die Antworten werden gesammelt."
+            },
+            {
+              "phase": "Information",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare leiten Mindestanforderungen aus dem Pflichtenheft ab und erarbeiten mit einem Informationsblatt überprüfbare Merkmale der Umweltverträglichkeit: Leistungsaufnahme im Betrieb und im Leerlauf, Austauschbarkeit von Komponenten, Ersatzteil- und Updateversorgung, Umweltzeichen, Rücknahme durch den Hersteller."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen drei vorbereitete Angebote (Datenblätter) in einer Bewertungsmatrix. Sie legen die Gewichtung der Kriterien fest, bewerten jedes Angebot und berechnen das Ergebnis. Ergänzend vergleichen sie die Option, vorhandene Rechner aufzurüsten (zum Beispiel SSD und Arbeitsspeicher)."
+            },
+            {
+              "phase": "Präsentation",
+              "min": 45,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Empfehlung vor. Die Klasse vergleicht die Gewichtungen und diskutiert, wann Aufrüsten statt Neukauf sinnvoll ist."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person formuliert eine Beschaffungsempfehlung für den Kunden mit Begründung nach den Kriterien des Lehrplans."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt ihre Gewichtung der Umweltverträglichkeit in Prozent und begründet sie in einem Satz.",
+            "dann": "Werden Kriterien ohne Begründung gewichtet oder ist die Umweltverträglichkeit nur ein Merkmal ohne Messgröße, gemeinsam für ein Kriterium eine Bewertungsskala mit überprüfbaren Stufen festlegen."
+          },
+          "ergebnis": "Bewertungsmatrix mit drei Angeboten und eine begründete Beschaffungsempfehlung.",
+          "material": {
+            "vorhanden": ["Tabellenkalkulation", "Pflichtenheft aus dem Unterricht"],
+            "vorbereiten": [
+              "Drei Angebote mit Datenblättern (Leistungsaufnahme, Garantie, Ersatzteilversorgung, Umweltzeichen)",
+              "Informationsblatt zu Merkmalen der Umweltverträglichkeit",
+              "Vorlage Bewertungsmatrix"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein neuer, effizienter Rechner ist immer umweltfreundlicher als ein älterer.",
+              "klaerung": "Bei der Herstellung eines Rechners werden viel Energie und Rohstoffe eingesetzt. Ein Weiterbetrieb mit Aufrüstung kann deshalb günstiger für die Umwelt sein, auch wenn das neue Gerät im Betrieb etwas weniger Energie benötigt. Die Abwägung hängt von Nutzungsdauer und Anforderungen ab."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erstellen Sie für zwei Angebote eine Bewertungsmatrix mit mindestens fünf Kriterien, davon zwei zur Umweltverträglichkeit. Gewichten Sie die Kriterien, werten Sie aus und begründen Sie Ihre Empfehlung.",
+            "erwartung": "Vollständige Matrix mit Kriterien aus dem Lehrplan (Funktion, Leistung, Kompatibilität, Ökonomie, Umweltverträglichkeit), Gewichtung summiert sich auf 100 %, Umweltkriterien sind überprüfbar formuliert (zum Beispiel Leistungsaufnahme im Leerlauf in W, Ersatzteilversorgung in Jahren). Empfehlung folgt aus der Auswertung und nennt die Gewichtung als Annahme."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Leistung, Kosten und Umweltverträglichkeit gegeneinander ab und machen die Gewichtung transparent. Überprüfbar über die Matrix."
+            },
+            { "nr": 5, "stufe": "gefoerdert", "lern": "Die Gruppe einigt sich auf eine gemeinsame Gewichtung." }
+          ]
         },
         {
           "titel": "Energieeinstellungen eines Arbeitsplatzrechners",
@@ -336,7 +712,69 @@
           "dauer": "2 UE",
           "baut_auf": [1],
           "sdg": [7, 12],
-          "zu": ["Beschaffung und Konfiguration"]
+          "zu": ["Beschaffung und Konfiguration"],
+          "leitfrage": "Wie viel elektrische Energie lässt sich an einem Arbeitsplatzrechner allein durch die Einstellungen sparen?",
+          "ziele": [
+            "Die Lernenden konfigurieren die Energieoptionen eines Betriebssystems (Bildschirmabschaltung, Energiesparmodus, Ruhezustand).",
+            "Die Lernenden messen die Leistungsaufnahme in den Betriebszuständen und berechnen den Energiebedarf pro Jahr.",
+            "Die Lernenden dokumentieren empfohlene Einstellungen für die Übergabe an den Kunden."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Energieoptionen eines Rechners einstellen.",
+            "Ich kann die Leistungsaufnahme in verschiedenen Zuständen messen und vergleichen.",
+            "Ich kann eine Empfehlung für die Einstellungen begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Frage: Wie viel Leistung nimmt ein Rechner mit Bildschirm auf, wenn er in der Pause eingeschaltet bleibt? Die Lernenden schätzen, die Lehrkraft misst live mit einem Zwischenstecker-Energiemessgerät."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare messen an einem Arbeitsplatz die Leistungsaufnahme in den Zuständen Last, Leerlauf, Bildschirm aus, Energiesparmodus, Ruhezustand und ausgeschaltet am Netz. Sie notieren die Werte im Messprotokoll aus LF 1 und konfigurieren sinnvolle Zeiten für die Energieoptionen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 40,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person berechnet für ein typisches Nutzungsprofil (zum Beispiel 8 Stunden Arbeitszeit, davon 2 Stunden Pausen und Leerlauf) den Energiebedarf pro Jahr mit und ohne Energieoptionen und hält die empfohlenen Einstellungen auf einem Übergabeblatt für den Kunden fest. Zwei Ergebnisse werden im Plenum verglichen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jedes Paar nennt die Leistungsaufnahme im Leerlauf und im Energiesparmodus.",
+            "dann": "Sind die Werte im Energiesparmodus kaum niedriger, gemeinsam prüfen, ob der Modus tatsächlich aktiv war und ob der Bildschirm mitgemessen wurde."
+          },
+          "ergebnis": "Messprotokoll und Übergabeblatt mit empfohlenen Energieeinstellungen.",
+          "material": {
+            "vorhanden": [
+              "Arbeitsplatzrechner mit Bildschirm",
+              "Zwischenstecker-Energiemessgeräte",
+              "Messprotokoll aus LF 1"
+            ],
+            "vorbereiten": ["Nutzungsprofil für die Jahresrechnung", "Vorlage Übergabeblatt"]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Häufiges Ein- und Ausschalten schadet dem Rechner mehr, als es an Energie spart.",
+              "klaerung": "Aktuelle Rechner und Bildschirme sind für häufige Wechsel in Energiesparzustände ausgelegt. Die Zustände Energiesparmodus und Ruhezustand sind genau dafür vorgesehen und verringern die Leistungsaufnahme deutlich."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Rechner nimmt im Leerlauf 45 W auf, im Energiesparmodus 2 W. Er steht an 220 Arbeitstagen täglich 2,5 Stunden ungenutzt im Leerlauf. Berechnen Sie die Einsparung pro Jahr in kWh, wenn er stattdessen nach 10 Minuten in den Energiesparmodus wechselt, und übertragen Sie das Ergebnis auf 20 Arbeitsplätze.",
+            "erwartung": "Vereinfacht, ohne die 10 Minuten bis zum Wechsel: (45 W − 2 W) · 2,5 h · 220 = 23,65 kWh je Arbeitsplatz, bei 20 Arbeitsplätzen ≈ 473 kWh pro Jahr. Gute Antworten berücksichtigen, dass der Rechner zu Beginn jeder Pause noch 10 Minuten im Leerlauf bleibt und die Einsparung deshalb etwas geringer ausfällt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden konfigurieren und messen eigenständig und leiten eine Empfehlung ab."
+            }
+          ]
         },
         {
           "titel": "Ergonomie eines Bildschirmarbeitsplatzes prüfen",
@@ -345,7 +783,69 @@
           "baut_auf": [1],
           "sdg": [3, 8],
           "zu": ["Ergonomische Arbeitsplatzgestaltung"],
-          "material": ["Checkliste Bildschirmarbeitsplatz"]
+          "leitfrage": "Wie muss ein Bildschirmarbeitsplatz gestaltet sein, damit er die Gesundheit über viele Berufsjahre schützt?",
+          "ziele": [
+            "Die Lernenden prüfen einen Bildschirmarbeitsplatz mit einer Checkliste auf Sitzhöhe, Tischhöhe, Bildschirmposition, Beleuchtung und Blendung.",
+            "Die Lernenden schlagen begründete Verbesserungen vor und setzen einfache Maßnahmen direkt um.",
+            "Die Lernenden erläutern, wie ergonomische Gestaltung Beschwerden des Bewegungsapparats und der Augen vorbeugt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann einen Bildschirmarbeitsplatz mit einer Checkliste prüfen.",
+            "Ich kann meinen eigenen Arbeitsplatz richtig einstellen.",
+            "Ich kann begründen, warum Pausen und Haltungswechsel wichtig sind."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Kurze Befragung: Wer hatte nach langer Arbeit am Rechner schon Nacken-, Rücken- oder Augenbeschwerden? Die Lehrkraft stellt den Bezug zur Arbeit von Elektronikerinnen und Elektronikern her (Programmierung, Dokumentation, Visualisierung)."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare prüfen gegenseitig ihre Arbeitsplätze im Klassen- oder Rechnerraum mit einer Checkliste (Sitzhöhe, Unterarme waagerecht, Oberkante Bildschirm auf oder unter Augenhöhe, Sehabstand, Blendung durch Fenster und Leuchten, Beinfreiheit). Sie messen Abstände, stellen ein, was sich einstellen lässt, und notieren Mängel."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 35,
+              "sozialform": "Plenum",
+              "text": "Die Mängel werden gesammelt und nach Verantwortung sortiert: selbst einstellbar, durch den Betrieb oder die Schule zu beheben. Die Klasse formuliert drei Empfehlungen für Pausen und Haltungswechsel und gibt die Mängelliste an die zuständige Stelle weiter."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Nach der ersten Runde zeigt ein Paar den eingestellten Arbeitsplatz, die Klasse prüft mit der Checkliste nach.",
+            "dann": "Werden Bildschirmhöhe oder Sehabstand falsch eingeschätzt, die Messung mit Zollstock an diesem Arbeitsplatz gemeinsam wiederholen."
+          },
+          "ergebnis": "Ausgefüllte Checklisten und eine Mängelliste mit Zuständigkeiten.",
+          "material": {
+            "vorhanden": ["Bildschirmarbeitsplätze im Klassen- oder Rechnerraum", "Zollstock oder Maßband"],
+            "vorbereiten": ["Checkliste Bildschirmarbeitsplatz", "Vorlage Mängelliste"]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ergonomie ist eine Frage des Komforts und betrifft vor allem Büroberufe.",
+              "klaerung": "Fehlhaltungen und Blendung führen auf Dauer zu Beschwerden und Erkrankungen. Auch in technischen Berufen fallen viele Stunden Bildschirmarbeit an. Ergonomie ist deshalb Teil des Arbeits- und Gesundheitsschutzes."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie vier Merkmale eines ergonomisch eingerichteten Bildschirmarbeitsplatzes und erläutern Sie für zwei davon, welche Beschwerden sie vorbeugen.",
+            "erwartung": "Zum Beispiel: Sitzhöhe so, dass Oberschenkel waagerecht und Füße flach auf dem Boden; Unterarme waagerecht auf Tischhöhe; Oberkante des Bildschirms auf oder unter Augenhöhe; Bildschirm seitlich zum Fenster ohne Blendung; ausreichender Sehabstand. Bildschirmhöhe beugt Nackenbeschwerden vor, blendfreie Aufstellung beugt Ermüdung der Augen und Kopfschmerzen vor."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erkennen gesundheitliche Risiken langer Bildschirmarbeit und leiten Maßnahmen ab."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden richten ihren eigenen Arbeitsplatz selbstständig ein."
+            }
+          ]
         }
       ]
     }
