@@ -1,0 +1,1740 @@
+{
+  "id": "kaufmann-grosshandel",
+  "name": "Kaufmann/-frau für Groß- und Außenhandelsmanagement, Fachrichtung Großhandel",
+  "berufsfeld": "wirtschaft",
+  "dauer_monate": 36,
+  "stand": "2026-12-12",
+  "quellen": [
+    {
+      "art": "Lehrplanrichtlinien Bayern",
+      "titel": "Lehrplanrichtlinien für die Berufsschule, Fachklassen Kaufmann für Groß- und Außenhandelsmanagement/Kauffrau für Groß- und Außenhandelsmanagement, Jahrgangsstufen 10 bis 12",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2020-05",
+      "gueltig_ab": "Schuljahr 2020/21 (Verfügung vom 26.05.2020)",
+      "url": "https://www.isb.bayern.de",
+      "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für den Ausbildungsberuf Kaufmann für Groß- und Außenhandelsmanagement und Kauffrau für Groß- und Außenhandelsmanagement",
+      "stand": "Beschluss vom 13.12.2019 (in der LPR genannt, nicht beigefügt)",
+      "url": "",
+      "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung zum Kaufmann für Groß- und Außenhandelsmanagement und zur Kauffrau für Groß- und Außenhandelsmanagement",
+      "stand": "vom 19.03.2020, BGBl. I S. 715 (in der LPR genannt, nicht beigefügt)",
+      "url": "",
+      "kuerzel": "AO"
+    }
+  ],
+  "standardberufsbildposition_nachhaltigkeit": false,
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "ausbildungsjahr": "1. Ausbildungsjahr"
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "ausbildungsjahr": "2. Ausbildungsjahr"
+    },
+    {
+      "id": "12",
+      "name": "Jahrgangsstufe 12",
+      "ausbildungsjahr": "3. Ausbildungsjahr"
+    }
+  ],
+  "faecher": [
+    {
+      "id": "ksk",
+      "name": "Kaufmännische Steuerung und Kontrolle"
+    },
+    {
+      "id": "bup",
+      "name": "Betriebliche Unterstützungsprozesse"
+    },
+    {
+      "id": "gah",
+      "name": "Groß- und Außenhandelsprozesse"
+    }
+  ],
+  "stundentafel": {
+    "fundstelle": "LPR S. 4 und 5 (Seitenzahl im Dokument teils doppelt vergeben)",
+    "teilzeit": {
+      "beschreibung": "Einzeltagesunterricht, Wochenstunden (Jgst. 10: 1,5 Tage, Jgst. 11 und 12: je 1 Tag)",
+      "spalten": [
+        "10",
+        "11",
+        "12"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Kaufmännische Steuerung und Kontrolle",
+          "werte": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "fach": "Betriebliche Unterstützungsprozesse",
+          "werte": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "fach": "Groß- und Außenhandelsprozesse",
+          "werte": [
+            6,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    "block": {
+      "beschreibung": "Blockunterricht, Wochenstunden (Jgst. 10 und 11: je 13 Wochen, Jgst. 12: 9 Wochen)",
+      "spalten": [
+        "10",
+        "11",
+        "12"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Sport",
+          "werte": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Kaufmännische Steuerung und Kontrolle",
+          "werte": [
+            7,
+            7,
+            7
+          ]
+        },
+        {
+          "fach": "Betriebliche Unterstützungsprozesse",
+          "werte": [
+            6,
+            6,
+            12
+          ]
+        },
+        {
+          "fach": "Groß- und Außenhandelsprozesse",
+          "werte": [
+            12,
+            12,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  "einleitung": "Kaufleute für Groß- und Außenhandelsmanagement planen, organisieren und steuern Beschaffung und Absatz von Waren, vor allem an andere Unternehmen, national und international. Über Sortiment, Lieferantenauswahl, Lager, Verpackung und Transport beeinflussen sie viele Stufen der Wertschöpfungskette. Die Lehrplanrichtlinien nennen ökologische und soziale Zielsetzungen des Unternehmens (LF 1), Verantwortung für Gesellschaft und Umwelt im Verkauf (LF 2) und bei Kaufvertragsstörungen (LF 5) sowie nachhaltiges Wirtschaften in der Beschaffung (LF 3) wörtlich. In der Fachrichtung Großhandel kommen Unfallprävention im Lager (LF 11) sowie umweltgerechtes Verpacken und nachhaltige Transportentscheidungen (LF 12) hinzu.",
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Arbeitssicherheit, Gesundheits- und Umweltschutz in allen Lernfeldern",
+      "text": "Die Förderung und Anwendung von Kompetenzen in den Bereichen Arbeitssicherheit, Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder.",
+      "zitat": true,
+      "fundstelle": "LPR S. 7, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        12
+      ]
+    },
+    {
+      "stufe": "indirekt",
+      "thema": "Regionale Aspekte und aktuelle Entwicklungen",
+      "text": "Regionale Aspekte sowie aktuelle Entwicklungen und Einsatzschwerpunkte des Berufs sollen bei der Wahl der Lern- und Handlungssituationen angemessen berücksichtigt werden. Daran lassen sich etwa Anforderungen von Kunden an Nachweise zu Umwelt und Arbeitsbedingungen in Lieferketten anschließen.",
+      "zitat": false,
+      "fundstelle": "LPR S. 7, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        8,
+        12
+      ]
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 4,
+      "titel": "Werteströme erfassen und dokumentieren",
+      "jgst": "10",
+      "fach": "ksk",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 8",
+      "kompetenz": "Werteströme aus Geschäftsprozessen erfassen und ordnungsgemäß dokumentieren, Belege buchen, Umsatzsteuer berücksichtigen und Auswirkungen auf Vermögens- und Erfolgslage bewerten.",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Kein Bezug zu nachhaltiger Entwicklung im Plantext gefunden."
+    },
+    {
+      "nr": 1,
+      "titel": "Das Unternehmen präsentieren und die eigene Rolle mitgestalten",
+      "jgst": "10",
+      "fach": "bup",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 9",
+      "kompetenz": "Das Unternehmen adressatengerecht präsentieren, die eigene Rolle im Betrieb selbstverantwortlich wahrnehmen und mitgestalten, Rechte und Pflichten in Ausbildung und Arbeitsverhältnis klären.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ökonomische, ökologische und soziale Zielsetzungen",
+          "text": "Sie verschaffen sich einen Überblick über ökonomische, ökologische und soziale Zielsetzungen des Unternehmens […] und respektieren gesellschaftliche, ökonomische und ökologische Anforderungen an ihre Berufsrolle.",
+          "zitat": true,
+          "fundstelle": "LPR S. 9, Zielformulierung Absatz 2 und 6",
+          "sdg": [
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Rechte und Pflichten in Ausbildung und Arbeitsverhältnis",
+          "text": "Die Schülerinnen und Schüler setzen sich mit Aufgaben, Rechten und Pflichten im dualen System und im Arbeitsverhältnis auseinander (Berufsbildungsgesetz, Jugendarbeitsschutzgesetz, Tarifrecht, betriebliche Mitbestimmung, Unfallverhütungsvorschrift) und machen sich mit ihrer Entgeltabrechnung vertraut. Im Umgang miteinander zeigen sie, auch im Sinne des inklusiven Gedankens, Kooperationsbereitschaft und Wertschätzung.",
+          "zitat": false,
+          "fundstelle": "LPR S. 9, Zielformulierung Absatz 1 und 5",
+          "sdg": [
+            8,
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Ökonomische, ökologische und soziale Ziele eines Großhandelsunternehmens",
+          "beschreibung": "Die Lernenden stellen die Ziele ihres Ausbildungsunternehmens in den drei Dimensionen der Nachhaltigkeit dar und ordnen sie der Stellung des Unternehmens in der Wertschöpfungskette zu. Die Klasse vergleicht Unternehmen verschiedener Branchen und arbeitet heraus, wo ein Großhandelsunternehmen über Lieferanten und Kunden hinaus Einfluss hat.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Ökonomische, ökologische und soziale Zielsetzungen"
+          ],
+          "leitfrage": "Welche ökonomischen, ökologischen und sozialen Ziele verfolgen die Ausbildungsunternehmen der Klasse, und wo wirken sie entlang der Wertschöpfungskette?",
+          "ziele": [
+            "Die Lernenden beschreiben Ziele ihres Ausbildungsunternehmens in den drei Dimensionen der Nachhaltigkeit.",
+            "Die Lernenden ordnen das Unternehmen in die Wertschöpfungskette ein und benennen vor- und nachgelagerte Stufen.",
+            "Die Lernenden unterscheiden überprüfbare Ziele von allgemeinen Aussagen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann je ein ökonomisches, ökologisches und soziales Ziel meines Ausbildungsunternehmens nennen.",
+            "Ich kann zeigen, an welcher Stelle der Wertschöpfungskette mein Unternehmen steht.",
+            "Ich kann ein allgemeines Ziel in ein überprüfbares umformulieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt eine einfache Wertschöpfungskette (Rohstoff, Hersteller, Großhandel, Einzelhandel oder Handwerk, Endkunde). Frage: Wo kann ein Großhandelsunternehmen Umwelt und Arbeitsbedingungen beeinflussen, obwohl es nichts herstellt?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 50,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden erstellen einen Steckbrief ihres Ausbildungsunternehmens: Branche, Funktionen des Großhandels, Stellung in der Wertschöpfungskette, Leitbild, je ein Ziel in den drei Dimensionen. Grundlage sind Internetauftritt, Nachhaltigkeitsbericht (falls vorhanden) und vorbereitete Fragen an die Ausbildungsverantwortlichen. Was nicht bekannt ist, bleibt offen."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "In gemischten Gruppen stellen die Lernenden ihre Steckbriefe vor, ordnen die Ziele nach Dimensionen und markieren überprüfbare Ziele (Messgröße, Zeitpunkt, Zuständigkeit). Sie notieren, welche Ziele über Lieferanten oder Kunden wirken."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält Gemeinsamkeiten fest und bespricht Zielkonflikte zwischen den Dimensionen. Hinweis der Lehrkraft: Der Vergleich dient dem Verstehen, nicht der Bewertung einzelner Betriebe."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Jede Gruppe nennt ein Ziel, das über Lieferanten oder Kunden wirkt.",
+            "dann": "Findet eine Gruppe keines, gemeinsam die Funktionen des Großhandels (Sortiment, Lager, Transport, Beratung) durchgehen."
+          },
+          "ergebnis": "Steckbriefe der Ausbildungsunternehmen und eine Tabelle der Ziele nach Dimensionen.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang",
+              "Präsentationssoftware"
+            ],
+            "vorbereiten": [
+              "Vorlage Steckbrief",
+              "Vorbereitete Fragen für das Gespräch im Betrieb",
+              "Darstellung einer Wertschöpfungskette"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Großhändler stellt nichts her und hat deshalb keinen Einfluss auf Umwelt und Arbeitsbedingungen.",
+              "klaerung": "Über Sortiment, Lieferantenauswahl, Verpackung, Lager und Transport und die Beratung der Kunden beeinflusst der Großhandel viele Stufen der Wertschöpfungskette."
+            },
+            {
+              "vorstellung": "Nachhaltigkeit betrifft nur die Umwelt.",
+              "klaerung": "Nachhaltigkeit hat eine ökologische, eine soziale und eine ökonomische Dimension, etwa auch faire Arbeitsbedingungen und ein dauerhaft wirtschaftlicher Betrieb."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie die Aussage „Wir handeln verantwortungsvoll“ in zwei überprüfbare Ziele für ein Großhandelsunternehmen um, eines ökologisch und eines sozial. Erläutern Sie für eines der Ziele, wie es über Lieferanten oder Kunden wirkt.",
+            "erwartung": "Zum Beispiel: Bis Ende des nächsten Jahres werden 80 Prozent der Transportverpackungen als Mehrwegverpackungen geführt (wirkt über Lieferanten und Kunden, die Verpackungen zurückgeben). Sozial: Bis zum Jahresende haben alle Hauptlieferanten eine Erklärung zu Arbeitsbedingungen abgegeben, zuständig ist der Einkauf."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beschaffen sich Informationen über ihr Unternehmen und ordnen sie den Dimensionen der Nachhaltigkeit zu. Überprüfbar über Steckbrief und Aufgabe."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren Leitbilder und Anforderungen an ihre Berufsrolle."
+            }
+          ]
+        },
+        {
+          "titel": "Rechte und Pflichten in Ausbildung und Arbeitsverhältnis",
+          "beschreibung": "Die Klasse klärt an Fällen aus dem Ausbildungsalltag Rechte und Pflichten nach Berufsbildungsgesetz, Jugendarbeitsschutzgesetz, Tarifrecht und Betriebsverfassung und liest die eigene Entgeltabrechnung. Sie erstellt eine Übersicht, an wen sich Auszubildende bei Fragen wenden können.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            8
+          ],
+          "zu": [
+            "Rechte und Pflichten in Ausbildung und Arbeitsverhältnis"
+          ],
+          "leitfrage": "Welche Rechte und Pflichten haben die Lernenden in Ausbildung und Arbeitsverhältnis, und wie können sie im Betrieb mitwirken?",
+          "ziele": [
+            "Die Lernenden wenden Regelungen aus Berufsbildungsgesetz, Jugendarbeitsschutzgesetz und Tarifvertrag auf Fälle an.",
+            "Die Lernenden beschreiben Aufgaben von Betriebsrat und Jugend- und Auszubildendenvertretung.",
+            "Die Lernenden lesen eine Entgeltabrechnung und ordnen die Sozialversicherungsbeiträge zu."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Pflichten von Ausbildenden und Auszubildenden nennen.",
+            "Ich kann einen Fall nach dem Jugendarbeitsschutzgesetz beurteilen.",
+            "Ich kann die Zweige der Sozialversicherung auf meiner Entgeltabrechnung finden."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden sammeln anonym Fragen aus ihrem Ausbildungsalltag (Überstunden, Berichtsheft, Urlaub, Arbeiten nach der Berufsschule) auf Karten."
+            },
+            {
+              "phase": "Fallarbeit",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bearbeiten Fälle zu Berufsbildungsgesetz, Jugendarbeitsschutzgesetz, Tarifvertrag und Mitbestimmung, auch zur Unfallverhütung nach der Vorschrift 1 der Deutschen Gesetzlichen Unfallversicherung. Sie begründen ihre Lösung mit Gesetzesauszügen."
+            },
+            {
+              "phase": "Entgeltabrechnung",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare werten eine Beispielentgeltabrechnung aus (Brutto, Lohnsteuer, Sozialversicherungsbeiträge, Netto) und beschreiben, welche Risiken die Beiträge absichern."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Klasse beantwortet die Fragen vom Einstieg und erstellt eine Übersicht mit Ansprechpartnern (Ausbildungsverantwortliche, Jugend- und Auszubildendenvertretung, Betriebsrat, Kammer, Gewerkschaft)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Fallarbeit",
+            "text": "Jede Gruppe nennt die Rechtsgrundlage ihres Falls.",
+            "dann": "Fehlt sie, gemeinsam im Gesetzesauszug suchen."
+          },
+          "ergebnis": "Gelöste Fälle, ausgewertete Entgeltabrechnung und eine Übersicht der Ansprechpartner.",
+          "material": {
+            "vorhanden": [
+              "Gesetzesauszüge (Berufsbildungsgesetz, Jugendarbeitsschutzgesetz, Betriebsverfassungsgesetz)"
+            ],
+            "vorbereiten": [
+              "Fallkarten",
+              "Beispielentgeltabrechnung mit Beispielwerten (aktuell prüfen)",
+              "Auszug aus einem Tarifvertrag des Groß- und Außenhandels"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Als Auszubildende oder Auszubildender hat man kaum Rechte.",
+              "klaerung": "Berufsbildungsgesetz, Jugendarbeitsschutzgesetz, Tarifverträge und Ausbildungsvertrag regeln viele Rechte, etwa Freistellung für die Berufsschule, Vergütung, Urlaub und Ausbildung nur in ausbildungsbezogenen Tätigkeiten."
+            },
+            {
+              "vorstellung": "Der Betriebsrat ist nur für Festangestellte zuständig.",
+              "klaerung": "Der Betriebsrat vertritt alle Beschäftigten, auch Auszubildende. Die Jugend- und Auszubildendenvertretung bringt ihre Anliegen gezielt ein."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein 17-jähriger Auszubildender soll regelmäßig Lagerarbeiten erledigen, die mit seiner Ausbildung nichts zu tun haben, und nach dem Berufsschultag noch drei Stunden arbeiten. Beurteilen Sie beide Punkte und nennen Sie zwei Ansprechpartner.",
+            "erwartung": "Nach dem Berufsbildungsgesetz dürfen nur Aufgaben übertragen werden, die dem Ausbildungszweck dienen. Nach dem Jugendarbeitsschutzgesetz darf er an einem Berufsschultag mit mehr als fünf Unterrichtsstunden einmal in der Woche nicht mehr beschäftigt werden (Regelung prüfen). Ansprechpartner: Ausbildungsverantwortliche, Jugend- und Auszubildendenvertretung, Betriebsrat, Ausbildungsberatung der Kammer."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Rechtsverstöße und leiten Handlungsmöglichkeiten ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden lernen Wege kennen, an Entscheidungen im Betrieb mitzuwirken."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 9,
+      "titel": "Geschäftsprozesse mit digitalen Werkzeugen unterstützen",
+      "jgst": "10",
+      "fach": "bup",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 10",
+      "kompetenz": "Werkzeuge der Informations- und Kommunikationstechnologie zur Unterstützung der Geschäftsprozesse anwenden, Daten unter Beachtung von Datenschutz und Datensicherheit verarbeiten und auswerten, Sicherheitsrisiken bewerten.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Datenschutz und Chancen und Risiken digitaler Technologien",
+          "text": "Die Schülerinnen und Schüler beachten grundlegende Aspekte des Datenschutzes (Datensparsamkeit, Informationspflichten, Betroffenenrechte) und betrachten Chancen und Risiken digitaler Technologien für ihr zukünftiges Handeln. Daran lassen sich Persönlichkeitsrechte und Folgen der Digitalisierung für Gesellschaft und Umwelt anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 10, Zielformulierung Absatz 3 und 8",
+          "sdg": [
+            16,
+            9
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Datensparsamkeit und Datenschutz im Kundenmanagement",
+          "beschreibung": "Die Klasse prüft einen Datensatz aus einem Kundenmanagementsystem auf Datenqualität, Datensparsamkeit und Informationspflichten, bereinigt ihn und diskutiert Chancen und Risiken digitaler Werkzeuge für Unternehmen, Kunden und Beschäftigte.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            16,
+            9
+          ],
+          "zu": [
+            "Datenschutz und Chancen und Risiken digitaler Technologien"
+          ],
+          "leitfrage": "Welche Kundendaten braucht das Unternehmen wirklich, und wie schützt die Klasse die Rechte der Betroffenen?",
+          "ziele": [
+            "Die Lernenden prüfen Kundendaten nach den Grundsätzen Datensparsamkeit und Zweckbindung.",
+            "Die Lernenden bereinigen einen Datensatz und verbessern die Datenqualität.",
+            "Die Lernenden beurteilen Chancen und Risiken digitaler Werkzeuge."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, was Datensparsamkeit bedeutet.",
+            "Ich kann überflüssige oder fehlerhafte Daten in einem Datensatz erkennen.",
+            "Ich kann zwei Rechte von Betroffenen nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Ein Datensatz eines Geschäftskunden enthält neben Firmenanschrift auch Geburtsdatum, private Handynummer und Hobbys der Ansprechperson. Frage: Welche Daten braucht das Unternehmen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare prüfen einen Beispieldatensatz in einer Tabellenkalkulation: Dubletten, fehlende Pflichtangaben, nicht benötigte personenbezogene Daten. Sie bereinigen ihn und dokumentieren, welche Daten sie aus welchem Grund löschen würden."
+            },
+            {
+              "phase": "Diskussion",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln Chancen und Risiken digitaler Werkzeuge im Kundenmanagement für Unternehmen, Kunden und Beschäftigte (Effizienz, Personalisierung, Überwachung, Sicherheitsrisiken, Energiebedarf von Rechenzentren) und formulieren drei Regeln für den Umgang mit Kundendaten."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht die Regeln und hält die Rechte der Betroffenen (Auskunft, Berichtigung, Löschung) fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Wie viele Datenfelder hat jedes Paar gelöscht, und warum?",
+            "dann": "Gibt es große Unterschiede, gemeinsam den Zweck der Datenverarbeitung klären."
+          },
+          "ergebnis": "Bereinigter Datensatz mit Begründung und drei Regeln für den Umgang mit Kundendaten.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Beispieldatensatz mit Fehlern und überflüssigen Angaben",
+              "Informationsblatt Grundsätze des Datenschutzes (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mehr Daten sind immer besser für das Unternehmen.",
+              "klaerung": "Nicht benötigte Daten verursachen Aufwand und Risiken und verstoßen gegen den Grundsatz der Datensparsamkeit. Entscheidend ist die Qualität der benötigten Daten."
+            },
+            {
+              "vorstellung": "Daten von Geschäftskunden sind nicht geschützt.",
+              "klaerung": "Daten von Ansprechpersonen bei Geschäftskunden sind personenbezogene Daten und unterliegen dem Datenschutz."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Datensatz enthält: Firmenname, Anschrift, Ansprechperson, dienstliche E-Mail, Geburtsdatum der Ansprechperson, Familienstand, Zahlungsbedingungen. Entscheiden Sie begründet, welche Angaben für die Auftragsbearbeitung nötig sind, und nennen Sie zwei Rechte der Ansprechperson.",
+            "erwartung": "Nötig: Firmenname, Anschrift, Ansprechperson, dienstliche E-Mail, Zahlungsbedingungen. Nicht nötig: Geburtsdatum, Familienstand (Datensparsamkeit, Zweckbindung). Rechte: Auskunft, Berichtigung, Löschung, Widerspruch."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Risiken bei der Verarbeitung von Daten. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Nutzen und Risiken digitaler Werkzeuge ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im Blockunterricht in Jgst. 11 (39 Std., LPR S. 6)."
+    },
+    {
+      "nr": 2,
+      "titel": "Aufträge kundenorientiert bearbeiten",
+      "jgst": "10",
+      "fach": "gah",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 11",
+      "kompetenz": "Den Verkauf von Waren und Dienstleistungen gesetzeskonform, kundenorientiert und unter Berücksichtigung der Unternehmensziele abwickeln, Angebote erstellen, Verkaufsgespräche führen und Kaufverträge abschließen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Mitverantwortung für Gesellschaft und Umwelt im Verkaufsprozess",
+          "text": "Die Schülerinnen und Schüler bewerten und optimieren den Verkaufsprozess, auch unter dem Aspekt der Kundenzufriedenheit und -bindung. Dabei sind sie sich ihrer Mitverantwortung für die Gesellschaft und Umwelt bewusst.",
+          "zitat": true,
+          "fundstelle": "LPR S. 11, Zielformulierung Absatz 8",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Angebot an Geschäftskunden mit nachhaltiger Alternative",
+          "beschreibung": "Die Lernenden bearbeiten eine Anfrage eines Geschäftskunden und erstellen ein Angebot, das neben dem angefragten Artikel eine nachhaltige Alternative oder Serviceleistung enthält (langlebiger Artikel, Mehrwegverpackung, Rücknahme). Im Verkaufsgespräch begründen sie die Alternative mit Kosten über die Nutzungsdauer und lassen die Entscheidung beim Kunden.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Mitverantwortung für Gesellschaft und Umwelt im Verkaufsprozess"
+          ],
+          "leitfrage": "Wie gestaltet die Klasse ein Angebot, das den Kunden überzeugt und zugleich eine umweltschonende Alternative anbietet?",
+          "ziele": [
+            "Die Lernenden erstellen ein vollständiges Angebot mit Preisnachlässen, Liefer- und Zahlungsbedingungen.",
+            "Die Lernenden vergleichen Artikel über die Nutzungsdauer (Anschaffung, Betrieb, Entsorgung).",
+            "Die Lernenden führen ein Verkaufsgespräch und reagieren auf Einwände."
+          ],
+          "erfolgskriterien": [
+            "Ich kann ein Angebot mit allen wesentlichen Bestandteilen erstellen.",
+            "Ich kann die Kosten zweier Artikel über die Nutzungsdauer vergleichen.",
+            "Ich kann eine Alternative anbieten, ohne den Kunden zu bedrängen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Anfrage eines Hotels: 500 Einweg-Wasserkocher für Gästezimmer zum günstigsten Preis. Frage: Was würde ein guter Großhändler antworten?"
+            },
+            {
+              "phase": "Vergleich",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen den angefragten Artikel mit einer langlebigeren Alternative nach Anschaffungspreis, Lebensdauer, Ersatzteilen, Garantie und Rücknahme und berechnen die Kosten je Nutzungsjahr (Beispielwerte)."
+            },
+            {
+              "phase": "Angebot",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen ein Angebot mit beiden Varianten, Preisnachlässen, Liefer- und Zahlungsbedingungen, auf Wunsch auch auf Englisch."
+            },
+            {
+              "phase": "Verkaufsgespräch",
+              "min": 30,
+              "sozialform": "Rollenspiel",
+              "text": "In Dreiergruppen führen die Lernenden das Telefongespräch mit dem Einkäufer des Hotels, einschließlich Einwand „zu teuer“. Die beobachtende Person achtet auf Argumente und Respekt vor der Entscheidung des Kunden."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält fest, wann eine Alternative für Kunde, Unternehmen und Umwelt ein Gewinn ist, und wann der Kunde begründet anders entscheidet."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Welcher Artikel ist je Nutzungsjahr günstiger?",
+            "dann": "Bei Abweichungen gemeinsam die angenommene Lebensdauer prüfen."
+          },
+          "ergebnis": "Kostenvergleich, Angebot mit zwei Varianten und ein beobachtetes Verkaufsgespräch.",
+          "material": {
+            "vorhanden": [
+              "Textverarbeitung oder Unternehmenssoftware",
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Kundenanfrage",
+              "Artikeldaten mit Beispielwerten",
+              "Beobachtungsbogen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Kunden wollen immer nur den niedrigsten Preis.",
+              "klaerung": "Geschäftskunden achten auch auf Haltbarkeit, Ausfallzeiten, Service und eigene Nachhaltigkeitsziele. Eine Alternative mit Begründung erleichtert ihnen die Entscheidung."
+            },
+            {
+              "vorstellung": "Eine teurere Alternative anzubieten ist unhöflich.",
+              "klaerung": "Eine sachliche Alternative mit Begründung ist Teil guter Beratung, solange der angefragte Artikel ebenfalls angeboten wird und der Kunde frei entscheidet."
+            }
+          ],
+          "aufgabe": {
+            "text": "Artikel A kostet 18 € und hält im Durchschnitt zwei Jahre, Artikel B kostet 30 € und hält fünf Jahre, für B gibt es Ersatzteile (Beispielwerte). Berechnen Sie die Kosten je Nutzungsjahr und formulieren Sie zwei Sätze, mit denen Sie Artikel B im Gespräch anbieten.",
+            "erwartung": "A: 18 € / 2 = 9 € je Jahr; B: 30 € / 5 = 6 € je Jahr. Zum Beispiel: Neben dem angefragten Modell biete ich Ihnen ein Gerät an, das im Durchschnitt fünf Jahre hält und repariert werden kann. Auf die Nutzungsdauer gerechnet sparen Sie damit etwa ein Drittel, und es fällt weniger Abfall an."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Preis, Nutzungsdauer und Umweltwirkung ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden zeigen Kunden umweltschonende Möglichkeiten auf."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 3,
+      "titel": "Beschaffungsprozesse durchführen",
+      "jgst": "10",
+      "fach": "gah",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 12",
+      "kompetenz": "Beschaffungsprozesse planen, steuern und durchführen, Bedarf ermitteln, Bezugsquellen und Angebote vergleichen, auch aus der EU und aus Drittländern, Lieferanten bewerten.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltiges Wirtschaften in der Beschaffung",
+          "text": "Unter dem Aspekt des nachhaltigen Wirtschaftens ermitteln sie den betrieblichen Beschaffungsbedarf und gestalten das Sortiment. […] Sie reflektieren ihr eigenes Handeln im Beschaffungsprozess in Bezug auf Optimierungsmöglichkeiten im Sinne der Nachhaltigkeit.",
+          "zitat": true,
+          "fundstelle": "LPR S. 12, Zielformulierung Absatz 2 und 9",
+          "sdg": [
+            8,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Lieferantenbewertung mit Nachhaltigkeitskriterien",
+          "beschreibung": "Die Klasse vergleicht Angebote aus dem Inland, der EU und einem Drittland mit Bezugskalkulation (Zoll, Incoterms, Fremdwährung) und Nutzwertanalyse. Die Nutzwertanalyse enthält Kriterien zu Transportweg, Verpackung, Umweltmanagement und Arbeitsbedingungen in der Lieferkette. Abschließend entwickelt die Klasse Kriterien für eine Lieferantenbewertung.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Nachhaltiges Wirtschaften in der Beschaffung"
+          ],
+          "leitfrage": "Bei welchem Lieferanten bestellt die Klasse, wenn Preis, Zuverlässigkeit, Umwelt und Arbeitsbedingungen zählen?",
+          "ziele": [
+            "Die Lernenden kalkulieren Bezugspreise auch mit Zoll, Incoterms und Fremdwährung.",
+            "Die Lernenden führen eine Nutzwertanalyse mit ökonomischen, ökologischen und sozialen Kriterien durch.",
+            "Die Lernenden entwickeln Kriterien für eine Lieferantenbewertung und reflektieren Optimierungsmöglichkeiten im Sinne der Nachhaltigkeit."
+          ],
+          "erfolgskriterien": [
+            "Ich kann einen Bezugspreis mit Zoll und Währungsumrechnung berechnen.",
+            "Ich kann Kriterien gewichten und eine Nutzwertanalyse durchführen.",
+            "Ich kann begründen, wie sich die Entscheidung bei anderer Gewichtung ändert."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Ein Großhändler für Arbeitskleidung benötigt 2000 Arbeitshosen. Drei Angebote liegen vor: Deutschland, Portugal, Bangladesch. Frage: Welche Informationen braucht der Einkauf außer dem Preis?"
+            },
+            {
+              "phase": "Bezugskalkulation",
+              "min": 55,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen die Bezugspreise (Rabatt, Skonto, Fracht nach Incoterms, Zoll beim Drittland, Umrechnung aus Fremdwährung) mit einer Tabellenkalkulation."
+            },
+            {
+              "phase": "Nutzwertanalyse",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen gewichten Kriterien (Bezugspreis, Lieferzeit, Zuverlässigkeit, Transportweg, Verpackung, Umweltmanagement, Arbeitsbedingungen und Nachweise) und bewerten die Angebote. Jede Gruppe beginnt mit einer anderen Gewichtung. Die Lehrkraft gibt Hinweise zu gesetzlichen Sorgfaltspflichten in Lieferketten (aktuellen Stand prüfen)."
+            },
+            {
+              "phase": "Lieferantenbewertung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln einen Bewertungsbogen für bestehende Lieferanten mit höchstens acht Kriterien und Nachweisen (zum Beispiel Zertifikate, Audits, Lieferantenerklärung)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht die Ergebnisse und reflektiert, wie der Einkauf zur Nachhaltigkeit beitragen kann (Bündelung von Lieferungen, Mehrwegverpackung, langfristige Partnerschaften, Nachweise)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Nutzwertanalyse",
+            "text": "Welches Angebot liegt bei jeder Gruppe vorn?",
+            "dann": "Unterscheiden sich die Ergebnisse, gemeinsam die Gewichtungen vergleichen."
+          },
+          "ergebnis": "Bezugskalkulationen, Nutzwertanalysen und ein Bewertungsbogen für Lieferanten.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Drei Angebote mit Beispielwerten (Preise, Zollsatz, Wechselkurs)",
+              "Informationsblatt Siegel, Zertifikate und Sorgfaltspflichten in Lieferketten (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Lieferant aus einem Drittland ist immer schlechter für Umwelt und Arbeitsbedingungen.",
+              "klaerung": "Das hängt vom einzelnen Lieferanten, vom Transportmittel und von Nachweisen ab. Pauschale Urteile nach Herkunftsland ersetzen keine Prüfung."
+            },
+            {
+              "vorstellung": "Für die Arbeitsbedingungen beim Hersteller ist der Händler nicht verantwortlich.",
+              "klaerung": "Unternehmen haben je nach Größe gesetzliche Sorgfaltspflichten in ihren Lieferketten. Unabhängig davon erwarten viele Kunden Nachweise über Arbeitsbedingungen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Angebot aus einem Drittland: 9,00 US-Dollar je Hose, FOB, Seefracht und Versicherung 0,60 € je Hose, Zoll 12 % auf den Zollwert (Warenwert plus Fracht und Versicherung), Wechselkurs 1 € = 1,08 US-Dollar (Beispielwerte). Berechnen Sie den Bezugspreis je Hose. Nennen Sie zwei Nachhaltigkeitskriterien für die Lieferantenbewertung und je einen Nachweis.",
+            "erwartung": "Warenwert 9,00 / 1,08 ≈ 8,33 €; Zollwert 8,33 € + 0,60 € = 8,93 €; Zoll 12 % ≈ 1,07 €; Bezugspreis ≈ 10,00 €. Kriterien: Arbeitsbedingungen (Sozialaudit, Zertifikat), Umweltmanagement (Zertifikat), Verpackung (Angaben zu Mehrweg oder Recyclinganteil), Transportweg und Transportmittel."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Preis, Umwelt und Arbeitsbedingungen in einer Entscheidung ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden setzen sich mit Arbeitsbedingungen in globalen Lieferketten auseinander."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 5,
+      "titel": "Kaufverträge erfüllen",
+      "jgst": "10",
+      "fach": "gah",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 13",
+      "kompetenz": "Kaufverträge mit Kunden und Lieferanten rechtskräftig erfüllen, Kaufvertragsstörungen unternehmens- und kundenorientiert bearbeiten, Zahlungen überwachen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ökologische und gesellschaftliche Verantwortung bei Kaufvertragsstörungen",
+          "text": "Sie bewerten und optimieren die Einkaufs- und Verkaufsprozesse hinsichtlich ihrer Wirtschaftlichkeit und reflektieren ihre ökologische und gesellschaftliche Verantwortung im Rahmen dieser Prozesse.",
+          "zitat": true,
+          "fundstelle": "LPR S. 13, Zielformulierung Absatz 6; Absatz 4: Retourenmanagement",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Retourenmanagement mit Aufbereitung und Wiederverkauf",
+          "beschreibung": "Die Klasse analysiert Retouren und Reklamationen eines Großhandelsunternehmens nach Ursachen und Kosten und entwickelt einen Ablauf, der zurückgesandte Waren möglichst aufbereitet, wiederverkauft oder dem Lieferanten zur Reparatur übergibt, statt sie zu entsorgen.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Ökologische und gesellschaftliche Verantwortung bei Kaufvertragsstörungen"
+          ],
+          "leitfrage": "Wie gestaltet die Klasse den Umgang mit Retouren so, dass Kosten sinken und möglichst wenig Ware entsorgt wird?",
+          "ziele": [
+            "Die Lernenden ordnen Kaufvertragsstörungen und Rechtsfolgen zu.",
+            "Die Lernenden werten Retourendaten nach Ursachen und Kosten aus.",
+            "Die Lernenden entwickeln einen Ablauf für Retouren mit Prüfung, Aufbereitung, Wiederverkauf und Entsorgung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Rechte bei Schlechtleistung unter Kaufleuten nennen, einschließlich Prüf- und Rügepflicht.",
+            "Ich kann Retourenursachen aus Daten ermitteln.",
+            "Ich kann einen Retourenablauf darstellen und begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Foto eines Retourenlagers mit Paletten voller zurückgesandter Ware. Frage: Was passiert mit dieser Ware, und was kostet das?"
+            },
+            {
+              "phase": "Recht",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ordnen Fälle der Schlechtleistung und Falschlieferung den Rechtsfolgen zu und beachten die Prüf- und Rügepflicht nach Handelsrecht."
+            },
+            {
+              "phase": "Analyse",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen werten Retourendaten eines Quartals aus (Ursachen wie Transportschaden, Falschlieferung, Fehlbestellung, Mangel) und berechnen Kosten mit Beispielwerten."
+            },
+            {
+              "phase": "Ablauf",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln einen Ablauf für Retouren als Flussdiagramm: Prüfung, Entscheidung (wieder einlagern, aufbereiten, als B-Ware verkaufen, an Lieferant zur Reparatur, spenden, verwerten) und Maßnahmen zur Vermeidung (Verpackung, Kommissionierkontrolle, Beratung)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Abläufe vor. Die Klasse hält fest, welche Maßnahmen zugleich Kosten senken und Ressourcen schonen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Welche Ursache verursacht die meisten Retouren?",
+            "dann": "Wird nur die Häufigkeit genannt, gemeinsam auch die Kosten je Ursache betrachten."
+          },
+          "ergebnis": "Zuordnung der Rechtsfolgen, Auswertung der Retourendaten und ein Retourenablauf als Flussdiagramm.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation",
+              "Handelsgesetzbuch und Bürgerliches Gesetzbuch (Auszüge)"
+            ],
+            "vorbereiten": [
+              "Retourendaten mit Beispielwerten",
+              "Fallkarten zu Kaufvertragsstörungen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Zurückgesandte Ware ist Abfall.",
+              "klaerung": "Viele Retouren sind neuwertig oder lassen sich aufbereiten, reparieren oder als B-Ware verkaufen. Entsorgung ist meist die teuerste und ressourcenintensivste Lösung."
+            },
+            {
+              "vorstellung": "Unter Kaufleuten gelten dieselben Reklamationsfristen wie bei Verbrauchern.",
+              "klaerung": "Beim zweiseitigen Handelskauf muss der Käufer die Ware unverzüglich prüfen und Mängel unverzüglich rügen, sonst verliert er seine Rechte."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde meldet drei Wochen nach Lieferung, dass 20 von 200 Kartons beschädigt waren, die Beschädigung war beim Auspacken erkennbar. Beurteilen Sie die Rechtslage nach Handelsrecht. Schlagen Sie für die beschädigten Waren zwei Möglichkeiten vor, die eine Entsorgung vermeiden.",
+            "erwartung": "Offene Mängel müssen beim zweiseitigen Handelskauf unverzüglich gerügt werden. Nach drei Wochen ist die Rüge verspätet, Ansprüche bestehen grundsätzlich nicht mehr (Kulanz möglich). Möglichkeiten: Ware prüfen und neu verpacken, als B-Ware verkaufen, Reparatur über den Hersteller, Spende oder Verwertung von Teilen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen entwickeln selbstständig einen Ablauf für Retouren."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Kosten, Rechtslage und Ressourcenschonung ab. Überprüfbar über die Aufgabe."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im Blockunterricht in Jgst. 11 (39 Std., LPR S. 6)."
+    },
+    {
+      "nr": 7,
+      "titel": "Außenhandelsgeschäfte anbahnen",
+      "jgst": "10",
+      "fach": "gah",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 14",
+      "kompetenz": "Geschäfte mit Partnern aus EU- und Drittländern anbahnen, Risiken und Absicherungen analysieren, Dokumente und Zollanmeldung vorbereiten, internationale Rechtsnormen und Lieferbedingungen berücksichtigen.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Auswirkungen internationaler Handelsabkommen",
+          "text": "Sie reflektieren die Auswirkungen internationaler Handelsabkommen auf den Warenhandel mit EU- und Drittländern und beachten interkulturelle Rahmenbedingungen. Daran lassen sich Arbeits- und Umweltstandards im internationalen Handel anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 14, Zielformulierung Absatz 1 und 6",
+          "sdg": [
+            17,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Handelsabkommen und Standards im Warenhandel mit Drittländern",
+          "beschreibung": "Die Klasse untersucht am Beispiel eines Handelsabkommens der EU, wie Zölle, Ursprungsregeln und Vereinbarungen zu Arbeits- und Umweltstandards den Warenhandel beeinflussen, und berechnet die Wirkung einer Zollpräferenz auf den Bezugspreis.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            3
+          ],
+          "sdg": [
+            17,
+            8
+          ],
+          "zu": [
+            "Auswirkungen internationaler Handelsabkommen"
+          ],
+          "leitfrage": "Wie beeinflussen Handelsabkommen Preise, Absatzchancen und Standards im Warenhandel mit Drittländern?",
+          "ziele": [
+            "Die Lernenden berechnen Einfuhrabgaben mit und ohne Zollpräferenz.",
+            "Die Lernenden beschreiben Inhalte eines Handelsabkommens zu Zöllen, Ursprung und Standards.",
+            "Die Lernenden beurteilen Auswirkungen auf Unternehmen, Beschäftigte und Umwelt aus verschiedenen Perspektiven."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Einfluss einer Zollpräferenz auf den Bezugspreis berechnen.",
+            "Ich kann erklären, wozu ein Ursprungsnachweis dient.",
+            "Ich kann Auswirkungen eines Handelsabkommens aus zwei Perspektiven beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Ein Kunde fragt, warum dieselbe Ware aus zwei Ländern mit unterschiedlichen Einfuhrabgaben belegt wird."
+            },
+            {
+              "phase": "Berechnung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen die Einfuhrabgaben für eine Sendung mit regulärem Zollsatz und mit Präferenzzollsatz und klären, welcher Ursprungsnachweis nötig ist."
+            },
+            {
+              "phase": "Perspektiven",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen untersuchen anhand eines Informationsblatts ein Handelsabkommen der EU und beschreiben Auswirkungen aus der Sicht eines Importeurs, eines Herstellers im Partnerland, von Beschäftigten dort und der Umwelt. Sie prüfen, welche Vereinbarungen zu Arbeits- und Umweltstandards das Abkommen enthält."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse stellt die Perspektiven gegenüber. Unterschiedliche Bewertungen bleiben nebeneinander stehen (Beutelsbacher Konsens)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Berechnung",
+            "text": "Wie hoch ist die Ersparnis durch die Zollpräferenz?",
+            "dann": "Bei Abweichungen gemeinsam den Zollwert prüfen."
+          },
+          "ergebnis": "Berechnung der Einfuhrabgaben und eine Gegenüberstellung der Perspektiven.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Informationsblatt zu einem Handelsabkommen der EU (aktuellen Stand prüfen)",
+              "Beispielwerte für Zollsätze und Warenwert"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Freihandel nützt immer allen Beteiligten.",
+              "klaerung": "Handelsabkommen haben Gewinner und Verlierer, je nach Branche, Land und Gruppe. Die Auswirkungen werden unterschiedlich bewertet."
+            },
+            {
+              "vorstellung": "Handelsabkommen regeln nur Zölle.",
+              "klaerung": "Viele neuere Abkommen enthalten auch Regeln zu Ursprung, Normen, öffentlichen Aufträgen sowie Kapitel zu Arbeits- und Umweltstandards."
+            }
+          ],
+          "aufgabe": {
+            "text": "Der Zollwert einer Sendung beträgt 40.000 €. Der reguläre Zollsatz liegt bei 8 %, mit Ursprungsnachweis nach einem Handelsabkommen bei 0 % (Beispielwerte). Berechnen Sie die Ersparnis und nennen Sie je eine mögliche Auswirkung des Abkommens für den Importeur und für Beschäftigte im Partnerland.",
+            "erwartung": "Ersparnis 40.000 € · 8 % = 3200 €. Importeur: günstigerer Bezug, bessere Wettbewerbsfähigkeit. Beschäftigte im Partnerland: mehr Arbeitsplätze in der Exportindustrie, Arbeitsbedingungen hängen von Umsetzung und Kontrolle der Standards ab."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beziehen internationale Rahmenbedingungen in ihre Entscheidungen ein. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nehmen die Perspektive von Beschäftigten im Partnerland ein."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im Blockunterricht in Jgst. 11 (39 Std., LPR S. 6)."
+    },
+    {
+      "nr": 8,
+      "titel": "Werteströme auswerten",
+      "jgst": "11",
+      "fach": "ksk",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 15",
+      "kompetenz": "Erfasste Werteströme aufbereiten, Jahresabschluss erstellen und analysieren, Vermögen und Schulden bewerten und die wirtschaftliche Lage mit Kennziffern beurteilen.",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Kein Bezug zu nachhaltiger Entwicklung im Plantext gefunden."
+    },
+    {
+      "nr": 6,
+      "teil": 1,
+      "titel": "Ein Marketingkonzept entwickeln",
+      "jgst": "11",
+      "fach": "bup",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 16",
+      "kompetenz": "Durch Marketingmaßnahmen Kunden gewinnen und binden, die Marktsituation analysieren, ein budgetgerechtes Marketingkonzept entwickeln und wettbewerbsrechtliche Grenzen beachten.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Produkt-, Sortiments- und Kommunikationspolitik",
+          "text": "Die Schülerinnen und Schüler stärken im Bereich der Produkt- und Sortimentspolitik die Marktposition ihres Unternehmens durch waren- und kundenbezogene Dienst- und Serviceleistungen und beachten bei der Kommunikationspolitik die wettbewerbsrechtlichen Grenzen. Daran lassen sich nachhaltige Sortimente, Serviceleistungen wie Rücknahme und Mehrweg und glaubwürdige Umweltaussagen anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16 und 20, Zielformulierung Absatz 3 und 5",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Nachhaltigkeit im Marketingkonzept eines Großhandelsunternehmens",
+          "beschreibung": "Die Klasse entwickelt Bausteine eines Marketingkonzepts für Geschäftskunden, die auf nachhaltige Sortimentsbereiche und Serviceleistungen setzen (Rücknahmesystem, Mehrwegverpackung, Beratung zu Energieeffizienz). Sie prüft geplante Werbeaussagen auf die Grenzen des Wettbewerbsrechts.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            2,
+            3
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Produkt-, Sortiments- und Kommunikationspolitik"
+          ],
+          "leitfrage": "Wie gewinnt die Klasse Geschäftskunden mit nachhaltigen Sortimenten und Serviceleistungen, ohne mehr zu versprechen, als sie belegen kann?",
+          "ziele": [
+            "Die Lernenden leiten Marketingziele aus einer Marktanalyse ab.",
+            "Die Lernenden entwickeln Maßnahmen der Produkt-, Sortiments- und Kommunikationspolitik mit Nachhaltigkeitsbezug.",
+            "Die Lernenden prüfen Werbeaussagen auf Belegbarkeit und wettbewerbsrechtliche Grenzen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann ein Marketingziel aus Marktdaten ableiten.",
+            "Ich kann eine Serviceleistung mit Kundennutzen begründen.",
+            "Ich kann eine Umweltaussage auf Irreführung prüfen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Ausschnitt einer Ausschreibung eines Geschäftskunden, die Nachweise zu Verpackung und Umweltmanagement verlangt. Frage: Was bedeutet das für das Marketing eines Großhändlers?"
+            },
+            {
+              "phase": "Analyse",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen werten Marktdaten und Kundenanfragen aus (Beispieldaten) und formulieren zwei Marketingziele."
+            },
+            {
+              "phase": "Maßnahmen",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln Maßnahmen: Sortimentserweiterung, Serviceleistungen (Rücknahme, Mehrweg, Beratung), Kommunikation (Fachmesse, Kundenmailing, Webseite) mit Budget. Sie formulieren drei Werbeaussagen und prüfen sie mit einem Informationsblatt zum Gesetz gegen den unlauteren Wettbewerb und zu Regeln für Umweltaussagen."
+            },
+            {
+              "phase": "Präsentation",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen präsentieren ihre Konzeptbausteine und nehmen Stellung zu Rückfragen. Die Klasse prüft die Werbeaussagen gemeinsam auf Belege."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält Kriterien für glaubwürdige Nachhaltigkeitskommunikation fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Maßnahmen",
+            "text": "Welche Werbeaussage hat jede Gruppe geändert, und warum?",
+            "dann": "Hat keine Gruppe etwas geändert, gemeinsam eine Aussage auf Belege prüfen."
+          },
+          "ergebnis": "Marketingziele, Maßnahmen mit Budget und geprüfte Werbeaussagen.",
+          "material": {
+            "vorhanden": [
+              "Präsentationssoftware"
+            ],
+            "vorbereiten": [
+              "Marktdaten und Kundenanfragen mit Beispielwerten",
+              "Informationsblatt UWG und Regeln für Umweltaussagen (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Nachhaltigkeit spielt im Geschäft zwischen Unternehmen keine Rolle.",
+              "klaerung": "Viele Unternehmen haben eigene Nachhaltigkeitsziele und Berichtspflichten und fragen deshalb bei Lieferanten Nachweise ab."
+            },
+            {
+              "vorstellung": "Allgemeine Umweltaussagen sind ungefährlich.",
+              "klaerung": "Unbelegte allgemeine Umweltaussagen können irreführend und wettbewerbswidrig sein. Belegbare, konkrete Angaben sind glaubwürdiger."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Großhändler möchte mit „Wir sind der grüne Partner für Ihr Unternehmen“ werben. Beurteilen Sie die Aussage und formulieren Sie eine belegbare Alternative mit einer Serviceleistung.",
+            "erwartung": "Die Aussage ist allgemein und ohne Beleg, sie kann irreführend sein. Alternative zum Beispiel: Wir liefern Ihre Bestellung in Mehrwegboxen und nehmen sie bei der nächsten Lieferung kostenlos zurück. Im letzten Jahr haben wir so 12 Tonnen Kartonage eingespart (Zahl belegen)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren Leitbilder in der Unternehmenskommunikation. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen entwickeln gemeinsam ein Konzept und stimmen Maßnahmen und Budget ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": "In der Fachrichtung Großhandel Teil I, fortgeführt in Jgst. 12."
+    },
+    {
+      "nr": 11,
+      "titel": "Waren lagern",
+      "jgst": "11",
+      "fach": "gah",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 17",
+      "kompetenz": "Waren annehmen und in eigenen oder fremden Lägern lagern, Lagersystem auswählen, Inventur durchführen, Lagerkennziffern analysieren, über Eigen- oder Fremdlagerung entscheiden und Arbeitsschutzvorschriften beachten.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Arbeitsschutz und Unfallprävention im Lager",
+          "text": "Bei der Arbeit im Lager berücksichtigen die Schülerinnen und Schüler die Arbeitsschutzvorschriften (Sicherheits- und Gesundheitsschutzkennzeichnung, Berufsgenossenschaft). Sie reflektieren die Abläufe im Lager sowie die Umsetzung der Unfallprävention im eigenen Betrieb.",
+          "zitat": true,
+          "fundstelle": "LPR S. 17, Zielformulierung Absatz 10 und 11",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Unfallprävention im Lager eines Großhandelsunternehmens",
+          "beschreibung": "Die Klasse untersucht typische Unfallgefahren im Großhandelslager (Flurförderzeuge, Regale, Lasten, Verkehrswege), ordnet Sicherheits- und Gesundheitsschutzkennzeichnung zu und prüft einen Lagerbereich mit einer Checkliste. Wer möchte, vergleicht mit der Unfallprävention im eigenen Betrieb.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Arbeitsschutz und Unfallprävention im Lager"
+          ],
+          "leitfrage": "Wie gestaltet die Klasse Abläufe im Lager so, dass niemand verletzt wird?",
+          "ziele": [
+            "Die Lernenden erkennen Unfallgefahren im Lager und ordnen Schutzmaßnahmen zu.",
+            "Die Lernenden deuten Sicherheits- und Gesundheitsschutzkennzeichen.",
+            "Die Lernenden beschreiben Aufgaben der Berufsgenossenschaft."
+          ],
+          "erfolgskriterien": [
+            "Ich kann vier Unfallgefahren im Lager nennen.",
+            "Ich kann Verbots-, Warn-, Gebots- und Rettungszeichen unterscheiden.",
+            "Ich kann einen Lagerbereich mit einer Checkliste prüfen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Kurzbericht über einen Unfall mit einem Gabelstapler im Lager (Beispiel). Frage: Was hätte den Unfall verhindert?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ordnen Sicherheitskennzeichen zu und erarbeiten Regeln für Flurförderzeuge, Regale, Verkehrswege, Heben und Tragen sowie die Aufgaben der Berufsgenossenschaft."
+            },
+            {
+              "phase": "Prüfung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen einen Lagerbereich (Schule oder Fotos, freiwillig aus den Betrieben) mit einer Checkliste und schlagen Maßnahmen vor."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält die wichtigsten Regeln fest und klärt, wem Mängel und Beinaheunfälle gemeldet werden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Prüfung",
+            "text": "Jede Gruppe nennt den schwerwiegendsten Mangel.",
+            "dann": "Werden nur Ordnungsmängel genannt, gemeinsam nach Gefahren durch Fahrzeuge und herabfallende Lasten suchen."
+          },
+          "ergebnis": "Zuordnung der Sicherheitskennzeichen, ausgefüllte Checkliste und Regeln für das Lager.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Übersicht Sicherheits- und Gesundheitsschutzkennzeichen",
+              "Checkliste Lager",
+              "Fotos von Lagerbereichen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Unfälle im Lager passieren nur Ungeübten.",
+              "klaerung": "Auch erfahrene Beschäftigte verunglücken, oft durch Routine, Zeitdruck oder schlechte Organisation. Prävention setzt deshalb bei Abläufen und Gestaltung an."
+            },
+            {
+              "vorstellung": "Für Arbeitsschutz ist nur der Arbeitgeber zuständig.",
+              "klaerung": "Der Arbeitgeber trägt die Verantwortung, Beschäftigte müssen die Regeln beachten, Schutzausrüstung nutzen und Mängel melden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie vier Gefahren im Lager eines Großhandelsunternehmens und je eine Maßnahme. Erklären Sie die Bedeutung eines blauen runden Schilds und eines grünen rechteckigen Schilds.",
+            "erwartung": "Zum Beispiel: Zusammenstoß mit Gabelstapler (getrennte Verkehrswege, Spiegel), herabfallende Lasten (Regalprüfung, Lastgrenzen), Stolpern (freie Wege), Rückenbelastung (Hilfsmittel, richtige Hebetechnik). Blau rund: Gebotszeichen. Grün rechteckig: Rettungszeichen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen und leiten Maßnahmen ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen prüfen gemeinsam und einigen sich auf Maßnahmen."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Nur Fachrichtung Großhandel."
+    },
+    {
+      "nr": 10,
+      "titel": "Kosten- und Leistungsrechnung durchführen",
+      "jgst": "12",
+      "fach": "ksk",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 19",
+      "kompetenz": "Die Kosten- und Leistungsrechnung durchführen, Kosten verursachungsgerecht zuordnen, kalkulieren, Deckungsbeiträge ermitteln und das Sortiment optimieren, das Controlling als Steuerungsinstrument nutzen.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Sortimentsoptimierung mit der Deckungsbeitragsrechnung",
+          "text": "Die Schülerinnen und Schüler bewerten und optimieren anhand der Deckungsbeitragsrechnung die Zusammensetzung des Sortiments. Daran lässt sich anschließen, wie nachhaltige Sortimentsbereiche neben dem Deckungsbeitrag bewertet werden.",
+          "zitat": false,
+          "fundstelle": "LPR S. 19, Zielformulierung Absatz 5",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Deckungsbeitrag und Nachhaltigkeit bei der Sortimentsbereinigung",
+          "beschreibung": "Die Klasse berechnet Deckungsbeiträge für Warengruppen und prüft, welche Artikel aus dem Sortiment genommen werden könnten. Sie ergänzt die Entscheidung um Kriterien wie Kundenbindung, Ergänzungsfunktion und Nachhaltigkeitsmerkmale und erläutert das Ergebnis der Geschäftsleitung.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            3,
+            8
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Sortimentsoptimierung mit der Deckungsbeitragsrechnung"
+          ],
+          "leitfrage": "Welche Artikel behält die Klasse im Sortiment, wenn sie nach Deckungsbeitrag und nach Nachhaltigkeit urteilt?",
+          "ziele": [
+            "Die Lernenden berechnen Deckungsbeiträge I und II für Warengruppen.",
+            "Die Lernenden beurteilen eine Sortimentsbereinigung mit quantitativen und qualitativen Kriterien.",
+            "Die Lernenden formulieren eine begründete Empfehlung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Deckungsbeiträge berechnen und deuten.",
+            "Ich kann zwei qualitative Gründe nennen, einen Artikel mit niedrigem Deckungsbeitrag zu behalten.",
+            "Ich kann eine Empfehlung für die Geschäftsleitung formulieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Geschäftsleitung möchte die Warengruppe mit dem geringsten Deckungsbeitrag auslisten. Es handelt sich um Mehrwegverpackungen für Gastronomiekunden. Frage: Was sollte vor der Entscheidung geprüft werden?"
+            },
+            {
+              "phase": "Berechnung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen für vier Warengruppen Deckungsbeiträge I und II aus Beispielwerten und bilden eine Rangfolge."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ergänzen die Rangfolge um qualitative Kriterien (Kundenbindung, Verbundkäufe, Zukunftsmarkt, Nachhaltigkeitsziele des Unternehmens und der Kunden) und formulieren eine Empfehlung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen tragen ihre Empfehlungen vor. Die Klasse hält fest, wann die Deckungsbeitragsrechnung allein nicht ausreicht."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Berechnung",
+            "text": "Welche Warengruppe hat den niedrigsten Deckungsbeitrag II?",
+            "dann": "Bei Abweichungen gemeinsam die Zuordnung der fixen Kosten prüfen."
+          },
+          "ergebnis": "Deckungsbeitragsrechnung und eine begründete Empfehlung zur Sortimentsbereinigung.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Daten zu vier Warengruppen mit Beispielwerten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Artikel mit niedrigem Deckungsbeitrag schadet dem Unternehmen.",
+              "klaerung": "Solange der Deckungsbeitrag positiv ist, trägt der Artikel zur Deckung der Fixkosten bei. Er kann zudem Kunden binden und Verbundkäufe auslösen."
+            },
+            {
+              "vorstellung": "Nachhaltige Artikel lohnen sich wirtschaftlich nicht.",
+              "klaerung": "Das hängt von Nachfrage, Kalkulation und Kundenbindung ab. Eine Entscheidung braucht Zahlen und qualitative Kriterien."
+            }
+          ],
+          "aufgabe": {
+            "text": "Warengruppe M: Umsatz 120.000 €, variable Kosten 96.000 €, warengruppenfixe Kosten 18.000 €. Berechnen Sie Deckungsbeitrag I und II. Nennen Sie zwei Gründe, die Warengruppe trotz des geringen Deckungsbeitrags zu behalten.",
+            "erwartung": "DB I = 120.000 € − 96.000 € = 24.000 €; DB II = 24.000 € − 18.000 € = 6.000 €. Gründe: positiver Beitrag zu den Fixkosten, Kundenbindung, Verbundkäufe, steigende Nachfrage, passt zu Nachhaltigkeitszielen von Unternehmen und Kunden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Wirtschaftlichkeit und Nachhaltigkeit ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden schätzen künftige Entwicklungen der Nachfrage ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 6,
+      "teil": 2,
+      "titel": "Ein Marketingkonzept entwickeln",
+      "jgst": "12",
+      "fach": "bup",
+      "stunden": 20,
+      "fpl": null,
+      "fundstelle": "LPR S. 20",
+      "kompetenz": "Durch Marketingmaßnahmen Kunden gewinnen und binden, die Marktsituation analysieren, ein budgetgerechtes Marketingkonzept entwickeln und wettbewerbsrechtliche Grenzen beachten.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Produkt-, Sortiments- und Kommunikationspolitik",
+          "text": "Die Schülerinnen und Schüler stärken im Bereich der Produkt- und Sortimentspolitik die Marktposition ihres Unternehmens durch waren- und kundenbezogene Dienst- und Serviceleistungen und beachten bei der Kommunikationspolitik die wettbewerbsrechtlichen Grenzen. Daran lassen sich nachhaltige Sortimente, Serviceleistungen wie Rücknahme und Mehrweg und glaubwürdige Umweltaussagen anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16 und 20, Zielformulierung Absatz 3 und 5",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [],
+      "hinweis": "Teil II der Fachrichtung Großhandel, Zielformulierung wie Teil I."
+    },
+    {
+      "nr": 13,
+      "titel": "Ein Projekt im Großhandel planen und durchführen",
+      "jgst": "12",
+      "fach": "bup",
+      "stunden": 60,
+      "fpl": null,
+      "fundstelle": "LPR S. 21",
+      "kompetenz": "Ein Projekt planen, durchführen und bewerten: Projektidee und Projektziele entwickeln, Arbeitspakete, Ablauf und Kapazitäten planen, Projektstatus überwachen und die Teamarbeit reflektieren.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Projektidee und Projektziele",
+          "text": "Die Schülerinnen und Schüler entwickeln eine Projektidee, definieren Projektziele und deren Messbarkeit und präsentieren Außenstehenden den Nutzen des Projekts. Die Projektidee kann ein Vorhaben mit Nutzen für Umwelt, Menschen oder Wirtschaftlichkeit im Unternehmen sein.",
+          "zitat": false,
+          "fundstelle": "LPR S. 21, Zielformulierung Absatz 1 und 3",
+          "sdg": [
+            12,
+            4
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Projektidee mit Nachhaltigkeitsbezug entwickeln und planen",
+          "beschreibung": "Die Klasse entwickelt im Team Projektideen, die im Ausbildungsunternehmen oder in der Schule wirken, zum Beispiel weniger Verpackungsabfall im Versand, Mehrwegsystem mit Kunden oder ein Energiesparprojekt im Lager. Sie formuliert messbare Projektziele, einen Projektstrukturplan und einen Ablaufplan und stellt die Planung Außenstehenden vor.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            1,
+            3
+          ],
+          "sdg": [
+            12,
+            4
+          ],
+          "zu": [
+            "Projektidee und Projektziele"
+          ],
+          "leitfrage": "Welches Projekt plant die Klasse, das im Unternehmen oder in der Schule wirkt, und woran messen sie den Erfolg?",
+          "ziele": [
+            "Die Lernenden entwickeln mit Kreativitätstechniken Projektideen.",
+            "Die Lernenden formulieren messbare Projektziele nach SMART und einen Projektauftrag.",
+            "Die Lernenden erstellen Projektstrukturplan, Ablaufplan mit Meilensteinen und Kostenplan."
+          ],
+          "erfolgskriterien": [
+            "Ich kann ein Projektziel nach SMART formulieren.",
+            "Ich kann einen Projektstrukturplan mit Arbeitspaketen erstellen.",
+            "Ich kann die Projektplanung adressatengerecht präsentieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt die Aufgabe: Ein Projekt soll in drei Monaten im Ausbildungsunternehmen oder in der Schule etwas verbessern. Beispiele aus früheren Lernfeldern (Beschaffung, Retouren, Transporte) werden in Erinnerung gerufen."
+            },
+            {
+              "phase": "Ideen",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln mit Brainstorming und Mindmap Ideen und wählen eine aus. Kriterien: umsetzbar, messbar, mit erkennbarem Nutzen für Umwelt, Menschen oder Wirtschaftlichkeit."
+            },
+            {
+              "phase": "Ziele und Auftrag",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen formulieren Projektziele nach SMART, eine einfache Projekt Scorecard und einen Projektauftrag mit Rahmenbedingungen."
+            },
+            {
+              "phase": "Planung",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen Projektstrukturplan, Gantt-Diagramm mit Meilensteinen und Kostenplan, auch digital."
+            },
+            {
+              "phase": "Präsentation",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Planung vor, auf Wunsch vor Gästen aus der Schulleitung oder den Betrieben, und erhalten Rückmeldung zu Zielen und Umsetzbarkeit."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden notieren den nächsten Schritt für die Durchführung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Ziele und Auftrag",
+            "text": "Jede Gruppe liest ein Projektziel vor. Ist es messbar und terminiert?",
+            "dann": "Fehlt eine Messgröße, gemeinsam überlegen, woran der Erfolg erkennbar wäre."
+          },
+          "ergebnis": "Projektauftrag, Projektstrukturplan, Ablaufplan mit Meilensteinen und Kostenplan.",
+          "wirkung": {
+            "an": "Schulleitung oder Ausbildungsunternehmen",
+            "text": "Die Gruppen stellen ihre Projektplanung, wenn sie möchten, der Schulleitung oder den Ausbildungsverantwortlichen vor und setzen sie im weiteren Verlauf des Lernfelds um. Die Entscheidung über die Umsetzung im Betrieb bleibt beim Betrieb."
+          },
+          "material": {
+            "vorhanden": [
+              "Präsentationssoftware",
+              "Software für Projektplanung oder Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Vorlagen Projektauftrag, Projektstrukturplan und Projekt Scorecard",
+              "Absprache mit möglichen Gästen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Projekt mit Nachhaltigkeitsbezug muss groß sein, um etwas zu bewirken.",
+              "klaerung": "Kleine, gut geplante Projekte mit messbaren Zielen können spürbare Wirkung haben und lassen sich übertragen."
+            },
+            {
+              "vorstellung": "Projektziele sind dasselbe wie Aufgaben.",
+              "klaerung": "Ziele beschreiben den angestrebten Zustand mit Messgröße und Termin. Aufgaben und Arbeitspakete beschreiben den Weg dorthin."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie für das Projekt „Weniger Verpackungsabfall im Versand“ ein Projektziel nach SMART und drei Arbeitspakete mit Verantwortlichkeit.",
+            "erwartung": "Zum Beispiel: Bis zum 30. Juni sinkt der Verbrauch an Füllmaterial im Versand um 30 Prozent gegenüber dem Vorquartal, gemessen an der Einkaufsmenge. Arbeitspakete: Ist-Analyse der Verpackungen (Team A), Test passender Kartongrößen mit Lieferant (Team B), Schulung der Kommissionierung und Auswertung (Team C)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen ein Vorhaben im Team."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen ein eigenes Projekt mit Zielen, Meilensteinen und Ressourcen."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Nur Fachrichtung Großhandel."
+    },
+    {
+      "nr": 12,
+      "titel": "Warentransporte abwickeln",
+      "jgst": "12",
+      "fach": "gah",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 23",
+      "kompetenz": "Waren auftragsbezogen versenden, Verkehrsträger und Versandkosten vergleichen, über Werkverkehr, Frachtführer oder Spediteur entscheiden, Touren planen und Waren transport- und umweltgerecht verpacken.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umweltgerechtes Verpacken und nachhaltige Transportentscheidungen",
+          "text": "Sie verpacken die kommissionierten Waren art-, transport- und umweltgerecht. […] Nach Abschluss des Transportes reflektieren die Schülerinnen und Schüler die getroffenen Entscheidungen unter nachhaltigen Gesichtspunkten und diskutieren Alternativen.",
+          "zitat": true,
+          "fundstelle": "LPR S. 23, Zielformulierung Absatz 5 und 6",
+          "sdg": [
+            9,
+            12,
+            13
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Tourenplanung und Verkehrsmittelwahl unter nachhaltigen Gesichtspunkten",
+          "beschreibung": "Die Klasse plant für den Werkverkehr eine Auslieferungstour, vergleicht sie mit dem Versand über Spediteur oder Bahn nach Kosten und Emissionen und prüft Verpackungen auf transport- und umweltgerechte Gestaltung. Abschließend reflektiert sie die Entscheidungen und diskutiert Alternativen.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            11
+          ],
+          "sdg": [
+            9,
+            12,
+            13
+          ],
+          "zu": [
+            "Umweltgerechtes Verpacken und nachhaltige Transportentscheidungen"
+          ],
+          "leitfrage": "Wie plant die Klasse Auslieferungen so, dass Kosten, Termine und Emissionen in einem guten Verhältnis stehen?",
+          "ziele": [
+            "Die Lernenden planen eine Tour im Werkverkehr und berechnen Kosten und Emissionen.",
+            "Die Lernenden vergleichen Werkverkehr, Spediteur und Bahn.",
+            "Die Lernenden verpacken Waren art-, transport- und umweltgerecht."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Tour mit kurzer Strecke planen.",
+            "Ich kann Kosten und Emissionen zweier Versandarten vergleichen.",
+            "Ich kann zwei Merkmale umweltgerechter Transportverpackung nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Ein Lkw des Unternehmens fährt täglich sechs Kunden an, oft halb leer. Frage: Was lässt sich verbessern?"
+            },
+            {
+              "phase": "Tourenplanung",
+              "min": 50,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare planen mit einer Karte und Entfernungstabelle eine Tour für sechs Kunden, berechnen Strecke, Kosten und Emissionen (Beispielwerte) und vergleichen mit der bisherigen Reihenfolge."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen für eine Fernsendung Werkverkehr, Spediteur mit Sammelgut und kombinierten Verkehr mit der Bahn nach Kosten, Laufzeit, Auslastung und Emissionen und nutzen dabei Angaben einer Frachtenbörse."
+            },
+            {
+              "phase": "Verpackung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen Transportverpackungen auf Schutz, Ladungssicherung, Material, Mehrweg und Rückführung und schlagen Verbesserungen vor."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 40,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen Ergebnisse vor. Die Klasse reflektiert die Entscheidungen unter nachhaltigen Gesichtspunkten und diskutiert Alternativen (Bündelung von Lieferungen, feste Liefertage mit Kunden, Mehrwegsysteme)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Tourenplanung",
+            "text": "Wie viele Kilometer spart die neue Tour gegenüber der bisherigen?",
+            "dann": "Bei Abweichungen gemeinsam die Reihenfolge der Kunden auf der Karte prüfen."
+          },
+          "ergebnis": "Tourenplan mit Kosten und Emissionen, Vergleich der Versandarten und Vorschläge zur Transportverpackung.",
+          "material": {
+            "vorhanden": [
+              "Karte oder Routenplaner",
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Kundenadressen und Entfernungstabelle",
+              "Beispielwerte für Kosten und Emissionsfaktoren (aktuell prüfen)",
+              "Beispiele für Transportverpackungen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der eigene Lkw ist immer günstiger als ein Spediteur.",
+              "klaerung": "Bei geringer Auslastung oder langen Leerfahrten kann Sammelgut über einen Spediteur günstiger sein und weniger Emissionen verursachen."
+            },
+            {
+              "vorstellung": "Mehr Verpackung ist immer sicherer.",
+              "klaerung": "Passende Verpackung und gute Ladungssicherung schützen besser als viel Füllmaterial und sparen Material und Kosten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Die bisherige Tour ist 140 km lang, die neu geplante 110 km. Der Lkw verbraucht 25 l Diesel je 100 km, 1 l Diesel verursacht etwa 2,6 kg CO₂ und kostet 1,60 € (Beispielwerte). Berechnen Sie die tägliche Einsparung an Kraftstoffkosten und CO₂ und nennen Sie eine weitere Maßnahme, um die Auslastung zu erhöhen.",
+            "erwartung": "Einsparung 30 km · 0,25 l = 7,5 l; Kosten 7,5 l · 1,60 € = 12 € je Tag; CO₂ 7,5 l · 2,6 kg = 19,5 kg je Tag. Maßnahme: feste Liefertage mit Kunden, Bündelung von Bestellungen, Rückladungen über Frachtenbörse."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden planen vorausschauend und vergleichen Folgen von Transportentscheidungen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Logistik, Kostenrechnung und Umweltwirkungen."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Nur Fachrichtung Großhandel."
+    }
+  ]
+}

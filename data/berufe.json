@@ -50,6 +50,24 @@
       "bericht": "berichte/verkaeufer.pdf",
       "status": "in-arbeit",
       "hinweis": "Jgst. 10 und 11 erfasst. Gemeinsame LPR mit Kaufleuten im Einzelhandel, Lernfeldnummern des Rahmenlehrplans."
+    },
+    {
+      "id": "kaufmann-grosshandel",
+      "name": "Kaufmann/-frau für Groß- und Außenhandelsmanagement, Fachrichtung Großhandel",
+      "berufsfeld": "wirtschaft",
+      "datei": "berufe/kaufmann-grosshandel.json",
+      "bericht": "berichte/kaufmann-grosshandel.pdf",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 12 erfasst. Gemeinsame LPR beider Fachrichtungen, Lernfeldnummern des Rahmenlehrplans."
+    },
+    {
+      "id": "kaufmann-aussenhandel",
+      "name": "Kaufmann/-frau für Groß- und Außenhandelsmanagement, Fachrichtung Außenhandel",
+      "berufsfeld": "wirtschaft",
+      "datei": "berufe/kaufmann-aussenhandel.json",
+      "bericht": "berichte/kaufmann-aussenhandel.pdf",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 12 erfasst. Gemeinsame LPR beider Fachrichtungen, Lernfeldnummern des Rahmenlehrplans."
     }
   ]
 }
