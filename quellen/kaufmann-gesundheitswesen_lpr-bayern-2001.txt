@@ -1,0 +1,854 @@
+BAYERISCHES STAATSMINISTERIUM FÜR UNTERRICHT UND KULTUS
+
+
+
+
+Lehrplanrichtlinien für die Berufsschule
+
+
+
+Fachklassen
+
+Kaufmann im Gesundheitswesen/
+Kauffrau im Gesundheitswesen
+
+Unterrichtsfächer: Betriebsprozesse und Branchenstrukturen
+                   Rechnungswesen
+                   Marketing
+                   Beschaffungswirtschaft
+                   Dienstleistungsprozesse
+                   Leistungsdokumentation und Abrechnung
+                   Controlling
+                   Personalwirtschaft
+                   Investition und Finanzierung
+
+
+Jahrgangsstufen 10 bis 12
+
+
+
+
+August 2001
+Die Lehrplanrichtlinien wurden mit KMBek vom 6. August 2001 Nr. VII/4-S9413W1-1-7/80927 in Kraft
+gesetzt. Sie gelten mit Beginn des Schuljahres 2001/2002.
+
+Herausgeber:
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Arabellastr. 1,
+81925 München, Telefon 089/9214-2183, Telefax 089/9214-3602
+Internet: www.isb.bayern.de
+
+Herstellung und Vertrieb:
+Offsetdruckerei + Verlag Alfred Hintermaier, Inh. Bernhard Hintermaier,
+Edlingerplatz 4, 81543 München, Telefon 089/6242970, Telefax 089/6518910
+E-Mail: a.hintermaier@t-online.de
+Inhaltsverzeichnis                                Kaufmann/Kauffrau im Gesundheitswesen
+
+INHALTSVERZEICHNIS
+
+EINFÜHRUNG                                                                         Seite
+
+1   Bildungs- und Erziehungsauftrag der Berufsschule                                  5
+2   Ordnungsmittel und Stundentafel                                                   6
+3   Leitgedanken für den Unterricht an Berufsschulen                                  8
+4   Verbindlichkeit der Lehrplanrichtlinien                                           9
+5   Übersicht über die Fächer und Lernfelder                                          9
+6   Berufsbezogene Vorbemerkungen                                                    11
+
+
+LEHRPLANRICHTLINIEN
+
+Jahrgangsstufe 10
+Betriebsprozesse und Branchenstrukturen                                              12
+Rechnungswesen                                                                       15
+Marketing                                                                            16
+
+Jahrgangsstufe 11
+Beschaffungswirtschaft                                                               17
+Dienstleistungsprozesse                                                              18
+Leistungsdokumentation und Abrechnung                                                19
+
+Jahrgangsstufe 12
+Controlling                                                                          21
+Personalwirtschaft                                                                   22
+Investition und Finanzierung                                                         23
+
+
+ANHANG
+
+Mitglieder der Lehrplankommission                                                    24
+Verordnung über die Berufsausbildung                                                 25
+
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen    Seite 3
+Einführung                                        Kaufmann/Kauffrau im Gesundheitswesen
+
+EINFÜHRUNG
+1 Bildungs- und Erziehungsauftrag der Berufsschule
+   Die Berufsschule hat gemäß Art. 11 BayEUG die Aufgabe, den Schülerinnen und Schü-
+   lern berufliche und allgemein bildende Lerninhalte unter besonderer Berücksichtigung der
+   Anforderungen der Berufsausbildung zu vermitteln. Die Berufsschule und die Ausbil-
+   dungsbetriebe erfüllen dabei in der dualen Berufsausbildung einen gemeinsamen Bil-
+   dungsauftrag.
+
+   Die Aufgabe der Berufsschule konkretisiert sich in den Zielen,
+   ─  eine Berufsfähigkeit zu vermitteln, die Fachkompetenz mit allgemeinen Fähigkeiten
+      humaner und sozialer Art verbindet,
+   ─ berufliche Flexibilität zur Bewältigung der sich wandelnden Anforderungen in Ar-
+      beitswelt und Gesellschaft auch im Hinblick auf das Zusammenwachsen Europas zu
+      entwickeln,
+   ─ die Bereitschaft zur beruflichen Fort- und Weiterbildung zu wecken,
+   ─ die Fähigkeit und Bereitschaft zu fördern, bei der individuellen Lebensgestaltung und
+      im öffentlichen Leben verantwortungsbewusst zu handeln.
+
+   Zur Erreichung dieser Ziele muss die Berufsschule
+   ─  den Unterricht an einer für ihre Aufgabe spezifischen Pädagogik ausrichten, die Hand-
+      lungsorientierung betont;
+   ─ unter Berücksichtigung notwendiger beruflicher Spezialisierung berufs- und
+      berufsfeldübergreifende Qualifikationen vermitteln;
+   ─ ein differenziertes und flexibles Bildungsangebot gewährleisten, um unterschiedlichen
+      Fähigkeiten und Begabungen sowie den jeweiligen Erfordernissen der Arbeitswelt und
+      der Gesellschaft gerecht zu werden;
+   ─ auf die mit Berufsausübung und privater Lebensführung verbundenen Umweltbedro-
+      hungen und Unfallgefahren hinweisen und Möglichkeiten zu ihrer Vermeidung bzw.
+      Verminderung aufzeigen.
+
+   Die Berufsschule soll darüber hinaus im allgemein bildenden Unterricht, und soweit es im
+   Rahmen berufsbezogenen Unterrichts möglich ist, auf die Kernprobleme unserer Zeit ein-
+   gehen, wie z. B.
+   ─ Arbeit und Arbeitslosigkeit,
+   ─ friedliches Zusammenleben von Menschen, Völkern und Kulturen in einer Welt unter
+      Wahrung ihrer jeweiligen kulturellen Identität,
+   ─ Erhaltung der natürlichen Lebensgrundlagen sowie
+   ─ Gewährleistung der Menschenrechte.
+
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen    Seite 5
+Kaufmann/Kauffrau im Gesundheitswesen                                                      Einführung
+
+2 Ordnungsmittel und Stundentafel
+    Ordnungsmittel
+
+    Den Lehrplanrichtlinien1 liegen der Rahmenlehrplan für den Ausbildungsberuf Kaufmann
+    im Gesundheitswesen/Kauffrau im Gesundheitswesen – Beschluss der Kultusministerkon-
+    ferenz vom 11. Mai 2001 – und die Verordnung über die Berufsausbildung zum Kauf-
+    mann im Gesundheitswesen/zur Kauffrau im Gesundheitswesen vom 25. Juni 2001 (BGBl
+    I, S. 1262 ff.) und Berichtigung vom 23. Juli 2001 (BGBl I, S. 1878) zugrunde.
+
+    Der Ausbildungsberuf ist dem Berufsfeld I: Wirtschaft und Verwaltung, Schwerpunkt A:
+    Absatzwirtschaft und Kundenberatung, zugeordnet. Die Ausbildungszeit beträgt 3 Jahre.
+
+
+
+
+_______________
+1
+  Lehrplanrichtlinien unterscheiden sich von herkömmlichen Lehrplänen darin, dass die Formulierungen der
+Lernziele und Lerninhalte aus den KMK-Rahmenlehrplänen im Wesentlichen unverändert übernommen werden.
+
+
+Seite 6       Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+Einführung                                                   Kaufmann/Kauffrau im Gesundheitswesen
+
+    Stundentafel
+
+    Den Lehrplanrichtlinien liegen die folgenden Stundentafeln zugrunde:
+
+
+    Blockunterricht                                           Jgst. 10           Jgst. 11          Jgst. 12
+
+    Blockwochen                                                  12                 12                11
+
+    Pflichtunterricht
+
+    Allgemein bildender Unterricht2                             Std.               Std.              Std.
+
+    Religionslehre                                                 3                  3                 3
+    Deutsch                                                        4                  3                 3
+    Politik und Gesellschaft                                       4                  3                 3
+    Sport                                                          2                  2                 2
+
+    Zwischensumme                                                 13                 11               11
+
+    Fachlicher Unterricht
+
+    Englisch3                                                      2                  4                 3
+    Betriebsprozesse und Branchenstrukturen                        9                  -                 -
+    Rechnungswesen                                                 7                  -                 -
+    Marketing                                                      8                  -                 -
+    Beschaffungswirtschaft                                         -                  7                 -
+    Dienstleistungsprozesse                                        -                  7                 -
+    Leistungsdokumentation und Abrechnung                          -                 10                 -
+    Controlling                                                    -                  -                 9
+    Personalwirtschaft                                             -                  -                 9
+    Investition und Finanzierung                                                      -                 7
+
+
+    Zwischensumme                                                 26                 28               28
+    Gesamtsumme                                                   39                 39               39
+
+    Wahlunterricht2/4
+
+
+
+
+_______________
+2
+  Für den allgemein bildenden Pflichtunterricht gelten die Lehrpläne des Bayerischen Staatsministeriums für
+Unterricht und Kultus in ihrer jeweils gültigen Fassung.
+3
+  Für das Fach Englisch gilt der Lehrplan für die Berufsschule: Englisch für kaufmännische und verwaltende
+Berufe, Juni 1997.
+4
+  Soweit für den Wahlunterricht Lehrpläne vorliegen, sind diese dem Unterricht zugrunde zu legen.
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen                       Seite 7
+Kaufmann/Kauffrau im Gesundheitswesen                                            Einführung
+
+3 Leitgedanken für den Unterricht an Berufsschulen
+   Lernen hat die Entwicklung der individuellen Persönlichkeit zum Inhalt und zum Ziel.
+   Geplantes schulisches Lernen erstreckt sich dabei auf vier Bereiche:
+   ─ Aneignen von bildungsrelevantem Wissen;
+   ─ Einüben von manuellen bzw. instrumentellen Fertigkeiten und Anwenden einzelner
+      Arbeitstechniken, aber auch gedanklicher Konzepte;
+   ─ produktives Denken und Gestalten, d. h. vor allem selbstständiges Bewältigen berufs-
+      typischer Aufgabenstellungen;
+   ─ Entwickeln einer Wertorientierung unter besonderer Berücksichtigung berufsethischer
+      Aspekte.
+   Diese vier Bereiche stellen Schwerpunkte dar, die einen Rahmen für didaktische und me-
+   thodische Entscheidungen geben. Im konkreten Unterricht werden sie oft ineinander flie-
+   ßen.
+   Die enge Verknüpfung von Theorie und Praxis ist das grundsätzliche didaktische Anlie-
+   gen der Berufsausbildung. Für die Berufsschule heißt das: Theoretische Grundlagen und
+   Erkenntnisse müssen praxisorientiert vermittelt werden und zum beruflichen Handeln be-
+   fähigen. Neben der Vermittlung von fachlichen Kenntnissen und der Einübung von Fer-
+   tigkeiten sind im Unterricht verstärkt überfachliche Qualifikationen anzubahnen und zu
+   fördern.
+   Lernen wird erleichtert, wenn der Zusammenhang zur Berufs- und Lebenspraxis immer
+   wieder deutlich zu erkennen ist. Dabei spielen konkrete Handlungssituationen, aber auch
+   in der Vorstellung oder Simulation vollzogene Operationen sowie das gedankliche Nach-
+   vollziehen und Bewerten von Handlungen eine wichtige Rolle. Methoden, die Handlungs-
+   kompetenz unmittelbar fördern, sind besonders geeignet und sollten deshalb in der Unter-
+   richtsplanung angemessen berücksichtigt werden. Handlungskompetenz wird verstanden
+   als die Bereitschaft und Fähigkeit des Einzelnen, sich in gesellschaftlichen, beruflichen
+   und privaten Situationen sachgerecht sowie individuell und sozial verantwortlich zu ver-
+   halten.
+   Handlungsorientierter Unterricht ist ein didaktisches Konzept, das fach- und handlungs-
+   systematische Strukturen miteinander verschränkt. Dieses Konzept lässt sich durch unter-
+   schiedliche Unterrichtsmethoden verwirklichen.
+   Im Unterricht ist zu achten auf
+   ─ eine sorgfältige und rationelle Arbeitsweise,
+   ─ Sparsamkeit beim Ressourceneinsatz,
+   ─ die gewissenhafte Beachtung aller Maßnahmen, die der Unfallverhütung und dem
+      Umweltschutz dienen,
+   ─ sorgfältigen Umgang mit der deutschen Sprache in Wort und Schrift.
+
+   Im Hinblick auf die Fähigkeit, Arbeit selbstständig zu planen, durchzuführen und zu kon-
+   trollieren, sind vor allem die bewusste didaktische und methodische Planung des Unter-
+   richts, die fortlaufende Absprache der Lehrer für die einzelnen Fächer bis hin zur gemein-
+   samen Planung fächerübergreifender Unterrichtseinheiten erforderlich. Darüber hinaus ist
+   im Sinne einer bedarfsgerechten Berufsausbildung eine kontinuierliche personelle, organi-
+   satorische und didaktisch-methodische Zusammenarbeit mit den anderen Lernorten des
+   dualen Systems sicherzustellen.
+
+
+
+Seite 8   Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+Einführung                                        Kaufmann/Kauffrau im Gesundheitswesen
+
+4 Verbindlichkeit der Lehrplanrichtlinien
+   Die Ziele und Inhalte der Lehrplanrichtlinien bilden zusammen mit den Prinzipien des
+   Grundgesetzes für die Bundesrepublik Deutschland, der Verfassung des Freistaates Bay-
+   ern und des Bayerischen Gesetzes über das Erziehungs- und Unterrichtswesen die ver-
+   bindliche Grundlage für den Unterricht und die Erziehungsarbeit. Im Rahmen dieser Bin-
+   dung trifft der Lehrer seine Entscheidungen in pädagogischer Verantwortung.
+
+   Die Inhalte der Lehrplanrichtlinien werden innerhalb einer Jahrgangsstufe in der Reihen-
+   folge behandelt, die sich aus der gegenseitigen Absprache der Lehrkräfte zur Abstimmung
+   des Unterrichts ergibt. Sind mehrere Lernfelder in einem Fach gebündelt, so ist deren Rei-
+   henfolge nicht verbindlich. Ebenso sind dann die Zeitrichtwerte der Lernfelder als Anre-
+   gung gedacht.
+
+
+5 Übersicht über die Fächer und Lernfelder
+   Jahrgangsstufe 10
+   Betriebsprozesse und Branchenstrukturen
+       Den Betrieb erkunden und darstellen                                            70 Std.
+       Die Berufsausbildung selbstverantwortlich mitgestalten                         38 Std.
+                                                                                     108 Std.
+   Rechnungswesen
+      Geschäftsprozesse erfassen und auswerten                                        84 Std.
+   Marketing
+      Märkte analysieren und Marketinginstrumente anwenden                            96 Std.
+
+   Jahrgangsstufe 11
+   Beschaffungswirtschaft
+       Dienstleistungen und Güter beschaffen und verwalten                            84 Std.
+   Dienstleistungsprozesse
+       Dienstleistungen anbieten                                                      84 Std.
+   Leistungsdokumentation und Abrechnung
+       Dienstleistungen dokumentieren                                                 60 Std.
+       Dienstleistungen abrechnen                                                     60 Std.
+                                                                                     120 Std.
+
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen      Seite 9
+Kaufmann/Kauffrau im Gesundheitswesen                                          Einführung
+
+   Jahrgangsstufe 12
+   Controlling
+      Geschäftsprozesse erfolgsorientiert steuern                                   99 Std.
+   Personalwirtschaft
+       Personalwirtschaftliche Aufgaben wahrnehmen                                  99 Std.
+   Investition und Finanzierung
+       Investitionen finanzieren                                                    77 Std.
+
+
+
+
+Seite 10   Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+Einführung                                              Kaufmann/Kauffrau im Gesundheitswesen
+
+6 Berufsbezogene Vorbemerkungen5
+      Kaufleute im Gesundheitswesen arbeiten in den verschiedenen stationären, teilstationären
+      und ambulanten Einrichtungen und Diensten des Gesundheits- und Sozialwesens. Ihr Tä-
+      tigkeitsgebiet erstreckt sich u. a. auf Krankenhäuser, Pflegeeinrichtungen, den Vorsorge-
+      und Rehabilitationsbereich, auf Rettungsdienste und Einrichtungen der medizinischen
+      Selbstverwaltung. Sie informieren, beraten und betreuen Kunden, koordinieren das
+      Dienstleistungsangebot, steuern und kontrollieren Geschäftsprozesse, sind in der Materi-
+      albeschaffung und -verwaltung tätig, nehmen personalwirtschaftliche Aufgaben wahr und
+      führen Maßnahmen zur Leistungs- und Qualitätssicherung durch. Mit diesem Rahmen-
+      lehrplan trägt die Berufsschule durch konkrete berufsbezogene Aufgabenstellungen zur
+      Vermittlung einer fundierten beruflichen Handlungskompetenz bei. Die Schülerinnen und
+      Schüler eignen sich durch selbstständig organisierte Arbeitsprozesse die Fähigkeit zum
+      lebenslangen Lernen an und stärken ihre Bereitschaft zur Übernahme der Verantwortung
+      für sich und ihre berufliche Tätigkeit. Sie erledigen ihre Aufgaben dienstleistungsorien-
+      tiert und entwickeln ihren Kunden/Patienten gegenüber Zuwendungsfähigkeit und Einfüh-
+      lungsvermögen. Bei Entscheidungen nutzen sie ihre wirtschaftlichen, rechtlichen, sozialen
+      und humanen Kompetenzen. Sie kommunizieren flexibel und beherrschen Handlungsmus-
+      ter der Teamarbeit. Die Schülerinnen und Schüler nutzen vernetzte IT-Systeme und wen-
+      den Standard- und Branchensoftware an. Sie entwickeln Verständnis für gesundheits-,
+      wirtschafts- und sozialpolitische Fragen und ordnen sie in ihrer beruflichen und persönli-
+      chen Bedeutung ein. Bei der Berufsausübung und im Privatleben verfügen sie
+      über Problembewusstsein für Aspekte des Umweltschutzes und der Hygiene.
+
+      Der Umgang mit aktuellen Medien, moderner Bürokommunikation und berufsbezogener
+      Software zur Informationsbeschaffung und Informationsverarbeitung ist integrativ zu
+      vermitteln. Hierfür ist ein Gesamtumfang von 80 Stunden in den Lernfeldern berücksich-
+      tigt. Kommunikation im Gesundheits- und Sozialwesen beinhaltet auch die Verwendung
+      medizinischer Fachsprache.
+
+      Die Integration von Dokumentations- und Abrechnungssystemen macht es notwendig,
+      dass die Lernfelder 7 und 8 zusammen unterrichtet werden.
+
+
+
+
+_______________
+5
+    Die berufsbezogenen Vorbemerkungen wurden aus dem Rahmenlehrplan übernommen.
+
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen        Seite 11
+Kaufmann/Kauffrau im Gesundheitswesen                                   Lehrplanrichtlinien
+
+LEHRPLANRICHTLINIEN
+
+BETRIEBSPROZESSE UND BRANCHENSTRUKTUREN
+Jahrgangsstufe 10
+
+Lernfeld                                                                         70 Std.
+Den Betrieb erkunden und darstellen
+
+Zielformulierung
+Die Schülerinnen und Schüler erkunden den Aufbau des Betriebes und den kundenorientier-
+ten Prozess der betrieblichen Leistungserstellung. Sie ermitteln die Aufgaben und typischen
+Anforderungen einzelner Arbeitsplätze, beschreiben innerbetriebliche Informationswege und
+die Nutzung kommunikationstechnischer Einrichtungen. Sie erläutern die Formen der be-
+trieblichen Organisation und entwickeln Kriterien zu deren Beurteilung.
+Die Schülerinnen und Schüler verschaffen sich einen Überblick über die verschiedenen Ein-
+richtungen, Träger und Trägergruppen des Gesundheitswesens und beschreiben deren Auf-
+gaben, Strukturen und rechtliche Grundlagen. Sie ordnen ihren eigenen Ausbildungsbetrieb
+in das System der sozialen Sicherung ein.
+Die Schülerinnen und Schüler bestimmen branchenübliche Rechtsformen anhand der Krite-
+rien Haftung, Kapitalaufbringung, Geschäftsführung und Vertretung.
+Sie vergleichen Einrichtungen, Trägergruppen und Träger des Gesundheitswesens mit ande-
+ren Betrieben im Dienstleistungssektor und arbeiten Gemeinsamkeiten und Unterschiede
+heraus. Sie erläutern die Stellung des eigenen Unternehmens im Gefüge der regionalen
+Wirtschaft.
+Die Schülerinnen und Schüler begreifen das Unternehmen als ein System, in dem – ausge-
+hend von einem Unternehmensleitbild – wirtschaftliche, soziale, humanitäre und ökologi-
+sche Ziele sinnvoll miteinander verknüpft werden. Sie begreifen Wirtschaftlichkeit und Qua-
+litätsverpflichtung im Rahmen einer optimalen Gesundheitsversorgung als gleichwertige
+Ziele einer Gesundheitseinrichtung.
+Die Schülerinnen und Schüler verstehen die Erkundungs- und Präsentationsaufträge als
+selbst organisierte Teamaufgabe. Sie nutzen Methoden der Informationsbeschaffung und
+stellen ihre Arbeitsergebnisse unter Verwendung angemessener Präsentationsmedien dar.
+
+Inhalte
+Aufbau- und Ablauforganisation
+Behandlung, Pflege, Prävention, Früherkennung und Rehabilitation als Grundleistungen
+Ambulante, stationäre und teilstationäre Einrichtungen
+
+
+
+
+Seite 12   Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien                              Kaufmann/Kauffrau im Gesundheitswesen
+
+Träger der sozialen Sicherung
+Rechtsformen der Unternehmung
+Profit- und Nonprofit-Unternehmen
+Präsentationskriterien
+Rollenverhalten in der Teamarbeit
+
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen   Seite 13
+Kaufmann/Kauffrau im Gesundheitswesen                                   Lehrplanrichtlinien
+
+BETRIEBSPROZESSE UND BRANCHENSTRUKTUREN
+Jahrgangsstufe 10
+
+Lernfeld                                                                         38 Std.
+Die Berufsausbildung selbstverantwortlich mitgestalten
+
+Zielformulierung
+Die Schülerinnen und Schüler reflektieren ihre neue Lern- und Lebenssituation und beurtei-
+len vor dem Hintergrund ihrer Interessen die persönliche und gesellschaftliche Bedeutung
+der Berufsausbildung. Daraus leiten sie Möglichkeiten planvoller Mitwirkung bei ihrer Aus-
+bildung her und begreifen berufliches Lernen als lebenslangen Prozess.
+Sie erläutern das Konzept der dualen Berufsausbildung, ermitteln deren Rechtsgrundlagen
+und stellen die Aufgaben der an der Berufsausbildung beteiligten Personen und Einrichtun-
+gen dar. Dabei erschließen sie wesentliche Merkmale von Ausbildungs- und Arbeitsverhält-
+nissen.
+Die Schülerinnen und Schüler unterscheiden die im Gesundheitsbetrieb tätigen Personen-
+gruppen und verschiedene Formen der Entlohnung. Sie ermessen die Bedeutung betriebli-
+cher Regelungen, Vorgaben und Vereinbarungen und begründen die Notwendigkeit von
+Schutzbestimmungen.
+Die Schülerinnen und Schüler legen ihre Mitwirkungs- und Mitbestimmungsrechte im Be-
+trieb dar und beschreiben Möglichkeiten zu ihrer Durchsetzung. Sie analysieren mögliche
+Konfliktsituationen und entwickeln Lösungsmuster zu deren Beendigung. Dabei begreifen
+sie kommunikative Kompetenz als Voraussetzung für Teamarbeit und Kooperation.
+Die Schülerinnen und Schüler nehmen Möglichkeiten zur Intensivierung und Förderung des
+eigenen Lernprozesses in der Ausbildung aktiv wahr. Sie entwickeln Lernstrategien, nutzen
+für das Lernen geeignete Informations- und Kommunikationssysteme und wenden die ihrem
+Lerntyp angemessenen Lern- und Arbeitstechniken an.
+
+Inhalte
+Berufsbildungsgesetz
+Ausbildungsordnung, Rahmenlehrplan
+Ausbildungsvertrag
+Beginn und Ende von Arbeitsverhältnissen
+Medizinische und nicht medizinische Berufe im Gesundheitswesen
+Entgeltarten
+Jugendarbeitsschutz, Kündigungsschutz, Mutterschutz
+Arbeits-, Gesundheits- und Umweltschutzbestimmungen
+Betriebsverfassungs-, Mitbestimmungs- und Personalvertretungsgesetz
+Besondere Regelungen in Tendenzbetrieben
+Selbstorganisation des Lernens
+
+
+
+Seite 14   Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien                               Kaufmann/Kauffrau im Gesundheitswesen
+
+RECHNUNGSWESEN
+Jahrgangsstufe 10
+
+Lernfeld                                                                           84 Std.
+Geschäftsprozesse erfassen und auswerten
+
+Zielformulierung
+Die Schülerinnen und Schüler beschreiben die Einbindung des Unternehmens in seine Um-
+weltbeziehungen, die Geschäftsprozesse im Unternehmen und die damit zusammenhängen-
+den Leistungs- und Werteströme.
+Die Schülerinnen und Schüler betrachten die Analyse der Geschäftsprozesse als Vorausset-
+zung für ökonomische Entscheidungen im Unternehmen und erkennen das Informationsinte-
+resse von Eigentümern, Trägern, Gläubigern, des Staates und anderer am Wirtschaftsprozess
+Beteiligter. Sie erfassen buchhalterisch die Daten der betrieblichen Geschäftsprozesse, die
+innerbetrieblichen Wertezu- und -abflüsse sowie die Transaktionen zwischen dem Dienst-
+leistungsunternehmen und seinen Geschäftspartnern.
+Sie führen den Jahresabschluss durch, ermitteln den Erfolg und beurteilen die Vermögens-,
+Finanz- und Ertragslage des Betriebes unter den Aspekten der Rechenschaftslegung und
+betrieblichen Steuerung.
+Die Schülerinnen und Schüler erklären Bedeutung und Zusammenhang von Kosten und
+Leistungen im betrieblichen Leistungsprozess, analysieren die Kostenstruktur eines Gesund-
+heitsbetriebes und zeigen Kriterien für die Bildung von Kostenstellen auf.
+Sie nutzen kaufmännische Rechenverfahren und die Möglichkeiten der Informations- und
+Kommunikationstechniken.
+
+Inhalte
+Außenbeziehungen, Abhängigkeiten
+Daten betrieblicher Prozesse
+Inventur und Bilanz
+Bestandsveränderungen
+Erfolgswirksame Vorgänge
+Umsatzsteuer
+Bewertung des Jahresergebnisses
+Kostenarten
+Kostenstellen
+Standard- und Branchensoftware
+
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen    Seite 15
+Kaufmann/Kauffrau im Gesundheitswesen                                    Lehrplanrichtlinien
+
+MARKETING
+Jahrgangsstufe 10
+
+Lernfeld                                                                           96 Std.
+Märkte analysieren und Marketinginstrumente anwenden
+
+Zielformulierung
+Die Schülerinnen und Schüler erschließen die unterschiedlichen Bedürfnisse und Interessen-
+lagen der Wirtschaftssubjekte in ihren ökonomischen Entscheidungen und Handlungen. Sie
+charakterisieren den Markt als Koordinationsinstanz unterschiedlicher Interessen und stellen
+seine Funktion für die Preisbildung dar. Sie wägen die Chancen und Risiken von Unterneh-
+menskonzentrationen ab.
+Die Schülerinnen und Schüler definieren den Markt für ihre Dienstleistungen. Sie begreifen
+die Bedeutung und mögliche Ausprägungen der Kundenorientierung in Einrichtungen des
+Gesundheits- und Sozialwesens.
+Sie begründen die Sonderstellung des Gesundheits- und Sozialwesens im Rahmen einer so-
+zialen Marktwirtschaft und bewerten den staatlichen Einfluss.
+Die Schülerinnen und Schüler erfassen Möglichkeiten und Grenzen der Marktbeeinflussung.
+Zur Analyse des Dienstleistungsmarktes wählen sie Methoden und Instrumente der Markt-
+forschung begründet aus, nutzen vorhandene Marktdaten und bereiten diese unter Verwen-
+dung von geeigneter Software auf. Sie setzen verschiedene Marketinginstrumente zielgrup-
+penorientiert ein und berücksichtigen die rechtlichen Vorschriften und Einschränkungen
+beim Anbieten und Vermarkten von Dienstleistungen im Gesundheitsbereich. Sie unter-
+scheiden Kriterien für den Erfolg von Marketingaktionen.
+Die Schülerinnen und Schüler erweitern ihre methodischen Fähigkeiten, indem sie Informa-
+tionen zielgerichtet beschaffen und bewerten, Präsentationen planen und beurteilen und
+Gruppenprozesse sach- und situationsgerecht steuern.
+
+Inhalte
+Wirtschaftskreislauf
+Ökonomisches Prinzip
+Funktionen des Marktes
+Wirtschaftsordnung
+Administrierte Preise
+Kooperation und Konzentration
+Marktsegmentanalyse
+Marketingmix
+Einschränkung der Werbung
+Kommunikationsformen und -mittel
+Standardsoftware
+
+
+
+
+Seite 16   Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien                               Kaufmann/Kauffrau im Gesundheitswesen
+
+BESCHAFFUNGSWIRTSCHAFT
+Jahrgangsstufe 11
+Lernfeld                                                                           84 Std.
+Dienstleistungen und Güter beschaffen und verwalten
+Zielformulierung
+Die Schülerinnen und Schüler ermitteln den Bedarf an Dienstleistungen und Gütern. Sie
+ordnen dem Handlungsfeld der Beschaffung die Funktion der Sicherung der Leistungsbereit-
+schaft des Betriebes zu. Anhand unterschiedlicher Informationsquellen, auch fremdsprachli-
+cher, bestimmen sie geeignete Anbieter und bereiten Verträge vor.
+Die Schülerinnen und Schüler entdecken die Gestaltbarkeit und Interessenabhängigkeit des
+Vertragsrechts. Am Beispiel des Vertragsrechtes unterscheiden sie zentrale Rechtsbegriffe.
+Sie vergleichen branchentypische Vertragsarten, erläutern deren Zustandekommen, bestim-
+men Rechte und Pflichten der Vertragsparteien und unterscheiden Zahlungsarten nach deren
+Zweckmäßigkeit. Bei Vertragsverletzungen ermitteln sie die Rechtslage und entscheiden
+situationsgerecht.
+Sie buchen Beschaffungs- und Zahlungsvorgänge und wenden rechnerische Verfahren der
+Bezugskalkulation an.
+Die Schülerinnen und Schüler erstellen typische Geschäftsbriefe des Beschaffungsbereichs
+nach den einschlägigen Formvorschriften. Im Umgang mit der medizinischen Fachsprache
+und mit Gesetzestexten fördern sie ihre sprachlichen Fähigkeiten.
+Bei der sachgemäßen Lagerung, Überwachung, Verteilung und Entsorgung von medizini-
+schen Gütern, Arzneimitteln, Heil- und Hilfsmitteln berücksichtigen sie die spezifischen
+Rechtsvorschriften und beachten die Erfordernisse des Umweltschutzes und der Hygiene.
+Sie nutzen bei Beschaffungs- und Lagerungsvorgängen aktuelle Medien der Informations-
+und Kommunikationstechnik.
+
+Inhalte
+Bezugsquellenermittlung
+Angebotsvergleich
+Kaufvertrag
+Rechts- und Geschäftsfähigkeit
+Vertragsstörungen
+Zahlungsverkehr
+Schriftverkehr im Beschaffungsprozess
+Kreditorenbuchhaltung
+Lagerorganisation/-pflege
+Lagerkennziffern
+Entsorgungs- und Hygienevorschriften
+Standard- und Branchensoftware
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen    Seite 17
+Kaufmann/Kauffrau im Gesundheitswesen                                     Lehrplanrichtlinien
+
+DIENSTLEISTUNGSPROZESSE
+Jahrgangsstufe 11
+
+Lernfeld                                                                           84 Std.
+Dienstleistungen anbieten
+
+Zielformulierung
+Die Schülerinnen und Schüler analysieren das Leistungsprogramm ihres Betriebes und be-
+schreiben den Zusammenhang zwischen Qualität und Kundenzufriedenheit. Sie gestalten
+individuelle Dienstleistungsangebote und berücksichtigen die Vorstellungen und Vorgaben
+ihrer Kunden sowie rechtliche Aspekte. Sie bündeln eigene und fremde Leistungen zu einem
+Dienstleistungsangebot. Dabei machen sie sich die zunehmende Bedeutung von Zusatz- und
+Wahlleistungen für den Erfolg von Gesundheitsbetrieben bewusst.
+Sie beraten die Kunden fachgerecht, auch in einer fremden Sprache. In der Beratungssituati-
+on identifizieren sie mögliche Konflikte und tragen durch situationsadäquates Verhalten zu
+deren Lösung bei. Sie entwickeln Konzepte zur Kundenbetreuung mit dem Ziel einer lang-
+fristigen Kundenbindung. Sie unterscheiden die relevanten Bestimmungen des Haftungs-
+rechts.
+Die Schülerinnen und Schüler wirken beim Abschluss von Verträgen mit. Sie nutzen die
+Möglichkeiten der Informations- und Kommunikationstechnik zur Erstellung und Gestaltung
+der Dienstleistung.
+
+Inhalte
+Grundleistungen, Zusatz- und Wahlleistungen
+Sicherstellungsauftrag von Gesundheitsleistungen
+Kommunikationstechniken
+Angebotskalkulation
+Konflikt- und Beschwerdemanagement
+Kundenbindungskonzepte
+Zivil- und strafrechtliche Haftung
+Beweislast
+Träger- und Mitarbeiterhaftung
+Dienstleistungsvertrag
+Standard- und Branchensoftware
+
+
+
+
+Seite 18     Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien                               Kaufmann/Kauffrau im Gesundheitswesen
+
+LEISTUNGSDOKUMENTATION UND ABRECHNUNG
+Jahrgangsstufe 11
+
+Lernfeld                                                                           60 Std.
+Dienstleistungen dokumentieren
+
+Zielformulierung
+Die Schülerinnen und Schüler erläutern die Bedeutung einer vollständigen und systemati-
+schen Erfassung, Auswertung, Speicherung und Archivierung von Personen- und Behand-
+lungsdaten für eine ordnungsgemäße Leistungsabrechnung. Sie beschreiben die in den Ein-
+richtungen des Gesundheits- und Sozialwesens verwendeten Dokumentationssysteme in
+Grundzügen und erarbeiten Kriterien für deren Beurteilung. Sie erläutern die Grundstruktur
+und die Ziele von Fallpauschalsystemen und beurteilen die Vor- und Nachteile aus der Sicht
+der Patienten, der Leistungserbringer und der Kostenträger. Die erfassten Daten ordnen sie
+den zuständigen Kostenträgern zu und beschreiben die Beziehungen zwischen der Doku-
+mentation und den Finanzierungsleistungen.
+Die Schülerinnen und Schüler berücksichtigen die Bestimmungen des Datenschutzes und
+des Sozialrechtes sowie die Maßnahmen zur Datensicherung. Sie verwenden die gebräuchli-
+chen Fachbezeichnungen und Abkürzungen der medizinischen Fachsprache.
+Die Schülerinnen und Schüler erläutern den Zusammenhang zwischen Dokumentation,
+Steuerung und Qualitätssicherung des Unternehmens.
+
+Inhalte
+Datenarten
+Klassifizierungssysteme, ICD-10 (International Catalogue of Diseases)
+Klassifizierung nach Fallpauschalen, DRG (Diagnosis Related Groups)
+Pflegediagnosen
+Datensicherheit/Datenschutz
+Datentransfer mit Kranken-, Pflege-, Renten-, Unfallversicherung
+Integrierte Datenverarbeitungssysteme
+
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen    Seite 19
+Kaufmann/Kauffrau im Gesundheitswesen                                   Lehrplanrichtlinien
+
+LEISTUNGSDOKUMENTATION UND ABRECHNUNG
+Jahrgangsstufe 11
+
+Lernfeld                                                                         60 Std.
+Dienstleistungen abrechnen
+
+Zielformulierung
+Die Schülerinnen und Schüler beschreiben grundlegende Unterschiede und Gemeinsamkei-
+ten in den Abrechnungssystemen der ambulanten, stationären und teilstationären Einrichtun-
+gen des Gesundheits- und Sozialwesens. Sie führen exemplarische Abrechnungen durch und
+buchen diese. Dabei wenden sie die einschlägigen Gesetzestexte an, insbesondere die rele-
+vanten Bestimmungen des Sozialgesetzbuches. Die Schülerinnen und Schüler beschreiben
+die Finanzierungsleistungen der Kostenträger und erläutern die Bedeutung der Selbstverwal-
+tungen im Gesundheits- und Sozialwesen.
+Sie stellen an Beispielen die Unterschiede und Gemeinsamkeiten in der Leistungsfinanzie-
+rung verschiedener europäischer Länder fest.
+Die Schülerinnen und Schüler erörtern den Einfluss der sich verändernden soziodemografi-
+schen Rahmenbedingungen auf die Finanzierung und das Leistungsangebot der sozialen
+Sicherungssysteme. Sie beurteilen Umgestaltungen und Reformen unter gesellschaftlichen
+und persönlichen Aspekten.
+
+Inhalte
+Abrechnungs-/Klassifizierungssysteme in der stationären ärztlichen Versorgung
+Bewertungsmaßstäbe und Gebührenordnungen für ambulante ärztliche Versorgung
+Pflegestufen
+Grundzüge der Abrechnung in der Rehabilitation und im Kurwesen
+Finanzierungsleistungen der Kranken-, Pflege-, Renten- und Unfallversicherung
+Altersstruktur der Bevölkerung
+Wachsende Eigenverantwortung/Eigenleistung der Versicherten
+Sozialpolitische Maßnahmen
+
+
+
+
+Seite 20   Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien                               Kaufmann/Kauffrau im Gesundheitswesen
+
+CONTROLLING
+Jahrgangsstufe 12
+
+Lernfeld                                                                           99 Std.
+Geschäftsprozesse erfolgsorientiert steuern
+
+Zielformulierung
+Die Schülerinnen und Schüler erläutern die Aufgaben der Kostenstellen- und der Kostenträ-
+gerrechnung. Sie berechnen und beurteilen den Beitrag einzelner Dienstleistungen zum Be-
+triebserfolg, unterscheiden die Voll- und Teilkostenrechnung und wenden die Deckungsbei-
+tragsrechnung beispielhaft auf marktorientierte Entscheidungen an.
+Die Schülerinnen und Schüler nutzen die Kosten- und Leistungsrechnung als Grundlage des
+Controllings. Sie erklären Ziele und Aufgaben von Controllingmaßnahmen anhand des Re-
+gelkreises des Controllings.
+Im Rahmen der Planungsfunktion des Controllings erläutern sie die Bedeutung der Budge-
+tierung für eine zukunftsorientierte Unternehmenspolitik. Sie verdeutlichen die Funktion von
+Budgets als Instrument der Steuerung und der Kontrolle.
+Die Schülerinnen und Schüler erläutern Qualität, Humanität und Wirtschaftlichkeit als
+gleichwertige Ziele einer Gesundheits- bzw. Sozialeinrichtung. Sie erörtern die gesetzliche
+Pflicht zur Qualitätssicherung und beschreiben Maßnahmen in ihrem Ausbildungsbetrieb.
+Die Schülerinnen und Schüler beschreiben die Grundzüge eines exemplarischen Qualitätssi-
+cherungssystems und dessen zunehmende Bedeutung für den Betrieb.
+Zur Erarbeitung und Darstellung der Ergebnisse nutzen sie moderne Informations- und
+Kommunikationstechnik.
+
+Inhalte
+Kostenartenrechnung
+Kostenstellenrechnung
+Kostenträgerrechnung
+Grundzüge der Deckungsbeitragsrechnung
+Planungs-, Analyse-, Steuerungs- und Kontrollfunktion des Controllings
+Operatives Verfahren der Budgetierung auf Vollkostenbasis
+Benchmarking
+Qualitätsmanagement
+Sozialgesetzbuch
+Standard- und Branchensoftware
+
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen    Seite 21
+Kaufmann/Kauffrau im Gesundheitswesen                                      Lehrplanrichtlinien
+
+PERSONALWIRTSCHAFT
+Jahrgangsstufe 12
+
+Lernfeld                                                                            99 Std.
+Personalwirtschaftliche Aufgaben wahrnehmen
+
+Zielformulierung
+Die Schülerinnen und Schüler beschreiben die zentrale Bedeutung des Produktionsfaktors
+Arbeit in einem Betrieb des Gesundheits- und Sozialwesens und schätzen die unterschiedli-
+chen Interessen der Beschäftigten ein. Sie erkennen, dass die Qualität der Arbeitsleistung
+nicht nur durch die fachliche Qualifikation, sondern auch durch soziales Engagement und
+die Fähigkeit zu Empathie bestimmt wird. Sie unterscheiden verschiedene Führungsstile und
+beurteilen deren Auswirkungen auf Arbeitsmotivation und Betriebsklima.
+Die Schülerinnen und Schüler analysieren die Mitarbeiterstruktur und ermitteln den Perso-
+nalbedarf. Unter Berücksichtigung rechtlicher Regelungen aus dem Tarif-, Arbeits- und So-
+zialrecht sowie spezifischer Betriebsvereinbarungen wirken sie bei Personalmaßnahmen mit.
+Sie berechnen und buchen die Löhne und Gehälter der Mitarbeiterinnen und Mitarbeiter und
+beachten dabei die unterschiedlichen Entlohnungssysteme. Die Schülerinnen und Schüler
+nutzen für die Personalverwaltung Standardprogramme und berücksichtigen die Notwendig-
+keit des Schutzes personenbezogener Daten.
+Sie stellen die Zusammenhänge zwischen beruflichem Erfolg und Sicherheit des Arbeits-
+platzes und externen Faktoren wie Konjunkturentwicklung und Veränderungen am Arbeits-
+markt her und untersuchen die Bedeutung des Dienstleistungssektors für Wachstum und
+Beschäftigung.
+Sie beurteilen die berufliche Fort- und Weiterbildung als Instrument der zielgerichteten be-
+trieblichen Personalentwicklung und als Mittel zur eigenen Weiterentwicklung im wirt-
+schaftlichen und sozialen Strukturwandel.
+
+Inhalte
+Ziele und Aufgaben der Personalpolitik
+Mitarbeiterführung
+Personalbedarfs- und Personaleinsatzplanung
+Arbeitsrechtliche, steuerrechtliche, sozialversicherungsrechtliche Bestimmungen
+Tarifvertragliche Bestimmungen
+Grundzüge der Tabellenkalkulation und von Datenbanken
+Begründung und Beendigung von Arbeitsverhältnissen
+Konjunkturzyklen
+Arbeitsmarktpolitik
+Bruttoinlandsprodukt und Sozialbudget
+
+
+
+
+Seite 22   Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien                               Kaufmann/Kauffrau im Gesundheitswesen
+
+INVESTITION UND FINANZIERUNG
+Jahrgangsstufe 12
+
+Lernfeld                                                                           77 Std.
+Investitionen finanzieren
+
+Zielformulierung
+Die Schülerinnen und Schüler erfassen die Bedeutung von Investitionen für die Erhaltung
+der Wettbewerbsfähigkeit und für eine zukunftsorientierte Entwicklung des Unternehmens.
+Sie unterscheiden Investitionsarten. Sie ermitteln Einflussgrößen des Kapitalbedarfs und
+Finanzierungsquellen. Sie unterscheiden Kreditarten und beurteilen sie unter den Aspekten
+der Fristigkeit sowie nach Kostengesichtspunkten.
+Die Schülerinnen und Schüler erläutern die Besonderheiten der Finanzierung in den Einrich-
+tungen des Gesundheits- und Sozialwesens. Sie beschreiben den Zusammenhang zwischen
+medizinischem Fortschritt, Qualitätssicherung und Investitionen.
+Die Schülerinnen und Schüler erläutern den Einfluss der staatlichen Wirtschaftspolitik und
+der Geldpolitik auf Investitionsentscheidungen von Unternehmen sowie auf Konsument-
+scheidungen.
+
+Inhalte
+Eigen- und Fremdfinanzierung
+Liquiditätsgrade
+Leasing
+Kreditkostenvergleiche
+Gemeinnützigkeit
+Förderungsgrundsätze nach KHG/SGB XI
+Ziele der Wirtschaftspolitik
+Qualitatives Wachstum
+Geldpolitische Maßnahmen der EZB
+
+
+
+
+Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen    Seite 23
+Kaufmann/Kauffrau im Gesundheitswesen                                              Anhang
+
+ANHANG
+Mitglieder der Lehrplankommission:
+
+
+Britta Büchter                         Starnberg
+Karla Juegel                           München
+Monika Pfahler                         Starnberg
+Claudia Römer                          ISB München
+Jürgen Schreiner                       Erlangen
+
+
+
+
+Seite 24   Staatsinstitut für Schulpädagogik und Bildungsforschung, Abt. Berufliche Schulen
+

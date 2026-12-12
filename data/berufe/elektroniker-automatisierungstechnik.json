@@ -1,0 +1,2060 @@
+{
+  "id": "elektroniker-automatisierungstechnik",
+  "name": "Elektroniker/-in für Automatisierungstechnik",
+  "berufsfeld": "elektrotechnik",
+  "dauer_monate": 42,
+  "stand": "2026-12-12",
+  "quellen": [
+    {
+      "art": "Lehrplanrichtlinien Bayern",
+      "titel": "Lehrplanrichtlinien für die Berufsschule, Fachklassen Elektroniker/Elektronikerin für Automatisierungstechnik, Jahrgangsstufen 11 bis 13",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2018-10",
+      "gueltig_ab": "Schuljahr 2018/19, beginnend mit Jgst. 11",
+      "url": "https://www.isb.bayern.de",
+      "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für den Ausbildungsberuf Elektroniker für Automatisierungstechnik/Elektronikerin für Automatisierungstechnik",
+      "stand": "Beschluss vom 16.05.2003 in der Fassung vom 23.02.2018",
+      "url": "",
+      "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung in den industriellen Elektroberufen",
+      "stand": "Neufassung vom 28.06.2018, gültig ab 01.08.2018 (Scan im Anhang der LPR)",
+      "url": "",
+      "kuerzel": "AO"
+    }
+  ],
+  "standardberufsbildposition_nachhaltigkeit": false,
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "ausbildungsjahr": "1. Ausbildungsjahr",
+      "hinweis": "Lernfelder 1 bis 4 im gemeinsamen Lehrplan für das Berufsfeld Elektrotechnik."
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "ausbildungsjahr": "2. Ausbildungsjahr"
+    },
+    {
+      "id": "12/13",
+      "name": "Jahrgangsstufe 12/13",
+      "ausbildungsjahr": "3. und 4. Ausbildungsjahr (bis zum 7. Halbjahr)"
+    }
+  ],
+  "faecher": [
+    {
+      "id": "iet",
+      "name": "Installations- und Energietechnik"
+    },
+    {
+      "id": "sgt",
+      "name": "System- und Gerätetechnik"
+    },
+    {
+      "id": "st",
+      "name": "Steuerungstechnik"
+    },
+    {
+      "id": "kat",
+      "name": "Komponenten der Automatisierungstechnik"
+    },
+    {
+      "id": "its",
+      "name": "IT-Systeme"
+    },
+    {
+      "id": "aut",
+      "name": "Automation"
+    }
+  ],
+  "stundentafel": {
+    "fundstelle": "LPR S. 4 und 5",
+    "teilzeit": {
+      "beschreibung": "Einzeltagesunterricht, Wochenstunden (Jgst. 11: 1,5 Tage, Jgst. 12 und 13: 1 Tag); Jgst. 13: 12 Unterrichtstage",
+      "spalten": [
+        "11",
+        "12",
+        "13"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Installations- und Energietechnik",
+          "werte": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "System- und Gerätetechnik",
+          "werte": [
+            1.5,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "Steuerungstechnik",
+          "werte": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "Komponenten der Automatisierungstechnik",
+          "werte": [
+            1.5,
+            4.5,
+            0
+          ]
+        },
+        {
+          "fach": "IT-Systeme",
+          "werte": [
+            2,
+            0.5,
+            0
+          ]
+        },
+        {
+          "fach": "Automation",
+          "werte": [
+            0,
+            1,
+            6
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "block": {
+      "beschreibung": "Blockunterricht, Wochenstunden (Jgst. 11 und 12: je 12 Blockwochen, Jgst. 13: 2 Blockwochen)",
+      "spalten": [
+        "11",
+        "12",
+        "13"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Sport",
+          "werte": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "fach": "Installations- und Energietechnik",
+          "werte": [
+            7,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "System- und Gerätetechnik",
+          "werte": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "Steuerungstechnik",
+          "werte": [
+            7,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "Komponenten der Automatisierungstechnik",
+          "werte": [
+            5,
+            12,
+            12
+          ]
+        },
+        {
+          "fach": "IT-Systeme",
+          "werte": [
+            2,
+            5,
+            5
+          ]
+        },
+        {
+          "fach": "Automation",
+          "werte": [
+            0,
+            9,
+            9
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            2,
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "einleitung": "Elektronikerinnen und Elektroniker für Automatisierungstechnik planen, programmieren, nehmen in Betrieb und halten automatisierte Anlagen in Stand. Dabei beeinflussen sie, wie viel Energie und Material eine Anlage über ihre Nutzungsdauer benötigt und wie sicher Menschen an ihr arbeiten. Der Lehrplan nennt Arbeitssicherheit, Gesundheits- und Umweltschutz als durchgängige Ziele aller Lernfelder, verlangt eine Bewertung der Energieversorgung nach ökologischen Aspekten (LF 5) und eine Beurteilung der eigenen Arbeitsergebnisse unter ökonomischen und ökologischen Aspekten (LF 13). Weitere Ansatzpunkte sind Antriebe mit Drehzahlregelung (LF 8), Datenerfassung und Prozessoptimierung (LF 9 und 11) sowie Recycling bei der Planung (LF 12).",
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Arbeitssicherheit, Gesundheits- und Umweltschutz in allen Lernfeldern",
+      "text": "Kompetenzen in Arbeitssicherheit, Gesundheits- und Umweltschutz sowie Digitalisierung der Arbeit, Datenschutz und Informationssicherheit sind durchgängige Ziele aller Lernfelder.",
+      "zitat": false,
+      "fundstelle": "LPR S. 7, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        8,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte",
+      "text": "Die Schülerinnen und Schüler beachten ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte und minimieren durch geeignete Materialien, verantwortungsbewusstes Handeln und Umweltschutzvorschriften die negativen Auswirkungen des Arbeitsprozesses auf die Umwelt.",
+      "zitat": false,
+      "fundstelle": "LPR S. 8, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        8,
+        12
+      ]
+    },
+    {
+      "stufe": "indirekt",
+      "thema": "Zusammenarbeit mit Menschen aus anderen Kulturkreisen",
+      "text": "Die Schülerinnen und Schüler arbeiten und kommunizieren inner- und außerbetrieblich sowie interdisziplinär mit anderen Personen, auch aus anderen Kulturkreisen, und arbeiten teamorientiert.",
+      "zitat": false,
+      "fundstelle": "LPR S. 8, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        4,
+        10
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Nachhaltigkeit in der Ausbildungsordnung",
+      "text": "Bei der Vermittlung ist der Nachhaltigkeitsaspekt zu berücksichtigen.",
+      "zitat": true,
+      "fundstelle": "AO § 3 Abs. 2",
+      "sdg": [
+        4,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Kernqualifikation Umweltschutz",
+      "text": "Umweltschutz ist eine der gemeinsamen Kernqualifikationen aller industriellen Elektroberufe, die während der gesamten Ausbildung vermittelt werden.",
+      "zitat": false,
+      "fundstelle": "AO § 3 Abs. 2 Nr. 1 b in Verbindung mit § 11 Abs. 1 Nr. 4",
+      "sdg": [
+        12
+      ]
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 5,
+      "titel": "Elektroenergieversorgung und Sicherheit von Betriebsmitteln gewährleisten",
+      "jgst": "11",
+      "fach": "iet",
+      "stunden": 84,
+      "fpl": 24,
+      "fundstelle": "LPR S. 10",
+      "kompetenz": "Energieversorgung für Betriebsmittel und Anlagen planen, Anlagen unter Berücksichtigung von Netzsystemen und Schutzmaßnahmen dimensionieren, Betriebsmittel prüfen, in Betrieb nehmen und Nutzer einweisen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Energieversorgung ökologisch bewerten",
+          "text": "Möglichkeiten der Elektroenergieversorgung werden nach funktionalen, ökonomischen und ökologischen Aspekten analysiert und klassifiziert.",
+          "zitat": false,
+          "fundstelle": "LPR S. 10, Zielformulierung Absatz 1",
+          "sdg": [
+            7,
+            13
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Umweltverträglichkeit",
+          "text": "Umweltverträglichkeit",
+          "zitat": true,
+          "fundstelle": "LPR S. 10, Inhalte",
+          "sdg": [
+            12,
+            13
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Netze und Spannungsebenen",
+          "text": "Spannungsebenen, Wechsel- und Drehstromsystem und Netzsysteme bieten einen Anknüpfungspunkt für die Herkunft der elektrischen Energie und die Veränderung der Netze durch erneuerbare Energien.",
+          "zitat": false,
+          "fundstelle": "LPR S. 10, Inhalte",
+          "sdg": [
+            7,
+            9
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Schutz gegen elektrischen Schlag, Arbeitsschutz und Unfallverhütung",
+          "text": "Die Schülerinnen und Schüler kontrollieren bei Errichtung, Inbetriebnahme und Instandhaltung die Einhaltung von Normen, Vorschriften und Regeln zum Schutz gegen elektrischen Schlag, zum Arbeitsschutz und zur Unfallverhütung.",
+          "zitat": false,
+          "fundstelle": "LPR S. 10, Zielformulierung Absatz 3",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Erzeugungsmix und CO₂-Emissionen je Kilowattstunde",
+          "beschreibung": "Die Klasse vergleicht Kraftwerksarten nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) und berechnet, wie viel CO₂ der Jahresverbrauch einer Maschine aus dem Ausbildungsbetrieb verursacht. Das Ergebnis dient als Bezugsgröße für alle späteren Lernfelder.",
+          "dauer": "4 UE",
+          "baut_auf": [],
+          "sdg": [
+            7,
+            13
+          ],
+          "zu": [
+            "Energieversorgung ökologisch bewerten",
+            "Umweltverträglichkeit"
+          ],
+          "leitfrage": "Wovon hängt ab, wie viel CO₂ der Betrieb einer Maschine verursacht, und wo lässt es sich senken?",
+          "ziele": [
+            "Die Lernenden vergleichen Arten der Elektroenergieerzeugung nach funktionalen (Verfügbarkeit, Regelbarkeit), ökonomischen (Kosten) und ökologischen (Emissionen, Flächen, Rohstoffe) Aspekten.",
+            "Die Lernenden erklären den Emissionsfaktor des Strommix als durchschnittliche CO₂-Emission je Kilowattstunde.",
+            "Die Lernenden berechnen die CO₂-Emissionen, die der Jahresenergiebedarf einer Maschine verursacht."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Erzeugungsarten nach den drei Aspekten des Lehrplans vergleichen.",
+            "Ich kann erklären, was der Emissionsfaktor angibt.",
+            "Ich kann aus dem Energiebedarf die CO₂-Emissionen berechnen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt die Erzeugung in Deutschland an einem Tag mit viel Wind und an einem windstillen Wintertag (Diagramme aus einer öffentlich zugänglichen Quelle, zum Beispiel Energy-Charts oder SMARD). Frage: Hat jede Kilowattstunde dieselbe Klimawirkung?"
+            },
+            {
+              "phase": "Erarbeitung 1",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Expertengruppen erarbeiten je eine Erzeugungsart (Kohle, Erdgas, Wind, Photovoltaik, Wasserkraft und Biomasse) mit einem Informationsblatt: Funktionsprinzip, Regelbarkeit, Kosten, Emissionen, weitere Umweltwirkungen. Im Gruppenpuzzle füllen die Lernenden eine gemeinsame Vergleichstabelle nach den drei Aspekten des Lehrplans."
+            },
+            {
+              "phase": "Erarbeitung 2",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Lehrkraft gibt den aktuellen Emissionsfaktor des Strommix aus einer Veröffentlichung des Umweltbundesamts vor. Die Paare berechnen für eine Maschine aus dem Ausbildungsbetrieb (Leistung und Laufzeit erfragt oder angenommen) den Jahresenergiebedarf und die CO₂-Emissionen und vergleichen mit einem anschaulichen Bezugswert."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 60,
+              "sozialform": "Plenum und Einzelarbeit",
+              "text": "Die Ergebnisse werden verglichen. Die Klasse diskutiert, wodurch sich die Emissionen einer Maschine senken lassen: weniger Energiebedarf (Effizienz) oder emissionsärmere Erzeugung (zum Beispiel eigene PV-Anlage). Jede Person hält den Emissionsfaktor und ihre Rechnung als Bezugsgröße für die folgenden Lernfelder fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung 2",
+            "text": "Drei Paare nennen ihr Ergebnis mit Einheit.",
+            "dann": "Werden g und kg oder kWh und MWh verwechselt, die Rechnung mit Einheiten an der Tafel Schritt für Schritt durchführen."
+          },
+          "ergebnis": "Vergleichstabelle der Erzeugungsarten und CO₂-Bilanz einer Maschine als Bezugsgröße.",
+          "material": {
+            "vorhanden": [
+              "Taschenrechner",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Diagramme der Erzeugung an zwei unterschiedlichen Tagen",
+              "Informationsblätter je Erzeugungsart",
+              "Emissionsfaktor des Strommix aus einer aktuellen Veröffentlichung des Umweltbundesamts",
+              "Kenndaten einer Maschine aus einem Ausbildungsbetrieb"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Elektrische Energie aus der Steckdose ist emissionsfrei.",
+              "klaerung": "Am Ort der Nutzung entstehen keine Emissionen, wohl aber bei der Erzeugung. Wie hoch sie sind, hängt vom Erzeugungsmix ab. Der Emissionsfaktor beschreibt diesen Zusammenhang im Durchschnitt eines Jahres."
+            },
+            {
+              "vorstellung": "Wind- und Photovoltaikanlagen verursachen keinerlei Umweltwirkungen.",
+              "klaerung": "Im Betrieb verursachen sie praktisch keine CO₂-Emissionen. Herstellung, Flächenbedarf und Entsorgung haben aber Umweltwirkungen, die bei einer vollständigen Bewertung berücksichtigt werden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kompressor nimmt 7,5 kW auf und läuft an 250 Tagen jeweils 6 Stunden. Berechnen Sie den Jahresenergiebedarf und die CO₂-Emissionen mit einem Emissionsfaktor von 0,4 kg je kWh (Beispielwert). Nennen Sie zwei Wege, die Emissionen zu senken, und ordnen Sie sie den Aspekten des Lehrplans zu.",
+            "erwartung": "7,5 kW · 6 h · 250 = 11.250 kWh; 11.250 kWh · 0,4 kg/kWh = 4500 kg = 4,5 t CO₂ pro Jahr. Wege: Energiebedarf senken (Leckagen beheben, Druck absenken, Abschaltung im Leerlauf) oder emissionsärmere Energie nutzen (eigene PV-Anlage, Ökostromvertrag mit Nachweis). Zuordnung: ökologisch (Emissionen) und ökonomisch (Kosten), funktional (Druckluft muss weiter verfügbar sein)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden bauen Wissen über Erzeugungsarten und ihre Wirkungen auf und verknüpfen es mit der eigenen Berufspraxis. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Technik, Wirtschaft und Klimawirkung werden gemeinsam betrachtet."
+            }
+          ]
+        },
+        {
+          "titel": "Spannungsebenen und Einspeisung erneuerbarer Energien",
+          "beschreibung": "Die Spannungsebenen werden als Übertragungsweg der elektrischen Energie dargestellt, ergänzt um Einspeisepunkte für Wind und Photovoltaik. Daran lässt sich erläutern, dass Energie in heutigen Netzen in beide Richtungen fließt.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            7
+          ],
+          "zu": [
+            "Netze und Spannungsebenen"
+          ],
+          "leitfrage": "Wie gelangt elektrische Energie aus Wind und Sonne zu den Verbrauchern, und was ändert sich dadurch im Netz?",
+          "ziele": [
+            "Die Lernenden beschreiben die Spannungsebenen (Höchst-, Hoch-, Mittel- und Niederspannung) mit typischen Spannungen und Aufgaben.",
+            "Die Lernenden ordnen Erzeuger (Großkraftwerk, Windpark, PV-Freiflächenanlage, PV-Dachanlage) der Spannungsebene ihrer Einspeisung zu.",
+            "Die Lernenden erläutern, dass Energie in heutigen Verteilnetzen auch von unten nach oben fließt, und nennen Folgen für den Netzbetrieb."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die vier Spannungsebenen mit typischen Spannungen nennen.",
+            "Ich kann begründen, warum für weite Übertragung hohe Spannungen genutzt werden.",
+            "Ich kann erklären, warum ein Ortsnetz an sonnigen Tagen Energie in die höhere Ebene zurückspeisen kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Bild einer PV-Dachanlage und einer Hochspannungsleitung. Frage: Fließt die Energie vom Dach immer nur zum Nachbarn, oder kann sie auch in die Hochspannungsleitung gelangen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ergänzen ein Schema der Spannungsebenen um typische Spannungen, Transformatoren und Verbraucher. Danach tragen sie Einspeisepunkte für Großkraftwerk, Windpark, PV-Freiflächenanlage und PV-Dachanlage ein und markieren die Energieflussrichtung für einen sonnigen Mittag und einen windstillen Abend. Mit P = U · I und P_V = I² · R begründen sie, warum große Leistungen mit hoher Spannung übertragen werden."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 35,
+              "sozialform": "Plenum",
+              "text": "Zwei Schemata werden verglichen. Die Klasse sammelt Folgen der Rückspeisung für das Netz (Spannungshaltung, Netzausbau, Steuerung von Erzeugern und Verbrauchern) und hält fest, wo Elektronikerinnen und Elektroniker für Betriebstechnik damit in Berührung kommen (Einspeiseanlagen im Betrieb, Lastmanagement in LF 9)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jedes Paar zeigt, auf welcher Ebene eine PV-Dachanlage einspeist.",
+            "dann": "Wird die Hochspannung genannt, am Schema den Weg über den Hausanschluss ins Niederspannungsnetz gemeinsam verfolgen."
+          },
+          "ergebnis": "Schema der Spannungsebenen mit Einspeisepunkten und Energieflussrichtungen für zwei Situationen.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Arbeitsblatt mit leerem Schema der Spannungsebenen",
+              "Bilder von Erzeugungsanlagen",
+              "Kurze Situationsbeschreibungen (sonniger Mittag, windstiller Abend)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Elektrische Energie fließt im Netz immer vom Kraftwerk über die Hochspannung zum Haus.",
+              "klaerung": "Das traf auf zentral versorgte Netze zu. Heute speisen viele Anlagen in Mittel- und Niederspannung ein. Übersteigt die Einspeisung im Ortsnetz den Bedarf, fließt Energie über den Transformator in die höhere Ebene."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Leistung von 100 kW soll über eine Leitung mit 0,1 Ω Widerstand übertragen werden, einmal bei 400 V und einmal bei 20 kV. Berechnen Sie vereinfacht (Gleichstromrechnung) die Leitungsverluste in beiden Fällen und erklären Sie das Ergebnis.",
+            "erwartung": "400 V: I = 250 A, P_V = 250² · 0,1 Ω = 6250 W. 20 kV: I = 5 A, P_V = 5² · 0,1 Ω = 2,5 W. Die Verluste steigen mit dem Quadrat der Stromstärke, deshalb wird über weite Strecken mit hoher Spannung übertragen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verknüpfen Netztechnik mit dem Ausbau erneuerbarer Energien. Überprüfbar über Schema und Aufgabe."
+            }
+          ]
+        },
+        {
+          "titel": "Schutzmaßnahmen in einer Werkstattinstallation prüfen",
+          "beschreibung": "Die Klasse prüft die Schutzmaßnahmen einer Werkstatt- oder Modellinstallation und dokumentiert die Ergebnisse in einem Prüfprotokoll. An einem Fallbeispiel, das die Lehrkraft vorgibt, erörtert sie, welche Folgen eine fehlende Prüfung für Beschäftigte und Betrieb haben kann.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Schutz gegen elektrischen Schlag, Arbeitsschutz und Unfallverhütung"
+          ],
+          "leitfrage": "Woran lässt sich erkennen, dass eine elektrische Anlage sicher übergeben werden kann?",
+          "ziele": [
+            "Die Lernenden beschreiben den Ablauf der Prüfung nach DIN VDE 0100-600 (Besichtigen, Erproben, Messen) und begründen die Reihenfolge.",
+            "Die Lernenden prüfen die Schutzmaßnahmen einer Modell- oder Werkstattinstallation unter Aufsicht und dokumentieren die Ergebnisse in einem Prüfprotokoll.",
+            "Die Lernenden bewerten Messergebnisse mit Grenzwerten aus dem Tabellenbuch und entscheiden, ob die Anlage übergeben werden darf.",
+            "Die Lernenden begründen, welche Folgen eine unterlassene Prüfung für Beschäftigte und Betrieb haben kann."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Prüfschritte in der richtigen Reihenfolge nennen und begründen.",
+            "Ich kann ein Prüfprotokoll vollständig ausfüllen.",
+            "Ich kann einen Messwert mit dem Grenzwert vergleichen und daraus eine Entscheidung ableiten.",
+            "Ich kann erklären, warum eine Anlage mit unterbrochenem Schutzleiter nicht übergeben werden darf."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Fallbeispiel der Lehrkraft: Nach dem Umbau einer Werkstatt wird eine Steckdosenleiste an der Werkbank ohne Prüfung wieder in Betrieb genommen. Eine Mitarbeiterin erhält beim Berühren eines Gerätegehäuses einen elektrischen Schlag. Die Lernenden sammeln Vermutungen zur Ursache und zu Fragen, die eine Prüfung hätte beantworten müssen."
+            },
+            {
+              "phase": "Information",
+              "min": 25,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden erarbeiten mit Tabellenbuch und Informationsblatt die Prüfschritte nach DIN VDE 0100-600: Besichtigen, Erproben und Messen (Durchgängigkeit des Schutzleiters, Isolationswiderstand, Schleifenimpedanz beziehungsweise Abschaltbedingung, Fehlerstrom-Schutzeinrichtung mit Auslösestrom und Auslösezeit). Sie notieren zu jeder Messung den Grenzwert aus dem Tabellenbuch."
+            },
+            {
+              "phase": "Planung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen einen Prüfplan für die Modellinstallation: Reihenfolge der Messungen, Messgerät, Messpunkte, Grenzwert. Die Lehrkraft gibt den Prüfplan erst nach Kontrolle für die Durchführung frei."
+            },
+            {
+              "phase": "Durchführung",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen die Modellinstallation unter Aufsicht der Lehrkraft mit dem Installationsprüfgerät und tragen die Messwerte in das Prüfprotokoll ein. An einem Stromkreis hat die Lehrkraft vorab einen Fehler eingebaut (zum Beispiel unterbrochener Schutzleiter an einer Steckdose). Messungen an Netzspannung nur am Modell und nur nach Freigabe."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen ihre Messwerte mit den Grenzwerten, finden den eingebauten Fehler und formulieren eine Entscheidung: Übergabe ja oder nein, Mangel, Maßnahme, erneute Prüfung. Zwei Gruppen stellen ihr Protokoll vor."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Rückkehr zum Fallbeispiel: Die Lernenden ordnen zu, welcher Prüfschritt den Fehler entdeckt hätte. Sie erörtern Folgen für die verletzte Person, für die verantwortliche Elektrofachkraft und für den Betrieb (Ausfall, Haftung, Vertrauen). Abschluss mit der Frage, warum regelmäßige Prüfungen auch nach der Erstprüfung nötig sind (Hinweis auf DGUV Vorschrift 3 und DIN VDE 0105-100)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Die Lehrkraft kontrolliert jeden Prüfplan auf zwei Punkte: Stehen die Messungen am spannungsfreien Stromkreis (Durchgängigkeit des Schutzleiters, Isolationswiderstand) vor den Messungen unter Spannung? Ist jeder Messung ein Grenzwert zugeordnet?",
+            "dann": "Ist die Reihenfolge falsch, begründet das Paar mit dem Informationsblatt, warum ein unterbrochener Schutzleiter vor dem Zuschalten der Spannung erkannt werden muss, und überarbeitet den Plan."
+          },
+          "ergebnis": "Vollständiges Prüfprotokoll der Modellinstallation mit Entscheidung über die Übergabe.",
+          "material": {
+            "vorhanden": [
+              "Modell- oder Werkstattinstallation mit mehreren Stromkreisen und Fehlerstrom-Schutzeinrichtung",
+              "Installationsprüfgeräte nach DIN EN 61557",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Eingebauter Fehler an einem Stromkreis der Modellinstallation",
+              "Informationsblatt zu den Prüfschritten nach DIN VDE 0100-600",
+              "Prüfprotokoll als Vordruck",
+              "Fallbeispiel als kurzer Text"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wenn die Prüftaste des Fehlerstrom-Schutzschalters funktioniert, ist die Anlage sicher.",
+              "klaerung": "Die Prüftaste prüft nur die Mechanik der Schutzeinrichtung. Sie zeigt weder einen unterbrochenen Schutzleiter noch die Auslösezeit bei Fehlerstrom. Ohne Schutzleiter fließt bei einem Körperschluss zunächst kein Fehlerstrom, die Schutzeinrichtung löst erst aus, wenn der Strom über eine Person fließt."
+            },
+            {
+              "vorstellung": "Eine neu errichtete Anlage ist in Ordnung, weil alles neu ist.",
+              "klaerung": "Gerade bei der Errichtung entstehen Fehler wie vertauschte oder nicht angeschlossene Leiter und lose Klemmen. Deshalb schreibt die Norm die Erstprüfung vor der Inbetriebnahme vor."
+            }
+          ],
+          "aufgabe": {
+            "text": "Im Prüfprotokoll einer Werkstattinstallation ist für Steckdose 3 bei der Messung der Durchgängigkeit des Schutzleiters „Messbereich überschritten“ eingetragen. Alle anderen Werte liegen innerhalb der Grenzwerte, die Fehlerstrom-Schutzeinrichtung löst bei der Prüfung ordnungsgemäß aus. Entscheiden Sie, ob die Anlage übergeben werden darf, und begründen Sie Ihre Entscheidung. Nennen Sie die nötigen Maßnahmen.",
+            "erwartung": "Keine Übergabe. Der Schutzleiter an Steckdose 3 ist unterbrochen, ein Körperschluss eines dort angeschlossenen Geräts würde nicht abgeschaltet, das Gehäuse könnte Netzspannung führen. Dass die Fehlerstrom-Schutzeinrichtung auslöst, ersetzt den Schutzleiter nicht. Maßnahmen: Stromkreis freischalten und gegen Wiedereinschalten sichern, Fehler suchen und beheben, Messung wiederholen und protokollieren, erst dann übergeben."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen am Messwert eine Gefahr für Personen und entscheiden begründet über die Übergabe. Überprüfbar über Prüfprotokoll und Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen teilen Messen, Protokollieren und Kontrollieren auf und tragen die Entscheidung gemeinsam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": 6,
+      "titel": "Anlagen analysieren und deren Sicherheit prüfen",
+      "jgst": "11",
+      "fach": "sgt",
+      "stunden": 60,
+      "fpl": 24,
+      "fundstelle": "LPR S. 11",
+      "kompetenz": "Automatisierte Anlagen mit mechanischen, elektrischen, pneumatischen und hydraulischen Komponenten analysieren, Signal-, Energie- und Stoffflüsse untersuchen und Prüfungen unter den Aspekten Betriebssicherheit und Personenschutz durchführen und dokumentieren.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Personenschutz an automatisierten Anlagen",
+          "text": "Die Schülerinnen und Schüler führen Funktionsprüfungen, Sichtprüfungen und Messungen durch, speziell unter den Aspekten Betriebssicherheit und Personenschutz. Inhalte sind unter anderem Vermeidung von unerwartetem Anlauf, Zweihandschaltung, Handlungen im Notfall und berührungslos wirkende Schutzeinrichtungen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 11, Zielformulierung Absatz 3, Inhalte",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Energie- und Stoffflüsse",
+          "text": "Die Untersuchung von Signal-, Energie- und Stoffflüssen der Funktionseinheiten ist ein Anknüpfungspunkt, um Energieverluste in einer Anlage zu erkennen, etwa durch Leckagen in der Pneumatik.",
+          "zitat": false,
+          "fundstelle": "LPR S. 11, Zielformulierung Absatz 2",
+          "sdg": [
+            7,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Schutzeinrichtungen einer automatisierten Anlage prüfen",
+          "beschreibung": "Die Klasse analysiert an einer Übungsanlage Not-Halt, Zweihandschaltung, Schutztür und berührungslos wirkende Schutzeinrichtung, prüft deren Funktion nach einer Prüfanweisung und dokumentiert das Ergebnis. Dazu gehört der Schutz vor unerwartetem Anlauf.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Personenschutz an automatisierten Anlagen"
+          ],
+          "leitfrage": "Woran lässt sich erkennen, dass die Schutzeinrichtungen einer automatisierten Anlage Personen zuverlässig schützen?",
+          "ziele": [
+            "Die Lernenden beschreiben Funktion und Wirkungsweise von Not-Halt, Zweihandschaltung, Schutztür mit Zuhaltung und Lichtvorhang.",
+            "Die Lernenden prüfen Schutzeinrichtungen nach einer Prüfanweisung und dokumentieren das Ergebnis.",
+            "Die Lernenden begründen, warum Redundanz, Diversität und der Schutz vor unerwartetem Anlauf Personen schützen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für jede Schutzeinrichtung die erwartete Reaktion der Anlage angeben.",
+            "Ich kann eine Schutzeinrichtung nach Prüfanweisung prüfen und protokollieren.",
+            "Ich kann den Sicherheitsabstand eines Lichtvorhangs berechnen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Fallbeschreibung der Lehrkraft: An einer Presse war ein Taster der Zweihandschaltung mit Klebeband dauerhaft betätigt, eine Beschäftigte verletzt sich an der Hand. Frage: Warum werden Schutzeinrichtungen umgangen, und wie lässt sich eine Anlage so gestalten, dass das unattraktiv wird?"
+            },
+            {
+              "phase": "Information",
+              "min": 30,
+              "sozialform": "Einzelarbeit",
+              "text": "Mit einem Informationsblatt erarbeiten die Lernenden Not-Halt (Stoppkategorien, Rücksetzen), Zweihandschaltung (Gleichzeitigkeit), Schutztür mit Zuhaltung, Lichtvorhang (Sicherheitsabstand), Redundanz und Diversität sowie den Schutz vor unerwartetem Anlauf."
+            },
+            {
+              "phase": "Prüfung",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen die Schutzeinrichtungen der Übungsanlage nach einer Prüfanweisung: auslösen, Reaktion der Anlage beobachten, rücksetzen, prüfen, dass die Anlage erst nach einem bewussten Startbefehl wieder anläuft. An einem zweikanaligen Not-Halt-Kreis hat die Lehrkraft vorab im spannungsfreien Zustand einen Kanal unterbrochen. Die Gruppen prüfen, ob die Sicherheitsschaltung den Fehler erkennt. Alle Prüfungen nur nach Freigabe."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Prüfprotokolle vor. Rückkehr zum Einstiegsfall: Welche technischen und organisatorischen Maßnahmen hätten den Unfall verhindert (Zweihandschaltung mit Gleichzeitigkeitsüberwachung, Einrichtbetrieb, Unterweisung)? Abschluss: Schutzeinrichtungen schützen die Gesundheit über das ganze Berufsleben."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Prüfung",
+            "text": "Welche Reaktion der Anlage erwartet die Gruppe nach dem Rücksetzen des Not-Halts?",
+            "dann": "Erwarten Gruppen einen selbstständigen Wiederanlauf, gemeinsam klären, dass nach dem Rücksetzen ein bewusster Startbefehl nötig ist."
+          },
+          "ergebnis": "Prüfprotokoll der Schutzeinrichtungen mit Bewertung und Maßnahmen.",
+          "material": {
+            "vorhanden": [
+              "Automatisierte Übungsanlage mit Sicherheitsschaltgerät, Not-Halt, Schutztür und Lichtvorhang",
+              "Pläne der Anlage"
+            ],
+            "vorbereiten": [
+              "Informationsblatt Schutzeinrichtungen",
+              "Prüfanweisung und Prüfprotokoll",
+              "Vorab eingebauter Fehler in einem Kanal des Not-Halt-Kreises"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der Not-Halt ist der normale Ausschalter der Anlage.",
+              "klaerung": "Der Not-Halt ist für Gefahrensituationen bestimmt. Im Betrieb wird die Anlage über die Stopp-Funktion stillgesetzt. Nach dem Rücksetzen des Not-Halts darf die Anlage nicht selbstständig wieder anlaufen."
+            },
+            {
+              "vorstellung": "Eine Schutzeinrichtung, die oft stört, darf überbrückt werden, wenn man aufpasst.",
+              "klaerung": "Überbrückte Schutzeinrichtungen sind eine bekannte Unfallursache. Häufige Störungen sind ein Anlass, die Gestaltung der Anlage oder den Einrichtbetrieb zu verbessern, nicht die Schutzeinrichtung zu umgehen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Lichtvorhang mit einer Auflösung von 30 mm sichert den Zugang zu einer Anlage. Die Gesamtnachlaufzeit (Lichtvorhang, Steuerung, Stillsetzen der Bewegung) beträgt 0,1 s. Berechnen Sie den Mindestabstand nach S = K · T + C mit K = 2000 mm/s und C = 8 · (d − 14 mm). Erläutern Sie, warum die Anlage nach Freigabe des Lichtvorhangs nicht selbstständig wieder anlaufen darf.",
+            "erwartung": "C = 8 · (30 mm − 14 mm) = 128 mm; S = 2000 mm/s · 0,1 s + 128 mm = 328 mm. Nach Freigabe muss ein bewusster Startbefehl erfolgen, weil sich sonst eine Person im Gefahrbereich befinden könnte, die der Lichtvorhang nicht mehr erfasst (Hintertreten). Gute Antworten nennen die Quelle der Formel (Norm, aktuellen Stand prüfen)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen an einer Anlage und beurteilen, ob die Schutzeinrichtungen sie wirksam verringern. Überprüfbar über Prüfprotokoll und Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen prüfen arbeitsteilig, stimmen sich über Freigaben ab und tragen ihre Ergebnisse zusammen."
+            }
+          ]
+        },
+        {
+          "titel": "Druckluftleckagen an einer pneumatischen Anlage ermitteln",
+          "beschreibung": "Die Klasse stellt den Energie- und Stofffluss einer elektropneumatischen Anlage vom Kompressor bis zum Zylinder dar, ortet Leckagen an der Übungsanlage und schätzt die Verluste mit einem Druckabfalltest ab. Leckagen, die sich sicher beheben lassen, behebt sie selbst, die übrigen meldet sie.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            7,
+            12
+          ],
+          "zu": [
+            "Energie- und Stoffflüsse"
+          ],
+          "leitfrage": "Wie viel Energie geht an einer pneumatischen Anlage durch Leckagen verloren, und welche Maßnahmen setzt die Klasse selbst um?",
+          "ziele": [
+            "Die Lernenden stellen den Energie- und Stofffluss einer pneumatischen Funktionseinheit vom Kompressor bis zum Zylinder dar und benennen die Stellen, an denen Verluste entstehen.",
+            "Die Lernenden orten Leckagen und schätzen die Leckagemenge mit einem Druckabfalltest ab.",
+            "Die Lernenden berechnen Energiebedarf und Kosten der Leckagen für ein Jahr und leiten Maßnahmen ab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Weg der Energie von der Steckdose bis zur Kolbenstange beschreiben und Verluste zuordnen.",
+            "Ich kann aus einem Druckabfalltest die Leckagemenge abschätzen.",
+            "Ich kann die jährlichen Kosten einer Leckage begründet berechnen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Übungsanlage steht still, der Kompressor läuft trotzdem in regelmäßigen Abständen an. Frage: Wofür wird hier elektrische Energie aufgewendet, obwohl die Anlage nicht arbeitet? Die Lernenden notieren Vermutungen."
+            },
+            {
+              "phase": "Analyse",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit Pneumatikplan und Technologieschema stellen die Paare den Energie- und Stofffluss dar: elektrische Energie, Verdichtung, Wärme, Aufbereitung, Ventile, Zylinder, mechanische Arbeit. Sie markieren Stellen, an denen Verluste entstehen (Abwärme am Kompressor, Leckagen, Druckabfall, zu hoher Systemdruck)."
+            },
+            {
+              "phase": "Messung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen führen an der Anlage im Stillstand einen Druckabfalltest durch: Kompressor absperren, Druck am Behälter über eine festgelegte Zeit ablesen, Volumen von Behälter und Leitungen abschätzen. Danach orten sie Leckagen mit Lecksuchspray an Verschraubungen, Schläuchen und Wartungseinheit und kennzeichnen sie mit Anhängern. Unter Druck werden keine Verbindungen gelöst, Arbeiten an der Pneumatik nur drucklos und nach Freigabe."
+            },
+            {
+              "phase": "Berechnung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen die Leckagemenge, mit einem spezifischen Energiebedarf der Drucklufterzeugung und einem Arbeitspreis (beides Beispielwerte, von der Lehrkraft vorgegeben) den Energiebedarf und die Kosten der Leckagen pro Jahr."
+            },
+            {
+              "phase": "Wirkung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse behebt Leckagen, die sich im drucklosen Zustand mit dem Werkzeug der Werkstatt sicher beheben lassen. Die übrigen kommen auf eine Mängelliste für die verantwortliche Lehrkraft. Beim nächsten Termin wird der Druckabfalltest wiederholt. Wer möchte, nimmt die Messmethode als Anregung in den Ausbildungsbetrieb mit."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Messung",
+            "text": "Jede Gruppe nennt Druckabfall, Messdauer und angenommenes Volumen.",
+            "dann": "Weichen die Werte stark voneinander ab, gemeinsam die Messbedingungen klären: Ventile in Grundstellung, Kompressor sicher abgesperrt, Volumen der Leitungen berücksichtigt."
+          },
+          "ergebnis": "Energieflussbild, Leckageprotokoll mit gekennzeichneten Stellen und eine Kostenabschätzung für ein Jahr.",
+          "wirkung": {
+            "an": "Klasse selbst, Schulwerkstatt, freiwillig Ausbildungsbetrieb",
+            "text": "Die Klasse behebt einfache Leckagen selbst, meldet die übrigen und zeigt mit der Wiederholungsmessung, was ihre Arbeit bewirkt hat."
+          },
+          "material": {
+            "vorhanden": [
+              "Elektropneumatische Übungsanlage mit Druckbehälter und Manometer",
+              "Lecksuchspray",
+              "Stoppuhr",
+              "Pneumatikplan der Anlage"
+            ],
+            "vorbereiten": [
+              "Kennzeichnungsanhänger",
+              "Vorlage Leckageprotokoll",
+              "Spezifischer Energiebedarf der Drucklufterzeugung und Arbeitspreis als Beispielwerte (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Druckluft kostet nichts, weil sie aus der Umgebungsluft kommt.",
+              "klaerung": "Das Verdichten benötigt elektrische Energie. Ein großer Teil davon wird im Kompressor als Wärme abgegeben. Bezogen auf die nutzbare mechanische Arbeit ist Druckluft deshalb eine aufwendige Energieform."
+            },
+            {
+              "vorstellung": "Eine kleine Leckage ist unbedeutend.",
+              "klaerung": "Leckagen verlieren rund um die Uhr Luft, solange das Netz unter Druck steht, also auch in Pausen und im Stillstand. Viele kleine Leckagen summieren sich über das Jahr zu einem erheblichen Energiebedarf."
+            }
+          ],
+          "aufgabe": {
+            "text": "Druckbehälter und Leitungen einer Anlage haben zusammen 60 l Volumen. Bei abgesperrtem Kompressor fällt der Druck in 2 Minuten von 6 bar auf 5 bar. Die Anlage steht 6000 Stunden im Jahr unter Druck. Der spezifische Energiebedarf der Drucklufterzeugung beträgt 0,12 kWh je m³, der Arbeitspreis 0,25 € je kWh (Beispielwerte). Berechnen Sie die Leckagemenge in l/min, den Energiebedarf und die Kosten der Leckagen pro Jahr. Nennen Sie zwei Maßnahmen.",
+            "erwartung": "Leckagemenge ≈ 60 l · 1 bar / 2 min = 30 l/min (bezogen auf Atmosphärendruck) = 1,8 m³/h. Pro Jahr 1,8 m³/h · 6000 h = 10.800 m³; 10.800 m³ · 0,12 kWh/m³ ≈ 1300 kWh; ≈ 325 €. Maßnahmen: Leckagen regelmäßig suchen und beheben, Anlage außerhalb der Betriebszeit absperren, Systemdruck auf den tatsächlich nötigen Wert absenken. Gute Antworten nennen die Vereinfachungen (gleichbleibende Leckage, Temperatur)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden physikalische Größen, Messung und Kostenrechnung zu einer Bewertung. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden beheben Leckagen selbst und prüfen die Wirkung mit einer Wiederholungsmessung."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 7,
+      "titel": "Steuerungen für Anlagen programmieren und realisieren",
+      "jgst": "11",
+      "fach": "st",
+      "stunden": 84,
+      "fpl": 12,
+      "fundstelle": "LPR S. 12",
+      "kompetenz": "Anlagensteuerungen nach Pflichtenheft planen, normenkonforme Programme mit Verknüpfungs- und Ablaufsteuerungen entwickeln, testen und dokumentieren und die Steuerungen den Betreibern übergeben.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Energiesparfunktionen in Steuerungen",
+          "text": "Die Planung nach Pflichtenheft, Betriebsarten sowie Prozess-Datenerfassung und -speicherung erlauben es, Energiesparfunktionen wie das Abschalten im Leerlauf als Anforderung aufzunehmen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 12, Zielformulierung Absatz 1 und 3, Inhalte",
+          "sdg": [
+            7,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Anlagensicherheit durch Hardware und Programmierung",
+          "text": "Anlagensicherheit durch Hardware und Programmierung",
+          "zitat": true,
+          "fundstelle": "LPR S. 12, Inhalte",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Leerlaufabschaltung in einer Steuerung",
+          "beschreibung": "Eine Übungssteuerung (zum Beispiel ein Förderband) erhält als zusätzliche Kundenanforderung eine Leerlaufabschaltung über Zeitfunktion. Mit dem CO₂-Faktor aus LF 5 schätzt die Klasse die Einsparung pro Jahr ab.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            7,
+            12
+          ],
+          "zu": [
+            "Energiesparfunktionen in Steuerungen",
+            "Anlagensicherheit durch Hardware und Programmierung"
+          ],
+          "leitfrage": "Wie programmiert die Klasse ein Förderband so, dass es im Leerlauf selbstständig abschaltet, und was bewirkt das?",
+          "ziele": [
+            "Die Lernenden formulieren eine zusätzliche Kundenanforderung als eindeutige Schaltbedingung mit Zeitfunktion.",
+            "Die Lernenden ergänzen ein bestehendes Steuerungsprogramm um eine Leerlaufabschaltung, testen und dokumentieren sie.",
+            "Die Lernenden schätzen die Einsparung an Energie und CO₂-Emissionen pro Jahr mit dem Emissionsfaktor aus LF 5 ab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Leerlaufabschaltung als Ablauf mit Sensor, Zeitglied und Aktor beschreiben.",
+            "Ich kann ein vorhandenes Programm erweitern und die Änderung testen.",
+            "Ich kann die Einsparung pro Jahr nachvollziehbar abschätzen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Kundenanforderung: Das Förderband soll abschalten, wenn 60 Sekunden lang kein Werkstück am Einlauf erkannt wurde, und beim nächsten Werkstück wieder anlaufen. Die Lernenden beschreiben, was dazu im Programm ergänzt werden muss."
+            },
+            {
+              "phase": "Planung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen einen Ablauf oder Funktionsplan der Erweiterung (Sensor, Einschaltverzögerung oder Ausschaltverzögerung, Rücksetzbedingungen) und legen Testfälle fest (Werkstück kommt, Pause kürzer und länger als 60 Sekunden, Not-Halt)."
+            },
+            {
+              "phase": "Umsetzung",
+              "min": 75,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare programmieren die Erweiterung an der Übungsanlage oder in der Simulation, testen alle Testfälle und beheben Fehler. Sie dokumentieren die Änderung im Programm (Kommentare) und im Änderungsprotokoll."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit angenommenen Werten (Antriebsleistung, Leerlaufanteil, Betriebstage) berechnen die Paare die Einsparung an Energie pro Jahr und mit dem Emissionsfaktor aus LF 5 die vermiedenen CO₂-Emissionen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Zwei Paare stellen Programm und Rechnung vor. Die Klasse diskutiert, welche Gesichtspunkte gegen eine Abschaltung sprechen können (Anlaufverschleiß, Taktzeit, Sicherheit beim Wiederanlauf). Abschluss: An welchen Anlagen aus dem Berufsalltag wäre eine solche Funktion denkbar? Wer eine Anlage kennt, kann die Idee freiwillig mit den Ausbildenden besprechen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Jedes Paar nennt die Rücksetzbedingung des Zeitglieds.",
+            "dann": "Fehlt die Rücksetzung beim Erkennen eines Werkstücks, gemeinsam ein Zeitdiagramm mit zwei Werkstücken und einer langen Pause zeichnen."
+          },
+          "ergebnis": "Getestete und dokumentierte Programmerweiterung mit Abschätzung der Einsparung.",
+          "material": {
+            "vorhanden": [
+              "Übungsanlage Förderband oder Simulationssoftware",
+              "Programmiersoftware der Schule"
+            ],
+            "vorbereiten": [
+              "Ausgangsprogramm",
+              "Vorlage Änderungsprotokoll",
+              "Annahmen zu Antriebsleistung, Leerlaufanteil und Betriebstagen",
+              "Emissionsfaktor aus LF 5"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Antrieb im Leerlauf nimmt kaum Leistung auf.",
+              "klaerung": "Auch ohne Last treten Reibungs-, Eisen- und Kupferverluste in Motor und Getriebe auf. Bei Förderanlagen mit langen Leerlaufzeiten macht dieser Anteil einen spürbaren Teil des Energiebedarfs aus."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Förderband nimmt im Leerlauf 0,8 kW auf. Es läuft an 230 Tagen 16 Stunden, davon 40 % ohne Werkstück. Durch die Leerlaufabschaltung entfallen drei Viertel dieser Leerlaufzeit. Berechnen Sie die Einsparung an Energie und CO₂ pro Jahr (Emissionsfaktor 0,4 kg je kWh, Beispielwert).",
+            "erwartung": "Leerlaufzeit: 16 h · 0,4 · 230 = 1472 h. Eingesparte Zeit: 0,75 · 1472 h = 1104 h. Energie: 0,8 kW · 1104 h ≈ 883 kWh. CO₂: 883 kWh · 0,4 kg/kWh ≈ 353 kg pro Jahr."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen, programmieren und testen eine Änderung selbstständig."
+            },
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen die Wirkung der Änderung über ein Jahr ab. Überprüfbar über die Aufgabe."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Die Idee zur Leerlaufabschaltung ist gleich wie beim Elektroniker für Betriebstechnik. Die Testfälle mit Not-Halt und Wiederanlauf greifen den Bezug zur Anlagensicherheit auf."
+    },
+    {
+      "nr": 8,
+      "titel": "Antriebssysteme auswählen und integrieren",
+      "jgst": "11",
+      "fach": "kat",
+      "stunden": 60,
+      "fpl": 24,
+      "fundstelle": "LPR S. 13",
+      "kompetenz": "Elektrische und pneumatische Antriebe nach Prozessanforderungen auswählen und auch unter ökonomischen Aspekten bewerten, EMV-gerecht installieren, parametrieren und in Steuerungen und Regelungen integrieren.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Antriebe unter ökonomischen Aspekten bewerten",
+          "text": "Die Schülerinnen und Schüler bewerten die Antriebe hinsichtlich ihrer Eignung, auch unter ökonomischen Aspekten. Daran lassen sich Energiekosten über die Nutzungsdauer und Effizienzklassen anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 13, Zielformulierung Absatz 1",
+          "sdg": [
+            7,
+            9
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Drehzahlregelung und Stromrichter",
+          "text": "Stromrichter und Drehzahlregelung ermöglichen es, die Leistung eines Antriebs an den tatsächlichen Bedarf des Prozesses anzupassen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 13, Inhalte",
+          "sdg": [
+            7,
+            9
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Lebenszykluskosten eines Motors",
+          "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffungskosten gegen Energiekosten und CO₂-Emissionen. Wer möchte, rechnet mit einem Antrieb aus dem eigenen Ausbildungsbetrieb. Am Ende steht eine Kurzbewertung im Format eines betrieblichen Verbesserungsvorschlags, deren Ergebnis offen ist.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            7,
+            9,
+            13
+          ],
+          "zu": [
+            "Antriebe unter ökonomischen Aspekten bewerten"
+          ],
+          "leitfrage": "Welcher Motor ist über die Nutzungsdauer die bessere Wahl, und wie lässt sich das einem Betrieb nachvollziehbar darstellen?",
+          "ziele": [
+            "Die Lernenden ordnen Motoren nach den Effizienzklassen IE1 bis IE4 (IEC 60034-30-1) ein und kennen die Mindestanforderungen der EU-Ökodesign-Verordnung für Elektromotoren in Grundzügen.",
+            "Die Lernenden berechnen aus Wirkungsgrad, Bemessungsleistung und Betriebsstunden die aufgenommene Leistung, den Energiebedarf und die Energiekosten pro Jahr.",
+            "Die Lernenden vergleichen Anschaffungs- und Energiekosten über die Nutzungsdauer und berechnen die Amortisationszeit.",
+            "Die Lernenden formulieren eine begründete Empfehlung für einen Kunden, die Kosten und CO₂-Emissionen berücksichtigt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum ein Motor mit höherem Wirkungsgrad bei gleicher Abgabeleistung weniger Leistung aufnimmt.",
+            "Ich kann Energiekosten pro Jahr und die Amortisationszeit berechnen.",
+            "Ich kann begründen, ab welcher Betriebsdauer sich der effizientere Motor lohnt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Kundenanfrage als Lernsituation: Ein Betrieb ersetzt den Antrieb einer Pumpe (11 kW) und erhält zwei Angebote, einen günstigeren Motor und einen teureren mit höherem Wirkungsgrad. Die Lernenden geben eine spontane Empfehlung ab, die an der Tafel festgehalten wird. Lernende, die freiwillig Daten eines Antriebs aus dem Ausbildungsbetrieb mitgebracht haben (Typenschild und Laufzeit, nach Rücksprache mit den Ausbildenden, ohne Firmennamen), stellen ihn kurz vor und rechnen ab der Erarbeitung mit ihrem Antrieb. Alle anderen rechnen mit dem Musterfall."
+            },
+            {
+              "phase": "Information",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Mit Datenblättern und Informationsblatt erarbeiten die Lernenden die Effizienzklassen IE1 bis IE4, die Bedeutung des Wirkungsgrads und die Mindestanforderungen der EU-Ökodesign-Verordnung (Stand von der Lehrkraft zu prüfen)."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen für beide Motoren bei 4000 Betriebsstunden pro Jahr die aufgenommene Leistung P_auf = P_ab / η, den Energiebedarf, die Energiekosten pro Jahr und die Amortisationszeit des Mehrpreises. Dazu stellen sie die Gesamtkosten über zehn Jahre in einer Tabelle oder einem Diagramm dar."
+            },
+            {
+              "phase": "Vertiefung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen variieren die Betriebsstunden (500, 2000 und 6000 Stunden pro Jahr) und ermitteln, wie sich die Amortisationszeit ändert. Mit einem Emissionsfaktor für den Strommix, den die Lehrkraft aus einer aktuellen Veröffentlichung des Umweltbundesamts vorgibt, berechnen sie die vermiedenen CO₂-Emissionen über zehn Jahre. Vertiefung für schnelle Gruppen: Wann bringt eine Drehzahlregelung mit Frequenzumrichter mehr als ein effizienterer Motor?"
+            },
+            {
+              "phase": "Empfehlung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare verfassen eine Kurzbewertung im Format eines betrieblichen Verbesserungsvorschlags: Ist-Zustand, Vorschlag, Kosten, Amortisation, CO₂, Bedingungen. Bei kurzer Laufzeit darf das Ergebnis auch lauten, dass sich ein Austausch erst beim nächsten Defekt lohnt. Partner prüfen gegenseitig Rechnung und Argumente. Zwei Bewertungen werden vorgestellt und mit der spontanen Empfehlung aus dem Einstieg verglichen. Ob jemand die Bewertung im Betrieb als Anregung einbringt, entscheidet jede Person selbst."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Nach der ersten Rechnung kurze Abfrage: Welche Leistung ist größer, die aufgenommene oder die abgegebene? Um wie viel kW unterscheiden sich die beiden Motoren bei der aufgenommenen Leistung?",
+            "dann": "Wird mit der Bemessungsleistung als aufgenommener Leistung gerechnet, an der Tafel das Leistungsflussbild mit Verlusten skizzieren und P_auf = P_ab / η gemeinsam herleiten."
+          },
+          "ergebnis": "Kostenvergleich über zehn Jahre und eine Kurzbewertung im Format eines Verbesserungsvorschlags.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch",
+              "Taschenrechner oder Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Zwei Datenblätter oder Angebote mit Bemessungsleistung, Wirkungsgrad und Preis",
+              "Informationsblatt zu IE-Klassen und Ökodesign-Anforderungen (Stand prüfen)",
+              "Arbeitspreis für elektrische Energie als Beispielwert",
+              "Emissionsfaktor des Strommix aus einer aktuellen Veröffentlichung des Umweltbundesamts"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der günstigere Motor ist die wirtschaftlichere Wahl.",
+              "klaerung": "Bei langen Laufzeiten übersteigen die Energiekosten eines Jahres oft den Anschaffungspreis des Motors. Über die Nutzungsdauer entscheidet dann der Wirkungsgrad, nicht der Kaufpreis. Bei sehr kurzen Laufzeiten kann der günstigere Motor dagegen vertretbar sein."
+            },
+            {
+              "vorstellung": "Ein Motor mit höherem Wirkungsgrad gibt mehr Leistung ab.",
+              "klaerung": "Beide Motoren haben dieselbe Bemessungsleistung an der Welle. Der effizientere Motor wandelt weniger Energie in Wärme um und nimmt deshalb bei gleicher Abgabeleistung weniger Leistung aus dem Netz auf."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für eine Pumpe stehen zwei Motoren mit 11 kW Bemessungsleistung zur Auswahl: Motor A mit Wirkungsgrad 0,90 für 1.200 € und Motor B mit Wirkungsgrad 0,93 für 1.900 €. Die Pumpe läuft 4000 Stunden pro Jahr bei Bemessungsleistung, der Arbeitspreis beträgt 0,25 € je kWh (Beispielwert). Berechnen Sie für beide Motoren Energiebedarf und Energiekosten pro Jahr, die Amortisationszeit des Mehrpreises und den Vorteil von Motor B über zehn Jahre. Formulieren Sie eine Empfehlung.",
+            "erwartung": "A: P_auf = 11 kW / 0,90 ≈ 12,22 kW, ≈ 48.900 kWh, ≈ 12.220 € pro Jahr. B: P_auf = 11 kW / 0,93 ≈ 11,83 kW, ≈ 47.310 kWh, ≈ 11.830 € pro Jahr. Einsparung ≈ 1.580 kWh und ≈ 390 € pro Jahr. Amortisation: 700 € / 390 € pro Jahr ≈ 1,8 Jahre. Über zehn Jahre ≈ 3.900 € Einsparung, abzüglich Mehrpreis ≈ 3.200 €, dazu ≈ 15.800 kWh weniger Energiebedarf. Empfehlung: Motor B. Gute Antworten nennen die Annahmen (Volllast, gleichbleibender Preis) und die Betriebsdauer als entscheidende Bedingung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden berechnen die Kostenentwicklung über die Nutzungsdauer und beurteilen, wie Betriebsstunden und Wirkungsgrad die Entscheidung verändern. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden formulieren einen Vorschlag so, dass er Entscheidende im Betrieb überzeugen kann, und benennen dabei ehrlich die Bedingungen, unter denen er sich nicht lohnt."
+            }
+          ],
+          "wirkung": {
+            "an": "freiwillig: Ausbildende, betriebliches Vorschlagswesen",
+            "text": "Wer mit einem Antrieb aus dem eigenen Betrieb gerechnet hat, kann die Kurzbewertung dort als Anregung einbringen. Einige Wochen später tauschen sich die Lernenden kurz über Rückmeldungen aus."
+          }
+        },
+        {
+          "titel": "Drehzahlregelung eines Pumpenantriebs parametrieren und bewerten",
+          "beschreibung": "Die Klasse parametriert einen Frequenzumrichter für einen Pumpen- oder Lüfterantrieb, vergleicht die Leistungsaufnahme bei Drosselung und bei Drehzahlregelung und berechnet die Einsparung für ein Betriebsprofil mit dem Emissionsfaktor aus LF 5.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            7,
+            9,
+            13
+          ],
+          "zu": [
+            "Drehzahlregelung und Stromrichter"
+          ],
+          "leitfrage": "Wie parametriert die Klasse einen Umrichter so, dass ein Pumpenantrieb nur die Leistung aufnimmt, die der Prozess braucht?",
+          "ziele": [
+            "Die Lernenden parametrieren einen Frequenzumrichter für einen Antrieb mit quadratischem Lastmoment nach Handbuch, auch in englischer Sprache.",
+            "Die Lernenden messen die Leistungsaufnahme bei Drosselung und bei Drehzahlregelung und vergleichen sie mit den Proportionalitätsgesetzen.",
+            "Die Lernenden berechnen Energie- und Kosteneinsparung sowie vermiedene CO₂-Emissionen für ein Betriebsprofil."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die wichtigsten Parameter eines Umrichters für eine Pumpe einstellen und begründen.",
+            "Ich kann erklären, warum die Leistung bei Strömungsmaschinen mit der Drehzahl stark sinkt.",
+            "Ich kann die Einsparung einer Drehzahlregelung für ein Betriebsprofil berechnen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Eine Pumpe fördert in einen Behälter, der Durchfluss wird mit einem Drosselventil eingestellt. Frage: Wo bleibt die Energie, wenn das Ventil halb geschlossen ist? Die Lernenden stellen eine Vermutung zur Leistungsaufnahme auf."
+            },
+            {
+              "phase": "Information",
+              "min": 30,
+              "sozialform": "Einzelarbeit",
+              "text": "Mit Handbuch (auch englischsprachig) und Informationsblatt erarbeiten die Lernenden Aufbau und Funktion des Umrichters, die Kennlinie für quadratisches Lastmoment, die Proportionalitätsgesetze für Strömungsmaschinen und die Energiesparfunktionen des Umrichters (zum Beispiel Flussoptimierung, Schlafmodus)."
+            },
+            {
+              "phase": "Parametrierung",
+              "min": 75,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare parametrieren den Umrichter am Versuchsstand (Motordaten, Rampen, Kennlinie, Sollwertvorgabe über Analogeingang oder Bus), nehmen ihn unter Aufsicht in Betrieb und messen die Wirkleistung am Netzeingang bei 100 %, 80 % und 60 % Förderstrom, einmal mit Drosselung, einmal mit Drehzahlregelung. Ohne Versuchsstand werten sie bereitgestellte Messreihen aus."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen stellen beide Messreihen in einem Diagramm dar, vergleichen sie mit der Rechnung nach den Proportionalitätsgesetzen und berechnen für ein Betriebsprofil die Einsparung an Energie, Kosten und CO₂ mit dem Emissionsfaktor aus LF 5."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält fest, wann eine Drehzahlregelung sinnvoll ist (Teillastbetrieb, Strömungsmaschinen) und was zu beachten ist: Verluste des Umrichters, EMV-gerechte Installation, Oberschwingungen, Kosten."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Auswertung",
+            "text": "Auf welchen Anteil sinkt rechnerisch die Leistung bei 80 % Drehzahl?",
+            "dann": "Rechnerisch 0,8³ ≈ 0,51. Liegt die Messung deutlich darüber, gemeinsam Umrichterverluste, statischen Druckanteil und Messgenauigkeit besprechen."
+          },
+          "ergebnis": "Parametrierter Antrieb, Diagramm beider Messreihen und Abschätzung der Einsparung für ein Betriebsprofil.",
+          "material": {
+            "vorhanden": [
+              "Versuchsstand mit Frequenzumrichter und Pumpe oder Lüfter",
+              "Leistungsmessgerät",
+              "Handbuch des Umrichters",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Informationsblatt Proportionalitätsgesetze",
+              "Messreihen als Ersatz ohne Versuchsstand",
+              "Betriebsprofil",
+              "Arbeitspreis und Emissionsfaktor aus LF 5 (Beispielwerte, aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Halbe Drehzahl bedeutet halbe Leistung.",
+              "klaerung": "Bei Strömungsmaschinen ohne statischen Druckanteil sinkt die Leistung ungefähr mit der dritten Potenz der Drehzahl. Bei halber Drehzahl ist sie also deutlich kleiner als die Hälfte. Ein hoher statischer Druckanteil verringert die Einsparung."
+            },
+            {
+              "vorstellung": "Ein Umrichter spart immer Energie.",
+              "klaerung": "Der Umrichter hat eigene Verluste. Bei einem Antrieb, der fast nur mit voller Drehzahl läuft, kann die Gesamtbilanz ohne Umrichter günstiger sein. Entscheidend ist das Betriebsprofil."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Pumpenantrieb nimmt bei voller Drehzahl 7,5 kW auf und läuft 3000 Stunden im Jahr bei 70 % Förderstrom. Mit Drosselung nimmt er dabei 6,8 kW auf. Berechnen Sie die Leistungsaufnahme mit Drehzahlregelung nach den Proportionalitätsgesetzen (zuzüglich 5 % Umrichterverluste), die Einsparung an Energie und Kosten pro Jahr (0,25 € je kWh) und die vermiedenen CO₂-Emissionen (0,4 kg je kWh, Beispielwerte).",
+            "erwartung": "7,5 kW · 0,7³ ≈ 2,57 kW; mit 5 % Verlusten ≈ 2,7 kW. Einsparung ≈ 4,1 kW · 3000 h ≈ 12.300 kWh; ≈ 3075 € pro Jahr; ≈ 4,9 t CO₂. Gute Antworten nennen die Annahmen (kein statischer Druckanteil, konstanter Wirkungsgrad) und schätzen ab, wie sich ein statischer Anteil auswirkt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen mit Messung und Rechnung, wie sich eine technische Entscheidung über Jahre auf Energiebedarf und Kosten auswirkt. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Strömungsmechanik, Antriebstechnik und Wirtschaftlichkeit."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Der Plan nennt nur ökonomische Aspekte, deshalb ist die Bewertung der Antriebe als indirekt eingestuft."
+    },
+    {
+      "nr": 9,
+      "teil": 1,
+      "titel": "Steuerungssysteme und Kommunikationssysteme integrieren",
+      "jgst": "11",
+      "fach": "its",
+      "stunden": 24,
+      "fpl": null,
+      "fundstelle": "LPR S. 14",
+      "kompetenz": "Steuerungssysteme über Kommunikationssysteme mit informationstechnischen Systemen vernetzen, den Datenaustausch analysieren, Anwendersoftware unter Berücksichtigung der Betriebs- und Anlagensicherheit konfigurieren und dokumentieren.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Messdatenpräsentation und Mensch-Maschine-Interface",
+          "text": "Tabellarische und grafische Messdatenpräsentation sowie das Mensch-Maschine-Interface sind Anknüpfungspunkte, um Energiedaten einer Anlage zu erfassen und für Bedienende sichtbar zu machen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 14, Inhalte",
+          "sdg": [
+            9,
+            12
+          ]
+        }
+      ],
+      "ideen": [],
+      "hinweis": "Zielformulierung und Inhalte sind in beiden Teilen gleich. Die Unterrichtsidee steht bei Teil 2."
+    },
+    {
+      "nr": 10,
+      "titel": "Automatisierungssysteme in Betrieb nehmen und übergeben",
+      "jgst": "12/13",
+      "fach": "kat",
+      "stunden": 98,
+      "fpl": 28,
+      "fundstelle": "LPR S. 15",
+      "kompetenz": "Inbetriebnahmeverfahren analysieren und festlegen, Komponenten zu Automatisierungssystemen verknüpfen und in Betrieb nehmen, Sicherheitseinrichtungen prüfen und einstellen, Anlagen nach Qualitätsmerkmalen prüfen, dokumentieren und übergeben.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Sicherheitseinrichtungen und Arbeitsschutz bei der Inbetriebnahme",
+          "text": "Die Schülerinnen und Schüler prüfen, justieren und stellen Sicherheitseinrichtungen ein. Sie beachten dabei die Betriebssicherheit sowie die Vorschriften des Gesundheits- und Arbeitsschutzes.",
+          "zitat": false,
+          "fundstelle": "LPR S. 15, Zielformulierung Absatz 4",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Umrichter- und Reglerparametrierung",
+          "text": "Die Parametrierung von Umrichtern und Reglern bei der Inbetriebnahme ist ein Anknüpfungspunkt, um Energiesparfunktionen einzustellen und Betreiber in einen sparsamen Betrieb einzuweisen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 15, Inhalte",
+          "sdg": [
+            7
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Inbetriebnahme mit Prüfung der Sicherheits- und Energiefunktionen",
+          "beschreibung": "Bei der Inbetriebnahme einer Übungsanlage oder in einer virtuellen Inbetriebnahme ergänzt die Klasse das Inbetriebnahmeprotokoll um zwei Teile: die Prüfung der Sicherheitseinrichtungen und die Kontrolle der Energiefunktionen (Umrichterparameter, Bereitschaftsbetrieb, Leerlaufabschaltung). Die Nutzereinweisung enthält Hinweise zum sicheren und energiesparenden Betrieb.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            6,
+            7
+          ],
+          "sdg": [
+            3,
+            7,
+            8
+          ],
+          "zu": [
+            "Sicherheitseinrichtungen und Arbeitsschutz bei der Inbetriebnahme",
+            "Umrichter- und Reglerparametrierung"
+          ],
+          "leitfrage": "Wie übergibt die Klasse eine Anlage so, dass sie sicher läuft und im Betrieb keine Energie verschwendet?",
+          "ziele": [
+            "Die Lernenden legen die Vorgehensweise einer Inbetriebnahme fest und begründen die Reihenfolge der Prüfschritte.",
+            "Die Lernenden prüfen und dokumentieren Sicherheitseinrichtungen und Energiefunktionen in einem Inbetriebnahmeprotokoll.",
+            "Die Lernenden weisen Betreiber in den sicheren und energiesparenden Betrieb ein."
+          ],
+          "erfolgskriterien": [
+            "Ich kann begründen, welche Prüfungen vor dem Automatikbetrieb abgeschlossen sein müssen.",
+            "Ich kann Prüfpunkte mit Kriterium in ein Inbetriebnahmeprotokoll aufnehmen.",
+            "Ich kann Betreibern in wenigen Sätzen erklären, wie die Anlage sicher und sparsam betrieben wird."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Übergabeprotokolle werden gezeigt, eines enthält weder Prüfung der Sicherheitseinrichtungen noch Angaben zu Energiefunktionen. Frage: Welche Folgen kann das für Beschäftigte und Betreiber haben?"
+            },
+            {
+              "phase": "Planung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen legen Reihenfolge, Verantwortlichkeiten und Zeitbedarf der Inbetriebnahme fest. Sie erstellen einen Sicherheitsteil (Not-Halt, Schutztür, Wiederanlauf, Sicherheitsabstände, vgl. LF 6) und einen Energieteil (Rampen, Energiesparfunktionen des Umrichters, Leerlaufabschaltung aus LF 7, Bereitschaftsbetrieb) mit Prüfkriterien."
+            },
+            {
+              "phase": "Inbetriebnahme",
+              "min": 75,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen nehmen die Übungsanlage in Betrieb oder führen eine virtuelle Inbetriebnahme mit einer Simulation durch. Sie arbeiten das Protokoll ab, ändern Parameter, wo nötig, und dokumentieren Messwerte und Einstellungen. Sicherheitsprüfungen nur nach Freigabe durch die Lehrkraft."
+            },
+            {
+              "phase": "Übergabe",
+              "min": 50,
+              "sozialform": "Rollenspiel",
+              "text": "Je eine Gruppe übergibt die Anlage an eine andere Gruppe als Betreiber: Nutzereinweisung mit sicherem Bedienen und Hinweisen zum energiesparenden Betrieb, Fragen der Betreiber, Unterschrift unter das Protokoll. Eine Beobachtungsperson achtet auf Vollständigkeit und Verständlichkeit. Abschluss: Bedeutung von Protokoll und Einweisung für Gewährleistung und Kundenbeziehung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Welche Prüfung muss vor dem ersten Automatikbetrieb abgeschlossen sein, und warum?",
+            "dann": "Gemeinsam begründen, dass die Sicherheitsfunktionen vor dem Automatikbetrieb geprüft sein müssen, und die Reihenfolge an der Tafel festhalten."
+          },
+          "ergebnis": "Inbetriebnahmeprotokoll mit Sicherheits- und Energieteil und eine Nutzereinweisung.",
+          "material": {
+            "vorhanden": [
+              "Automatisierte Übungsanlage oder Simulationsmodell",
+              "Handbücher von Steuerung und Umrichter"
+            ],
+            "vorbereiten": [
+              "Zwei Beispielprotokolle für den Einstieg",
+              "Vorlage Inbetriebnahmeprotokoll",
+              "Beobachtungsbogen für die Übergabe"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Energiefunktionen kann der Betreiber später selbst einstellen.",
+              "klaerung": "Was bei der Übergabe weder eingestellt noch erklärt wird, bleibt im Betrieb leicht unverändert. Die Inbetriebnahme ist der Zeitpunkt, an dem Fachkräfte die Einstellungen am wirksamsten festlegen."
+            },
+            {
+              "vorstellung": "Wenn die Anlage läuft, ist die Inbetriebnahme abgeschlossen.",
+              "klaerung": "Zur Inbetriebnahme gehören die Prüfung der Sicherheitseinrichtungen, das Protokoll und die Einweisung. Erst damit ist die Anlage sicher übergeben."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie für eine Förderanlage mit Umrichterantrieb fünf Prüfpunkte des Inbetriebnahmeprotokolls, davon drei zur Sicherheit und zwei zur Energie, jeweils mit Prüfkriterium. Formulieren Sie außerdem zwei Sätze der Nutzereinweisung zum energiesparenden Betrieb.",
+            "erwartung": "Sicherheit: Not-Halt löst aus und setzt alle Antriebe still, Wiederanlauf nur nach Startbefehl; Schutztür verhindert Bewegung bei geöffneter Tür; Lichtvorhang mit berechnetem Mindestabstand montiert. Energie: Leerlaufabschaltung nach festgelegter Zeit ohne Werkstück aktiv; Energiesparfunktion des Umrichters aktiviert oder begründet deaktiviert; Leistungsaufnahme im Stillstand gemessen. Einweisung zum Beispiel: Bei längeren Pausen die Anlage über die Taste Bereitschaft in den Sparbetrieb schalten. Die Leerlaufabschaltung nicht deaktivieren, sie startet die Anlage beim nächsten Werkstück automatisch."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Risiken bei der Inbetriebnahme und legen Prüfschritte fest, die sie beherrschbar machen. Überprüfbar über Protokoll und Aufgabe."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erklären Betreibern, wie sie die Anlage sicher und sparsam nutzen."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 11,
+      "titel": "Automatisierungssysteme in Stand halten und optimieren",
+      "jgst": "12/13",
+      "fach": "kat",
+      "stunden": 70,
+      "fpl": 28,
+      "fundstelle": "LPR S. 16",
+      "kompetenz": "Vorbeugende und vorausschauende Instandhaltung planen und durchführen, Fehler mit Diagnosesystemen eingrenzen, Systemparameter zur Optimierung ändern, Fehler- und Schwachstellenanalysen statistisch auswerten und Kosten vorab abschätzen.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Abnutzungsvorrat und vorausschauende Instandhaltung",
+          "text": "Vorausschauende Instandhaltung und die Nutzung des Abnutzungsvorrats sind Anknüpfungspunkte, um Komponenten so lange wie sicher möglich zu nutzen und Ersatzteile und Abfall zu sparen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16, Zielformulierung Absatz 2, Inhalte",
+          "sdg": [
+            9,
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Prozessoptimierung mit Prozessdaten",
+          "text": "Prozessoptimierung sowie Datenerfassung, -analyse und -verarbeitung lassen sich mit dem Ziel verbinden, den Energieeinsatz einer Anlage zu senken.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16, Zielformulierung Absatz 4, Inhalte",
+          "sdg": [
+            9,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Vorausschauende Instandhaltung mit Zustandsdaten",
+          "beschreibung": "Die Klasse wertet Zustandsdaten einer Komponente aus (zum Beispiel Schwingung eines Lagers oder Stromaufnahme eines Antriebs), legt Warn- und Eingriffsgrenzen fest und vergleicht den Austausch nach festem Intervall mit einem zustandsorientierten Austausch nach Ersatzteilbedarf, Ausfallrisiko und Kosten.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            9
+          ],
+          "sdg": [
+            9,
+            12
+          ],
+          "zu": [
+            "Abnutzungsvorrat und vorausschauende Instandhaltung"
+          ],
+          "leitfrage": "Wie lässt sich der Abnutzungsvorrat einer Komponente mit Zustandsdaten nutzen, ohne die Anlagenverfügbarkeit zu gefährden?",
+          "ziele": [
+            "Die Lernenden werten Zustandsdaten statistisch aus und legen Warn- und Eingriffsgrenzen fest.",
+            "Die Lernenden vergleichen Intervallaustausch und zustandsorientierten Austausch nach Ersatzteilbedarf, Ausfallrisiko und Kosten.",
+            "Die Lernenden formulieren eine begründete Empfehlung mit den Bedingungen, unter denen sie gilt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann einen Trend in Zustandsdaten erkennen und eine Eingriffsgrenze begründen.",
+            "Ich kann die Kosten zweier Instandhaltungsstrategien vorab abschätzen.",
+            "Ich kann erklären, wann ein fester Intervalltausch trotzdem richtig ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Fotos von drei Lagern aus einem Intervalltausch, zwei davon kaum abgenutzt. Frage: Was wurde hier ungenutzt entsorgt, und was wäre das Risiko gewesen, sie weiterlaufen zu lassen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare werten einen Datensatz in einer Tabellenkalkulation aus (zum Beispiel Schwingungswerte eines Lagers über mehrere Wochen): Mittelwert, Streuung, gleitender Mittelwert, Trend. Sie legen Warn- und Eingriffsgrenze fest und schätzen ab, wann ein Austausch geplant werden sollte."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Für eine Anlage mit 20 gleichartigen Lagern vergleichen die Gruppen den jährlichen Intervalltausch mit einem zustandsorientierten Austausch: Ersatzteilverbrauch, Arbeitszeit, Kosten der Messtechnik, geplante und ungeplante Stillstände, Sicherheit. Sie erstellen eine Vorabschätzung der Kosten."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Empfehlung vor. Die Klasse hält fest, unter welchen Bedingungen die zustandsorientierte Instandhaltung Ersatzteile und Abfall spart und wann ein fester Intervalltausch richtig bleibt (sicherheitsrelevante Teile, fehlende Messmöglichkeit)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Ab welcher Woche überschreitet der Trend die Warngrenze?",
+            "dann": "Streuen die Antworten stark, gemeinsam einen gleitenden Mittelwert bilden und erneut ablesen."
+          },
+          "ergebnis": "Auswertung der Zustandsdaten mit Grenzwerten, Kostenvergleich zweier Strategien und eine begründete Empfehlung.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Datensatz mit Zustandsdaten über mehrere Wochen",
+              "Fotos abgenutzter und neuwertiger Lager",
+              "Beispielkosten für Ersatzteile, Arbeitszeit und Messtechnik"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Tausch nach festem Intervall ist immer die sicherste und damit beste Lösung.",
+              "klaerung": "Auch neue Teile können früh ausfallen, etwa durch Montagefehler. Ein fester Intervalltausch verbraucht Abnutzungsvorrat und Ersatzteile. Für sicherheitsrelevante Teile oder ohne verlässliche Messung kann er trotzdem die richtige Wahl sein."
+            },
+            {
+              "vorstellung": "Zustandsüberwachung lohnt sich bei jeder Komponente.",
+              "klaerung": "Messtechnik, Datenpflege und Auswertung kosten Geld und Zeit. Sie lohnen sich vor allem bei teuren oder ausfallkritischen Komponenten."
+            }
+          ],
+          "aufgabe": {
+            "text": "An einer Anlage werden 20 Lager bisher einmal im Jahr getauscht (Teil 80 €, Arbeitszeit 1 Stunde zu 60 €). Bei zustandsorientierter Instandhaltung müssten im Mittel 6 Lager im Jahr getauscht werden, die Messtechnik kostet 1200 € im Jahr (Beispielwerte). Berechnen Sie die Kosten beider Strategien und die Zahl der eingesparten Lager. Nennen Sie zwei Bedingungen für Ihre Empfehlung.",
+            "erwartung": "Intervall: 20 · (80 € + 60 €) = 2800 €. Zustandsorientiert: 6 · 140 € + 1200 € = 2040 €. Ersparnis 760 € und 14 Lager pro Jahr. Bedingungen: verlässliche Messung und Auswertung, planbarer Stillstand für den Tausch, kein sicherheitsrelevantes Bauteil."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen aus Daten die weitere Entwicklung ab und beurteilen die Folgen für Kosten und Ressourcen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Ausfallrisiko und Ressourcenverbrauch gegeneinander ab."
+            }
+          ]
+        },
+        {
+          "titel": "Kontinuierliche Verbesserung mit Energiekennzahl",
+          "beschreibung": "Für eine automatisierte Anlage legt die Klasse eine Kennzahl fest (zum Beispiel kWh pro gefertigtem Teil), sammelt Verbesserungsvorschläge und bewertet sie nach Aufwand und Wirkung.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            7,
+            10
+          ],
+          "sdg": [
+            9,
+            12
+          ],
+          "zu": [
+            "Prozessoptimierung mit Prozessdaten"
+          ],
+          "leitfrage": "Wie lässt sich der Energieeinsatz einer automatisierten Anlage messen und gemeinsam mit den Beschäftigten schrittweise verbessern?",
+          "ziele": [
+            "Die Lernenden legen für eine automatisierte Anlage eine aussagekräftige Energiekennzahl fest (zum Beispiel kWh je gefertigtem Teil) und begründen die Bezugsgröße.",
+            "Die Lernenden sammeln Verbesserungsvorschläge und bewerten sie nach Aufwand und Wirkung.",
+            "Die Lernenden planen einen Verbesserungszyklus nach PDCA (planen, umsetzen, überprüfen, handeln) mit Kennzahl als Erfolgsmaßstab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Energiekennzahl bilden und erklären, warum eine Bezugsgröße nötig ist.",
+            "Ich kann Vorschläge in einer Aufwand-Wirkung-Matrix einordnen.",
+            "Ich kann einen PDCA-Zyklus für eine Maßnahme beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Monatswerte des Energiebedarfs einer Anlage werden gezeigt, der zweite ist höher. Frage: Ist die Anlage schlechter geworden? Die Klasse erkennt, dass ohne Bezug zur Produktionsmenge keine Aussage möglich ist."
+            },
+            {
+              "phase": "Erarbeitung 1",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit Betriebsdaten einer Übungsanlage oder eines Betriebs (Energie, Stückzahl, Laufzeit, Leerlaufzeit) bilden die Paare mögliche Kennzahlen, berechnen sie für mehrere Wochen und wählen die aussagekräftigste. Sie nutzen dazu auch die Energiedaten aus dem Umrichter und die Leerlaufabschaltung aus LF 7."
+            },
+            {
+              "phase": "Erarbeitung 2",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln Verbesserungsvorschläge (Leerlauf, Druckluft, Antriebe, Beleuchtung, Programmabläufe), schätzen Aufwand und Wirkung auf die Kennzahl ab und ordnen sie in einer Aufwand-Wirkung-Matrix. Für den besten Vorschlag planen sie einen PDCA-Zyklus."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 70,
+              "sozialform": "Plenum und Einzelarbeit",
+              "text": "Die Gruppen präsentieren Matrix und PDCA-Plan. Die Klasse diskutiert, wie Beschäftigte in den Verbesserungsprozess einbezogen werden können. Jede Person hält in einem Kurzbericht Kennzahl, ausgewählte Maßnahme und Erfolgskontrolle fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung 1",
+            "text": "Jedes Paar nennt seine Kennzahl mit Einheit und den Wert für zwei Wochen.",
+            "dann": "Werden absolute Energiewerte statt Kennzahlen verglichen, am Einstiegsbeispiel gemeinsam die Kennzahl je Stück berechnen."
+          },
+          "ergebnis": "Energiekennzahl mit Zeitreihe, Aufwand-Wirkung-Matrix und PDCA-Plan für eine Maßnahme.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation",
+              "Ergebnisse aus LF 7 und den Energiedaten des Umrichters"
+            ],
+            "vorbereiten": [
+              "Betriebsdaten einer Anlage über mehrere Wochen (anonymisiert oder Beispieldaten)",
+              "Vorlage Aufwand-Wirkung-Matrix",
+              "Vorlage PDCA-Plan"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wenn der Energiebedarf steigt, wurde ineffizienter gearbeitet.",
+              "klaerung": "Steigt die Produktionsmenge, steigt meist auch der Energiebedarf. Erst die Kennzahl, also der Energiebedarf je Stück oder je Betriebsstunde, zeigt, ob die Anlage effizienter oder weniger effizient arbeitet."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Anlage benötigte im März 18.400 kWh für 46.000 Teile, im April 19.800 kWh für 55.000 Teile. Berechnen Sie die Energiekennzahl für beide Monate, beurteilen Sie die Entwicklung und schlagen Sie eine Maßnahme mit Erfolgskontrolle vor.",
+            "erwartung": "März: 0,40 kWh je Teil. April: 0,36 kWh je Teil. Die Anlage arbeitet effizienter, obwohl der absolute Bedarf gestiegen ist (zum Beispiel weniger Leerlauf durch höhere Auslastung). Maßnahme mit Kennzahl als Ziel und Zeitpunkt der Überprüfung, zum Beispiel Leerlaufabschaltung, Ziel unter 0,34 kWh je Teil nach zwei Monaten."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden analysieren Entwicklungen mit Kennzahlen und beurteilen Maßnahmen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppe sammelt und bewertet Vorschläge gemeinsam."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 9,
+      "teil": 2,
+      "titel": "Steuerungssysteme und Kommunikationssysteme integrieren",
+      "jgst": "12/13",
+      "fach": "its",
+      "stunden": 70,
+      "fpl": null,
+      "fundstelle": "LPR S. 17",
+      "kompetenz": "Steuerungssysteme über Kommunikationssysteme mit informationstechnischen Systemen vernetzen, den Datenaustausch analysieren, Anwendersoftware unter Berücksichtigung der Betriebs- und Anlagensicherheit konfigurieren und dokumentieren.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Messdatenpräsentation und Mensch-Maschine-Interface",
+          "text": "Tabellarische und grafische Messdatenpräsentation sowie das Mensch-Maschine-Interface sind Anknüpfungspunkte, um Energiedaten einer Anlage zu erfassen und für Bedienende sichtbar zu machen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 17, Inhalte",
+          "sdg": [
+            9,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Energiemonitoring über ein Kommunikationssystem",
+          "beschreibung": "Die Klasse bindet ein Energiemessgerät oder den Umrichter aus LF 8 über ein Bussystem an die Steuerung und ein übergeordnetes System an, bildet Kennwerte und gestaltet eine Bedienoberfläche mit Energieanzeige. Dabei wendet sie die informationstechnischen Schutzziele auf die Energiedaten an.",
+          "dauer": "6 UE",
+          "baut_auf": [
+            8
+          ],
+          "sdg": [
+            7,
+            9,
+            12
+          ],
+          "zu": [
+            "Messdatenpräsentation und Mensch-Maschine-Interface"
+          ],
+          "leitfrage": "Wie gelangen Energiedaten einer Anlage in ein übergeordnetes System, und wie stellt die Klasse sie so dar, dass Bedienende damit Energie sparen können?",
+          "ziele": [
+            "Die Lernenden planen den Datenaustausch zwischen Messgerät oder Umrichter, Steuerung und übergeordnetem System (Datenpunkte, Protokoll, Adressierung, Datenformat).",
+            "Die Lernenden lesen Energiedaten ein, skalieren sie, bilden eine Kennzahl und stellen sie in einer Bedienoberfläche tabellarisch und grafisch dar.",
+            "Die Lernenden wenden die Schutzziele Verfügbarkeit, Integrität, Vertraulichkeit und Authentizität auf Energiedaten an."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Rohwerte aus einem Bussystem richtig skalieren und auf Plausibilität prüfen.",
+            "Ich kann eine Energiekennzahl berechnen und verständlich darstellen.",
+            "Ich kann begründen, wer Energiedaten lesen und ändern darf."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Zwei gleichartige Anlagen fertigen gleich viele Teile, der Energiebedarf ist unbekannt. Frage: Welche Daten wären nötig, um zu entscheiden, welche Anlage sparsamer arbeitet, und wo sollen sie angezeigt werden?"
+            },
+            {
+              "phase": "Planung",
+              "min": 50,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare legen die Datenpunkte fest (Wirkleistung, Energiezähler, Betriebszustand, Stückzahl), wählen den Kommunikationsweg nach Handbuch (zum Beispiel Modbus TCP, PROFINET oder OPC UA), planen Adressierung, Abtastrate und Datenformat und skizzieren die Bedienoberfläche."
+            },
+            {
+              "phase": "Umsetzung",
+              "min": 120,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare konfigurieren die Kommunikation, lesen die Werte zyklisch ein, skalieren sie, bilden Tageszähler und eine Kennzahl (zum Beispiel kWh je Teil) und erstellen eine Bedienseite mit aktueller Leistung, Trend und Kennzahl. Sie testen mit realen oder simulierten Werten."
+            },
+            {
+              "phase": "Schutzziele",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen wenden die vier Schutzziele auf ihre Lösung an: Was passiert, wenn Daten fehlen oder verfälscht sind? Wer darf Werte lesen oder Zähler zurücksetzen? Lassen sich aus den Daten Rückschlüsse auf Arbeitszeiten oder Leistung einzelner Beschäftigter ziehen? Sie legen Maßnahmen fest (Benutzerrollen, Schreibschutz, Netzsegmentierung)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 40,
+              "sozialform": "Plenum",
+              "text": "Die Paare stellen ihre Bedienseiten vor. Die Klasse bewertet Verständlichkeit und Aussagekraft und hält Gestaltungsregeln für Energieanzeigen fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Umsetzung",
+            "text": "Welcher Rohwert kommt an, und welcher Faktor führt zur Leistung in kW?",
+            "dann": "Bei unplausiblen Werten gemeinsam Datentyp, Byte-Reihenfolge und Einheit im Handbuch prüfen."
+          },
+          "ergebnis": "Konfigurierte Datenverbindung, Bedienseite mit Energieanzeige und Kennzahl, Maßnahmenliste zu den Schutzzielen.",
+          "material": {
+            "vorhanden": [
+              "Steuerung mit Kommunikationsschnittstelle",
+              "Energiemessgerät mit Busschnittstelle oder Umrichter aus LF 8",
+              "Software für Programmierung und Visualisierung"
+            ],
+            "vorbereiten": [
+              "Handbuch mit Registerbelegung",
+              "Simulierte Messwerte für den Test",
+              "Vorlage für die Planung der Datenpunkte"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mehr Daten führen von selbst zu Einsparungen.",
+              "klaerung": "Daten wirken erst, wenn jemand sie versteht und handelt. Dazu braucht es eine verständliche Darstellung, eine Bezugsgröße und eine zuständige Person."
+            },
+            {
+              "vorstellung": "Energiedaten sind unkritisch, weil sie nur Technik betreffen.",
+              "klaerung": "Energiedaten können Rückschlüsse auf Arbeitszeiten und Leistung von Beschäftigten zulassen. Für Abrechnungen müssen sie unverfälscht sein. Deshalb gelten auch hier die Schutzziele."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Energiezähler liefert seinen Stand als 32-Bit-Ganzzahl in Wh. Zu Schichtbeginn steht er auf 1.254.300, zu Schichtende auf 1.392.700. In der Schicht wurden 1150 Teile gefertigt. Berechnen Sie die Kennzahl in kWh je Teil. In der nächsten Schicht beträgt sie 0,145 kWh je Teil. Nennen Sie drei mögliche Ursachen und beschreiben Sie, wie die Bedienoberfläche helfen kann, sie zu finden.",
+            "erwartung": "1.392.700 Wh − 1.254.300 Wh = 138.400 Wh = 138,4 kWh; 138,4 kWh / 1150 ≈ 0,120 kWh je Teil. Ursachen: längerer Leerlauf, Störungen und Wiederanläufe, andere Produktvariante, Druckluftleckagen. Hilfe: Trend der Leistung über die Schicht, Anzeige von Leerlaufzeiten, Vergleich mit Sollwert."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Kommunikationstechnik, Datenverarbeitung und Energietechnik zu einer Lösung. Überprüfbar über Bedienseite und Aufgabe."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden gestalten eine Anzeige, die andere zu einem sparsamen Umgang mit Energie anregen soll."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Die informationstechnischen Schutzziele (Inhalte) sind nicht als eigener Bezug erfasst, werden in der Idee aber auf Energiedaten angewendet."
+    },
+    {
+      "nr": 12,
+      "titel": "Automatisierungssysteme planen",
+      "jgst": "12/13",
+      "fach": "aut",
+      "stunden": 56,
+      "fpl": null,
+      "fundstelle": "LPR S. 18",
+      "kompetenz": "Projekte aus den Einsatzgebieten für die Errichtung und Änderung von Automatisierungssystemen planen, praxisgerechte Lösungen entwickeln, technische Unterlagen erstellen, Kosten kalkulieren und Instrumente des Qualitätsmanagements anwenden.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Recycling",
+          "text": "Recycling",
+          "zitat": true,
+          "fundstelle": "LPR S. 18, Inhalte",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Anlagen- und Produktgestaltung, Wirtschaftlichkeit",
+          "text": "Anlagen- und Produktgestaltung sowie Wirtschaftlichkeit sind Anknüpfungspunkte, um Energiebedarf und Lebensweg einer Anlage schon bei der Planung zu berücksichtigen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 18, Inhalte",
+          "sdg": [
+            9,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Pflichtenheft mit Anforderungen an Energie und Recycling",
+          "beschreibung": "Die Klasse ergänzt das Pflichtenheft eines Automatisierungsprojekts um überprüfbare Anforderungen an Energiebedarf, Bereitschaftsbetrieb, Demontage und Recycling und bewertet zwei Lösungsvarianten nach Wirtschaftlichkeit und Umweltwirkung.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            8,
+            11
+          ],
+          "sdg": [
+            9,
+            12
+          ],
+          "zu": [
+            "Recycling",
+            "Anlagen- und Produktgestaltung, Wirtschaftlichkeit"
+          ],
+          "leitfrage": "Welche Anforderungen an Energiebedarf und Recycling nimmt die Klasse in das Pflichtenheft einer Anlage auf, und wie lassen sie sich bei der Abnahme prüfen?",
+          "ziele": [
+            "Die Lernenden formulieren Anforderungen an Energiebedarf und Recycling so, dass sie bei der Abnahme überprüfbar sind.",
+            "Die Lernenden bewerten zwei Lösungsvarianten nach Anschaffung, Energiekosten über die Nutzungsdauer, Wartung und Entsorgung.",
+            "Die Lernenden begründen, wie Entscheidungen in der Planung Demontage und Recycling einer Anlage beeinflussen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Anforderung mit Messgröße, Grenzwert und Messbedingung formulieren.",
+            "Ich kann zwei Varianten über die Nutzungsdauer vergleichen.",
+            "Ich kann drei Gestaltungsmerkmale nennen, die das Recycling erleichtern."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Anforderungen werden gegenübergestellt: „Die Anlage soll energiesparend sein.“ und „Im Stillstand von mehr als 5 Minuten nimmt die Anlage höchstens 200 W auf.“ Frage: Welche Anforderung lässt sich bei der Abnahme prüfen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Für ihr eigenes Projekt oder ein Musterprojekt (zum Beispiel eine Sortieranlage) formulieren die Gruppen Anforderungen: Energie (Leistungsaufnahme in den Betriebszuständen, Energiezähler, Leerlauf), Material (Komponenten mit Rücknahme durch den Hersteller, lösbare Verbindungen, Kennzeichnung von Kunststoffen, Dokumentation von Batterien und Inhaltsstoffen). Zu jeder Anforderung legen sie ein Prüfkriterium fest."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen zwei Varianten einer Linearachse (pneumatisch und elektrisch) nach Anschaffung, Energiekosten über zehn Jahre, Wartung und Entsorgung in einer Bewertungsmatrix."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen Anforderungen und Bewertung vor. Die Klasse diskutiert, wer die Mehrkosten trägt und wer den Nutzen hat. Abschluss: Welche Anforderungen übernehmen die Gruppen in ihr Projekt in LF 13?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe liest eine Anforderung vor. Wie würde sie bei der Abnahme geprüft?",
+            "dann": "Fehlt das Prüfkriterium, gemeinsam Messgröße, Grenzwert und Messbedingung ergänzen."
+          },
+          "ergebnis": "Ergänzter Abschnitt Energie und Recycling im Pflichtenheft und eine Bewertungsmatrix zweier Varianten.",
+          "wirkung": {
+            "an": "Auftraggeber des Projekts (bei realen Projekten aus Schule oder Betrieb)",
+            "text": "Stammt das Projekt aus Schule oder Betrieb, legt die Gruppe dem Auftraggeber die zusätzlichen Anforderungen als Vorschlag vor. Die Entscheidung bleibt beim Auftraggeber."
+          },
+          "material": {
+            "vorhanden": [
+              "Pflichtenheft eines Projekts oder Musterpflichtenheft",
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Datenblätter je einer pneumatischen und einer elektrischen Linearachse mit Preisen (Beispielwerte)",
+              "Informationsblatt recyclinggerechte Gestaltung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Recycling ist Sache des Entsorgers am Ende der Nutzung.",
+              "klaerung": "Ob sich eine Anlage gut zerlegen und verwerten lässt, entscheidet sich bei Planung und Materialwahl. Später lässt sich daran wenig ändern."
+            },
+            {
+              "vorstellung": "Elektrische Achsen sind immer sparsamer als pneumatische.",
+              "klaerung": "Elektrische Antriebe benötigen in vielen Anwendungen weniger Energie. Das Ergebnis hängt aber von Taktzahl, Haltekräften, Anschaffungskosten und vorhandener Druckluftversorgung ab und wird im Einzelfall verglichen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Variante A (pneumatische Achse) kostet 3000 € und verursacht 900 € Energiekosten im Jahr, Variante B (elektrische Achse) kostet 5500 € und verursacht 250 € Energiekosten im Jahr (Beispielwerte). Berechnen Sie die Gesamtkosten über zehn Jahre und die Amortisationszeit des Mehrpreises. Formulieren Sie eine überprüfbare Anforderung zum Energiebedarf im Stillstand.",
+            "erwartung": "A: 3000 € + 10 · 900 € = 12.000 €. B: 5500 € + 10 · 250 € = 8000 €. Mehrpreis 2500 €, Einsparung 650 € pro Jahr, Amortisation ≈ 3,8 Jahre. Anforderung zum Beispiel: Nach 5 Minuten ohne Werkstück nimmt die Achse einschließlich Steuerung höchstens 30 W auf, gemessen am Einspeisepunkt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Varianten über die gesamte Nutzungsdauer. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Anschaffungskosten, Betriebskosten und Umweltwirkung gegeneinander ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 13,
+      "titel": "Automatisierungssysteme realisieren",
+      "jgst": "12/13",
+      "fach": "aut",
+      "stunden": 70,
+      "fpl": 28,
+      "fundstelle": "LPR S. 19",
+      "kompetenz": "Automatisierungssysteme und Anlagenkomponenten realisieren, in Betrieb nehmen, Störungen systematisch beseitigen, Projektdokumentationen erstellen, die Funktion demonstrieren und Arbeitsergebnisse beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ökonomische und ökologische Beurteilung der Arbeitsergebnisse",
+          "text": "Die Schülerinnen und Schüler beurteilen ihre Arbeitsergebnisse und den Handlungsprozess unter arbeitsorganisatorischen, technischen, ökonomischen und ökologischen Aspekten.",
+          "zitat": true,
+          "fundstelle": "LPR S. 19, Zielformulierung Absatz 4",
+          "sdg": [
+            9,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Energie- und Ressourcenbilanz eines Automatisierungsprojekts",
+          "beschreibung": "Jedes Projekt enthält einen Abschnitt zu Energiebedarf, CO₂-Emissionen und Recycling der geplanten Anlage. Die Klasse nutzt dafür die Methoden aus den früheren Lernfeldern: Emissionsfaktor (LF 5), Lebenszykluskosten (LF 8), Energiekennzahl (LF 11) und Anforderungen aus dem Pflichtenheft (LF 12). Die Beurteilung erfolgt nach den Aspekten des Lehrplans.",
+          "dauer": "im Projekt",
+          "baut_auf": [
+            5,
+            8,
+            11,
+            12
+          ],
+          "sdg": [
+            7,
+            12,
+            13
+          ],
+          "zu": [
+            "Ökonomische und ökologische Beurteilung der Arbeitsergebnisse"
+          ],
+          "leitfrage": "Wie wirkt sich das eigene Projekt über seinen Lebensweg auf Energiebedarf, Klima und Ressourcen aus, und welche sparsamere Variante lässt sich anbieten?",
+          "ziele": [
+            "Die Lernenden erstellen für ihr Projekt eine Bilanz aus Energiebedarf, CO₂-Emissionen, Lebenszykluskosten und Recyclingwegen.",
+            "Die Lernenden entwickeln mindestens eine Variante mit geringerem Energie- oder Materialeinsatz und vergleichen sie mit der Ausgangslösung.",
+            "Die Lernenden beurteilen ihr Projekt unter arbeitsorganisatorischen, technischen, ökonomischen und ökologischen Aspekten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Methoden aus früheren Lernfeldern auf mein eigenes Projekt anwenden.",
+            "Ich kann eine sparsamere Variante begründet vorschlagen.",
+            "Ich kann mein Projekt nach den vier Aspekten des Lehrplans beurteilen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einführung",
+              "min": 45,
+              "sozialform": "Plenum",
+              "text": "Zu Beginn der Projektphase stellt die Lehrkraft den Abschnitt „Energie und Ressourcen“ des Projektberichts vor. Die Klasse wiederholt die Methoden aus den früheren Lernfeldern: Emissionsfaktor (LF 5), Lebenszykluskosten (LF 8), Energiekennzahl (LF 11), Anforderungen im Pflichtenheft (LF 12). Bewertungskriterien werden gemeinsam festgelegt."
+            },
+            {
+              "phase": "Projektarbeit",
+              "min": 90,
+              "sozialform": "Gruppenarbeit",
+              "text": "Im Rahmen der Projektarbeit erstellen die Gruppen ihre Bilanz: Verbraucherliste und Jahresenergiebedarf, CO₂-Emissionen, Lebenszykluskosten der Hauptkomponenten, Materialliste mit Recyclingweg und mindestens eine Variante mit geringerem Energie- oder Materialeinsatz. Die Lehrkraft berät in einer Zwischenbesprechung."
+            },
+            {
+              "phase": "Präsentation",
+              "min": 45,
+              "sozialform": "Plenum",
+              "text": "In der Projektpräsentation stellt jede Gruppe ihre Bilanz in höchstens drei Minuten vor und beurteilt ihr Projekt unter arbeitsorganisatorischen, technischen, ökonomischen und ökologischen Aspekten. Die Klasse gibt Rückmeldung nach den vereinbarten Kriterien."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Projektarbeit",
+            "text": "In der Zwischenbesprechung nennt jede Gruppe ihren Jahresenergiebedarf und die Annahmen dazu.",
+            "dann": "Fehlen Betriebsstunden oder Betriebszustände, gemeinsam ein realistisches Nutzungsprofil festlegen, bevor weitergerechnet wird."
+          },
+          "ergebnis": "Abschnitt „Energie und Ressourcen“ im Projektbericht und Kurzpräsentation.",
+          "wirkung": {
+            "an": "Auftraggeber des Projekts",
+            "text": "Ist das Projekt ein realer Auftrag aus Schule oder Betrieb, wird die Variante mit geringerem Energie- oder Materialeinsatz dem Auftraggeber als Option vorgelegt. Die Entscheidung bleibt beim Auftraggeber."
+          },
+          "material": {
+            "vorhanden": [
+              "Projektunterlagen der Gruppen",
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Vorlage für den Abschnitt „Energie und Ressourcen“",
+              "Emissionsfaktor und Arbeitspreis als Beispielwerte (aktuell prüfen)",
+              "Bewertungskriterien"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Bei einer kleinen Anlage lohnt sich eine Energiebilanz nicht.",
+              "klaerung": "Auch kleine Anlagen laufen oft viele Jahre. Über die Nutzungsdauer kann der Energiebedarf die Anschaffungskosten übersteigen. Erst die Bilanz zeigt, ob das so ist."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine geplante Anlage nimmt im Betrieb 3,2 kW und im Stillstand 0,6 kW auf. Sie läuft 3000 Stunden im Jahr und steht 5000 Stunden im Stillstand unter Spannung. Berechnen Sie den Jahresenergiebedarf und die CO₂-Emissionen (0,4 kg je kWh, Beispielwert). Schlagen Sie eine Variante vor und berechnen Sie deren Wirkung.",
+            "erwartung": "Betrieb 3,2 kW · 3000 h = 9600 kWh, Stillstand 0,6 kW · 5000 h = 3000 kWh, zusammen 12.600 kWh und ≈ 5 t CO₂. Variante zum Beispiel: Abschaltung im Stillstand auf 0,1 kW senkt den Stillstandsbedarf auf 500 kWh, Einsparung 2500 kWh und 1 t CO₂ pro Jahr."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Methoden aus mehreren Lernfeldern zu einer Gesamtbewertung ihres Projekts. Überprüfbar über den Projektbericht."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen planen ihr Projekt selbstständig und entwickeln eigene Varianten."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    }
+  ]
+}

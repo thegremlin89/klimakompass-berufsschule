@@ -1,0 +1,1148 @@
+BAYERISCHES STAATSMINISTERIUM FÜR BILDUNG UND KULTUS,
+WISSENSCHAFT UND KUNST
+
+
+
+
+Lehrplanrichtlinien für die Berufsschule
+
+
+
+Fachklassen
+Anlagenmechaniker für Sanitär-, Heizungs- und Klimatechnik/
+Anlagenmechanikerin für Sanitär-, Heizungs- und Klimatechnik
+
+Unterrichtsfächer: Instandhaltung
+                   Fertigungstechnik
+                   Bauelemente
+                   Sanitärtechnik
+                   Heizungstechnik
+
+
+
+Jahrgangsstufen 10 bis 13
+
+
+
+
+Oktober 2016
+Die Lehrplanrichtlinien wurden mit Verfügung vom 28.10.2016 (AZ VI.3-BS9414.A1-1/1/4) für
+verbindlich erklärt und gelten mit Beginn des Schuljahres 2016/2017.
+
+Herausgeber:
+Staatsinstitut für Schulqualität und Bildungsforschung, Schellingstr. 155, 80797 München,
+Telefon 089 2170-2211, Telefax 089 2170-2215
+Internet: www.isb.bayern.de
+
+Herstellung und Vertrieb:
+Offsetdruckerei + Verlag Alfred Hintermaier, Inh. Bernhard Hintermaier,
+Nailastr. 5, 81737 München, Telefon 089 6242970, Telefax 089 62429717
+E-Mail: shop@hintermaier-druck.de
+Inhaltsverzeichnis           Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+INHALTSVERZEICHNIS
+EINFÜHRUNG                                                                        SEITE
+
+1   Bildungs- und Erziehungsauftrag der Berufsschule                                  5
+2   Leitgedanken für den Unterricht an Berufsschulen                                  6
+3   Verbindlichkeit der Lehrplanrichtlinien                                           6
+4   Ordnungsmittel und Stundentafeln                                                  7
+5   Übersicht über die Fächer und Lernfelder                                          9
+6   Berufsbezogene Vorbemerkungen                                                    11
+
+
+LEHRPLANRICHTLINIEN
+
+Jahrgangsstufe 10
+Instandhaltung                                                                       13
+Fertigungstechnik                                                                    15
+Bauelemente                                                                          19
+
+Jahrgangsstufe 11
+Instandhaltung                                                                       21
+Bauelemente                                                                          22
+Sanitärtechnik                                                                       23
+Heizungstechnik                                                                      25
+
+Jahrgangsstufen 12/13
+Instandhaltung                                                                       26
+Bauelemente                                                                          27
+Sanitärtechnik                                                                       29
+Heizungstechnik                                                                      30
+
+
+ANHANG:
+
+Mitglieder der Lehrplankommission                                                    33
+Verordnung über die Berufsausbildung
+
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Einführung                   Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+EINFÜHRUNG
+1 Bildungs- und Erziehungsauftrag der Berufsschule
+   Die Berufsschule hat gemäß Art. 11 BayEUG die Aufgabe, den Schülerinnen und
+   Schülern berufliche und allgemein bildende Lerninhalte unter besonderer Berück-
+   sichtigung der Anforderungen der Berufsausbildung zu vermitteln. Die Berufs-
+   schule und die Ausbildungsbetriebe erfüllen dabei in der dualen Berufsausbildung
+   einen gemeinsamen Bildungsauftrag.
+
+   Zentrales Ziel von Berufsschule ist es, die Entwicklung umfassender berufsbezo-
+   gener und berufsübergreifender Handlungskompetenz zu fördern. Damit werden
+   die Schülerinnen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf
+   sowie zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökono-
+   mischer und ökologischer Verantwortung, insbesondere vor dem Hintergrund sich
+   wandelnder Anforderungen, befähigt.
+
+   Das schließt die Förderung der Kompetenzen der jungen Menschen
+   ­ zur persönlichen und strukturellen Reflexion,
+   ­ zum lebensbegleitenden Lernen,
+   ­ zur beruflichen sowie individuellen Flexibilität und Mobilität im Hinblick auf das
+     Zusammenwachsen Europas
+    ein.
+
+    Um ihren Bildungsauftrag zu erfüllen, muss die Berufsschule ein differenziertes
+    Bildungsangebot gewährleisten, das
+    ­ in didaktischen Planungen für das Schuljahr mit der betrieblichen Ausbildung
+       abgestimmte handlungsorientierte Lernarrangements entwickelt,
+    ­ einen inklusiven Unterricht mit entsprechender individueller Förderung vor
+       dem Hintergrund unterschiedlicher Erfahrungen, Fähigkeiten und Begabun-
+       gen aller Schüler und Schülerinnen ermöglicht,
+    ­ für Gesunderhaltung sowie spezifische Unfallgefahren in Beruf, für Privatleben
+       und Gesellschaft sensibilisiert,
+    ­ Perspektiven unterschiedlicher Formen von Beschäftigung einschließlich un-
+      ternehmerischer Selbstständigkeit aufzeigt, um eine selbstverantwortliche Be-
+      rufs- und Lebensplanung zu unterstützen,
+    ­ an den relevanten wissenschaftlichen Erkenntnissen und Ergebnissen im Hin-
+       blick auf Kompetenzentwicklung und Kompetenzfeststellung ausgerichtet ist.
+
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen     Seite 5
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik                   Einführung
+
+2 Leitgedanken für den Unterricht an Berufsschulen
+   Die Umsetzung kompetenz- und lernfeldorientierter Lehrpläne hat zum Ziel, die
+   Handlungskompetenz der Schülerinnen und Schüler zu fördern. Unter Hand-
+   lungskompetenz wird hier die Bereitschaft und Befähigung des Einzelnen, sich in
+   beruflichen, gesellschaftlichen und privaten Situationen sachgerecht durchdacht,
+   sowie individuell und sozial verantwortlich zu verhalten, verstanden.
+
+   Ziel eines auf Handlungskompetenz ausgerichteten Unterrichts ist es, dass die
+   Schülerinnen und Schüler die Bereitschaft und Befähigung entwickeln, auf der
+   Grundlage fachlichen Wissens und Könnens, Aufgaben und Probleme zielorien-
+   tiert, sachgerecht, methodengeleitet und selbstständig zu lösen und das Ergebnis
+   zu beurteilen. Des Weiteren sind stets die Entwicklung ihrer Persönlichkeit sowie
+   die Entfaltung ihrer individuellen Begabungen und Lebenspläne im Fokus des Un-
+   terrichts. Dabei werden Wertvorstellungen wie Selbstständigkeit, Kritikfähigkeit,
+   Selbstvertrauen, Zuverlässigkeit, Verantwortungs- und Pflichtbewusstsein vermit-
+   telt und entsprechende Eigenschaften entwickelt. Die Bereitschaft und Fähigkeit,
+   soziale Beziehungen zu leben und zu gestalten, Zuwendungen und Spannungen
+   zu erfassen und zu verstehen sowie sich mit anderen rational und verantwor-
+   tungsbewusst auseinanderzusetzen und zu verständigen, müssen ebenfalls im
+   Unterricht gefördert und unterstützt werden.
+
+
+
+3 Verbindlichkeit der Lehrplanrichtlinien
+   Die Ziele und Inhalte der Lehrplanrichtlinien bilden zusammen mit den Prinzipien
+   des Grundgesetzes für die Bundesrepublik Deutschland, der Verfassung des
+   Freistaates Bayern und des Bayerischen Gesetzes über das Erziehungs- und Un-
+   terrichtswesen die verbindliche Grundlage für den Unterricht und die Erziehungs-
+   arbeit. Im Rahmen dieser Bindung trifft der Lehrer seine Entscheidungen in päda-
+   gogischer Verantwortung.
+
+   Die Reihenfolge der Lernfelder der Lehrplanrichtlinien innerhalb einer Jahrgangs-
+   stufe ist nicht verbindlich, sie ergibt sich aus der gegenseitigen Absprache der
+   Lehrkräfte zur Unterrichtsplanung. Die Zeitrichtwerte der Lernfelder sind als Anre-
+   gung gedacht.
+
+
+
+
+Seite 6       Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Einführung                          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+4 Ordnungsmittel und Stundentafeln
+      Ordnungsmittel
+
+      Den Lehrplanrichtlinien1 liegen der Rahmenlehrplan für den Ausbildungsberuf An-
+      lagenmechaniker für Sanitär-, Heizungs- und Klimatechnik/Anlagenmechanikerin
+      für Sanitär-, Heizungs- und Klimatechnik – Beschluss der Kultusministerkonferenz
+      vom 29.01.2016 – und die Verordnung über die Berufsausbildung zum Anlagen-
+      mechaniker für Sanitär-, Heizungs- und Klimatechnik/zur Anlagenmechanikerin
+      für Sanitär-, Heizungs- und Klimatechnik vom 28. April 2016 (BGBl. I, Nr. 20, S.
+      1025 ff.) zugrunde.
+
+      Der Ausbildungsberuf Anlagenmechaniker für Sanitär-, Heizungs- und Klimatech-
+      nik/Anlagenmechanikerin für Sanitär-, Heizungs- und Klimatechnik ist dem Be-
+      rufsfeld Metalltechnik zugeordnet. Die Ausbildungszeit beträgt 3,5 Jahre.
+
+
+
+
+_______________
+1
+    Lehrplanrichtlinien unterscheiden sich von herkömmlichen Lehrplänen darin, dass die Lernfelder aus den KMK-
+    Rahmenlehrplänen im Wesentlichen unverändert übernommen werden.
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen                        Seite 7
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik                                 Einführung
+
+      Stundentafeln
+
+      Den Lehrplanrichtlinien liegen die folgenden Stundentafeln zugrunde:
+
+      Einzeltagesunterricht                             1,5 Tage 1,5 Tage 1/12 Tag
+
+      Fächer                                            Jgst. 10     Jgst. 11    Jgst. 12/13
+      Religionslehre                                     1            1           1
+      Deutsch                                            1            1           1
+      Sozialkunde                                        1            1           1
+                                                         3            3           3
+
+      Instandhaltung                                    2,5           1,5         1
+      Fertigungstechnik                                 5             -           -
+      Bauelemente                                       2,5           2           1
+      Sanitärtechnik                                    -             4           2
+      Heizungstechnik                                   -             2,5         2
+                                                       10            10           6
+
+      Zusammen                                          13            13          9
+
+
+      Blockunterricht                                   12 Block- 12 Block- 12/2 Block-
+                                                                     wochen
+
+      Fächer                                           Jgst. 10      Jgst. 11    Jgst. 12/13
+      Religionslehre                                    3             3           3
+      Deutsch                                           3             3           3
+      Sozialkunde                                       3             3           3
+      Sport                                             2             2           2
+                                                       11            11          11
+
+      Instandhaltung                                    7             5           5
+      Fertigungstechnik                                14             -           -
+      Bauelemente                                       7             5           6
+      Sanitärtechnik                                    -            11           7
+      Heizungstechnik                                   -             7          10
+                                                       28            28          28
+
+      Zusammen                                          39           39          39
+
+      Wahlunterricht3
+
+
+
+
+_______________
+2
+    In der Jahrgangstufe 13 werden die Klassen an insgesamt 10 Tagen beschult.
+3
+    gemäß BSO in der jeweils gültigen Fassung
+
+
+Seite 8            Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Einführung                   Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+5 Übersicht über die Fächer und Lernfelder
+    Jahrgangsstufe 10
+    Instandhaltung
+    Technische Systeme instand halten                                        84 Std.
+
+    Fertigungstechnik
+    Bauelemente mit handgeführten Werkzeugen fertigen                        84 Std.
+    Bauelemente mit Maschinen fertigen                                       84 Std.
+                                                                            168 Std.
+
+    Bauelemente
+    Baugruppen herstellen und montieren                                      84 Std.
+
+
+
+    Jahrgangsstufe 11
+    Instandhaltung
+    Raumlufttechnische Anlagen installieren                                  60 Std.
+
+    Bauelemente
+    Sanitärräume ausstatten                                                  60 Std.
+
+    Sanitärtechnik
+    Trinkwasseranlagen installieren                                          84 Std.
+    Entwässerungsanlagen installieren                                        48 Std.
+                                                                            132 Std.
+
+    Heizungstechnik
+    Wärmeverteilanlagen installieren                                         84 Std.
+
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen        Seite 9
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik                   Einführung
+
+    Jahrgangsstufen 12/13
+    Instandhaltung
+    Versorgungstechnische Anlagen instand halten                            70 Std.
+
+    Bauelemente
+    Versorgungstechnische Anlagen einstellen und energetisch
+    optimieren                                                              84 Std.
+
+    Sanitärtechnik
+    Trinkwassererwärmungsanlagen installieren                               98 Std.
+
+    Heizungstechnik
+    Wärmeerzeugungsanlagen für gasförmige Brennstoffe
+    installieren                                                            60 Std.
+    Wärmeerzeugungsanlagen für flüssige und feste Brenn-
+    stoffe installieren                                                     40 Std.
+    Ressourcenschonende Anlagen installieren                                40 Std.
+                                                                           140 Std.
+
+
+
+
+Seite 10      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Einführung                   Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+6 Berufsbezogene Vorbemerkungen
+   Die Lernfelder orientieren sich an den Arbeits- und Produktionsprozessen in der
+   betrieblichen Realität, insbesondere in den beruflichen Handlungsfeldern In-
+   standhaltung, Fertigungstechnik, Bauelemente, Sanitärtechnik und Heizungs-
+   technik.
+
+   Die Ableitung von Inhalten zur Konkretisierung der einzelnen Kompetenzen liegt
+   im Ermessen der Lehrkraft bzw. des Lehrerteams und orientiert sich an den je-
+   weils gewählten exemplarischen Lern- und Handlungssituationen. Regionale As-
+   pekte sowie aktuelle Entwicklungen und Einsatzschwerpunkte des Berufs sollten
+   dabei angemessen Berücksichtigung finden.
+
+   Die Förderung und Anwendung von Kompetenzen in den Bereichen Qualitätssi-
+   cherung, Arbeitssicherheit, Gesundheits- und Umweltschutz sowie Informations-
+   und Kommunikationstechnologie sind durchgängige Ziele aller Lernfelder.
+
+   Das Üben und Vertiefen von mathematischen, zeichnerischen und naturwissen-
+   schaftlichen Grundkenntnissen und -fertigkeiten müssen während der gesamten
+   Ausbildung in ausreichendem Maße sichergestellt sein. SI-Einheiten, gesetzliches
+   Regelwerk, Normen bzw. technische Vorschriften sind durchgehend anzuwenden.
+
+   Auf sachgerechte Dokumentation sowie eine mediale Aufbereitung und Präsenta-
+   tion der Arbeits- und Lernergebnisse durch die Schülerinnen und Schüler auch
+   unter Zuhilfenahme zeitgemäßer Informations- und Kommunikationstechnologien
+   ist besonders zu achten. In diesem Zusammenhang sollte das Unterrichtsfach
+   Deutsch an geeigneter Stelle einbezogen werden.
+
+   Die fremdsprachlichen Kompetenzen und Inhalte sind mit 40 Unterrichtsstunden
+   in den Lernfeldern integriert.
+
+   Zur Veranschaulichung der fachlichen Kenntnisse sowie zur Einübung von Fertig-
+   keiten sind Stundenanteile in den jeweiligen Lernfeldern ausgewiesen, um
+   exemplarisch fachpraktische Lerninhalte (fpL) vermitteln zu können.
+
+   Die Kompetenzen und Inhalte der Lernfelder
+
+   –   Bauelemente mit handgeführten Werk-zeugen fertigen
+   –   Bauelemente mit Maschinen fertigen
+   –   Baugruppen herstellen und montieren
+   –   Technische Systeme instand halten
+   –   Trinkwasseranlagen installieren
+   –   Entwässerungsanlagen installieren
+
+   sind mit den geforderten Qualifikationen der Verordnung über die Berufsausbil-
+   dung für den Teil 1 der Abschlussprüfung abgestimmt.
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen   Seite 11
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik                   Einführung
+
+   Die in die Berufsausbildung integrierte Ausbildung zur Elektrofachkraft für festge-
+   legte Tätigkeit erfordert die Vermittlung von fachtheoretischen und fachprakti-
+   schen Kompetenzen. Die fachtheoretischen Inhalte sind im Umfang von insge-
+   samt 120 Stunden in den Lernfeldern integriert.
+
+   Die berufshomogene Zusammensetzung von Fachklassen ist bereits in der
+   Grundstufe anzustreben, um die Umsetzung des Rahmenlehrplans in berufsspe-
+   zifisch ausgeformten Lernsituationen durchgängig zu ermöglichen.
+
+
+
+
+Seite 12      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+LEHRPLANRICHTLINIEN
+INSTANDHALTUNG
+Jahrgangsstufe 10
+
+Lernfeld                                                                          84 Std.
+Technische Systeme instand halten                                             fpL 24 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Maschinen und Tech-
+nische Systeme im Rahmen der Instandhaltung zu warten, zu inspizieren, in-
+stand zu setzen und deren Betriebsbereitschaft sicherzustellen und dabei die
+Sicherheitsvorschriften für elektrische Betriebsmittel zu beachten.
+
+Die Schülerinnen und Schüler bereiten die Instandhaltung von Maschinen und
+Technischen Systemen, insbesondere von Betriebsmitteln vor. Dazu planen sie
+unter Beachtung der Sicherheit, der Verfügbarkeit und der Wirtschaftlichkeit die er-
+forderlichen Maßnahmen.
+
+Sie lesen Betriebs- und Bedienungsanleitungen sowie Instandhaltungspläne für
+Maschinen und Technische Systeme, auch in einer fremden Sprache. Die Schüle-
+rinnen und Schüler ermitteln die Einflüsse auf die Betriebsbereitschaft von Maschi-
+nen und Technischen Systemen und beschreiben die Arbeitsschritte zur Inbetrieb-
+nahme. Sie unterscheiden die verschiedenen Maßnahmen zur Instandhaltung (War-
+tung, Inspektion, Instandsetzung, Verbesserung).
+
+Die Schülerinnen und Schüler analysieren die Bezeichnungen und Kennzeichnun-
+gen von Schmierstoffen, Kühlschmierstoffen, Hydraulikflüssigkeiten und Korrosi-
+onsschutzmitteln. Sie beschreiben deren Wirkungsweise und Einsatzbereiche. Sie
+analysieren die Verschleißerscheinungen und stellen die Verschleißursachen fest.
+Die Schülerinnen und Schüler bereiten die Wartungs-, Inspektions- und Instandset-
+zungsarbeiten an Maschinen und Technischen Systemen vor und führen diese un-
+ter Beachtung der Vorschriften zum Umweltschutz (Entsorgungsvorschriften) und
+zum Umgang mit gesundheitsgefährdenden Stoffen durch.
+
+Die Schülerinnen und Schüler stellen den Zusammenhang zwischen den Maßnah-
+men zur Instandhaltung, der Produktqualität und der Maschinenverfügbarkeit im
+Rahmen der Qualitätssicherung dar. Durch Sichtprüfung und unter Beachtung der
+Sicherheitsvorschriften für elektrische Betriebsmittel erfassen sie mögliche Störstel-
+len an Maschinen und Technischen Systemen, prüfen die Funktionen von Sicher-
+heitseinrichtungen und beurteilen deren Betriebssicherheit.
+
+Mit Hilfe der Grundlagen der Elektrotechnik und Steuerungstechnik erklären die
+Schülerinnen und Schüler einfache Schaltpläne. Sie messen, berechnen und ver-
+gleichen elektrische und physikalische Größen. Die Schülerinnen und Schüler beur-
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 13
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+teilen Schutzmaßnahmen, Schutzarten bei elektrischen Betriebsmitteln.
+
+Sie dokumentieren die durchgeführten Instandhaltungsmaßnahmen und erstellen
+eine Schadensanalyse. Sie beschreiben mögliche Fehlerursachen und leiten Maß-
+nahmen zu deren Vermeidung und Behebung ab.
+
+
+
+
+Seite 14      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+FERTIGUNGSTECHNIK
+Jahrgangsstufe 10
+
+Lernfeld                                                                          84 Std.
+Bauelemente mit handgeführten Werkzeugen
+fertigen                                                                      fpL 24 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Bauelemente nach
+konstruktiven, technologischen und qualitativen Vorgaben mit handgeführten
+Werkzeugen herzustellen.
+
+Die Schülerinnen und Schüler planen die Herstellung von berufstypischen Bauele-
+menten mit handgeführten Werkzeugen. Dazu werten sie Teil-, Baugruppen- und
+Gesamtzeichnungen aus, um werkstückbezogene Daten (Maße, Toleranzen, Halb-
+zeug- und Werkstoffbezeichnungen) zu erfassen. Sie erstellen, ändern und ergän-
+zen technische Unterlagen (Zeichnungen, Stücklisten und Arbeitspläne) auch mit
+Hilfe von Anwendungsprogrammen.
+
+Auf der Basis der theoretischen Grundlagen der anzuwendenden Fertigungsverfah-
+ren planen sie die Arbeitsschritte. Sie bereiten den Werkzeugeinsatz vor, indem sie
+für die verschiedenen Werkstoffgruppen (Eisen-, Nichteisen- und Kunststoffwerk-
+stoffe) die Werkstoffeigenschaften vergleichen und die geeigneten Werkzeuge
+auswählen. Sie berechnen die Bauteilmasse.
+
+Sie entschlüsseln Werkstoffbezeichnungen und Angaben für Halbzeuge wie Bleche
+und Profile. Sie erläutern die Keilwirkung bei der Spanabnahme, bestimmen die
+geeigneten Werkzeuge und die werkstoffspezifische Werkzeuggeometrie (Frei-,
+Keil- und Spanwinkel). Sie wenden Normen an und bestimmen die Fertigungspa-
+rameter.
+
+Die Schülerinnen und Schüler stellen den Zusammenhang zwischen den Werkstof-
+feigenschaften und dem Umformverhalten des Werkstoffs beim Biegen her. Sie be-
+stimmen und ermitteln die technologischen Daten (Gestreckte Länge, Rückfede-
+rung, Biegewinkel und Biegeradius).
+
+Die Schülerinnen und Schüler wählen geeignete Werkzeug- und Werkstückspann-
+mittel und Hilfsstoffe aus, bereiten die Herstellung der Bauelemente vor und führen
+unter Beachtung der Bestimmungen zum Arbeitsschutz die Bearbeitungen durch.
+Sie ermitteln überschlägig die Material-, Lohn- und Werkzeugkosten.
+
+Die Schülerinnen und Schüler unterscheiden die verschiedenen Prüfverfahren
+(Messen und Lehren), wählen geeignete Prüfmittel aus, wenden diese an, erstellen
+die entsprechenden Prüfprotokolle und bewerten die Prüfergebnisse.
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 15
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+
+
+Sie dokumentieren und erläutern die Auftragsdurchführung, reflektieren, bewerten
+und präsentieren die Arbeitsergebnisse. Sie optimieren eigene Lern- und Arbeitsab-
+läufe.
+
+
+
+
+Seite 16      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+FERTIGUNGSTECHNIK
+Jahrgangsstufe 10
+
+Lernfeld                                                                          84 Std.
+Bauelemente mit Maschinen fertigen                                            fpL 24 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Bauelemente nach
+konstruktiven, technologischen und qualitativen Vorgaben mit Maschinen zu
+fertigen.
+
+Sie analysieren technische Dokumente wie Teil-, Baugruppen- und Gesamtzeich-
+nungen und Arbeitspläne mit dem Ziel, fertigungsbezogene Daten (Toleranzen,
+Passungen, Oberflächenangaben, Halbzeug- und Werkstoffbezeichnungen) aus-
+zuwerten.
+
+Die Schülerinnen und Schüler planen den Ablauf der Fertigungsverfahren. Sie er-
+stellen und ergänzen Einzelteilzeichnungen und Arbeitspläne auch mit Hilfe von
+Anwendungsprogrammen.
+Sie vergleichen ausgewählte Fertigungsverfahren und ermitteln unter Berücksichti-
+gung funktionaler (Funktions- und Qualitätsvorgaben), technologischer (Fertigungs-
+verfahren) und wirtschaftlicher (Herstellungszeit, Fertigungskosten) Gesichtspunkte
+die erforderlichen Fertigungsparameter.
+Sie führen die entsprechenden Berechnungen durch. Dazu nutzen sie technische
+Unterlagen wie Tabellenbücher und Herstellerunterlagen, auch in einer fremden
+Sprache. Sie planen den Werkzeugeinsatz, indem sie die spezifischen Werkstoffei-
+genschaften ermitteln und die Schneidstoffeigenschaften berücksichtigen.
+Die Schülerinnen und Schüler bestimmen die geeigneten Werkzeuge und die
+Werkzeuggeometrien. Sie wählen werkstoffspezifische und schneidstoffspezifische
+Kühl- und Schmiermittel aus.
+Sie analysieren und beschreiben die Werkzeugbewegungen, den Aufbau und die
+Wirkungsweise von Werkzeugmaschinen und deren mechanischen Komponenten.
+Die Schülerinnen und Schüler bestimmen die erforderlichen Maschinendaten, be-
+werten diese und stellen die Ergebnisse in anschaulicher Weise dar.
+
+Die Schülerinnen und Schüler bereiten die Werkzeuge und Maschinen für die Her-
+stellung der Bauelemente vor. Sie beurteilen die Sicherheit von Betriebsmitteln, rüs-
+ten die Maschinen und führen unter Beachtung der Bestimmungen zum Arbeits-
+und Gesundheitsschutz die Bearbeitungen durch.
+
+Sie analysieren die Einflüsse des Fertigungsprozesses auf Maß- und Oberflächen-
+güte und bewerten die Produktqualität.
+
+Die Schülerinnen und Schüler wählen entsprechend den qualitativen Vorgaben die
+Prüfmittel aus und erstellen Prüfpläne und Prüfprotokolle. Sie stellen die Einsatz-
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 17
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+fähigkeit von Prüfmitteln fest, prüfen die Bauteile, dokumentieren und bewerten die
+Prüfergebnisse (prüf- und fertigungsbezogene Fehler).
+
+Sie dokumentieren und erläutern die Auftragsdurchführung, reflektieren, bewerten
+und präsentieren die Arbeitsergebnisse (Präsentationstechniken) und optimieren
+eigene Lern- und Arbeitsabläufe.
+
+
+
+
+Seite 18      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+BAUELEMENTE
+Jahrgangsstufe 10
+
+Lernfeld                                                                          84 Std.
+Baugruppen herstellen und montieren                                           fpL 24 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Bauelemente zu Bau-
+gruppen zu montieren und dabei funktionale und qualitative Anforderungen
+zu berücksichtigen.
+
+Die Schülerinnen und Schüler werten technische Dokumente, wie Teil-, Baugrup-
+pen- und Gesamtzeichnungen, Stücklisten, Technologie-Schemata mit dem Ziel
+aus, die funktionalen Zusammenhänge zu erfassen und zu beschreiben. Auf dieser
+Grundlage analysieren sie den Kraftfluss in der Baugruppe.
+
+Sie planen die Montage von Baugruppen, indem sie sich einen Überblick über die
+sachgerechten Montagereihenfolgen verschaffen. Die Schülerinnen und Schüler
+erstellen einen Montageplan und nutzen verschiedene Strukturierungs- und Darstel-
+lungsvarianten (Strukturbaum, Tabelle, Flussdiagramm, Explosionszeichnung).
+Sie vergleichen die Strukturierungs- und Darstellungsvarianten hinsichtlich ihrer
+Aussagefähigkeit und der Planungseffektivität. Die Schülerinnen und Schüler unter-
+scheiden die Wirkprinzipien (kraft-, form-, stoffschlüssig) und wählen geeignete
+Fügeverfahren aus. Für eine sachgerechte Montage bestimmen sie die erforderli-
+chen Werkzeuge, Hilfsmittel und Vorrichtungen und begründen ihre Auswahl.
+
+Die Schülerinnen und Schüler wählen die notwendigen Norm- und Bauteile mit Hilfe
+technischer Unterlagen (Tabellenbuch, Normblätter, Kataloge, elektronische Medi-
+en, Herstellerunterlagen) aus. Um die konstruktive Auslegung nachzuvollziehen und
+um Montagefehler zu vermeiden, führen sie die notwendigen Berechnungen durch
+(Kraft, Drehmoment, Flächenpressung, Reibung, Festigkeit von Schrauben, Werk-
+stoffkennwerte). Sie ermitteln die Kenngrößen, erkennen und bewerten die physika-
+lischen Zusammenhänge und führen die Montage durch.
+
+Die Schülerinnen und Schüler übernehmen Verantwortung für die Sicherheit am
+Arbeitsplatz für sich und andere, indem sie sich die Auswirkungen bei Nichtbeach-
+tung der Bestimmungen zum Arbeitsschutz verdeutlichen.
+
+Die Schülerinnen und Schüler prüfen die Baugruppe auf Funktion und berücksichti-
+gen dabei die auftragsspezifischen Anforderungen. Sie entwickeln Prüfkriterien,
+erstellen Prüfpläne, wenden Prüfmittel an und dokumentieren die Ergebnisse in
+Prüfprotokollen.
+
+Für ein hohes Qualitätsniveau bewerten die Schülerinnen und Schüler die funktio-
+nalen und qualitativen Merkmale von Bauelementen und Baugruppen und werten
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 19
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+Prüfprotokolle aus. Sie leiten Maßnahmen zur Qualitätsverbesserung und Quali-
+tätssicherung ab. Sie reflektieren den Montageprozess und die angewandten Ver-
+fahren. Mögliche Fehler werden systematisch auf ihre Ursachen mit den Werkzeu-
+gen des Qualitätsmanagements (Ursachen-Wirkungs-Diagramm) untersucht.
+
+Die Schülerinnen und Schüler erarbeiten und präsentieren die Ergebnisse im Team.
+Sie reflektieren ihre Arbeitsweise, optimieren Arbeitsstrategien und eigene Lern-
+techniken.
+
+
+
+
+Seite 20      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+INSTANDHALTUNG
+Jahrgangsstufe 11
+
+Lernfeld                                                                          60 Std.
+Raumlufttechnische Anlagen installieren                                       fpL 12 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, raumlufttechnische
+Anlagen zur Kontrollierten Wohnraumlüftung auszuwählen, zu planen und zu
+installieren.
+
+Die Schülerinnen und Schüler analysieren Wohngebäude hinsichtlich Nutzung und
+Beschaffenheit (Bauzeichnungen, schematische Darstellungen, Raumnutzflächen,
+Raumvolumina).
+
+Sie informieren sich über verschiedene Lüftungsmöglichkeiten (freie Lüftung,
+Einzelraumlüftung, Feuchteschutz-, Nenn- und Intensivlüftung, zentrale und dezent-
+rale Lüftungssysteme) und Wechselwirkungen mit anderen technischen Systemen
+wie Dunstabzugshauben und raumluftabhängigen Wärmeerzeugern. Hierbei be-
+rücksichtigen sie lüftungstechnische Montagesysteme, die Bauteile einer Anlage zur
+Kontrollierten Wohnraumlüftung (Lufterhitzer, Luftfilter, Wärmerückgewinnung, Ven-
+tilator, Lüftungskanäle) und die regelmäßigen Wartungsmaßnahmen. Darüber hin-
+aus informieren sie sich über geeignete Heizsysteme und Systeme zur Lufttempe-
+rierung und bewerten diese bei vorgegebenem Energiebedarf des Gebäudes be-
+züglich der Wirksamkeit.
+
+Sie planen auf Grundlage vorgegebener Daten die notwendigen Systembestandtei-
+le (Lüftungsventile, Überström-Luftdurchlässe, Außenluft- und Fortluftöffnungen)
+und ergänzen Technische Zeichnungen. Hierfür ermitteln sie den Mindestaußenluft-
+volumenstrom und Luftwechselraten für verschiedene Anforderungen. Sie treffen
+Maßnahmen gegen Schallübertragung.
+
+Die Schülerinnen und Schüler installieren raumlufttechnische Anlagen einschließ-
+lich elektrischer Anschlüsse und nehmen diese in Betrieb.
+
+Sie prüfen die raumlufttechnische Anlage auf ihre Funktion (Frostschutzsicherung,
+Differenzdrucküberwachung), dokumentieren die Messergebnisse (Lufttemperatu-
+ren, Strömungsgeschwindigkeiten) und bewerten diese. Sie weisen den Kunden im
+Rahmen einer Übergabe in die Bedienung der Anlage ein und auf die Notwendigkeit
+der Wartung hin.
+
+Die Schülerinnen und Schüler führen Wartungsarbeiten nach vorgegebenen War-
+tungsplänen durch.
+
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 21
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+BAUELEMENTE
+Jahrgangsstufe 11
+
+Lernfeld                                                                          60 Std.
+Sanitärräume ausstatten                                                      fpL 12 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Sanitärräume in
+Wohngebäuden kundenspezifisch auszustatten.
+
+Sie analysieren bauliche Gegebenheiten anhand von Bauzeichnungen und infor-
+mieren sich über die Einrichtung von Sanitärräumen unter besonderer Berücksich-
+tigung der Kundenwünsche.
+
+Sie planen die Ausstattung von Sanitärräumen mit den erforderlichen Anschlusslei-
+tungen und beachten dabei Bestimmungen und Vorschriften, insbesondere der
+Elektrotechnik (elektrischer Anschluss von Einrichtungsgegenständen, elektrische
+Schutzbereiche, elektrische Schutzeinrichtungen).
+
+Die Schülerinnen und Schüler vergleichen unterschiedliche Ausstattungsmöglich-
+keiten (Sanitärobjekte, Armaturen, Accessoires) auch unter ästhetischen, ergono-
+mischen und hygienischen Gesichtspunkten (fliesengerechte Installation, Ab-
+standsmaße, Bewegungsflächen, Barrierereduktion). Sie beurteilen Armaturen und
+Apparate hinsichtlich ihrer Funktion und Wirkungsweise. Sie wählen in Absprache
+mit dem Kunden eine geeignete Ausstattung aus. Sie dokumentieren ihre Planun-
+gen, erstellen Materiallisten und ergänzen Baupläne. Dabei berücksichtigen sie
+Schallschutzmaßnahmen und Anforderungen an die Standfestigkeit der Wände (zu-
+lässige Schlitztiefen, Vorwandinstallation). Hierfür nutzen sie technische Unterlagen
+auch in einer Fremdsprache und elektronische Medien.
+
+Vor Beginn der Arbeiten prüfen sie die Vorleistungen der anderen Gewerke und
+ergreifen notwendige Maßnahmen. Sie identifizieren Schnittstellen zu anderen Ge-
+werken, berücksichtigen erforderliche Abstimmungen und installieren die geplante
+Ausstattung.
+
+Die Schülerinnen und Schüler überprüfen die Funktion der Armaturen unter Beach-
+tung des Anschlussdrucks und des Trinkwasserschutzes, nehmen Einstellungen
+(Wasserdurch- und Wasserausflussbegrenzung, Temperatureinstellung) vor, proto-
+kollieren die Ergebnisse und bewerten diese. Sie präsentieren dem Kunden die
+fertige Ausstattung, erläutern die Bedienung und geben Pflegehinweise.
+
+
+
+
+Seite 22      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+SANITÄRTECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                          84 Std.
+Trinkwasseranlagen installieren                                               fpL 36 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Anlagen zur häusli-
+chen Trinkwasserversorgung nach Kundenaufträgen zu planen, zu erstellen
+und zu installieren.
+
+Die Schülerinnen und Schüler analysieren Kundenaufträge, verschaffen sich einen
+Überblick über die baulichen und örtlichen Gegebenheiten (Bauzeichnungen) und
+nutzen diese als Grundlage für die Planung einer Trinkwasseranlage (Wasserarten,
+Kennfarben, Abkürzungen).
+
+Sie informieren sich über Mindestanforderungen an die Qualität des Trinkwassers
+(Trinkwasserverordnung). Die Schülerinnen und Schüler erarbeiten den Leitungs-
+aufbau der Trinkwasseranlage eines Wohngebäudes (Hausanschlussraum, Was-
+serzähleranlage, Druckminderer, Filter, Leitungsbezeichnungen, Potentialaus-
+gleich). Sie wählen unter Beachtung der Wasserzusammensetzung und des Verle-
+geortes geeignete Rohrwerkstoffe, Armaturen und Fügeverfahren aus (Korrosion,
+Wasserhärte). Dabei berücksichtigen sie ökonomische und ökologische Gesichts-
+punkte. Sie wählen in Abhängigkeit der gegebenen Voraussetzungen die Installati-
+onstechniken aus und führen entsprechende Berechnungen durch (Druck, Druck-
+verlust, Strömungsgeschwindigkeit, Volumenstrom).
+
+Die Schülerinnen und Schüler planen die Herstellung und Montage einer Trinkwas-
+seranlage. Hierbei berücksichtigen sie Maßnahmen zum Erhalt der Trinkwasser-
+qualität (Sicherungsarmaturen, Schutz vor Tauwasser und Erwärmung) und zum
+Schallschutz. Sie fertigen Rohrleitungsschemata, Arbeitspläne und Materialauszüge
+an.
+
+Die Schülerinnen und Schüler installieren Trinkwasseranlagen. Sie beachten hier-
+bei die Vorschriften zum Arbeits- und Gesundheitsschutz. Bei Transport, Lagerung
+und Verarbeitung der Systemkomponenten achten sie besonders auf Maßnahmen
+zur Erhaltung der Trinkwasserqualität.
+
+Sie kontrollieren mit geeigneten Messgeräten die erstellte Trinkwasseranlage auf
+Funktion und Dichtheit (Dichtheitsprüfung, Belastungsprüfung, Spülung). Sie
+dokumentieren ihre Prüfergebnisse im Abnahmeprotokoll, bewerten diese und er-
+greifen Maßnahmen, um eventuelle Qualitätsmängel zu beseitigen. Sie nehmen die
+Anlage in Betrieb und weisen den Kunden auf die Betreiberpflichten hin.
+
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 23
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+SANITÄRTECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                          48 Std.
+Entwässerungsanlagen installieren                                            fpL 12 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Entwässerungsanla-
+gen in Wohngebäuden nach Kundenaufträgen zu planen und zu installieren.
+
+Die Schülerinnen und Schüler analysieren Kundenaufträge, indem sie sich mit Hilfe
+Technischer Zeichnungen (Bauzeichnungen, Installationspläne) und der zu beach-
+tenden Vorschriften über die Einleitungsbestimmungen und die Installation ein-
+schließlich der einzusetzenden Werkstoffe, Rohr- und Montagesysteme informie-
+ren.
+
+Sie planen die Installation der Hausentwässerung, wobei sie Kanalnetze (Trenn-
+und Mischsystem, Regenwassernutzung) und Abwasserarten unterscheiden, das
+gültige Entwässerungssystem (System I) berücksichtigen und grundlegende Ge-
+setzmäßigkeiten der Hydraulik in Entwässerungsanlagen (Gefälle, Fließgeschwin-
+digkeit, Füllungsgrad) beachten. Sie dimensionieren die Leitungen (Anschlusswerte,
+Schmutzwasserabfluss, Nennweiten) unter Berücksichtigung gültiger Anwendungs-
+grenzen (Belüftung) und schallschutztechnischer Bestimmungen.
+
+Sie wählen gemäß der jeweiligen Funktion und unter Berücksichtigung kundenspe-
+zifischer Anforderungen die passenden Rohrwerkstoffe und Montagesysteme aus.
+Sie bestimmen Arbeitsabläufe, erstellen Installationspläne, schematische Darstel-
+lungen und Materialauszüge. Sie erarbeiten im Falle von Anwendungsgrenzen Lö-
+sungen (Belüftungsventil).
+
+Die Schülerinnen und Schüler installieren mit Hilfe von Herstellerunterlagen (Lei-
+tungsgefälle, Befestigungen) die Entwässerungsanlagen vom Entwässerungsge-
+genstand (Einzelanschlussleitungen, Sammelanschlussleitungen, Fallleitungen,
+Reinigungsöffnungen, Lüftungsleitungen, Sammelleitungen, Grundleitungen, erd-
+verlegte Leitungen, Schächte) bis zum Anschlusskanal unter Berücksichtigung der
+Örtlichkeit (Rückstauebene) und der technischen Notwendigkeit (Schutz gegen
+Rückstau, Kleinhebeanlage).
+
+Die Schülerinnen und Schüler führen Dichtheitsprüfungen durch.
+
+Sie stellen ihre Arbeitsergebnisse vor, begründen und bewerten diese auf Grund-
+lage des Kundenauftrages.
+
+
+
+
+Seite 24      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+HEIZUNGSTECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                          84 Std.
+Wärmeverteilanlagen installieren                                              fpL 24 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Anlagen zur Wärme-
+verteilung auszuwählen, zu planen und zu installieren.
+
+Sie analysieren Gebäude hinsichtlich der Nutzungsbedürfnisse, der energetischen
+Eigenschaften und der Beschaffenheit (Bauzeichnungen, vorgegebene Ausle-
+gungsheizlast, spezifische Normheizlast). Sie informieren sich über verschiedene
+Wärmeübertragungssysteme (Systemtemperaturen, Wärmeübertragung, Wärme-
+menge, Wärmeleistung, Heizkörper, Flächenheizung), Aufstellorte, Montagearten,
+Anschlussarten und Wärmeverteilungssysteme.
+
+Sie planen auf der Grundlage vorgegebener Planungsdaten die notwendigen Sys-
+tembestandteile (Baugrößen von Heizkörpern, Verlegeabstände von Flächenhei-
+zungen). Dabei nutzen sie Herstellerdaten. Sie planen die Installation des Rohrnet-
+zes (Wärmedämmung, Schallschutz), der Heizungspumpe (Pumpenarten, Energie-
+effizienz von Umwälzpumpen), der Regelorgane (Absperrarmaturen, Regelarmatu-
+ren, Füll- und Entlüftungsarmaturen) und Erfassungssysteme zur Verbrauchsab-
+rechnung. Dabei wählen sie Komponenten aus, die einen energieeffizienten Be-
+trieb der Wärmeverteilungsanlage ermöglichen und eine bedarfsgerechte Wärme-
+versorgung bereitstellen. Sie berücksichtigen Maßnahmen zum Korrosionsschutz.
+
+Die Schülerinnen und Schüler führen die Installation der Wärmeverteilungsanlagen
+durch. Sie setzen zur Montage der verschiedenen Komponenten die gewählten Ar-
+beitstechniken, Werkzeuge und Maschinen ein. Die Schülerinnen und Schüler
+nehmen die Wärmeverteilungsanlagen in Betrieb. Hierzu spülen sie das Wärmever-
+teilungssystem, führen eine Druckprobe (Prüfprotokoll) durch und befüllen die Anla-
+ge. Sie entlüften die Wärmeverteilungsanlage und führen einen hydraulischen Ab-
+gleich nach Vorgaben durch.
+
+Nach Fertigstellung der Wärmeverteilungsanlage kontrollieren die Schülerinnen
+und Schüler die montierten Komponenten auf ihre Funktion. Sie erstellen ein Auf-
+maß und dokumentieren die durchgeführten Arbeiten.
+
+Die Schülerinnen und Schüler dokumentieren die Planungsergebnisse. Sie weisen
+den Betreiber in die Bedienung der Anlage ein sowie auf Kontrollarbeiten (Anlagen-
+druck) und Regelparameter hin.
+
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 25
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+INSTANDHALTUNG
+Jahrgangsstufen 12/13
+
+Lernfeld                                                                          70 Std.
+Versorgungstechnische Anlagen instand halten                                 fpL 14 Std.
+ Die Schülerinnen und Schüler besitzen die Kompetenz, Instandhaltungs-
+ maßnahmen an versorgungstechnischen Anlagen durchzuführen.
+
+ Die Schülerinnen und Schüler informieren sich anhand von Kundenaufträgen
+ über den Umfang der Instandhaltungsmaßnahmen. Sie analysieren die versor-
+ gungstechnische Anlage hinsichtlich der erforderlichen Inspektions-, Wartungs-
+ und Instandsetzungsarbeiten (Kundenkartei, Checkliste, technische Unterlagen).
+
+ Sie ermitteln Betriebsparameter, planen die Durchführung der erforderlichen In-
+ standhaltungsarbeiten unter Berücksichtigung wirtschaftlicher Aspekte und be-
+ stimmen die dafür notwendigen Werkzeuge, Prüfmittel, Hilfsstoffe und Verschleiß-
+ teile (Wartungspläne).
+
+ Sie inspizieren Anlagenteile, erkennen Verschleißerscheinungen und Fehler
+ (Fehlersuchstrategien, Diagnosesysteme) und entscheiden sich für einen Weg
+ der Instandsetzung.
+
+ Sie führen die Wartungs- und Instandsetzungsarbeiten durch und wählen not-
+ wendige Ersatzteile aus Herstellerunterlagen aus.
+
+ Die Schülerinnen und Schüler kontrollieren die durchgeführten Arbeiten mittels
+ Funktionsproben und Messungen, dokumentieren (Prüf-, Wartungsprotokolle) und
+ bewerten diese.
+
+ Die Schülerinnen und Schüler erläutern den Kunden die durchgeführten Instand-
+ haltungsarbeiten, beraten sie in Bezug auf einen störungsfreien Betrieb der Anla-
+ ge und weisen auf die Notwendigkeit regelmäßiger Wartungen hin.
+
+ Sie aktualisieren die Kundenkartei mit den durchgeführten Arbeiten.
+
+
+
+
+Seite 26      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+BAUELEMENTE
+Jahrgangsstufen 12/13
+
+Lernfeld                                                                          84 Std.
+Versorgungstechnische Anlagen einstellen und
+energetisch optimieren                                                        fpL 14 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, versorgungstechni-
+sche Anlagen einzustellen und die Betriebsweise energetisch zu optimieren.
+
+
+Die Schülerinnen und Schüler informieren sich über den Aufbau und die Funktion
+der installierten versorgungstechnischen Anlagen (Regelung von Heizungs- und
+solarthermischen Anlagen). Hierzu analysieren sie die unterschiedlichen hydrauli-
+schen, elektrischen und regelungstechnischen Komponenten auf ihre Wirkungswei-
+se im Einzelfall und im Zusammenspiel aller angeschlossenen Systemkomponenten
+(bivalente Anlagen).
+
+Sie planen auf der Grundlage vorgegebener Daten die Montage und den Anschluss
+von Einrichtungen der Mess-, Steuerungs- und Regelungstechnik und der sicher-
+heitstechnischen Einrichtungen versorgungstechnischer Anlagen. In ihre Planung
+schließen sie auch erforderliche Speichersysteme mit ein. Die Schülerinnen und
+Schüler berücksichtigen die Möglichkeiten der Regelungs- oder Gebäudeleitsyste-
+me sowie Systeme zum Datenaustausch. Dabei beziehen sie den Einsatz geeigne-
+ter Fernüberwachungssysteme mit ein. Sie ermitteln die Daten für den hydrauli-
+schen Abgleich.
+
+Sie ermitteln für die einzustellenden und zu optimierenden Systemkomponenten
+(Regler, Fühler, hydraulische Aktoren) die erforderlichen Betriebsparameter (Be-
+triebstemperaturen, Heizkurven) und Systemeinstellungen (Vorrangschaltung).
+Hierbei beachten sie eine effiziente Betriebsweise des Gesamtsystems, erkennen
+dabei gewerkeübergreifende Schnittstellen und berücksichtigen diese.
+
+Sie führen auf der Grundlage vorgegebener Daten die Montage und den Anschluss
+elektro- und regelungstechnischer Einrichtungen an versorgungstechnischen Anla-
+gen aus. Sie wenden Verfahren zur Überprüfung von elektrotechnischen und rege-
+lungstechnischen Bauteilen sowie deren Anschlüsse (Funktions- und Fehlersuche)
+an. Sie führen für das Gesamtsystem den hydraulischen Abgleich durch.
+
+Sie kontrollieren hydraulische, elektrische und regelungstechnische Anschlüsse
+sowie die eingestellten Betriebsparameter und dokumentieren diese. Sie berück-
+sichtigen system- und kundenspezifische Vorgaben (minimale- und maximale Sys-
+temtemperaturen) und beziehen Hersteller- und Bedienungssoftware unterstützend
+in den Kontrollprozess ein.
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 27
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+
+
+Sie bewerten Planung, Montage und ausgewählte Betriebsparameter mit Hilfe fort-
+laufender Dokumentationen (Kundendatei). Sie weisen die Kunden in die Anlage
+ein und erklären ihnen die Systemkomponenten und deren Zusammenwirken.
+
+
+
+
+Seite 28      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+SANITÄRTECHNIK
+Jahrgangsstufen 12/13
+
+Lernfeld                                                                          98 Std.
+Trinkwassererwärmungsanlagen installieren                                     fpL 14 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Trinkwassererwärmer
+und Warmwassersysteme nach kundenspezifischen Vorgaben und energeti-
+schen Gesichtspunkten auszuwählen und zu installieren.
+
+Die Schülerinnen und Schüler informieren sich über die unterschiedlichen Trink-
+wassererwärmungssysteme (Durchlauf- und Speicherprinzip, direkt und indirekt
+beheizt, drucklos und druckfest), deren Aufbau, Funktionsweise und Einsatzmög-
+lichkeiten. Sie analysieren und vergleichen die Betriebsbedingungen der jeweiligen
+Erwärmungssysteme        (Volumenänderung,      Sicherheitseinrichtungen  und    -
+maßnahmen, Aufheizzeiten, Zapfleistung, Kosten). Dabei beachten sie die hygieni-
+schen und regionalen Rahmenbedingungen.
+
+Sie planen die Installation von Trinkwassererwärmern und Trinkwarmwasserleitun-
+gen mit den erforderlichen Anschlüssen in Wohngebäuden. Dabei berücksichtigen
+sie die baulichen Gegebenheiten und entscheiden sich nach rechtlichen, ökonomi-
+schen und ökologischen Gesichtspunkten sowie nach Komfortaspekten für ein ge-
+eignetes Trinkwassererwärmungssystem (elektrische, gasbetriebene und solar-
+thermische Trinkwassererwärmung, Wärmedämmung, Zirkulation, Anlagenauf-
+wandszahl). Die Schülerinnen und Schüler präsentieren ihre Planungsergebnisse
+dem Kunden.
+
+Die Schülerinnen und Schüler führen den Anschluss von ausgewählten elektrisch
+beheizten Trinkwassererwärmern durch. Dabei beachten sie neben den Regeln der
+Trinkwasserinstallation die Vorschriften für den elektrischen Anschluss (elektrische
+Anschlussleistung, elektrische Absicherungen, Stromlauf- und Schaltpläne, Schutz-
+klassen).
+
+Die Schülerinnen und Schüler kontrollieren die elektrischen und wasserseitigen
+Anschlüsse und überprüfen die Funktionsweise und Betriebssicherheit der Trink-
+wassererwärmer. Sie messen und bewerten die Zapfleistung.
+
+Sie übergeben dem Kunden die Anlage und weisen ihn in die Bedienung sowie die
+Betreiberpflichten ein.
+
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 29
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+HEIZUNGSTECHNIK
+Jahrgangsstufen 12/13
+
+Lernfeld                                                                          60 Std.
+Wärmeerzeugungsanlagen für gasförmige Brenn-
+stoffe installieren                                                          fpL 28 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Wärmeerzeugungsan-
+lagen für gasförmige Brennstoffe auszuwählen, zu planen und zu installieren.
+
+Die Schülerinnen und Schüler analysieren Kundenaufträge, indem sie Technische
+Zeichnungen (Bauzeichnungen, Installationspläne) und Vorschriften der Netzbetrei-
+ber zur Installation von Gashausanschlüssen auswerten.
+
+Sie informieren sich über gasförmige Brennstoffe (Gasfamilien) sowie deren
+Kenndaten (Wärmewerte, relative Dichte, Wobbeindex, Normzustand, Betriebszu-
+stand) und die Grundlagen der Verbrennung (Zündtemperatur, Zündgeschwindig-
+keit).
+
+Sie wählen einen geeigneten Wärmeerzeuger (Gasgerätearten) einschließlich der
+sicherheitstechnischen Ausrüstung aus. Die Schülerinnen und Schüler planen das
+Aufstellen und die Inbetriebnahme von Wärmeerzeugern und deren Anbindung an
+die Wärmeverteilungs-, Trinkwassererwärmungs-, Abgasanlage und an die Gasver-
+sorgung. Hierfür ergänzen sie Technische Zeichnungen, fertigen Montageskizzen
+an und führen Berechnungen zum Brennstoffverbrauch durch.
+
+Die Schülerinnen und Schüler führen die Installation von Wärmeerzeugungsanla-
+gen unter Nutzung von Herstellerunterlagen, auch in einer Fremdsprache, durch.
+Dabei beachten sie die Vorschriften zur Aufstellung von Gasfeuerstätten (Schutz-
+ziele) und die Verlegeregeln für Gasleitungen.
+
+Die Schülerinnen und Schüler kontrollieren die Gasinstallation auf Dichtheit und
+protokollieren die Messergebnisse (Belastungs- und Dichtheitsprüfung). Sie neh-
+men die Gasanlage in Betrieb, überprüfen die Funktion aller Systemkomponenten
+und führen eine Leistungsanpassung des Wärmeerzeugers durch. Sie weisen den
+Kunden im Rahmen einer Übergabe auf die vorgeschriebenen, wiederkehrenden
+sowie vorsorglichen Überprüfungen (Betreiberpflichten) hin.
+
+Die Schülerinnen und Schüler bewerten die Ergebnisse der Abgasmessung und
+dokumentieren die Messergebnisse in Protokollen. Sie beurteilen die Einhaltung der
+Grenzwerte (Emission, Wirkungsgrad). Dabei berücksichtigen sie die Erzeugerauf-
+wandszahl und den Primärenergiefaktor.
+
+
+
+
+Seite 30      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Lehrplanrichtlinien          Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+HEIZUNGSTECHNIK
+Jahrgangsstufen 12/13
+
+Lernfeld                                                                          40 Std.
+Wärmeerzeugungsanlagen für flüssige und feste
+Brennstoffe installieren                                                      fpL 28 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, Wärmeerzeugungsan-
+lagen für flüssige und feste Brennstoffe auszuwählen und zu installieren.
+
+Die Schülerinnen und Schüler analysieren Kundenaufträge, indem sie sich mit Hilfe
+Technischer Zeichnungen (Bauzeichnungen, Installationspläne) einen Überblick
+über die örtlichen Gegebenheiten in Bezug auf den Einsatz von flüssigen und festen
+Brennstoffen verschaffen.
+
+Sie informieren sich über flüssige und feste Brennstoffe, deren Kenndaten (Visko-
+sität, Dichte, Wärmewert) sowie deren Lagerung und Transport zum Wärmeerzeu-
+ger. Sie entscheiden sich entsprechend regionaler Voraussetzungen für einen
+Brennstoff unter Beachtung ökologischer und wirtschaftlicher Aspekte.
+
+Sie wählen einen geeigneten Wärmeerzeuger einschließlich der sicherheitstechni-
+schen Ausrüstung aus. Die Schülerinnen und Schüler planen das Aufstellen und die
+Inbetriebnahme von Wärmeerzeugern und deren Anbindung an die Wärmevertei-
+lungs-, Trinkwassererwärmungs-, Abgasanlage und an die Brennstoffversorgung.
+Hierbei beachten sie die Anforderungen der Brennstofflagerung und -zufuhr zum
+Wärmeerzeuger. Sie ergänzen Technische Zeichnungen, fertigen Montageskizzen
+an und führen Berechnungen zum Brennstoffverbrauch durch.
+
+Sie führen die Installation der Wärmeerzeugungsanlage unter Nutzung von Herstel-
+lerunterlagen, auch in einer Fremdsprache, durch. Dabei beachten sie die Vor-
+schriften zur Aufstellung von Wärmeerzeugern und die Verlegeregeln für Brenn-
+stoffversorgungsleitungen (Einstrangsystem, sicherheitstechnische Ausrüstung).
+
+Die Schülerinnen und Schüler nehmen die Wärmeerzeugungsanlage in Betrieb,
+führen eine Leistungsanpassung des Wärmeerzeugers durch und kontrollieren die
+Funktion aller Systemkomponenten. Sie weisen den Kunden im Rahmen einer
+Übergabe in die Bedienung der Anlage ein und auf die Notwendigkeit der Wartung
+hin.
+
+Die Schülerinnen und Schüler bewerten die Ergebnisse der Abgasmessung, beur-
+teilen die Einhaltung der Grenzwerte (Emission, Wirkungsgrad) und dokumentieren
+die Messergebnisse in Protokollen.
+
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen    Seite 31
+Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik            Lehrplanrichtlinien
+
+HEIZUNGSTECHNIK
+Jahrgangsstufen 12/13
+
+Lernfeld                                                                          40 Std.
+Ressourcenschonende Anlagen installieren                                     fpL 14 Std.
+Die Schülerinnen und Schüler besitzen die Kompetenz, ressourcenschonende
+Anlagen für die Wärmeerzeugung zu installieren.
+
+Die Schülerinnen und Schüler analysieren kundenspezifische Wünsche, Nutzer-
+verhalten und bauliche Gegebenheiten. Darauf basierend informieren sie sich über
+alternative Energiequellen und die Funktion entsprechender Wärmeerzeuger (Wär-
+mepumpen, Mikro-Kraft-Wärme-Kopplung).
+
+Sie planen das Aufstellen und die Inbetriebnahme der Wärmeerzeugungsanlagen,
+deren Versorgung mit Energie sowie die Anbindung an die vorhandene Wärme-
+versorgung und -speicherung (Pufferspeicher). In Bezug auf die Kundenanforde-
+rungen sowie unter Berücksichtigung von Versorgungssicherheit, Energieeffizienz
+und Umweltschutz entwickeln sie Planungsvorschläge, dokumentieren und präsen-
+tieren diese. Dabei beachten sie die Vorschriften zur Aufstellung von Wärmeerzeu-
+gern und ergänzen Technische Zeichnungen.
+
+Die Schülerinnen und Schüler installieren die geplante Wärmeerzeugungsanlage.
+Dabei berücksichtigen sie das Zusammenwirken der Anlagenbestandteile.
+
+Sie beurteilen und bewerten die Energieausnutzung der Wärmeerzeugungsanlage
+(Leistungszahl, Jahresarbeitszahl) anhand von Messwerten und weisen den Betrei-
+ber in die Bedienung der Anlage ein.
+
+
+
+
+Seite 32      Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen
+Anhang                       Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik
+
+ANHANG
+Mitglieder der Lehrplankommission:
+
+Wilhelm Mühleidner                 Staatl. BS Donauwörth Ludwig-Bölkow-Schule
+Peter Ott                          Staatl. Berufliches Schulzentrum Bamberg
+Heinz Wuttig                       Staatl. BS Bad Aibling
+Manfred Klöpfer                    Fachverband Sanitär-,Heizung- und Klimatechnik
+                                   Bayern, München
+Andreas Streinz                    ISB München
+
+
+
+
+Staatsinstitut für Schulqualität und Bildungsforschung, Abt. Berufliche Schulen   Seite 33
+

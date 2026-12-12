@@ -10,5 +10,10 @@ Dateiname: `<beruf-id>_<art>-<land>-<jahr>.pdf`, für gemeinsame Pläne eines Be
 | `rechtsgrundlagen-bayern.txt` | Wortlaut von Art. 131 und Art. 141 Abs. 1 der Bayerischen Verfassung sowie Art. 1 und Art. 2 Abs. 1 BayEUG, abgerufen am 11.12.2026 von gesetze-bayern.de (auf Wunsch von Simon ergänzt). | Freistaat Bayern |
 | `politik-und-gesellschaft_lp-bayern-2021` | Lehrplan für die Berufsschule und Berufsfachschule, Unterrichtsfach Politik und Gesellschaft, Jgst. 10 bis 12, Januar 2021 (verbindlich ab Schuljahr 2021/2022). Gilt für alle Ausbildungsberufe. | ISB / StMUK |
 | `elektroniker-betriebstechnik_lpr-bayern-2018` | Lehrplanrichtlinien Jgst. 11 bis 13, Oktober 2018. Im Anhang (ab PDF-Seite 28, nur als Scan) die Ausbildungsordnung der industriellen Elektroberufe in der konsolidierten Fassung des BIBB. | ISB / StMUK |
+| `elektroniker-automatisierungstechnik_lpr-bayern-2018` | Lehrplanrichtlinien Jgst. 11 bis 13, Oktober 2018. Im Anhang (ab PDF-Seite 25, nur als Scan) die Ausbildungsordnung der industriellen Elektroberufe in der Neufassung vom 28.06.2018. Der Textauszug enthält nur die Seiten 1 bis 24. | ISB / StMUK |
+| `anlagenmechaniker-shk_lpr-bayern-2016` | Lehrplanrichtlinien Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik, Jgst. 10 bis 13, Oktober 2016. | ISB / StMUK |
+| `einzelhandel_lpr-bayern-2017` | Gemeinsame Lehrplanrichtlinien Kaufmann/Kauffrau im Einzelhandel und Verkäufer/-in, Jgst. 10 bis 12, Juli 2017. Ab PDF-Seite 31 der Text der Ausbildungsordnung (im Textauszug enthalten). | ISB / StMUK |
+| `kaufmann-gross-aussenhandelsmanagement_lpr-bayern-2020` | Lehrplanrichtlinien Kaufmann/Kauffrau für Groß- und Außenhandelsmanagement, Jgst. 10 bis 12, Mai 2020. | ISB / StMUK |
+| `kaufmann-gesundheitswesen_lpr-bayern-2001` | Lehrplanrichtlinien Kaufmann/Kauffrau im Gesundheitswesen, Jgst. 10 bis 12, August 2001. | ISB / StMUK |
 
 Es handelt sich um amtliche, frei veröffentlichte Lehrpläne. Neue Pläne einfach hier ablegen und Claude Code bitten, sie einzuarbeiten.

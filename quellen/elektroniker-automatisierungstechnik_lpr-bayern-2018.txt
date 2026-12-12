@@ -1,0 +1,955 @@
+Bayerisches Staatsministerium
+für Unterricht und Kultus
+
+
+
+
+                                Lehrplanrichtlinien für die
+                                Berufsschule
+
+                                Fachklassen
+                                Elektroniker für
+                                Automatisierungstechnik
+                                Elektronikerin für
+                                Automatisierungstechnik
+
+
+                                Jahrgangsstufen 11 bis 13
+
+
+
+
+Oktober 2018
+BAYERISCHES STAATSMINISTERIUM FÜR UNTERRICHT UND KULTUS
+
+
+
+
+Lehrplanrichtlinien für die Berufsschule
+
+Fachklassen
+Elektroniker für Automatisierungstechnik
+Elektronikerin für Automatisierungstechnik
+
+
+Unterrichtsfächer:   Installations- und Energietechnik
+                     System- und Gerätetechnik
+                     Steuerungstechnik
+                     Komponenten der Automatisierungstechnik
+                     IT-Systeme
+                     Automation
+
+
+
+
+Jahrgangsstufen 11 bis 13
+
+
+
+
+Oktober 2018
+Die Lehrplanrichtlinien wurden mit Verfügung vom 22.10.2018 (AZ VI.3-BS9410.0-1/8/1) für ver-
+bindlich erklärt und gelten beginnend mit der Jahrgangsstufe 11 ab dem Schuljahr 2018/19.
+
+Herausgeber:
+Staatsinstitut für Schulqualität und Bildungsforschung, Schellingstr. 155, 80797 München,
+Telefon 089 2170-2211, Telefax 089 2170-2215
+Internet: www.isb.bayern.de
+Einführung                                 Elektroniker/-in für Automatisierungstechnik
+
+INHALTSVERZEICHNIS
+
+EINFÜHRUNG                                                                     SEITE
+
+1   Bildungs- und Erziehungsauftrag der Berufsschule                               1
+2   Leitgedanken für den Unterricht an Berufsschulen                               2
+3   Verbindlichkeit der Lehrplanrichtlinien                                        2
+4   Ordnungsmittel und Stundentafeln                                               3
+5   Übersicht über die Fächer und Lernfelder                                       6
+6   Berufsbezogene Vorbemerkungen                                                  7
+
+
+
+LEHRPLANRICHTLINIEN
+
+Jahrgangsstufe 11
+Installations- und Energietechnik                                                 10
+System -und Gerätetechnik                                                         11
+Steuerungstechnik                                                                 12
+Komponenten der Automatisierungstechnik                                           13
+IT-Systeme                                                                        14
+
+Jahrgangsstufe 12/13
+Komponenten der Automatisierungstechnik                                           15
+IT-Systeme                                                                        17
+Automation                                                                        18
+
+
+
+ANHANG
+
+Mitglieder der Lehrplankommission                                                 20
+Verordnung über die Berufsausbildung
+Einführung                                   Elektroniker/-in für Automatisierungstechnik
+
+EINFÜHRUNG
+1 Bildungs- und Erziehungsauftrag der Berufsschule
+   Die Berufsschule hat gemäß Art. 11 des Bayerischen Gesetzes über das Erzie-
+   hungs- und Unterrichtswesen (BayEUG) die Aufgabe, den Schülerinnen und
+   Schülern berufliche und allgemein bildende Lerninhalte unter besonderer Berück-
+   sichtigung der Anforderungen der Berufsausbildung zu vermitteln. Die Berufs-
+   schule und die Ausbildungsbetriebe erfüllen dabei in der dualen Berufsausbildung
+   einen gemeinsamen Bildungsauftrag.
+
+   Zentrales Ziel von Berufsschule ist es, die Entwicklung umfassender berufsbezo-
+   gener und berufsübergreifender Handlungskompetenz zu fördern. Damit werden
+   die Schülerinnen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf
+   sowie zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökono-
+   mischer und ökologischer Verantwortung, insbesondere vor dem Hintergrund sich
+   wandelnder Anforderungen, befähigt.
+   Das schließt die Förderung der Kompetenzen der jungen Menschen
+   - zur persönlichen und strukturellen Reflexion,
+   - zum lebensbegleitenden Lernen,
+   - zur beruflichen sowie individuellen Flexibilität und Mobilität im Hinblick auf das
+     Zusammenwachsen Europas
+    ein.
+
+   Um ihren Bildungsauftrag zu erfüllen, muss die Berufsschule ein differenziertes
+   Bildungsangebot gewährleisten, das
+   - in didaktischen Planungen für das Schuljahr mit der betrieblichen Ausbildung
+     abgestimmte handlungsorientierte Lernarrangements entwickelt,
+   - einen inklusiven Unterricht mit entsprechender individueller Förderung vor
+     dem Hintergrund unterschiedlicher Erfahrungen, Fähigkeiten und Begabungen
+     aller Schülerinnen und Schüler ermöglicht,
+   - für Gesunderhaltung sowie spezifische Unfallgefahren in Beruf, für Privatleben
+     und Gesellschaft sensibilisiert,
+   - Perspektiven unterschiedlicher Formen von Beschäftigung einschließlich un-
+     ternehmerischer Selbstständigkeit aufzeigt, um eine selbstverantwortliche Be-
+     rufs- und Lebensplanung zu unterstützen,
+   - an den relevanten wissenschaftlichen Erkenntnissen und Ergebnissen im Hin-
+     blick auf Kompetenzentwicklung und Kompetenzfeststellung ausgerichtet ist.
+
+
+
+
+                                                                                  Seite 1
+Einführung                                   Elektroniker/-in für Automatisierungstechnik
+
+2 Leitgedanken für den Unterricht an Berufsschulen
+   Die Umsetzung kompetenz- und lernfeldorientierter Lehrpläne hat zum Ziel, die
+   Handlungskompetenz der Schülerinnen und Schüler zu fördern. Unter Hand-
+   lungskompetenz wird hier die Bereitschaft und Befähigung des Einzelnen, sich in
+   beruflichen, gesellschaftlichen und privaten Situationen sachgerecht durchdacht,
+   sowie individuell und sozial verantwortlich zu verhalten, verstanden.
+
+   Ziel eines auf Handlungskompetenz ausgerichteten Unterrichts ist es, dass die
+   Schülerinnen und Schüler die Bereitschaft und Befähigung entwickeln, auf der
+   Grundlage fachlichen Wissens und Könnens, Aufgaben und Probleme zielorien-
+   tiert, sachgerecht, methodengeleitet und selbstständig zu lösen und das Ergebnis
+   zu beurteilen (Fachkompetenz).
+   Des Weiteren sind stets die Entwicklung ihrer Persönlichkeit sowie die Entfaltung
+   ihrer individuellen Begabungen und Lebenspläne im Fokus des Unterrichts. Dabei
+   werden Wertvorstellungen wie Selbstständigkeit, Kritikfähigkeit, Selbstvertrauen,
+   Zuverlässigkeit, Verantwortungs- und Pflichtbewusstsein vermittelt und entspre-
+   chende Eigenschaften entwickelt (Selbstkompetenz).
+   Die Bereitschaft und Fähigkeit, soziale Beziehungen zu leben und zu gestalten,
+   Zuwendung und Spannungen zu erfassen und zu verstehen sowie sich mit ande-
+   ren rational und verantwortungsbewusst auseinanderzusetzen und zu verständi-
+   gen, müssen ebenfalls im Unterricht gefördert und unterstützt werden (Sozial-
+   kompetenz).
+   Der Erwerb beruflicher Handlungskompetenz als maßgebende Zielsetzung beruf-
+   licher Bildung bedingt auch, die mittelbaren Auswirkungen der weiter voranschrei-
+   tenden Digitalisierung im Unterricht zu berücksichtigen. Dabei sind die Kompeten-
+   zen im Umgang mit digitalen Medien als Querschnittskompetenzen zu betrachten,
+   die an Berufsschulen als integraler Bestandteil einer umfassenden Handlungs-
+   kompetenz erworben werden.
+
+
+
+3 Verbindlichkeit der Lehrplanrichtlinien
+   Die Ziele und Inhalte der Lehrplanrichtlinien bilden zusammen mit den Prinzipien
+   des Grundgesetzes für die Bundesrepublik Deutschland, der Verfassung des
+   Freistaates Bayern und des Bayerischen Gesetzes über das Erziehungs- und Un-
+   terrichtswesen die verbindliche Grundlage für den Unterricht und die Erziehungs-
+   arbeit. Im Rahmen dieser Bindung trifft die Lehrkraft ihre Entscheidungen in pä-
+   dagogischer Verantwortung.
+
+   Die Reihenfolge der Lernfelder der Lehrplanrichtlinien innerhalb einer Jahrgangs-
+   stufe ist nicht verbindlich, sie ergibt sich aus der gegenseitigen Absprache der
+   Lehrkräfte zur Unterrichtsplanung. Die Zeitrichtwerte der Lernfelder sind als Orien-
+   tierungshilfe gedacht.
+
+
+
+
+                                                                                  Seite 2
+Einführung                                           Elektroniker/-in für Automatisierungstechnik
+
+4 Ordnungsmittel und Stundentafeln
+    Ordnungsmittel
+
+    Den Lehrplanrichtlinien1 liegen der Rahmenlehrplan für den Ausbildungsberuf
+    Elektroniker für Automatisierungstechnik/Elektronikerin für Automatisierungstech-
+    nik – Beschluss der Kultusministerkonferenz vom 16.05.2003 i.d.F. vom
+    23.02.2018 – und die Verordnung über die Berufsausbildung in den industriellen
+    Elektroberufen vom 03.07.2003 (BGBl. I S. 1144 ff.)2,3 zugrunde.
+
+    Der Ausbildungsberuf Elektroniker für Automatisierungstechnik/Elektronikerin für
+    Automatisierungstechnik ist dem Berufsfeld Elektrotechnik zugeordnet. Die Aus-
+    bildungszeit beträgt dreieinhalb Jahre.
+
+
+
+
+_______________
+1
+  Lehrplanrichtlinien unterscheiden sich von herkömmlichen Lehrplänen darin, dass die Lernfelder aus
+den KMK-Rahmenlehrplänen im Wesentlichen unverändert übernommen werden.
+2
+  Durch die Novellierung der Verordnung über die Berufsausbildung in den industriellen Elektroberufen
+anlässlich der Überführung der Prüfungsform "gestreckte Abschlussprüfung" in Dauerrecht vom
+24.07.2007 (BGBl. I S. 1678) sind keine Änderungen im Rahmenlehrplan der Kultusministerkonferenz
+erforderlich geworden.
+3
+  Aufgrund der Zweiten Änderung zur Änderung der Verordnung über die Berufsausbildung in den
+industriellen Elektroberufen vom 07.06.2018 (BGBl. I S. 678) ist der Rahmenlehrplan hinsichtlich der
+Thematik „Digitalisierung der Arbeit, Datenschutz und Informationssicherheit“ angepasst worden.
+
+
+                                                                                             Seite 3
+Einführung                                       Elektroniker/-in für Automatisierungstechnik
+
+      Stundentafeln
+      Den Lehrplanrichtlinien liegen die folgenden Stundentafeln zugrunde:
+
+
+    Ausbildungsberuf                        Elektroniker/-in für Automatisierungstechnik
+
+    Unterrichtsform                                     Einzeltagesunterricht
+
+                                             1,5 Tage              1 Tag            1 Tag
+
+                           Jahrgangsstufe
+                                                11                  12                134
+    Fach
+
+    Allgemeinbildender Unterricht
+
+    Religionslehre                               1                   1                 1
+
+    Deutsch                                      1                   1                 1
+
+    Politik und Gesellschaft                     1                   1                 1
+
+    Fachlicher Unterricht
+
+    Installations- und Energietechnik            2                   -                 -
+
+    System- und Gerätetechnik                   1,5                  -                 -
+
+    Steuerungstechnik                            2                   -                 -
+    Komponenten der Automatisierungs-
+                                                1,5                 4,5                -
+    technik
+    IT-Systeme                                   2                  0,5                -
+
+    Automation                                   -                   1                 6
+
+    Englisch                                     1                   -                 -
+
+    Summe                                       13                   9                 9
+
+Ggf. wird die Stundentafel durch Wahlunterricht gemäß BSO in der jeweiligen Fassung er-
+gänzt.
+
+
+
+
+_______________
+4
+    12 Unterrichtstage in Jgst. 13
+
+
+                                                                                      Seite 4
+Einführung                                     Elektroniker/-in für Automatisierungstechnik
+
+
+ Ausbildungsberuf                      Elektroniker/-in für Automatisierungstechnik
+
+ Unterrichtsform                                      Blockunterricht
+
+                                   12 Blockwochen      12 Blockwochen      2 Blockwochen
+
+                  Jahrgangsstufe
+                                          11                  12                  13
+ Fach
+
+ Allgemeinbildender Unterricht
+
+ Religionslehre                           3                   3                   3
+
+ Deutsch                                  3                   3                   3
+
+ Politik und Gesellschaft                 3                   3                   3
+
+ Sport                                    2                   2                   2
+
+ Fachlicher Unterricht
+ Installations- und Energie-
+                                          7                    -                   -
+ technik
+ System- und Gerätetechnik                5                    -                   -
+
+ Steuerungstechnik                        7                    -                   -
+ Komponenten der Automatisie-
+                                          5                   12                  12
+ rungstechnik
+ IT-Systeme                               2                   5                   5
+
+ Automation                               -                   9                   9
+
+ Englisch                                 2                   2                   2
+
+ Summe                                    39                  39                  39
+
+Ggf. wird die Stundentafel durch Wahlunterricht gemäß BSO in der jeweiligen Fassung er-
+gänzt.
+
+
+
+
+                                                                                       Seite 5
+Einführung                                         Elektroniker/-in für Automatisierungstechnik
+
+5 Übersicht über die Fächer und Lernfelder5
+Jahrgangsstufe 11
+
+    Fächer und Lernfelder                                                   Zeitrichtwerte
+    Nr.                                                                      in Stunden
+    Installations- und Energietechnik                                                    84
+          Elektroenergieversorgung und Sicherheit von Betriebsmitteln
+    5                                                                         84
+          gewährleisten
+    System- und Gerätetechnik                                                            60
+    6     Anlagen analysieren und deren Sicherheit prüfen                     60
+    Steuerungstechnik                                                                    84
+    7     Steuerungen für Anlagen programmieren und realisieren               84
+    Komponenten der Automatisierungstechnik                                              60
+    8     Antriebssysteme auswählen und integrieren                           60
+    IT-Systeme                                                                           24
+    9     Steuerungssysteme und Kommunikationssysteme integrieren             24
+
+
+
+Jahrgangsstufe 12/13
+
+    Fächer und Lernfelder                                                   Zeitrichtwerte
+    Nr.                                                                      in Stunden
+    Komponenten der Automatisierungstechnik                                              168
+    10    Automatisierungssysteme in Betrieb nehmen und übergeben             98
+    11    Automatisierungssysteme in Stand halten und optimieren              70
+    IT-Systeme                                                                           70
+    9     Steuerungssysteme und Kommunikationssysteme integrieren             70
+    Automation                                                                           126
+    12    Automatisierungssysteme planen                                      56
+    13    Automatisierungssysteme realisieren                                 70
+
+
+
+
+_______________
+5
+ Die Ziffern der ersten Spalte verweisen auf die Nummerierung der Lernfelder gem. KMK-
+Rahmenlehrplan.
+
+
+                                                                                           Seite 6
+Einführung                                  Elektroniker/-in für Automatisierungstechnik
+
+6 Berufsbezogene Vorbemerkungen
+   Die Lernfelder orientieren sich an den Arbeits- und Produktionsprozessen in der
+   betrieblichen Realität, insbesondere in den beruflichen Handlungsfeldern Installa-
+   tions- und Energietechnik, System- und Gerätetechnik, Steuerungstechnik, Kom-
+   ponenten der Automatisierungstechnik, IT-Systeme, sowie Automation.
+
+   Die Ableitung von Inhalten zur Konkretisierung der einzelnen Kompetenzen liegt
+   im Ermessen der Lehrkraft bzw. des Lehrerteams und orientiert sich an den je-
+   weils gewählten exemplarischen Lern- und Handlungssituationen. Regionale As-
+   pekte sowie aktuelle Entwicklungen und Einsatzschwerpunkte des Berufs sollten
+   dabei angemessen Berücksichtigung finden.
+
+   Die Förderung und Anwendung von Kompetenzen in den Bereichen Arbeitssi-
+   cherheit, Gesundheits- und Umweltschutz sowie Digitalisierung der Arbeit, Daten-
+   schutz und Informationssicherheit sind durchgängige Ziele aller Lernfelder.
+
+   Das Üben und Vertiefen von mathematischen, zeichnerischen und naturwissen-
+   schaftlichen Grundkenntnissen und -fertigkeiten müssen während der gesamten
+   Ausbildung in ausreichendem Maße sichergestellt sein. SI-Einheiten, gesetzliches
+   Regelwerk, Normen bzw. technische Vorschriften sind durchgehend anzuwenden.
+
+   Auf sachgerechte Dokumentation sowie eine mediale Aufbereitung und Präsenta-
+   tion der Arbeits- und Lernergebnisse durch die Schülerinnen und Schüler auch
+   unter Zuhilfenahme zeitgemäßer Informations- und Kommunikationstechnologien
+   ist besonders zu achten. In diesem Zusammenhang sollte das Unterrichtsfach
+   Deutsch an geeigneter Stelle einbezogen werden.
+
+   Die fremdsprachlichen Kompetenzen und Inhalte sind sowohl in die Lernfelder in-
+   tegriert als auch im Fach Englisch enthalten.
+
+   Zur Veranschaulichung der fachlichen Kenntnisse sowie zur Einübung von Fertig-
+   keiten sind Stundenanteile in den jeweiligen Lernfeldern ausgewiesen, um
+   exemplarisch fachpraktische Lerninhalte (fpL) vermitteln zu können.
+
+   Die Gegenstände des Teiles 1 der Abschlussprüfung sind in den Zielen und Inhal-
+   ten der Lernfelder 1 bis 6 berücksichtigt.
+
+   Der ganzheitliche und integrative Ansatz der Abschlussprüfung spiegelt sich ins-
+   besondere in den Kompetenzerweiterungen im siebenten Ausbildungshalbjahr
+   wider. Die Lernfelder des siebenten Ausbildungshalbjahres berücksichtigen ins-
+   besondere die beruflichen Einsatzgebiete in ihrer komplexen Projekt-
+   Aufgabenstellung. Diese komplexen Aufgabenstellungen ermöglichen es einer-
+   seits, bereits vermittelte Kompetenzen und Qualifikationen zusammenfassend
+   und projektbezogen zu nutzen und zu vertiefen und andererseits, zusätzliche ein-
+   satzgebietsspezifische Ziele und Inhalte in Abstimmung und Zusammenarbeit mit
+   den Ausbildungsbetrieben zu erschließen.
+
+
+
+                                                                                 Seite 7
+Einführung                                  Elektroniker/-in für Automatisierungstechnik
+
+
+   Die Schülerinnen und Schüler
+
+      arbeiten und kommunizieren im Rahmen der beruflichen Tätigkeit inner- und
+       außerbetrieblich sowie interdisziplinär mit anderen Personen, auch aus ande-
+       ren Kulturkreisen. Sie arbeiten darüber hinaus teamorientiert und wenden ak-
+       tuelle Kommunikationsmittel auch im virtuellen Raum an;
+      berücksichtigen die mit der Digitalisierung der Arbeit verbundene Daten- und
+       Informationssicherheit;
+      beachten bei der Planung und Durchführung der Arbeit ergonomische, öko-
+       nomische, ökologische und gesellschaftliche Aspekte; sie minimieren negative
+       Auswirkungen des Arbeitsprozesses auf die Umwelt durch Verwendung ge-
+       eigneter Materialien, verantwortungsbewusstes Handeln und Beachtung von
+       Vorschriften des Umweltschutzes;
+      analysieren Kundenanforderungen;
+      wenden technische Regelwerke und Bestimmungen, Datenblätter und Be-
+       schreibungen, Betriebsanleitungen und andere berufstypische Informationen
+       auch in audiovisueller und virtueller Form, sowie in englischer Sprache an;
+      wenden aktuelle Informations- und Kommunikationssysteme zur Beschaffung
+       von Informationen, Bearbeitung von Aufträgen und Projekten, Dokumentation
+       und Präsentation der Arbeitsergebnisse an;
+      beschreiben die Funktionsweise, Produktions- und Organisationsabläufe so-
+       wie die Einbindung von Cyber-Physischen-Systemen, auch unter Berücksich-
+       tigung logistischer Prozessschritte;
+      planen und konfigurieren Netzwerke unter Berücksichtigung aktueller Stan-
+       dards;
+      planen und erstellen Steuerungsprogramme mit elementaren und komplexen
+       Datenformaten;
+      entwickeln bibliotheksfähige, normkonforme Funktionsbausteine für Automati-
+       sierungsgeräte auch in höheren Programmiersprachen;
+      installieren und konfigurieren Hard- und Softwarekomponenten sowie intelli-
+       gente Sensorik und Aktorik;
+      verknüpfen Teilsysteme über Netze zu komplexen Automatisierungssystemen
+       unter Verwendung geeigneter Schnittstellen und Protokollen;
+      steuern und programmieren vernetzte Automatisierungssysteme;
+      ändern und erweitern einfache Programme und Systeme zur Erfassung, Ver-
+       arbeitung, Visualisierung und Analyse prozessbezogener Daten und Informati-
+       onen;
+      berücksichtigen die informationstechnischen Schutzziele Verfügbarkeit, Integ-
+       rität, Vertraulichkeit und Authentizität;
+      entwickeln begründete Vorgehensweisen für die Inbetriebnahme und Fehler-
+       suche unter Zuhilfenahme von Daten und virtuellen Systemen;
+      prüfen die Wirksamkeit der Schutzmaßnahmen;
+      wenden Prüf-, Mess- und Analyseverfahren an und leiten aus Fehler- und Pro-
+       zessdaten Folgerungen für die Fehlerbeseitigung, Fertigungsoptimierung oder
+       konstruktive Änderungen ab;
+
+
+
+                                                                                 Seite 8
+Einführung                                Elektroniker/-in für Automatisierungstechnik
+
+      sichern die störungsfreie Arbeit von Anlagen und Systemen durch Einhaltung
+       von Fertigungs-, Prüf- und Wartungsvorschriften;
+      führen Berechnungen zur Kostenkalkulation durch.
+
+
+
+
+                                                                               Seite 9
+Lehrplanrichtlinien                        Elektroniker/-in für Automatisierungstechnik
+
+LEHRPLANRICHTLINIEN
+INSTALLATIONS- UND ENERGIETECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                     84 Std.
+Elektroenergieversorgung und Sicherheit                                 fpL 24 Std.
+von Betriebsmitteln gewährleisten
+
+Zielformulierung
+Die Schülerinnen und Schüler planen die Elektroenergieversorgung für Be-
+triebsmittel und Anlagen. Sie analysieren und klassifizieren Möglichkeiten der
+Elektroenergieversorgung nach funktionalen, ökonomischen und ökologi-
+schen Aspekten.
+Die Schülerinnen und Schüler dimensionieren Anlagen unter Berücksichtigung von
+Netzsystemen und Schutzmaßnahmen. Dazu wählen sie Komponenten der Anlagen
+aus, bemessen diese und erstellen Schaltpläne unter Nutzung von Fachliteratur,
+Datenblättern und Gerätebeschreibungen, auch in audiovisueller und virtueller Form,
+sowie in englischer Sprache.
+Die Schülerinnen und Schüler kontrollieren bei Errichtung, Inbetriebnahme und In-
+standhaltung von Anlagen der Elektroenergieversorgung und bei Betriebsmitteln die
+Einhaltung von Normen, Vorschriften und Regeln zum Schutz gegen elektrischen
+Schlag, zum Arbeitsschutz und zur Unfallverhütung.
+Die Schülerinnen und Schüler prüfen ortsfeste und ortsveränderliche elektrische Be-
+triebsmittel und nehmen diese in Betrieb. Sie protokollieren Betriebswerte und Prü-
+fergebnisse und ordnen diese in eine Dokumentation ein.
+Die Schülerinnen und Schüler weisen die Nutzer in das Betreiben der Anlagen ein.
+
+
+Inhalte:
+Schalt- und Verteilungsanlagen
+Umweltverträglichkeit
+Spannungsebenen
+Wechsel- und Drehstromsystem
+Netzsysteme
+Schutzeinrichtungen
+Mess- und Prüfmittel
+Prüfprotokolle
+Schutzklassen, Isolationsklassen
+Schutzarten
+Nutzereinweisung
+
+
+
+
+                                                                               Seite 10
+Lehrplanrichtlinien                         Elektroniker/-in für Automatisierungstechnik
+
+SYSTEM- UND GERÄTETECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                      60 Std.
+Anlagen analysieren und deren Sicherheit                                 fpL 24 Std.
+prüfen
+
+Zielformulierung
+Die Schülerinnen und Schüler bereiten die Prüfung automatisierter Anlagen
+vor. Dazu analysieren sie Anlagen mit mechanischen, elektrischen, pneumati-
+schen und hydraulischen Komponenten unter Nutzung von Plänen und Doku-
+mentationen auch in audiovisueller und virtueller Form.
+Sie fassen die Anlagenkomponenten zu Funktionseinheiten zusammen, definieren
+Schnittstellen und stellen die Funktionsstruktur von Anlagen grafisch dar. Sie unter-
+suchen arbeitsteilig Signal-, Energie- und Stoffflüsse von Funktionseinheiten sowie
+deren Komponenten und leiten daraus deren Funktion und deren Übertragungsver-
+halten ab.
+Die Schülerinnen und Schüler führen Funktionsprüfungen, Sichtprüfungen und Mes-
+sungen an einzelnen Komponenten und den Anlagen durch, speziell unter den As-
+pekten Betriebssicherheit und Personenschutz. Sie eignen sich die Handhabung der
+notwendigen Mess- und Prüfgeräte an und nutzen deren Betriebsanleitungen, auch
+in englischer Sprache. Sie dokumentieren und präsentieren die Ergebnisse der Prü-
+fungen, erstellen und ändern Pläne auch mit digitalen Medien.
+
+
+Inhalte:
+Verlegeplan, Stromlaufplan, Pneumatik- oder Hydraulikplan, Technologieschema
+Baugruppen der MSR-Technik
+Messung elektrischer und nichtelektrischer Größen, Messkette
+Sensoren, Aktoren
+Übertragungsfunktionen von Strecken
+Schnittstellen
+Steuer- und Hauptstromkreis
+Betriebsarten
+Start-Stopp-Funktionen
+Vermeidung von unerwartetem Anlauf, Zweihandschaltung
+Handlungen im Notfall
+Berührungslos wirkende Schutzeinrichtungen
+Redundanz und Diversität
+aktuelle Kommunikationsmedien und -formen
+interdisziplinäre Teamarbeit
+
+
+
+
+                                                                                Seite 11
+Lehrplanrichtlinien                        Elektroniker/-in für Automatisierungstechnik
+
+STEUERUNGSTECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                     84 Std.
+Steuerungen für Anlagen programmieren                                   fpL 12 Std.
+und realisieren
+
+Zielformulierung
+Die Schülerinnen und Schüler planen Anlagensteuerungen nach Pflichtenheft.
+Sie entwickeln Lösungsvarianten im Team auch interdisziplinär. Sie wählen
+dazu geeignete Lösungen sowie Baugruppen, Bussysteme, Sensoren und Ak-
+toren aus.
+Die Schülerinnen und Schüler entwerfen und erstellen normenkonform Steuerungs-
+programme auch mit bibliotheksfähigen Funktionen und Funktionsbausteinen. Sie
+testen und dokumentieren diese.
+Die Schülerinnen und Schüler programmieren Verknüpfungssteuerungen, auch mit
+Zeit- und Zählfunktionen. Sie entwickeln, testen und dokumentieren lineare und ver-
+zweigte Ablaufsteuerungen mit unterschiedlichen Betriebsarten.
+Die Schülerinnen und Schüler programmieren mehrachsige Bewegungsabläufe oder
+verfahrenstechnische Abläufe.
+Die Schülerinnen und Schüler erstellen umfangreiche Programme im Team, treffen
+notwendige Absprachen, definieren Übergabepunkte und fügen Programmteile zu-
+sammen. Sie nutzen zur Programmierung auch englischsprachige Softwareoberflä-
+chen.
+Die Schülerinnen und Schüler realisieren die Steuerungen, präsentieren diese den
+Betreibern und weisen in die Nutzung ein.
+Inhalte:
+Kompakte, modulare und rechnerbasierte Steuerungen, Baugruppen
+Bussystem auf Feldebene
+Digitale und analoge Signalverarbeitung
+Strukturierte Programmierung
+Entwurfsverfahren
+Schrittketten
+Programmiersprachen, auch grafische
+Variablendeklaration, Instanzierung, symbolische Adressierung
+Datenformate
+Prozess-Datenerfassung, und -speicherung
+Programmsimulation, Fehlersuche, Fehleranalyse
+Anlagensicherheit durch Hardware und Programmierung
+Onlinehilfe
+
+
+
+
+                                                                               Seite 12
+Lehrplanrichtlinien                       Elektroniker/-in für Automatisierungstechnik
+
+KOMPONENTEN DER AUTOMATISIERUNGSTECHNIK
+Jahrgangsstufe 11
+
+Lernfeld                                                                    60 Std.
+Antriebssysteme auswählen und integrieren                              fpL 24 Std.
+
+Zielformulierung
+Die Schülerinnen und Schüler wählen elektrische und pneumatische Antriebe
+sowie zugehörige Komponenten entsprechend den Prozessanforderungen
+aus. Sie bewerten die Antriebe hinsichtlich ihrer Eignung, auch unter ökono-
+mischen Aspekten.
+Die Schülerinnen und Schüler installieren elektrische Antriebssysteme EMV-gerecht.
+Sie verbinden die Antriebssysteme mit den zu betreibenden Anlagenteilen und fas-
+sen diese zu Funktionseinheiten zusammen. Zur Realisierung der definierten Funk-
+tionen parametrieren sie elektrische und pneumatische Antriebssysteme.
+Die Schülerinnen und Schüler integrieren Antriebssysteme in Steuerungen und Re-
+gelungen und führen die notwendigen Parametrierungen durch. Dabei berücksichti-
+gen sie die einschlägigen sicherheitstechnischen Normen und Schutzmaßnahmen.
+Die Schülerinnen und Schüler nutzen auch englischsprachige Fachbegriffe zur Dar-
+stellung von Sachinformationen der Antriebstechnik.
+
+
+Inhalte:
+Baugruppen und Komponenten, Isolationsklassen
+Analoge, digitale und programmierbare Sensoren
+Stromrichter
+Servoventile
+Drehzahlregelung, Lageregelung
+Standardregler
+Reglereinstellungen
+Bussysteme auf Feldebene
+Kinematik
+Handhabungsautomaten
+
+
+
+
+                                                                              Seite 13
+Lehrplanrichtlinien                         Elektroniker/-in für Automatisierungstechnik
+
+IT-SYSTEME
+Jahrgangsstufe 11
+
+Lernfeld                                                                      24 Std.
+Steuerungssysteme und Kommunikationssysteme
+integrieren
+
+Zielformulierung
+Die Schülerinnen und Schüler planen die Integration von Steuerungssystemen
+und Systemkomponenten über Kommunikationssysteme mit informations-
+technischen Systemen.
+Die Schülerinnen und Schüler erfassen und analysieren den Datenaustausch zwi-
+schen den einzelnen Systemen sowie Komponenten. Dazu setzen sie Instrumente
+zur Programmentwicklung, Datenverwaltung und Visualisierung ein.
+Die Schülerinnen und Schüler kommunizieren unter Nutzung unterschiedlicher Me-
+dien mit den am Prozess beteiligten Personen, treffen Absprachen und Vereinba-
+rungen. Sie nutzen auch englischsprachige Informationsquellen.
+Die Schülerinnen und Schüler vernetzen dezentrale Steuerungssysteme mit einem
+übergeordneten System. Sie wählen entsprechend den Prozessanforderungen
+Kommunikationssysteme und Schnittstellenkomponenten aus, konfigurieren und
+parametrieren diese.
+Die Schülerinnen und Schüler installieren, konfigurieren und parametrieren Anwen-
+dersoftware für übergeordnete Systeme, Maschinen- und Prozesssteuerungen unter
+Berücksichtigung der Betriebs- und Anlagensicherheit.
+Die Schülerinnen und Schüler dokumentieren die Arbeitsergebnisse.
+
+
+Inhalte:
+Netzwerksysteme, -komponenten und -topologien
+Übertragungsmedien
+Netz- und Stationsadressen
+Bustechnik: Monomaster- und Multimastersysteme
+Zugriffsverfahren und Protokolle
+Echtzeitfähigkeit
+serviceorientierte Architektur
+informationstechnische Schutzziele Verfügbarkeit, Integrität, Vertraulichkeit und
+Authentizität
+Tabellarische und grafische Messdatenpräsentation
+Mensch-Maschine-Interface
+Produktionsplanung und –steuerung zu übergeordneten Datenbanksystemen
+
+
+
+
+                                                                                Seite 14
+Lehrplanrichtlinien                        Elektroniker/-in für Automatisierungstechnik
+
+KOMPONENTEN DER AUTOMATISIERUNGSTECHNIK
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                     98 Std.
+Automatisierungssysteme in Betrieb nehmen                               fpL 28 Std.
+und übergeben
+
+Zielformulierung
+Die Schülerinnen und Schüler prüfen arbeitsteilig die Funktionen der in Be-
+trieb zu nehmenden Systemkomponenten mit Hilfe der technischen Unterla-
+gen, auch in audiovisueller und virtueller Form.
+Die Schülerinnen und Schüler analysieren Verfahren zur Inbetriebnahme von auto-
+matisierten Systemen und legen die Vorgehensweise fest. Sie verknüpfen die ein-
+zelnen Komponenten zu funktionsfähigen Automatisierungssystemen und führen die
+Inbetriebnahme durch.
+Die Schülerinnen und Schüler führen prozessbedingte Änderungen an Steuerungen
+und Regelungen durch, nutzen die Möglichkeiten von Diagnosesystemen und inter-
+pretieren Funktions- und Fehlerprotokolle.
+Die Schülerinnen und Schüler prüfen, justieren und stellen Sicherheitseinrichtungen
+ein. Sie beachten dabei die Betriebssicherheit sowie die Vorschriften des Gesund-
+heits- und Arbeitsschutzes.
+Die Schülerinnen und Schüler überprüfen Anlagen nach Qualitätsmerkmalen, erstel-
+len Inbetriebnahmeprotokolle sowie Betriebsanleitungen und übergeben Anlagen.
+
+
+
+Inhalte:
+
+Zeit-, Ressourcen- und Personenmanagement
+Technische Dokumentationen, Onlinehilfe
+Fehlermöglichkeitsanalyse
+Diagnoseverfahren
+Überprüfung von Hard- und Softwarekomponenten
+Analoge, digitale und programmierbare Sensoren
+Umrichter- und Reglerparametrierung
+Prozessvisualisierung und virtuelle Inbetriebnahme
+Anlagensicherheit, Betriebssicherheit
+Inbetriebnahmeprotokolle
+Nutzereinweisung
+Kunden-Lieferanten-Beziehung, Gewährleistung
+
+
+
+
+                                                                               Seite 15
+Lehrplanrichtlinien                       Elektroniker/-in für Automatisierungstechnik
+
+KOMPONENTEN DER AUTOMATISIERUNGSTECHNIK
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                    70 Std.
+Automatisierungssysteme in Stand halten                                fpL 28 Std.
+und optimieren
+
+Zielformulierung
+Die Schülerinnen und Schüler planen Maßnahmen zur Instandhaltung von Au-
+tomatisierungssystemen. Sie analysieren und beurteilen Umgebungseinflüsse
+auf die Betriebssicherheit.
+Die Schülerinnen und Schüler führen Maßnahmen zur vorbeugenden und voraus-
+schauenden Instandhaltung durch und benutzen dazu anlagen- und maschinenspe-
+zifische Inspektions- und Wartungspläne sowie Instandhaltungsprogramme.
+Die Schülerinnen und Schüler benutzen Diagnosesysteme und grenzen Fehler sys-
+tematisch ein. Zur Ferndiagnose und Fernwartung bedienen sie sich informations-
+technischer Systeme. Sie beseitigen Störungen und berücksichtigen dabei Möglich-
+keiten der internen und externen Leistungserbringung.
+Die Schülerinnen und Schüler justieren Sensoren und Aktoren, überprüfen und än-
+dern Systemparameter und Steuerprogramme zur Optimierung und Selbstüberwa-
+chung von Steuerungs- und Regelungsprozessen.
+Die Schülerinnen und Schüler erstellen Fehler- und Schwachstellenanalysen mit
+Hilfe von Werkzeugen der Qualitätssicherung und der Datenverarbeitung und berei-
+ten die Ergebnisse statistisch auf. Sie werten die Analysenergebnisse aus, leiten
+daraus Vorschläge für Inspektions- und Wartungsarbeiten ab und führen dafür eine
+Vorabschätzung der Kosten durch. Dazu nutzen sie Methoden aus dem Kommuni-
+kations- und Analysebereich.
+
+
+Inhalte:
+Anlagenverfügbarkeit
+Abnutzungsvorrat
+Ersatzteile und Ersatzteilbeschaffung
+Selbstdiagnose
+Regeln für die Analyse technischer Störungen
+Kreativitätstechniken
+Reglereinstellungen
+Prozessvisualisierung, Prozesssimulation
+Prozessoptimierung
+Datenerfassung, -analyse und -verarbeitung
+Zertifizierung
+
+
+
+
+                                                                              Seite 16
+Lehrplanrichtlinien                         Elektroniker/-in für Automatisierungstechnik
+
+IT-SYSTEME
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                      70 Std.
+Steuerungssysteme und Kommunikationssysteme
+integrieren
+
+Zielformulierung
+Die Schülerinnen und Schüler planen die Integration von Steuerungssystemen
+und Systemkomponenten über Kommunikationssysteme mit informations-
+technischen Systemen.
+Die Schülerinnen und Schüler erfassen und analysieren den Datenaustausch zwi-
+schen den einzelnen Systemen sowie Komponenten. Dazu setzen sie Instrumente
+zur Programmentwicklung, Datenverwaltung und Visualisierung ein.
+Die Schülerinnen und Schüler kommunizieren unter Nutzung unterschiedlicher Me-
+dien mit den am Prozess beteiligten Personen, treffen Absprachen und Vereinba-
+rungen. Sie nutzen auch englischsprachige Informationsquellen.
+Die Schülerinnen und Schüler vernetzen dezentrale Steuerungssysteme mit einem
+übergeordneten System. Sie wählen entsprechend den Prozessanforderungen
+Kommunikationssysteme und Schnittstellenkomponenten aus, konfigurieren und
+parametrieren diese.
+Die Schülerinnen und Schüler installieren, konfigurieren und parametrieren Anwen-
+dersoftware für übergeordnete Systeme, Maschinen- und Prozesssteuerungen unter
+Berücksichtigung der Betriebs- und Anlagensicherheit.
+Die Schülerinnen und Schüler dokumentieren die Arbeitsergebnisse.
+
+
+Inhalte:
+Netzwerksysteme, -komponenten und -topologien
+Übertragungsmedien
+Netz- und Stationsadressen
+Bustechnik: Monomaster- und Multimastersysteme
+Zugriffsverfahren und Protokolle
+Echtzeitfähigkeit
+serviceorientierte Architektur
+informationstechnische Schutzziele Verfügbarkeit, Integrität, Vertraulichkeit und
+Authentizität
+Tabellarische und grafische Messdatenpräsentation
+Mensch-Maschine-Interface
+Produktionsplanung und –steuerung zu übergeordneten Datenbanksystemen
+
+
+
+
+                                                                                Seite 17
+Lehrplanrichtlinien                         Elektroniker/-in für Automatisierungstechnik
+
+AUTOMATION
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                      56 Std.
+Automatisierungssysteme planen
+
+Zielformulierung
+Die Schülerinnen und Schüler planen Projekte aus ihren Einsatzgebieten für
+die Errichtung und Änderung von Automatisierungssystemen. Sie definieren
+Projektziele, beschaffen Informationen, strukturieren Teilaufgaben und analy-
+sieren diese auch im Hinblick auf ihre Realisierungsmöglichkeiten.
+Die Schülerinnen und Schüler entwickeln praxisgerechte Lösungen. Sie erstellen
+technische Unterlagen, Arbeitsorganisations- und Zeitmodelle und kalkulieren die zu
+erwartenden Kosten. Dabei nutzen sie Möglichkeiten zur Beeinflussung der Qualität
+und wenden die für ihren Beruf wesentlichen Instrumente des Qualitätsmanage-
+ments und der Datenverarbeitung unter Beachtung der eigenen beruflichen Hand-
+lungen und Arbeitsergebnisse an.
+Die Schülerinnen und Schüler analysieren und bewerten in Intervallen den Pla-
+nungsfortschritt.
+
+
+Inhalte:
+
+Handbücher, Applikationen, Regelwerke, virtuelle und audiovisuelle Hilfsmittel
+Projektmanagement, Projektsimulation
+Pflichtenheft
+Programmerstellung, Programmtest
+Wirtschaftlichkeit, Organisations- und Produktionsabläufe
+Anlagen- und Produktgestaltung
+Normen, Bestimmungen und Vorschriften
+Recycling
+Qualitätsmanagement
+
+
+
+
+                                                                                Seite 18
+Lehrplanrichtlinien                       Elektroniker/-in für Automatisierungstechnik
+
+AUTOMATION
+Jahrgangsstufe 12/13
+
+Lernfeld                                                                    70 Std.
+Automatisierungssysteme realisieren                                    fpL 28 Std.
+
+Zielformulierung
+Die Schülerinnen und Schüler bereiten die Realisierung von Automatisie-
+rungssystemen und Anlagenkomponenten vor. Sie analysieren mit Hilfe von
+technischen Unterlagen den Aufbau von Automatisierungssystemen sowie
+deren technische Schnittstellen. Sie beschaffen auftragsbezogene Informatio-
+nen, auch in englischer Sprache.
+Die Schülerinnen und Schüler realisieren Automatisierungssysteme und Anlagen-
+komponenten. Sie nehmen diese in Betrieb, prüfen Teil- und Gesamtfunktionen,
+analysieren Störungen und wenden Methoden, Strategien und digitale Hilfsmittel zur
+systematischen Fehlersuche und Fehlerbeseitigung an. Sie analysieren und bewer-
+ten in Intervallen den Projektfortschritt.
+Die Schülerinnen und Schüler erstellen und modifizieren Projektdokumentationen.
+Sie demonstrieren die Funktion der Systeme und der Anlagenkomponenten. Zur
+Übergabe der Anlagendokumentation und zur Präsentation nutzen sie Informations-
+und Kommunikationsmedien.
+Die Schülerinnen und Schüler beurteilen ihre Arbeitsergebnisse und den Hand-
+lungsprozess unter arbeitsorganisatorischen, technischen, ökonomischen und öko-
+logischen Aspekten.
+
+
+
+Inhalte:
+
+Programmimplementierung
+Funktionsprüfung
+Inbetriebnahme
+Prozessdaten auslesen, verarbeiten und interpretieren
+Prozessoptimierung
+Fehlersuche, Fehlerbaum
+Normen, Bestimmungen und Vorschriften
+Projektdokumentation und -präsentation
+Projektauswertung und -beurteilung
+
+
+
+
+                                                                              Seite 19
+Anhang                                 Elektroniker/-in für Automatisierungstechnik
+
+ANHANG
+Mitglieder der Lehrplankommission:
+
+Irene Wehfritz                   Städtische Berufliche Schule Direktorat 1
+                                 Nürnberg
+Robert Resch                     Staatliche Berufliche Schulen Altötting
+Matthias Maier                   Staatliche Berufliche Schulen Altötting
+Thomas Wimmer                    Staatliche Berufsschule 1 Traunstein
+Rainer Müller                    Staatliche Berufsschule Lauingen
+
+Andreas Arnold                   Staatsinstitut für Schulqualität und Bildungs-
+                                 forschung (ISB) München
+
+
+
+
+                                                                           Seite 20
+

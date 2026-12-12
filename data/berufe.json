@@ -12,6 +12,15 @@
       "bericht": "berichte/elektroniker-betriebstechnik.pdf",
       "status": "in-arbeit",
       "hinweis": "Jgst. 10 (Berufsfeld Elektrotechnik) und Jgst. 11 bis 13 erfasst."
+    },
+    {
+      "id": "elektroniker-automatisierungstechnik",
+      "name": "Elektroniker/-in für Automatisierungstechnik",
+      "berufsfeld": "elektrotechnik",
+      "datei": "berufe/elektroniker-automatisierungstechnik.json",
+      "bericht": "berichte/elektroniker-automatisierungstechnik.pdf",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 (Berufsfeld Elektrotechnik) und Jgst. 11 bis 13 erfasst."
     }
   ]
 }
