@@ -1073,7 +1073,88 @@
           "dauer": "4 UE",
           "baut_auf": [5],
           "sdg": [7, 11],
-          "zu": ["Beleuchtung", "Umweltverträglichkeit von Entscheidungen"]
+          "zu": ["Beleuchtung", "Umweltverträglichkeit von Entscheidungen"],
+          "leitfrage": "Ist die Beleuchtung im Klassenraum ausreichend und effizient, und lohnt sich eine Umrüstung?",
+          "ziele": [
+            "Die Lernenden messen die Beleuchtungsstärke an Arbeitsplätzen und vergleichen sie mit den Anforderungen für Unterrichtsräume (ASR A3.4 bzw. DIN EN 12464-1).",
+            "Die Lernenden ermitteln Leistungsaufnahme und Jahresenergiebedarf der vorhandenen Beleuchtung und einer LED-Lösung mit Präsenzmelder und Tageslichtsteuerung.",
+            "Die Lernenden bewerten die Umrüstung nach Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Beleuchtungsstärke fachgerecht messen und mit einem Sollwert vergleichen.",
+            "Ich kann den Energiebedarf und die Amortisationszeit einer Umrüstung berechnen.",
+            "Ich kann eine Empfehlung nach den drei Kriterien des Lehrplans begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Frage: Ist es in diesem Raum hell genug? Die Lernenden schätzen die Beleuchtungsstärke an ihrem Platz, die Lehrkraft misst an einem Platz. Danach wird die Leistungsaufnahme der Beleuchtung auf dem Typenschild oder mit der Zangenmessung im Verteiler ermittelt."
+            },
+            {
+              "phase": "Messung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen messen die Beleuchtungsstärke in einem Raster auf Tischhöhe, einmal nur mit Kunstlicht (verdunkelt), einmal mit Tageslicht. Sie berechnen Mittelwert und Gleichmäßigkeit und vergleichen mit dem Sollwert für Unterrichtsräume."
+            },
+            {
+              "phase": "Planung",
+              "min": 50,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare planen eine LED-Lösung mit vergleichbarem Lichtstrom aus Datenblättern, ergänzt um Präsenzmelder und tageslichtabhängige Regelung. Sie berechnen die Leistungsaufnahme beider Lösungen, den Jahresenergiebedarf bei einem angenommenen Nutzungsprofil, die Energiekosten, die CO₂-Emissionen mit dem Faktor aus LF 5 und die Amortisationszeit."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bewerten die Umrüstung nach den drei Kriterien des Lehrplans: Durchführbarkeit (Montageaufwand, Bestand der Leitungen, Unterbrechung des Unterrichts), Wirtschaftlichkeit (Amortisation) und Umweltverträglichkeit (Energie, Entsorgung der Altleuchten)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Empfehlung vor. Die Klasse fasst eine gemeinsame Empfehlung für den Sachaufwandsträger zusammen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Messung",
+            "text": "Jede Gruppe nennt den Mittelwert der Beleuchtungsstärke mit Kunstlicht.",
+            "dann": "Liegen die Werte weit auseinander, gemeinsam die Messbedingungen klären: Messhöhe, Ausrichtung des Sensors, Tageslichtanteil, Schatten durch die messende Person."
+          },
+          "ergebnis": "Messprotokoll, Vergleichsrechnung und eine begründete Empfehlung zur Beleuchtung des Klassenraums.",
+          "material": {
+            "vorhanden": ["Luxmeter", "Zangenstrommessgerät oder Typenschildangaben", "Tabellenbuch"],
+            "vorbereiten": [
+              "Raster für die Messpunkte",
+              "Datenblätter von LED-Leuchten und Präsenzmeldern mit Preisen",
+              "Nutzungsprofil des Raums",
+              "Sollwerte für Unterrichtsräume (Stand prüfen)",
+              "Emissionsfaktor aus LF 5"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mehr Licht ist immer besser.",
+              "klaerung": "Für Unterrichtsräume gelten Mindestwerte für Beleuchtungsstärke und Gleichmäßigkeit. Deutlich höhere Werte erhöhen den Energiebedarf ohne Nutzen und können blenden. Ziel ist eine normgerechte, blendfreie und bedarfsgerecht gesteuerte Beleuchtung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Klassenraum hat 16 Leuchten mit je 58 W (einschließlich Vorschaltgerät). Eine LED-Lösung mit gleichem Lichtstrom nimmt 16 · 28 W auf, durch Präsenzmelder und Tageslichtregelung sinkt die Einschaltdauer um 30 %. Der Raum wird bisher 1600 Stunden im Jahr beleuchtet. Die Umrüstung kostet 3200 €, der Arbeitspreis beträgt 0,25 € je kWh (Beispielwert). Berechnen Sie die Einsparung pro Jahr und die Amortisationszeit.",
+            "erwartung": "Bisher: 16 · 58 W = 928 W; 0,928 kW · 1600 h ≈ 1485 kWh. LED: 16 · 28 W = 448 W; 0,448 kW · 1120 h ≈ 502 kWh. Einsparung ≈ 983 kWh und ≈ 246 € pro Jahr. Amortisation 3200 € / 246 € ≈ 13 Jahre. Gute Antworten nennen, dass weitere Vorteile (Wartung, Lichtqualität) und Fördermöglichkeiten die Bewertung verändern können."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden bewerten Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit und benennen Zielkonflikte. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 6,
+              "stufe": "thematisiert",
+              "lern": "Die Klasse formuliert eine Empfehlung an den Sachaufwandsträger der Schule."
+            }
+          ]
         }
       ],
       "hinweis": "Das Lernfeld ist auf Jgst. 11 (24 Std.) und Jgst. 12/13 (56 Std.) aufgeteilt, Zielformulierung und Inhalte sind gleich."
@@ -1148,6 +1229,73 @@
           "zu": [
             "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit",
             "Umweltschutzbestimmungen"
+          ],
+          "leitfrage": "Wie lassen sich Arbeitsablauf und Ergebnis einer Montage nicht nur nach Kosten und Sicherheit, sondern auch ökologisch bewerten?",
+          "ziele": [
+            "Die Lernenden bewerten Arbeitsablauf und Arbeitsergebnis einer Montage nach ökonomischen, ökologischen und sicherheitstechnischen Kriterien.",
+            "Die Lernenden erfassen Materialreste und Verpackung, trennen sie nach Wertstoffen und bestimmen den Anteil verwertbarer Reste.",
+            "Die Lernenden leiten Verbesserungen für den nächsten Auftrag ab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann zu jedem der drei Aspekte mindestens zwei Kriterien nennen.",
+            "Ich kann Abfälle einer Montage richtig trennen.",
+            "Ich kann eine konkrete Verbesserung für den nächsten Auftrag vorschlagen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt die gesammelten Reste der Montage aus dem fachpraktischen Unterricht (Leitungsreste, Aderendhülsen, Verpackung, Kabelbinder). Frage: Was davon ist Abfall, was ist Wertstoff, was hätte vermieden werden können?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen einen Bewertungsbogen mit Kriterien zu den drei Aspekten des Lehrplans: ökonomisch (Arbeitszeit, Materialverbrauch), ökologisch (Verschnitt, Verpackung, Trennung, Wiederverwendung) und sicherheitstechnisch (Prüfergebnisse, Ordnung am Arbeitsplatz, Sicherheitsregeln). Sie wiegen oder zählen die Reste ihrer eigenen Montage, trennen sie und bewerten ihre Arbeit."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 35,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Bewertung und je eine Verbesserung vor (zum Beispiel Leitungslängen vorher planen, Reststücke sammeln, Mehrwegbehälter, Kupferreste getrennt sammeln). Die Klasse beschließt zwei Regeln für den nächsten Auftrag in der Schulwerkstatt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt ihr ökologisches Hauptkriterium und wie sie es messbar macht.",
+            "dann": "Sind die Kriterien nur allgemein formuliert (umweltfreundlich gearbeitet), gemeinsam ein messbares Kriterium festlegen, zum Beispiel Verschnitt in Metern oder Gewicht des Restabfalls."
+          },
+          "ergebnis": "Bewertungsbogen mit drei Aspekten, getrennte Reste und zwei Regeln für den nächsten Auftrag.",
+          "material": {
+            "vorhanden": [
+              "Reste der Montage aus dem fachpraktischen Unterricht",
+              "Waage oder Maßband",
+              "Sammelbehälter für Wertstoffe"
+            ],
+            "vorbereiten": ["Vorlage Bewertungsbogen", "Informationsblatt zur Abfalltrennung in der Schulwerkstatt"]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Leitungsreste sind Abfall und gehören in den Restmüll.",
+              "klaerung": "Leitungsreste enthalten Kupfer, das als Wertstoff sortenrein gesammelt und verwertet wird. Kurze Reststücke lassen sich oft noch als Brücken oder für Übungen nutzen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Bewerten Sie die Montage Ihrer Gruppe nach den drei Aspekten des Lehrplans mit je zwei Kriterien und formulieren Sie für den ökologischen Aspekt eine messbare Verbesserung.",
+            "erwartung": "Je zwei nachvollziehbare Kriterien pro Aspekt mit Bewertung. Die Verbesserung ist messbar formuliert, zum Beispiel: Verschnitt von NYM-Leitung von 4 m auf unter 1,5 m senken, indem die Leitungswege vorher gemessen werden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren ihre eigene Arbeitsweise und leiten Verbesserungen ab. Überprüfbar über den Bewertungsbogen."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse vereinbart gemeinsame Regeln für die Schulwerkstatt."
+            }
           ]
         }
       ],
@@ -1200,11 +1348,90 @@
       "ideen": [
         {
           "titel": "Lastmanagement auf Grundlage eines Lastgangs",
-          "beschreibung": "Anhand eines Lastgangs (Schule oder Ausbildungsbetrieb) plant die Klasse ein Lastmanagement. Sie ermittelt, welche Verbraucher sich in Zeiten mit hohem Ertrag der PV-Anlage aus LF 10 verschieben lassen, und setzt das Ergebnis als Szenario in der Gebäudesystemtechnik um.",
+          "beschreibung": "Anhand eines Lastgangs (Schule oder Ausbildungsbetrieb) plant die Klasse ein Lastmanagement. Sie ermittelt Lastspitzen und Grundlast, bestimmt, welche Verbraucher sich zeitlich verschieben oder begrenzen lassen, und setzt das Ergebnis als Szenario in der Gebäudesystemtechnik um. Die Idee lässt sich später mit der Planung einer PV-Anlage in LF 10 verbinden.",
           "dauer": "6 UE",
-          "baut_auf": [5, 10],
+          "baut_auf": [5],
           "sdg": [7, 11, 13],
-          "zu": ["Lastmanagement", "Umweltverträglichkeit von Entscheidungen"]
+          "zu": ["Lastmanagement", "Umweltverträglichkeit von Entscheidungen"],
+          "leitfrage": "Wie lassen sich Lastspitzen in einem Gebäude senken, ohne dass die Nutzung eingeschränkt wird?",
+          "ziele": [
+            "Die Lernenden lesen einen Lastgang (Viertelstundenwerte) und bestimmen Grundlast, Spitzenlast und Zeiten hoher Last.",
+            "Die Lernenden ordnen Verbraucher nach Verschiebbarkeit und Priorität und planen Maßnahmen des Lastmanagements (Verschieben, Begrenzen, Staffeln).",
+            "Die Lernenden setzen ein Szenario des Lastmanagements in einer Gebäudesystemtechnik um und begründen den Nutzen für Netz, Kosten und Umwelt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann in einem Lastgang die Spitzenlast und die Grundlast ablesen.",
+            "Ich kann begründen, welche Verbraucher sich verschieben lassen und welche nicht.",
+            "Ich kann ein Szenario in der Gebäudesystemtechnik programmieren und testen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt den Lastgang der Schule oder eines Betriebs an einem Werktag. Die Lernenden vermuten, welche Verbraucher die Spitzen verursachen. Erläuterung: Bei Leistungsmessung bezahlen größere Kunden neben der Energie auch die höchste Viertelstundenleistung im Jahr."
+            },
+            {
+              "phase": "Analyse",
+              "min": 60,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare werten den Lastgang aus (Tabellenkalkulation): Grundlast, Spitzenlast, Uhrzeiten der Spitzen, Dauerlinie. Mit einer Verbraucherliste ordnen sie die Spitzen einzelnen Verbrauchern zu und bewerten jeden Verbraucher nach Verschiebbarkeit (zum Beispiel Lüftung, Warmwasserbereitung, Ladestationen, Kälteanlagen) und Priorität."
+            },
+            {
+              "phase": "Planung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen planen ein Lastmanagement: Schwellwert der Leistung, Reihenfolge der Abschaltung oder Begrenzung, maximale Dauer, Ausnahmen. Sie schätzen ab, um wie viel die Spitzenlast sinkt, und formulieren das Szenario als Funktionsbeschreibung."
+            },
+            {
+              "phase": "Umsetzung",
+              "min": 90,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen setzen das Szenario in der Gebäudesystemtechnik der Schule (zum Beispiel KNX mit Logikmodul) oder in einer Simulation um. Ein Leistungswert wird simuliert, die Abschaltstufen werden getestet und dokumentiert."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 50,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen präsentieren Szenario und Testergebnis. Die Klasse diskutiert den Nutzen des Lastmanagements für den Betrieb (Leistungspreis), für das Netz (geringere Spitzen) und für die Umwelt (bessere Nutzung von Zeiten mit hoher Einspeisung erneuerbarer Energien) sowie die Grenzen (Komfort, Prozesssicherheit). Ausblick auf LF 10: Verbindung mit einer eigenen PV-Anlage."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Jedes Paar nennt Spitzenlast, Uhrzeit und den vermuteten Verursacher.",
+            "dann": "Werden Energie (kWh) und Leistung (kW) im Lastgang verwechselt, an einem Viertelstundenwert gemeinsam die Umrechnung zwischen Energie je Viertelstunde und mittlerer Leistung durchführen."
+          },
+          "ergebnis": "Auswertung des Lastgangs, Funktionsbeschreibung des Lastmanagements und ein getestetes Szenario.",
+          "material": {
+            "vorhanden": ["Gebäudesystemtechnik der Schule oder Simulationssoftware", "Tabellenkalkulation"],
+            "vorbereiten": [
+              "Lastgang als Datei (Schule oder Betrieb, anonymisiert)",
+              "Verbraucherliste mit Leistungen",
+              "Informationsblatt zu Leistungspreis und Lastmanagement (Beispielwerte)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Lastmanagement spart vor allem Energie.",
+              "klaerung": "Lastmanagement verschiebt oder begrenzt Leistung zeitlich. Die Energiemenge bleibt oft gleich. Der Nutzen liegt in geringeren Spitzen, niedrigerem Leistungspreis, entlastetem Netz und der Möglichkeit, Energie dann zu nutzen, wenn viel erneuerbare Energie verfügbar ist."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Betrieb hat eine Spitzenlast von 180 kW, die an wenigen Tagen durch das gleichzeitige Anlaufen von Lüftung (25 kW), Kälteanlage (30 kW) und Ladestationen (44 kW) entsteht. Der Leistungspreis beträgt 100 € je kW und Jahr (Beispielwert). Schlagen Sie ein Lastmanagement vor, das die Spitze auf 140 kW begrenzt, und berechnen Sie die Einsparung beim Leistungspreis.",
+            "erwartung": "Vorschlag zum Beispiel: Ladestationen bei Überschreiten von 140 kW auf geringere Ladeleistung begrenzen, Kälteanlage um eine Viertelstunde verzögern, Lüftung mit Priorität weiterlaufen lassen. Begründung über Verschiebbarkeit und Priorität. Einsparung: 40 kW · 100 € = 4000 € pro Jahr."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden analysieren Lastverläufe und beurteilen die Wirkung von Maßnahmen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Kosten, Netzentlastung und Komfort der Nutzer ab."
+            }
+          ]
         },
         {
           "titel": "Verbrauchsanzeige in der Visualisierung",
@@ -1212,7 +1439,80 @@
           "dauer": "4 UE",
           "baut_auf": [9],
           "sdg": [7, 12],
-          "zu": ["Gebäudesystemtechnik und Visualisierung"]
+          "zu": ["Gebäudesystemtechnik und Visualisierung"],
+          "leitfrage": "Wie kann eine Visualisierung den Energiebedarf eines Gebäudes so darstellen, dass Nutzer ihr Verhalten anpassen können?",
+          "ziele": [
+            "Die Lernenden binden Messwerte von Energiezählern oder Aktoren mit Strommessung in eine Visualisierung der Gebäudesystemtechnik ein.",
+            "Die Lernenden gestalten eine Verbrauchsanzeige pro Raum, die aktuelle Leistung, Tageswert und einen Vergleichswert verständlich darstellt.",
+            "Die Lernenden bewerten, welche Darstellung Nutzer zu bedarfsgerechtem Verhalten anregt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Messwerte in die Visualisierung einbinden.",
+            "Ich kann eine Anzeige so gestalten, dass sie ohne Erklärung verständlich ist.",
+            "Ich kann begründen, warum ein Vergleichswert die Anzeige aussagekräftiger macht."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Beispiele einer Verbrauchsanzeige werden gezeigt: eine reine Zahl in kWh und eine Anzeige mit Ampel und Vergleich zum Vortag. Frage: Welche Anzeige würde das Verhalten der Nutzer eher verändern?"
+            },
+            {
+              "phase": "Planung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare legen fest, welche Werte angezeigt werden (aktuelle Leistung, Tagesenergie, Vergleich mit Vortag oder mit den Messwerten der Beleuchtung aus Jgst. 11), welche Datenpunkte dafür nötig sind und wie die Anzeige aufgebaut ist (Skizze)."
+            },
+            {
+              "phase": "Umsetzung",
+              "min": 90,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare richten die Datenpunkte ein, berechnen gegebenenfalls Tageswerte in einem Logikbaustein und erstellen die Visualisierungsseite. Sie testen die Anzeige mit simulierten oder gemessenen Werten."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 40,
+              "sozialform": "Plenum",
+              "text": "Die Paare stellen ihre Anzeigen vor. Die Klasse bewertet Verständlichkeit, Aussagekraft und Datenschutz (Lassen sich aus den Werten Rückschlüsse auf Personen ziehen?) und hält Gestaltungsregeln für Verbrauchsanzeigen fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Jedes Paar zeigt seine Skizze und nennt den Vergleichswert.",
+            "dann": "Fehlt ein Vergleichswert, gemeinsam überlegen, woran ein Nutzer erkennt, ob ein Wert hoch oder niedrig ist."
+          },
+          "ergebnis": "Visualisierungsseite mit Verbrauchsanzeige pro Raum und gemeinsame Gestaltungsregeln.",
+          "material": {
+            "vorhanden": ["Gebäudesystemtechnik mit Visualisierung", "Energiezähler oder Schaltaktoren mit Strommessung"],
+            "vorbereiten": [
+              "Zwei Beispielanzeigen für den Einstieg",
+              "Messwerte der Beleuchtung aus Jgst. 11 als Vergleich",
+              "Liste der verfügbaren Datenpunkte"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Je mehr Daten eine Anzeige zeigt, desto besser informiert sie.",
+              "klaerung": "Viele Zahlen ohne Bezug überfordern Nutzer. Wirksam sind wenige, verständliche Werte mit einem Vergleich, zum Beispiel zum Vortag oder zu einem Zielwert."
+            }
+          ],
+          "aufgabe": {
+            "text": "Skizzieren Sie eine Verbrauchsanzeige für einen Werkstattraum und begründen Sie drei Gestaltungsentscheidungen.",
+            "erwartung": "Skizze mit aktueller Leistung, Tagesenergie und Vergleichswert, klare Einheiten, gegebenenfalls Farbstufe mit zusätzlicher Beschriftung (nicht nur Farbe). Begründungen: Verständlichkeit, Vergleichbarkeit, Handlungsanreiz, Datenschutz."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Anzeige soll Nutzer zu bedarfsgerechtem Verhalten anregen."
+            },
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Gebäudesystemtechnik mit Gestaltung und Verhalten. Überprüfbar über Skizze und Begründung."
+            }
+          ]
         }
       ],
       "hinweis": "Zweiter Teil des Lernfelds 9. Zielformulierung und Inhalte sind in beiden Teilen gleich, die Bezüge stehen deshalb bei beiden Teilen."
@@ -1287,6 +1587,97 @@
           "zu": [
             "Dezentrale und intelligente Energieversorgung",
             "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit"
+          ],
+          "leitfrage": "Wie wird eine PV-Anlage mit Speicher sicher in die Energieversorgung eines Betriebs eingebunden, und was bringt sie wirtschaftlich und für das Klima?",
+          "ziele": [
+            "Die Lernenden planen die Einbindung einer PV-Anlage mit Speicher in eine Niederspannungsschaltanlage (Wechselrichter, Speicher, Zähler, Netz- und Anlagenschutz, Überspannungsschutz).",
+            "Die Lernenden schätzen Jahresertrag, Eigenverbrauchsanteil und Autarkiegrad aus vorgegebenen Daten ab.",
+            "Die Lernenden bewerten die Anlage ökonomisch (Amortisation) und ökologisch (vermiedene CO₂-Emissionen) und benennen sicherheitstechnische Anforderungen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann ein Übersichtsschaltbild einer PV-Anlage mit Speicher erstellen.",
+            "Ich kann Ertrag, Eigenverbrauch und Autarkiegrad unterscheiden und berechnen.",
+            "Ich kann die Anlage nach ökonomischen, ökologischen und sicherheitstechnischen Aspekten bewerten."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Kundenauftrag: Ein Betrieb mit Hallendach möchte eine PV-Anlage mit Speicher errichten lassen. Der Lastgang aus LF 9 und die Dachdaten liegen vor. Die Lernenden sammeln Fragen, die vor einem Angebot geklärt sein müssen."
+            },
+            {
+              "phase": "Information",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Expertengruppen erarbeiten Module und Wechselrichter, Batteriespeicher, Netzanschluss und Zähler sowie Schutzeinrichtungen (Gleichstromseite, Netz- und Anlagenschutz, Überspannungsschutz, Brandschutz). Im Gruppenpuzzle wird das Wissen ausgetauscht."
+            },
+            {
+              "phase": "Planung",
+              "min": 90,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen ein Übersichtsschaltbild mit Einbindung in die Niederspannungsschaltanlage und wählen Schutzeinrichtungen aus. Sie dokumentieren die Anforderungen an Errichtung und Prüfung."
+            },
+            {
+              "phase": "Berechnung",
+              "min": 90,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit einem spezifischen Jahresertrag (Beispielwert für den Standort), dem Lastgang und einem vereinfachten Tagesprofil schätzen die Paare Jahresertrag, Eigenverbrauchsanteil mit und ohne Speicher und Autarkiegrad ab. Sie berechnen Einsparung, Amortisationszeit und vermiedene CO₂-Emissionen mit dem Faktor aus LF 5."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bewerten die Anlage nach den drei Aspekten des Lehrplans und formulieren eine Kundenempfehlung: Größe der Anlage, Speicher ja oder nein, Verbindung mit dem Lastmanagement aus LF 9."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 55,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen präsentieren ihre Planung als Kundengespräch. Die Klasse vergleicht die Empfehlungen und diskutiert, wann ein Speicher wirtschaftlich ist und welche Rohstofffragen mit Batteriespeichern verbunden sind."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Berechnung",
+            "text": "Jedes Paar nennt den Eigenverbrauchsanteil und den Autarkiegrad und erklärt den Unterschied in einem Satz.",
+            "dann": "Werden beide Größen verwechselt, an einem Tagesprofil gemeinsam markieren: Eigenverbrauch bezogen auf die Erzeugung, Autarkie bezogen auf den Bedarf."
+          },
+          "ergebnis": "Übersichtsschaltbild, Ertrags- und Wirtschaftlichkeitsrechnung und eine Kundenempfehlung.",
+          "material": {
+            "vorhanden": ["Tabellenbuch", "Tabellenkalkulation", "Lastgang aus LF 9"],
+            "vorbereiten": [
+              "Kundenauftrag mit Dachfläche und Ausrichtung",
+              "Datenblätter von Modulen, Wechselrichter und Speicher mit Preisen (Beispielwerte)",
+              "Spezifischer Jahresertrag für den Standort (Beispielwert)",
+              "Vereinfachte Tagesprofile für Erzeugung und Bedarf",
+              "Emissionsfaktor aus LF 5"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mit einem Speicher versorgt sich der Betrieb vollständig selbst.",
+              "klaerung": "Ein Speicher verschiebt Energie über Stunden, nicht über Jahreszeiten. Im Winter und bei längeren Schlechtwetterphasen reicht der Ertrag nicht. Der Autarkiegrad steigt mit Speicher, erreicht in Betrieben aber selten annähernd 100 %."
+            },
+            {
+              "vorstellung": "Eine PV-Anlage kann man wie ein Haushaltsgerät einfach anschließen.",
+              "klaerung": "Auf der Gleichstromseite liegen hohe Spannungen an, die sich nicht durch Abschalten des Wechselrichters beseitigen lassen. Errichtung und Anschluss erfordern Fachkenntnis, Schutzeinrichtungen nach Norm, Anmeldung beim Netzbetreiber und eine Prüfung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine PV-Anlage mit 50 kWp erzeugt bei einem spezifischen Ertrag von 950 kWh je kWp im Jahr (Beispielwert) Energie. Ohne Speicher nutzt der Betrieb 60 % selbst, mit Speicher 80 %. Der Jahresbedarf beträgt 120.000 kWh. Berechnen Sie Jahresertrag, Eigenverbrauch und Autarkiegrad mit und ohne Speicher sowie die vermiedenen CO₂-Emissionen bei 0,4 kg je kWh (Beispielwert) für die gesamte Erzeugung.",
+            "erwartung": "Ertrag 50 · 950 = 47.500 kWh. Ohne Speicher: Eigenverbrauch 28.500 kWh, Autarkiegrad 28.500 / 120.000 ≈ 24 %. Mit Speicher: 38.000 kWh, Autarkiegrad ≈ 32 %. Vermiedene Emissionen 47.500 kWh · 0,4 kg ≈ 19 t CO₂ pro Jahr (vereinfacht, eingespeiste Energie verdrängt ebenfalls Erzeugung im Netz)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Anlagentechnik, Wirtschaftlichkeit und Klimawirkung. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden schätzen Ertrag und Wirkung über die Nutzungsdauer ab."
+            }
           ]
         },
         {
@@ -1299,6 +1690,74 @@
             "Kompensation",
             "Messwerterfassung",
             "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit"
+          ],
+          "leitfrage": "Lohnt sich die Kompensation der Blindleistung einer Maschine wirtschaftlich und ökologisch?",
+          "ziele": [
+            "Die Lernenden erklären Wirk-, Blind- und Scheinleistung und den Leistungsfaktor am Leistungsdreieck.",
+            "Die Lernenden berechnen die Stromstärke und die Leitungsverluste einer Maschine mit und ohne Kompensation aus Messwerten.",
+            "Die Lernenden bewerten die Kompensation ökonomisch (Blindarbeitskosten, Leitungsquerschnitt) und ökologisch (Verluste, Netzentlastung)."
+          ],
+          "erfolgskriterien": [
+            "Ich kann das Leistungsdreieck zeichnen und die Größen berechnen.",
+            "Ich kann die erforderliche Kondensatorleistung für einen Ziel-Leistungsfaktor berechnen.",
+            "Ich kann begründen, warum Kompensation die Leitungsverluste senkt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt die Rechnung eines Betriebs mit einem Posten für Blindarbeit. Frage: Warum verlangt der Netzbetreiber dafür ein Entgelt, obwohl Blindleistung keine Arbeit verrichtet?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 50,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit den Messwerten einer Maschine aus LF 8 (Spannung, Stromstärke, Wirkleistung) berechnen die Paare Scheinleistung, Blindleistung und Leistungsfaktor. Sie berechnen die Kondensatorleistung für einen Ziel-Leistungsfaktor von 0,95 und die Stromstärke nach der Kompensation."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen berechnen die Leitungsverluste in der Zuleitung vor und nach der Kompensation, schätzen die Kosten für Blindarbeit nach einem Beispieltarif und vergleichen mit den Kosten der Kompensationsanlage. Sie bewerten ökonomisch und ökologisch."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Ergebnisse werden verglichen. Die Klasse hält fest, wann Einzel-, Gruppen- oder Zentralkompensation sinnvoll ist und welche sicherheitstechnischen Punkte zu beachten sind (Entladung der Kondensatoren, Oberschwingungen, Verdrosselung)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jedes Paar nennt den Leistungsfaktor der Maschine.",
+            "dann": "Ist der Wert größer als 1 oder werden Wirk- und Scheinleistung vertauscht, das Leistungsdreieck an der Tafel mit den Messwerten maßstäblich zeichnen."
+          },
+          "ergebnis": "Berechnung der Kompensation mit Verlustvergleich und eine ökonomische und ökologische Bewertung.",
+          "material": {
+            "vorhanden": ["Messwerte einer Maschine aus LF 8", "Tabellenbuch", "Taschenrechner"],
+            "vorbereiten": [
+              "Beispieltarif mit Blindarbeitsanteil",
+              "Preise für Kompensationsanlagen (Beispielwerte)",
+              "Leitungsdaten der Zuleitung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Blindleistung ist verlorene Energie.",
+              "klaerung": "Blindleistung pendelt zwischen Netz und Verbraucher und wird für Magnetfelder benötigt. Sie wird nicht verbraucht, belastet aber Leitungen und Transformatoren mit zusätzlicher Stromstärke. Die dadurch entstehenden Verluste in den Leitungen sind tatsächlich Wirkleistung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Drehstrommotor nimmt bei 400 V eine Wirkleistung von 15 kW bei cos φ = 0,75 auf. Berechnen Sie Scheinleistung, Blindleistung und Stromstärke. Berechnen Sie die Kondensatorleistung für cos φ = 0,95 und die neue Stromstärke. Um wie viel Prozent sinken die Leitungsverluste?",
+            "erwartung": "S = 15 kW / 0,75 = 20 kVA; Q = √(20² − 15²) ≈ 13,2 kvar; I = 20.000 VA / (√3 · 400 V) ≈ 28,9 A. Bei 0,95: S ≈ 15,8 kVA, Q ≈ 4,9 kvar, Q_C ≈ 8,3 kvar; I ≈ 22,8 A. Verluste proportional zu I²: (22,8 / 28,9)² ≈ 0,62, also etwa 38 % weniger."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen die Wirkung einer technischen Maßnahme auf Kosten und Verluste. Überprüfbar über die Aufgabe."
+            }
           ]
         },
         {
@@ -1307,7 +1766,74 @@
           "dauer": "2 UE",
           "baut_auf": [6],
           "sdg": [12],
-          "zu": ["Recycling und Entsorgung", "Umweltschutzbestimmungen"]
+          "zu": ["Recycling und Entsorgung", "Umweltschutzbestimmungen"],
+          "leitfrage": "Was geschieht mit den Bauteilen einer alten Schaltanlage, und wie werden sie sicher und umweltgerecht entsorgt?",
+          "ziele": [
+            "Die Lernenden ordnen die Bauteile einer Schaltanlage den Gruppen Wiederverwendung, Elektroaltgeräte, Wertstoffe und gefährliche Stoffe zu.",
+            "Die Lernenden erkennen Bauteile, die gefährliche Stoffe enthalten können (zum Beispiel ältere Kondensatoren mit PCB, Asbest in alten Lichtbogenkammern, Batterien), und legen Schutzmaßnahmen fest.",
+            "Die Lernenden erstellen ein Entsorgungskonzept mit Ablauf, Verantwortlichkeiten und Nachweisen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Bauteile einer Schaltanlage einem Entsorgungsweg zuordnen.",
+            "Ich kann erklären, warum bestimmte Bauteile vor dem Rückbau geprüft werden müssen.",
+            "Ich kann ein Entsorgungskonzept übersichtlich darstellen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Foto einer alten Niederspannungsverteilung vor dem Rückbau. Die Lernenden benennen die erkennbaren Bauteile und schätzen, welche davon gefährlich sein könnten."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen mit einem Informationsblatt eine Liste aller Bauteile (Gehäuse, Sammelschienen, Leitungen, Schutzgeräte, Schütze, Zähler, Kondensatoren, Batterien, Elektronik) und ordnen sie Wiederverwendung, Elektroaltgerät, Wertstoff (Kupfer, Stahl, Aluminium, Kunststoff) oder gefährlichem Abfall zu. Für verdächtige Bauteile legen sie Prüfung und Schutzmaßnahmen fest."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen führen ihre Ergebnisse zu einem Entsorgungskonzept zusammen (Ablauf: freischalten, prüfen, demontieren, sortieren, bereitstellen, Nachweise). Abschluss: Welche Bauteile hätten bei der Planung der Anlage so gewählt werden können, dass der Rückbau einfacher ist?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt ein Bauteil, das sie als gefährlich eingestuft hat, und die Begründung.",
+            "dann": "Wird kein Bauteil erkannt, gemeinsam das Typenschild eines älteren Kompensationskondensators untersuchen und die Kennzeichnung PCB-haltiger Betriebsmittel besprechen."
+          },
+          "ergebnis": "Entsorgungskonzept mit Bauteilliste, Entsorgungswegen, Schutzmaßnahmen und Ablauf.",
+          "material": {
+            "vorhanden": ["Tabellenbuch", "Ausgebaute Bauteile der Schulwerkstatt, falls vorhanden"],
+            "vorbereiten": [
+              "Foto oder Stückliste einer alten Schaltanlage",
+              "Informationsblatt zu Entsorgungswegen und gefährlichen Stoffen in Altanlagen (Stand prüfen)",
+              "Vorlage Entsorgungskonzept"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Alte Schaltanlagen bestehen nur aus Metall und Kunststoff und können als Schrott entsorgt werden.",
+              "klaerung": "Ältere Anlagen können Bauteile mit gefährlichen Stoffen enthalten. Diese müssen vor dem Rückbau erkannt, getrennt und als gefährlicher Abfall entsorgt werden. Der übrige Teil ist wertvoller Rohstoff, besonders Kupfer."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ordnen Sie folgende Bauteile einem Entsorgungsweg zu und begründen Sie: Kupfersammelschiene, Leitungsschutzschalter, älterer Kompensationskondensator ohne Kennzeichnung, Pufferbatterie eines Zählers, Stahlblechgehäuse.",
+            "erwartung": "Kupfersammelschiene: Wertstoff Kupfer. Leitungsschutzschalter: Elektroaltgerät bzw. Wertstoff nach betrieblicher Regel. Kondensator ohne Kennzeichnung: bis zur Klärung als möglicherweise PCB-haltig behandeln, getrennt lagern, Fachbetrieb. Pufferbatterie: Batterierücknahme. Gehäuse: Stahlschrott. Gute Antworten nennen das Freischalten und Prüfen vor dem Ausbau."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Risiken durch gefährliche Stoffe und legen Schutzmaßnahmen fest. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 2,
+              "stufe": "thematisiert",
+              "lern": "Rückbau und Recycling werden schon bei der Planung einer Anlage mitgedacht."
+            }
+          ]
         }
       ],
       "hinweis": "Zweiter Teil des Lernfelds 10."
