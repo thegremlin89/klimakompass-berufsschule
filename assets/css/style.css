@@ -131,6 +131,7 @@ main:focus, h1:focus { outline: none; }
 }
 .knopf:hover { background: var(--soft); }
 .knopf.haupt { background: var(--ink); color: var(--bg); }
+.knopf[hidden] { display: none; }
 .knopf.haupt:hover { opacity: .9; }
 .knopf.leise { border-color: var(--line); color: var(--mute); }
 .aktionen { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0; }

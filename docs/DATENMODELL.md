@@ -179,3 +179,7 @@ Jeder Bezug (in Lernfeldern, Modulen, `uebergreifend`, `rechtsgrundlagen`, `bild
 ## Prüfen
 
 `node tools/pruefen.mjs` im Hauptordner prüft alle Dateien gegen dieses Modell: Pflichtfelder, gültige Stufen, Fächer und Jahrgangsstufen, Verweise in `baut_auf` und `zu`, Bezüge ohne Unterrichtsidee, SDG-Nummern, aufgeteilte Lernfelder, Gedankenstriche. **Fehler** müssen behoben werden, **Hinweise** sind zum Nachsehen (zum Beispiel fehlende URLs oder eine Idee, die auf ein späteres Lernfeld verweist).
+
+## Verwandte Begriffe für die Suche (`data/suchbegriffe.json`)
+
+Die Suche auf der Startseite sucht nicht nur nach dem eingegebenen Wort (mit einfachen Wortformen wie Plural), sondern auch nach verwandten Begriffen. Jede Gruppe hat `wenn` (Wörter, die jemand eintippt) und `auch` (Begriffe, nach denen zusätzlich gesucht wird). Ein `*` am Ende eines Begriffs in `auch` kennzeichnet einen Wortanfang und wird bei der Anzeige als … dargestellt. Fehlt zu einem häufig gesuchten Wort ein Treffer, genügt ein neuer Eintrag hier, ohne Änderung am JavaScript.

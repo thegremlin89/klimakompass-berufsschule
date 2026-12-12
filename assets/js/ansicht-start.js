@@ -20,7 +20,7 @@ function trefferHtml(liste, alle) {
   return zeige.map((e) => `<li><a href="${esc(e.href)}">
       <span class="sx-art">${esc(e.art)}${e.stufe && STUFE_INFO[e.stufe] ? ` · ${esc(STUFE_INFO[e.stufe].name)}` : ''}</span>
       <strong>${esc(e.titel)}</strong>
-      <span class="sx-ort">${esc(e.quelle)} · ${esc(e.ort)}</span></a></li>`).join('');
+      <span class="sx-ort">${esc(e.wo)}</span></a></li>`).join('');
 }
 
 function karte(b, feldName) {
@@ -62,13 +62,14 @@ export async function startAnsicht(main) {
           </select>
         </label>
       </div>
-      <p class="klein" id="q-hinw">Die Suche findet Berufe sowie Lernfelder, Bezüge im Lehrplan und Unterrichtsideen aller Berufe und Fächer.</p>
+      <p class="klein" id="q-hinw">Die Suche findet Berufe sowie Lernfelder, Bezüge im Lehrplan und Unterrichtsideen aller Berufe und Fächer, auch mit verwandten Begriffen.</p>
       <p class="treffer" id="treffer" aria-live="polite"></p>
       <ul class="bliste" id="bliste">${sichtbar.map((b) => karte(b, felder.get(b.berufsfeld) || '')).join('')}</ul>
       <p class="leer" id="leer" hidden>Kein Beruf mit diesem Namen. Bisher ${erfasst === 1 ? 'ist ein Beruf' : `sind ${erfasst} Berufe`} erfasst, weitere folgen nach und nach.</p>
       <section class="suchtreffer" id="themen" aria-labelledby="h-themen" hidden>
         <h3 id="h-themen">Treffer in Lehrplänen und Unterrichtsideen</h3>
         <p class="treffer" id="themen-zahl" aria-live="polite"></p>
+        <p class="klein" id="themen-verwandt" hidden></p>
         <ul class="sx-liste" id="themen-liste"></ul>
         <button type="button" class="knopf" id="themen-alle" hidden>Alle Treffer anzeigen</button>
       </section>
@@ -98,6 +99,7 @@ export async function startAnsicht(main) {
   const tListe = main.querySelector('#themen-liste');
   const tZahl = main.querySelector('#themen-zahl');
   const tAlle = main.querySelector('#themen-alle');
+  const tVerwandt = main.querySelector('#themen-verwandt');
   let letzte = [];
   let lauf = 0;
   let zeit = 0;
@@ -108,14 +110,22 @@ export async function startAnsicht(main) {
       themen.hidden = true;
       return;
     }
+    let erg = { treffer: [], verwandt: [], teilweise: false };
     try {
-      letzte = await suchen(text);
+      erg = await suchen(text);
     } catch {
-      letzte = [];
+      /* Suche nicht verfügbar */
     }
     if (nr !== lauf) return;
+    letzte = erg.treffer;
     themen.hidden = false;
-    tZahl.textContent = letzte.length ? `${letzte.length} Treffer${letzte.length > ZEIGEN ? `, die ersten ${ZEIGEN} angezeigt` : ''}` : 'Keine Treffer in Lehrplänen und Unterrichtsideen.';
+    const anzahl = `${letzte.length} Treffer${letzte.length > ZEIGEN ? `, die ersten ${ZEIGEN} angezeigt` : ''}`;
+    tZahl.textContent = !letzte.length
+      ? 'Keine Treffer in Lehrplänen und Unterrichtsideen. Oft hilft ein allgemeinerer Begriff, zum Beispiel Abfall statt Mülltrennung.'
+      : erg.teilweise ? `Keine Treffer, die alle Wörter enthalten. ${anzahl} mit einzelnen Wörtern.` : anzahl;
+    const zusatz = [...new Set(erg.verwandt)].slice(0, 8);
+    tVerwandt.hidden = !zusatz.length || !letzte.length;
+    tVerwandt.textContent = zusatz.length ? `Auch gesucht nach verwandten Begriffen: ${zusatz.join(', ')}.` : '';
     tListe.innerHTML = trefferHtml(letzte, false);
     tAlle.hidden = letzte.length <= ZEIGEN;
     // Nur Themen gefunden, kein Beruf: Hinweis auf fehlende Berufe ausblenden.

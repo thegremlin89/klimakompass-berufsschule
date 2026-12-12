@@ -1,0 +1,85 @@
+{
+  "hinweis": "Verwandte Begriffe für die Suche auf der Startseite. Tippt jemand ein Wort aus \"wenn\" (bei Wörtern ab fünf Buchstaben auch ein Wort, das damit beginnt), sucht die Seite zusätzlich nach allen Begriffen aus \"auch\". Ein Begriff findet auch längere Wörter, die ihn enthalten. Ein * am Ende kennzeichnet einen Wortanfang (\"entsorg*\" findet Entsorgung und entsorgen) und wird bei der Anzeige als … dargestellt.",
+  "gruppen": [
+    {
+      "wenn": ["computer", "pc", "rechner", "laptop", "edv", "it", "informatik"],
+      "auch": ["computer", "software", "digital", "informationstechn*", "kommunikationstechn*", "datenverarbeitung", "it-system", "tabellenkalkulation", "internet", "tablet"]
+    },
+    {
+      "wenn": ["digitalisierung", "digital", "internet", "online"],
+      "auch": ["digital", "online", "internet", "software", "e-business", "informationstechn*"]
+    },
+    {
+      "wenn": ["klima", "klimaschutz", "klimawandel", "co2", "treibhaus", "emission"],
+      "auch": ["klima", "co2", "co₂", "treibhaus", "emission"]
+    },
+    {
+      "wenn": ["energie", "strom", "energiesparen", "energieeffizienz"],
+      "auch": ["energie", "elektrische energie", "kwh", "lastmanagement", "leerlauf"]
+    },
+    {
+      "wenn": ["solar", "photovoltaik", "pv", "erneuerbar"],
+      "auch": ["photovoltaik", "solar", "erneuerbar*", "windkraft", "wärmepumpe"]
+    },
+    {
+      "wenn": ["müll", "abfall", "recycling", "entsorgung", "kreislauf"],
+      "auch": ["abfall", "entsorg*", "recycl*", "verwert*", "kreislauf", "verpackung", "abschrift"]
+    },
+    {
+      "wenn": ["verpackung", "plastik", "kunststoff"],
+      "auch": ["verpackung", "kunststoff", "mehrweg", "füllmaterial"]
+    },
+    {
+      "wenn": ["arbeitsschutz", "unfall", "sicherheit", "gefahr", "gesundheitsschutz"],
+      "auch": ["arbeitsschutz", "arbeitssicherheit", "unfall", "gesundheitsschutz", "gefährdung", "schutzmaßnahme"]
+    },
+    {
+      "wenn": ["gesundheit", "stress", "belastung", "psyche"],
+      "auch": ["gesundheit", "stress", "belastung", "erschöpf*"]
+    },
+    {
+      "wenn": ["inklusion", "barriere", "behinderung", "teilhabe", "barrierefrei"],
+      "auch": ["inklusi*", "barriere", "behinderung", "teilhabe", "besondere bedürfnisse"]
+    },
+    {
+      "wenn": ["gleichberechtigung", "gleichstellung", "gender", "frauen", "geschlecht"],
+      "auch": ["gleichberechtigung", "gleichstellung", "geschlecht", "frauen", "mutterschutz"]
+    },
+    {
+      "wenn": ["migration", "flucht", "asyl", "zuwanderung", "integration"],
+      "auch": ["migration", "flucht", "asyl", "zuwanderung", "integration", "interkulturell*"]
+    },
+    {
+      "wenn": ["fair", "fairtrade", "lieferkette", "menschenrecht", "kinderarbeit"],
+      "auch": ["fair", "lieferkette", "arbeitsbedingungen", "menschenrecht", "sozialsiegel", "siegel"]
+    },
+    {
+      "wenn": ["mitbestimmung", "betriebsrat", "gewerkschaft", "tarif"],
+      "auch": ["mitbestimmung", "betriebsrat", "personalrat", "gewerkschaft", "tarif", "jugend- und auszubildendenvertretung"]
+    },
+    {
+      "wenn": ["verkehr", "transport", "logistik", "mobilität", "auto", "lkw"],
+      "auch": ["verkehr", "transport", "mobilität", "fahrzeug", "lkw", "tour", "zustellung"]
+    },
+    {
+      "wenn": ["wasser", "trinkwasser", "abwasser"],
+      "auch": ["wasser"]
+    },
+    {
+      "wenn": ["geld", "kosten", "preis", "wirtschaftlichkeit"],
+      "auch": ["kosten", "preis", "wirtschaftlich*", "amortisation", "kalkulation"]
+    },
+    {
+      "wenn": ["nachhaltigkeit", "nachhaltig", "bne"],
+      "auch": ["nachhaltig*", "bne", "gestaltungskompetenz"]
+    },
+    {
+      "wenn": ["werbung", "greenwashing", "marketing"],
+      "auch": ["werbung", "werbeaussage", "umweltaussage", "marketing", "greenwashing"]
+    },
+    {
+      "wenn": ["demokratie", "politik", "wahl"],
+      "auch": ["demokratie", "politik", "wahl", "beteiligung"]
+    }
+  ]
+}
