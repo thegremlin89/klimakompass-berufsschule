@@ -19,6 +19,7 @@ async function laden(pfad) {
 
 export const verzeichnis = () => laden('berufe.json');
 export const gemeinsam = () => laden('gemeinsam.json');
+export const aenderungen = () => laden('aenderungen.json');
 
 // Beruf laden. Gibt es für das Berufsfeld (oder den Beruf) eine gemeinsame
 // Grundstufe (Jgst. 10), ersetzt sie die als ausstehend geführten Lernfelder der Jgst. 10.

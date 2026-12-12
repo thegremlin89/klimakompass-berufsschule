@@ -1,5 +1,5 @@
 // Einstieg: Klimastreifen zeichnen, Hash-Routen auswerten, Ansicht rendern.
-import { verzeichnis, gemeinsam, Ladefehler } from './daten.js';
+import { verzeichnis, gemeinsam, aenderungen, Ladefehler } from './daten.js';
 import { esc } from './hilfen.js';
 import { startAnsicht } from './ansicht-start.js';
 import { berufAnsicht } from './ansicht-beruf.js';
@@ -8,6 +8,9 @@ import { planungAnsicht } from './ansicht-planung.js';
 import { faqAnsicht } from './ansicht-faq.js';
 import { fachAnsicht, modulAnsicht } from './ansicht-fach.js';
 import { merklisteAnsicht } from './ansicht-merkliste.js';
+import { aenderungenAnsicht, versionText } from './ansicht-aenderungen.js';
+import { promptKopieren } from './prompt.js';
+import { berichtAnsicht } from './ansicht-bericht.js';
 import { merkLesen, merkUmschalten, merkAktualisieren } from './merkliste.js';
 
 // Klimastreifen nach Ed Hawkins (Farbskala von kalt nach warm).
@@ -22,11 +25,13 @@ function route() {
   const t = h.split('?')[0].split('/').filter(Boolean);
   if (t[0] === 'beruf' && t[1]) {
     if (t[2] === 'lf' && t[3]) return { ansicht: 'lf', id: t[1], nr: Number(t[3]) };
+    if (t[2] === 'bericht') return { ansicht: 'bericht', id: t[1] };
     if (t[2] === 'planung') return { ansicht: 'planung', id: t[1], jgst: t[3] || null };
     return { ansicht: 'beruf', id: t[1] };
   }
   if (t[0] === 'faq') return { ansicht: 'faq' };
   if (t[0] === 'merkliste') return { ansicht: 'merkliste' };
+  if (t[0] === 'aenderungen') return { ansicht: 'aenderungen' };
   if (t[0] === 'fach' && t[1]) return t[2] === 'modul' && t[3] ? { ansicht: 'modul', fach: t[1], modul: t[3] } : { ansicht: 'fach', fach: t[1] };
   return { ansicht: 'start', q: new URLSearchParams(h.split('?')[1] || '') };
 }
@@ -85,6 +90,8 @@ async function render() {
     else if (r.ansicht === 'fach') await fachAnsicht(main, r);
     else if (r.ansicht === 'modul') await modulAnsicht(main, r);
     else if (r.ansicht === 'merkliste') await merklisteAnsicht(main);
+    else if (r.ansicht === 'aenderungen') await aenderungenAnsicht(main);
+    else if (r.ansicht === 'bericht') await berichtAnsicht(main, r);
     merkAktualisieren(main);
   } catch (e) {
     console.error(e);
@@ -119,6 +126,8 @@ window.addEventListener('hashchange', render);
 main.addEventListener('click', (e) => {
   const b = e.target.closest('[data-merk]');
   if (b) merkUmschalten(b.dataset.merk);
+  const k = e.target.closest('[data-kopieren]');
+  if (k) promptKopieren(k);
 });
 // Änderung der Merkliste: Knöpfe und Zähler aktualisieren, die Merkliste selbst neu zeichnen.
 window.addEventListener('merkliste', () => {
@@ -133,9 +142,9 @@ window.addEventListener('storage', (e) => {
 });
 render();
 
-verzeichnis()
-  .then((vz) => {
-    const d = new Date(vz.stand);
-    if (!isNaN(d)) document.getElementById('stand').textContent = `· Stand der Daten: ${d.toLocaleDateString('de-DE')}`;
+aenderungen()
+  .then((a) => {
+    const v = versionText(a.version);
+    if (v) document.getElementById('stand').textContent = `· Version vom ${v}`;
   })
   .catch(() => {});

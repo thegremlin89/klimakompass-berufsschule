@@ -28,7 +28,7 @@ Alle Inhalte liegen als JSON in `data/`. Die Seite liest nur diese Dateien, desh
 }
 ```
 
-`status`: `fertig`, `in-arbeit` oder `geplant`. Berufe mit `geplant` erscheinen auf der Startseite grau und ohne Link, `datei` darf dann fehlen. `in-arbeit` wird mit Hinweis angezeigt.
+`status`: `fertig`, `in-arbeit` oder `geplant`. Berufe mit `geplant` erscheinen auf der Startseite grau und ohne Link, `datei` darf dann fehlen. `in-arbeit` wird mit Hinweis angezeigt. Optional `bericht`: Pfad zur PDF „BNE im Lehrplan“ (`berichte/<id>.pdf`, erzeugt mit `node tools/bericht.cjs`). Ist das Feld gesetzt, zeigt die Seite des Berufs den Knopf „BNE im Lehrplan (PDF)“.
 
 Optional:
 

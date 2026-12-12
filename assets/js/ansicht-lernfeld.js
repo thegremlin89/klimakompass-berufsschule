@@ -5,6 +5,7 @@ import { esc, badge, bezugHtml, lfStufe, pruefHinweis, sdgListe, staerkste, STUF
 import { nichtGefunden } from './ansicht-beruf.js';
 import { filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
+import { musterprompt, promptBox, promptFreigegeben } from './prompt.js';
 
 const lfTitel = (b, nr) => b.lernfelder.find((x) => x.nr === nr)?.titel || '';
 const lfLink = (b, nr, zusatz = '') => `<a href="#/beruf/${esc(b.id)}/lf/${nr}">LF ${nr}${zusatz}</a>`;
@@ -42,9 +43,27 @@ function ideeHtml(b, lf, i, n) {
       ${ausarbeitung(i)}
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `${lfLink(b, x)} <span class="klein">${esc(lfTitel(b, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
+      ${promptFreigegeben(merkSchluessel('beruf', b.id, lf.nr, lf.teil, i.titel)) ? promptBox(ideePrompt(b, lf, i)) : ''}
       <p class="idee-akt noprint">${merkKnopf(merkSchluessel('beruf', b.id, lf.nr, lf.teil, i.titel))}<button type="button" class="knopf klein-k" data-druck="${esc(`${lf.nr}|${lf.teil || 0}|${n}`)}">Diese Idee drucken</button></p>
     </div>
   </details>`;
+}
+
+// Musterprompt einer Idee aus den Daten des Lernfelds.
+function ideePrompt(b, lf, i) {
+  const zugeordnet = (lf.bezuege || []).filter((x) => (i.zu || []).includes(x.thema));
+  const jg = b.jahrgangsstufen.find((j) => j.id === lf.jgst);
+  return musterprompt({
+    beruf: b.name,
+    jgst: `${lf.jgst}${jg?.ausbildungsjahr ? ` (${jg.ausbildungsjahr})` : ''}`,
+    fach: fachName(b, lf.fach),
+    einheit: `Lernfeld ${lf.nr}${lf.teil ? ` (Teil ${lf.teil})` : ''}: ${lf.titel}`,
+    stunden: lf.stunden,
+    kompetenz: lf.kompetenz,
+    bezuege: zugeordnet.length ? zugeordnet : lf.bezuege || [],
+    idee: i,
+    vorher: (i.baut_auf || []).map((nr) => `Lernfeld ${nr} ${lfTitel(b, nr)}`)
+  });
 }
 
 const ideeId = (lf, n) => `idee-${lf.nr}-${lf.teil || 0}-${n}`;

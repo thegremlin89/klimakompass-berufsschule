@@ -18,6 +18,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 - Offene Punkte für Simon: `docs/OFFEN.md`. Neue Unsicherheiten dort ergänzen.
 - Name seit Dezember 2026: **BNE-Kompass Berufsschule** (vorher Klimakompass). Repository und Adresse heißen weiter `klimakompass-berufsschule`, damit geteilte Links gültig bleiben.
 - Erste Ausbaustufe der Website steht (`index.html`, `assets/`, `impressum.html`, `datenschutz.html`), siehe `README.md`. Ziel und spätere Ausbaustufen: `docs/ZIEL.md`.
+- **Version und Änderungen:** Vor jedem Push auf `main` in `data/aenderungen.json` das Feld `version` auf Datum und Uhrzeit (Europe/Berlin, Format `2026-12-12T14:30`) setzen und neue Funktionen oder Inhalte als Eintrag mit dieser Version ergänzen (Eintrag mit `"version": "offen"` sammelt bis dahin, er wird nicht angezeigt). Reine Designänderungen kommen nicht ins Protokoll.
 - `_config.yml` hält `referenz/`, `quellen/`, `docs/`, `tools/` und die Markdown-Dateien aus GitHub Pages heraus. Neue Arbeitsordner dort ergänzen.
 
 ## Technische Regeln
@@ -76,5 +77,5 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 3. Bezüge in allen drei Dimensionen suchen und einstufen, Fundstelle und SDGs notieren.
 4. Zu jedem Bezug mindestens eine Unterrichtsidee (Feld `zu` mit dem Thema des Bezugs), aufbauend. Eine Idee darf zu mehreren Bezügen passen. Jede Idee muss sich als eigenes Blatt drucken lassen und im Unterricht direkt nutzbar sein (optionale Felder `ziele`, `ablauf`, `material`, siehe Datenmodell).
 5. Datei `data/berufe/<id>.json` nach `docs/DATENMODELL.md` anlegen, Eintrag in `data/berufe.json` ergänzen.
-6. `node tools/pruefen.mjs` ausführen (Fehler beheben, Hinweise ansehen), lokal ansehen.
+6. `node tools/pruefen.mjs` ausführen (Fehler beheben, Hinweise ansehen), lokal ansehen. Danach `node tools/bericht.cjs` ausführen: erzeugt die PDF „BNE im Lehrplan“ in `berichte/` (Eintrag `bericht` in `data/berufe.json`). Auch nach jeder späteren Datenänderung neu erzeugen.
 7. Commit: `Beruf: <Name> ergänzt`. Kurze Zusammenfassung an Simon, welche Stellen unsicher sind.

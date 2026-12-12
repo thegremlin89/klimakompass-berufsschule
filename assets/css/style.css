@@ -114,6 +114,9 @@ main:focus, h1:focus { outline: none; }
 .foot { border-top: 1px solid var(--line); padding: 20px 0 28px; font-size: 14px; color: var(--mute); }
 .foot-row p { margin: 4px 0; }
 .foot a { color: var(--mute); }
+.ae-eintrag { margin-top: 28px; max-width: 820px; }
+.ae-eintrag h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 6px; }
+.ae-version { font-size: 15px; font-weight: 400; color: var(--mute); }
 
 /* Knöpfe */
 .knopf {
@@ -334,6 +337,15 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .idee-d { font-size: 14px; color: var(--mute); }
 .idee-body { margin-top: 8px; }
 .idee-akt { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.prompt-box { margin: 14px 0 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); }
+.prompt-box > summary { cursor: pointer; padding: 10px 14px; font-weight: 700; color: var(--ink); min-height: 44px; display: flex; align-items: center; gap: 6px; }
+.prompt-box > summary .klein { font-weight: 400; }
+.prompt-inhalt { padding: 0 14px 14px; font-size: 15px; }
+.prompt-inhalt p { margin: 8px 0; }
+.prompt-warn { font-weight: 600; }
+.prompt-status { font-size: 14px; color: var(--mute); margin-left: 8px; }
+.prompt-text { white-space: pre-wrap; word-break: break-word; font: inherit; font-size: 14px; line-height: 1.5; background: var(--soft); border-radius: 8px; padding: 12px 14px; margin: 10px 0 0; max-height: 360px; overflow: auto; }
+.prompt-text mark { background: light-dark(#fff3b0, #5c5320); color: inherit; padding: 0 2px; border-radius: 3px; }
 .knopf.merk[aria-pressed="true"] { background: var(--soft); border-color: var(--ink); }
 .merk-zahl { display: inline-block; min-width: 1.5em; padding: 0 6px; margin-left: 4px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: 13px; line-height: 1.5; text-align: center; }
 .merk-liste { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; max-width: 900px; }
@@ -541,4 +553,77 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
   .lf-seite .idee-t { font-size: 11pt; }
   .lf-seite .teil + .teil { break-before: page; margin-top: 0; border: 0; }
   .lf-seite .idee { border-left-width: 3px; }
+}
+
+/* Bericht BNE im Lehrplan (Bildschirm und A4) */
+.bericht { max-width: 960px; }
+.br-kopf { border-bottom: 3px solid var(--ink); padding-bottom: 10px; margin-bottom: 8px; }
+.br-kopf p { margin: 2px 0; }
+.br-marke { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
+.bericht h1 { margin: 6px 0 4px; }
+.br-beruf { font-size: 22px; font-weight: 700; color: var(--ink); }
+.br-meta, .br-klein { font-size: 14px; color: var(--mute); font-weight: 400; }
+.br-abschnitt { margin-top: 26px; }
+.br-abschnitt h2 { border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+.br-abschnitt h3 { margin: 18px 0 8px; font-size: 17px; }
+.br-zahlen { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; margin: 10px 0; }
+.br-zahlen li { background: var(--soft); border-radius: 8px; padding: 10px 12px; font-size: 15px; }
+.br-zahlen b { font-size: 22px; color: var(--ink); }
+.br-legende { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 4px; font-size: 14px; color: var(--mute); }
+.br-legende .badge { margin-right: 6px; }
+.br-kacheln { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; }
+.br-k { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.br-k-text { display: flex; flex-direction: column; font-size: 14px; line-height: 1.35; }
+.br-k-text span { color: var(--mute); font-size: 13px; }
+.br-k.leer { background: var(--soft); }
+.br-k.leer .sdgn { opacity: .35; }
+.br-k.leer b { font-weight: 600; color: var(--mute); }
+.br-lf { margin: 12px 0 16px; break-inside: avoid-page; }
+.br-lf h4 { margin: 0 0 6px; font-size: 15.5px; color: var(--ink); }
+.br-tab { width: 100%; border-collapse: collapse; font-size: 14px; }
+.br-tab th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--mute); border-bottom: 1px solid var(--line); padding: 4px 6px; }
+.br-tab td { vertical-align: top; border-bottom: 1px solid var(--line); padding: 6px; }
+.br-tab tr { break-inside: avoid; }
+.br-st { width: 92px; }
+.br-sdgs { width: 200px; }
+.br-fund { width: 140px; color: var(--mute); font-size: 13px; }
+.br-text { color: var(--text); }
+.br-sdg { display: flex; gap: 6px; align-items: center; font-size: 12.5px; line-height: 1.25; margin-bottom: 3px; }
+.br-sdg .sdgn { flex: 0 0 20px; height: 20px; font-size: 11px; border-radius: 4px; }
+.br-quellen { font-size: 14px; padding-left: 20px; }
+@media screen and (max-width: 700px) {
+  .br-tab thead { display: none; }
+  .br-tab tr { display: grid; grid-template-columns: 1fr; border-bottom: 1px solid var(--line); padding: 6px 0; }
+  .br-tab td { border: 0; padding: 2px 0; width: auto; }
+}
+@media print {
+  @page { size: A4; margin: 14mm 14mm 16mm; }
+  .bericht { max-width: none; font-size: 9.5pt; }
+  .bericht h1 { font-size: 20pt; }
+  .br-beruf { font-size: 14pt; }
+  .br-abschnitt { margin-top: 12px; }
+  .br-abschnitt h2 { font-size: 13pt; }
+  .br-abschnitt h3 { font-size: 11pt; margin: 10px 0 5px; }
+  .br-zahlen { grid-template-columns: repeat(4, 1fr); gap: 4px; }
+  .br-zahlen li { font-size: 9pt; padding: 5px 7px; border: 1px solid #ccc; background: none; }
+  .br-zahlen b { font-size: 13pt; }
+  .br-legende { font-size: 8.5pt; }
+  .br-kacheln { grid-template-columns: repeat(4, 1fr); gap: 4px; }
+  .br-k { padding: 4px 6px; gap: 6px; break-inside: avoid; }
+  .br-k-text { font-size: 8.5pt; }
+  .br-k-text span { font-size: 8pt; }
+  .br-k .sdgn { flex-basis: 22px; height: 22px; font-size: 9pt; }
+  .br-k.leer, .br-zahlen li { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .br-tab { font-size: 8.5pt; }
+  .br-tab th { font-size: 7.5pt; }
+  .br-tab td { padding: 3px 4px; }
+  .br-st { width: 20mm; }
+  .br-sdgs { width: 46mm; }
+  .br-fund { width: 30mm; font-size: 8pt; }
+  .br-sdg { font-size: 7.5pt; }
+  .br-sdg .sdgn { flex-basis: 14px; height: 14px; font-size: 7pt; }
+  .br-lf h4 { font-size: 10pt; }
+  .br-klein, .br-meta { font-size: 8.5pt; }
+  .br-lf h4, .br-abschnitt h2, .br-abschnitt h3 { break-after: avoid; }
+  .br-neu { break-before: page; margin-top: 0; }
 }

@@ -24,6 +24,13 @@ const FRAGEN = [
     `<p>Die Übersicht eines Berufs, jede Unterrichtsidee als eigenes Blatt und die Jahresplanung einer Jahrgangsstufe (A4 quer). Der jeweilige Druckknopf steht in der Ansicht.</p>
      <p>Mehrere Ideen lassen sich mit „Merken“ sammeln und auf der Seite <a href="#/merkliste">Merkliste</a> gemeinsam drucken, je Idee ein Blatt.</p>
      <p>Öffnet sich auf einem Mobilgerät kein Druckfenster, ist die Seite meist in einer App geöffnet (zum Beispiel aus einem Messenger). Dann hilft es, die Seite im Browser (Safari oder Chrome) zu öffnen. Auf der Merkliste druckt auch der Befehl „Drucken“ aus dem Menü des Browsers die richtigen Blätter.</p>`],
+  ['Was ist der Musterprompt bei einer Unterrichtsidee?',
+    `<p>Die Unterrichtsideen sind Impulse. Unter einer Idee steht in einer aufklappbaren Box „Mit KI weiterentwickeln“ ein Musterprompt. Er enthält bereits Beruf, Lernfeld, Lehrplanbezug mit Fundstelle, SDGs und die Idee. Nach dem Kopieren werden die Angaben in eckigen Klammern ergänzt (zum Beispiel Unterrichtszeit, Zusammensetzung der Klasse, Ausstattung). Ein KI-Sprachmodell schlägt dann Ablauf, Arbeitsblatt und Differenzierung vor.</p>
+     <p>Dafür ist ein leistungsfähiges, aktuelles Sprachmodell nötig. Personenbezogene Daten von Schülerinnen und Schülern gehören nicht in den Prompt. Die Ergebnisse sind fachlich zu prüfen. Der Musterprompt steht zunächst als Test bei einer Idee in Lernfeld 5 der Elektronikerinnen und Elektroniker für Betriebstechnik.</p>`],
+  ['Gibt es eine Übersicht zum Nachweis der BNE im Lehrplan?',
+    `<p>Ja. Auf der Seite eines Berufs öffnet „BNE im Lehrplan (PDF)“ eine Übersicht mit allen Bezügen, Fundstellen und SDGs sowie einer Darstellung, welche SDGs im Ausbildungsverlauf vertreten sind. Sie eignet sich zum Beispiel für Schulprogramm, Fachbetreuung oder die Bewerbung als Klimaschule.</p>`],
+  ['Was hat sich zuletzt geändert?',
+    `<p>Neue Funktionen und Inhalte stehen auf der Seite <a href="#/aenderungen">Änderungen</a>. Die Version (Datum und Uhrzeit der Veröffentlichung) steht im Fuß jeder Seite.</p>`],
   ['Wo werden Jahresplanung und Merkliste gespeichert?',
     `<p>Nur im Browser auf dem verwendeten Gerät (localStorage). Es wird nichts übertragen. „Planung leeren“ und „Liste leeren“ entfernen die Einträge wieder. Einzelheiten stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>`],
   ['Was gilt für alle Berufe?',

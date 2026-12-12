@@ -1,0 +1,60 @@
+{
+  "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
+  "version": "2026-12-11T18:36",
+  "eintraege": [
+    {
+      "version": "offen",
+      "titel": "Änderungsprotokoll, Musterprompt und BNE-Bericht",
+      "punkte": [
+        "Änderungsprotokoll mit Version (Datum und Uhrzeit der Veröffentlichung) im Fuß der Seite.",
+        "Musterprompt zum Weiterentwickeln einer Unterrichtsidee mit einem KI-Sprachmodell (Ablauf, Arbeitsblatt, Differenzierung). Zunächst als Test an einer Idee in Lernfeld 5 der Elektronikerinnen und Elektroniker für Betriebstechnik.",
+        "BNE im Lehrplan als PDF pro Beruf: alle Bezüge mit Fundstellen und eine Übersicht, welche SDGs im Ausbildungsverlauf vorkommen."
+      ]
+    },
+    {
+      "version": "2026-12-11T18:36",
+      "titel": "Merkliste",
+      "punkte": [
+        "Unterrichtsideen lassen sich merken und auf der Seite Merkliste gemeinsam drucken, je Idee ein A4-Blatt.",
+        "Allgemeinbildende Fächer auf der Startseite als eigene Karten, Rechtsgrundlagen als eigener Abschnitt."
+      ]
+    },
+    {
+      "version": "2026-12-11T18:03",
+      "titel": "Bildung für nachhaltige Entwicklung in drei Dimensionen",
+      "punkte": [
+        "Neuer Name: BNE-Kompass Berufsschule (vorher Klimakompass).",
+        "Bezüge in allen drei Dimensionen nachhaltiger Entwicklung (ökologisch, sozial, ökonomisch), zum Beispiel Arbeitsschutz, Gesundheit, Mitbestimmung, Migration.",
+        "Jeder Bezug ist einem oder mehreren der 17 Ziele für nachhaltige Entwicklung (SDGs) zugeordnet.",
+        "Filter nach Dimension und nach einzelnen SDGs. Der Filter steht in der Adresse und lässt sich mit einem Link weitergeben.",
+        "Eigene Leiste im Kopf für den gewählten Beruf mit Verlauf und Jahresplanung."
+      ]
+    },
+    {
+      "version": "2026-12-11T17:14",
+      "titel": "Politik und Gesellschaft",
+      "punkte": [
+        "Erstes allgemeinbildendes Fach: Politik und Gesellschaft (Lehrplan vom Januar 2021, Jahrgangsstufen 10 bis 12) mit allen Modulen, Bezügen und Unterrichtsideen.",
+        "Seite FAQ mit Erläuterungen zu Aufbau, Einstufung und Nutzung.",
+        "Abschnitt Für alle Berufe auf der Startseite mit den Rechtsgrundlagen in Bayern (Bayerische Verfassung, BayEUG)."
+      ]
+    },
+    {
+      "version": "2026-12-11T12:48",
+      "titel": "Drucken auf Mobilgeräten",
+      "punkte": [
+        "Druck einzelner Unterrichtsideen auf Mobilgeräten verbessert."
+      ]
+    },
+    {
+      "version": "2026-12-11T01:16",
+      "titel": "Erste Ausbaustufe",
+      "punkte": [
+        "Berufsauswahl mit Suche, Verlauf der Ausbildung nach Jahrgangsstufen, Detailansicht je Lernfeld mit Fundstellen.",
+        "Unterrichtsideen zu den Bezügen, jede als eigenes A4-Blatt druckbar.",
+        "Jahresplanung je Jahrgangsstufe, gespeichert nur im eigenen Browser.",
+        "Erster Beruf: Elektronikerinnen und Elektroniker für Betriebstechnik (Jahrgangsstufen 11 bis 13) mit der gemeinsamen Grundstufe Jahrgangsstufe 10 des Berufsfelds Elektrotechnik."
+      ]
+    }
+  ]
+}

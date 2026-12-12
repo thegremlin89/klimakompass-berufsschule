@@ -175,6 +175,7 @@ export async function berufAnsicht(main, r) {
     ${b.einleitung ? `<p class="lead">${esc(b.einleitung)}</p>` : ''}
     <div class="aktionen noprint">
       <a class="knopf haupt" href="#/beruf/${esc(b.id)}/planung">Jahresplanung</a>
+      ${eintrag.bericht ? `<a class="knopf" href="${esc(eintrag.bericht)}" target="_blank" rel="noopener">BNE im Lehrplan (PDF)</a>` : ''}
       <button type="button" class="knopf" id="drucken">Übersicht drucken</button>
     </div>
 
