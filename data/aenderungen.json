@@ -1,9 +1,9 @@
 {
   "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
-  "version": "2026-12-12T08:18",
+  "version": "2026-12-12T10:19",
   "eintraege": [
     {
-      "version": "offen",
+      "version": "2026-12-12T10:19",
       "titel": "Neuer Name, Stundenabläufe und Grundlagen",
       "punkte": [
         "Neuer Name: Nachhaltig unterrichten. BNE in den Lernfeldern der Berufsschule (vorher BNE-Kompass Berufsschule). Der Name passt später auch für andere Schularten.",
