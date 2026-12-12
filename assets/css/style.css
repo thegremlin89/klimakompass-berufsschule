@@ -347,8 +347,20 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .meta dd { margin: 0; color: var(--ink); }
 .hinweis-aus { background: var(--au); padding: 10px 14px; border-radius: 10px; }
 .kompetenz { font-size: 18px; }
-.ideen { display: grid; gap: 10px; }
-.idee { border: 1px solid var(--line); border-left: 4px solid var(--ink); border-radius: 10px; padding: 12px 16px; background: var(--card); }
+.ideen { display: grid; gap: 12px; }
+/* Lehrplanbezug in der Ideenkarte */
+.idee-lp { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 15px; color: var(--text); }
+.idee-lp-l { color: var(--mute); }
+.idee-bezug { margin: 6px 0 12px; padding: 10px 14px; background: var(--soft); border-radius: 8px; }
+.idee-bezug h4 { margin-top: 0; }
+.idee-bezug ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.bz-ideen-links { margin: 8px 0 0; font-size: 15px; }
+.angesprungen { outline: 3px solid var(--di); outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) { .angesprungen { transition: outline-color .3s; } }
+.idee { border: 1px solid var(--line); border-left: 6px solid var(--ke); border-radius: 10px; padding: 12px 16px; background: var(--card); }
+.idee.st-explizit { border-left-color: var(--ex); }
+.idee.st-direkt { border-left-color: var(--di); }
+.idee.st-indirekt { border-left-color: var(--in); }
 .idee summary { cursor: pointer; list-style: none; display: grid; gap: 6px; }
 .idee summary::-webkit-details-marker { display: none; }
 .idee-kopf { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }

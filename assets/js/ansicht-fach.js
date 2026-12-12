@@ -4,7 +4,7 @@ import { fach } from './daten.js';
 import { filterPanel, filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
 import { musterprompt, promptBox } from './prompt.js';
-import { ausarbeitung, ausgearbeitet, leitfrage } from './impuls.js';
+import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden } from './impuls.js';
 import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
 
 const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
@@ -115,13 +115,17 @@ function ideePrompt(f, m, i) {
   });
 }
 
+const bezugId = (m, bz) => `bezug-${String(m.nr).replace(/\W/g, '-')}-${m.bezuege.indexOf(bz)}`;
+
 function ideeHtml(f, m, i, n) {
   const bauen = i.baut_auf || [];
-  return `<details class="idee" id="${esc(ideeId(m, n))}">
-    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span>${ausgearbeitet(i) ? '<span class="idee-tag2">mit Stundenablauf</span>' : ''}<span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span><span class="idee-fuss">${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
+  const bzs = ideeBezuege(m, i);
+  return `<details class="idee${ideeAttr(i, bzs)} id="${esc(ideeId(m, n))}">
+    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span>${ausgearbeitet(i) ? '<span class="idee-tag2">mit Stundenablauf</span>' : ''}<span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span>${ideeBezugKurz(bzs)}<span class="idee-fuss">${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
     <div class="idee-body">
       ${leitfrage(i)}
       <p>${esc(i.beschreibung)}</p>
+      ${ideeLehrplan(bzs, (x) => bezugId(m, x))}
       ${ausarbeitung(i, { stunden: m.stunden })}
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `<a href="${modulLink(f, x)}">Modul ${esc(x)}</a> <span class="klein">${esc(modulTitel(f, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
@@ -155,24 +159,6 @@ export function ideeBlatt(f, m, i) {
     <section class="bl-notiz"><h2>Notizen</h2><div class="linien"></div></section>
     <footer class="bl-fuss">Vorschlag aus „Nachhaltig unterrichten“, nicht Teil des Lehrplans. Bezüge nach: ${esc(q ? `${q.titel} (${q.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
   </article>`;
-}
-
-// Bezüge mit zugeordneten Ideen (Feld "zu"), wie in der Lernfeldansicht.
-function bezuegeMitIdeen(f, m) {
-  const ideen = (m.ideen || []).map((i, n) => ({ i, n }));
-  const gezeigt = new Set();
-  const liste = m.bezuege.map((bz) => {
-    const passend = ideen.filter(({ i }) => (i.zu || []).includes(bz.thema));
-    const teile = passend.map(({ i, n }) => {
-      if (gezeigt.has(n)) return `<p class="idee-verweis">Siehe Unterrichtsidee oben: <a href="#${esc(ideeId(m, n))}" data-idee="${esc(ideeId(m, n))}">${esc(i.titel)}</a></p>`;
-      gezeigt.add(n);
-      return ideeHtml(f, m, i, n);
-    });
-    const zusatz = teile.length ? `<div class="bz-ideen">${teile.join('')}</div>` : '';
-    return bezugHtml(bz, zusatz);
-  });
-  const rest = ideen.filter(({ n }) => !gezeigt.has(n));
-  return `<ul class="bezuege">${liste.join('')}</ul>${rest.length ? `<h3>Weitere Unterrichtsideen</h3><div class="ideen">${rest.map(({ i, n }) => ideeHtml(f, m, i, n)).join('')}</div>` : ''}`;
 }
 
 function blattLink(f, nr, rel) {
@@ -215,10 +201,11 @@ export async function modulAnsicht(main, r) {
     ${filterLeiste()}
     <section class="teil st-${st}">
       <dl class="meta">${meta.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+      ${hatIdeen ? `<section class="abschnitt ab-ideen"><h2>Unterrichtsideen</h2><div class="ideen">${m.ideen.map((i, n) => ideeHtml(f, m, i, n)).join('')}</div></section>` : ''}
       <section class="abschnitt">
-        <h2>${hatIdeen ? 'Bezüge im Lehrplan und Unterrichtsideen' : 'Bezüge im Lehrplan'}</h2>
+        <h2>Bezüge im Lehrplan</h2>
         ${m.bezuege.length
-          ? bezuegeMitIdeen(f, m)
+          ? bezuegeListe(m, (x) => bezugId(m, x), (n) => ideeId(m, n))
           : '<p class="klein">Im Lehrplantext dieses Moduls wurde kein Anknüpfungspunkt gefunden. Die modulübergreifenden Bezüge gelten trotzdem.</p>'}
       </section>
       ${m.hinweis ? `<p class="anm"><span class="anm-l">Anmerkung:</span> ${esc(m.hinweis)}</p>` : ''}
@@ -231,15 +218,7 @@ export async function modulAnsicht(main, r) {
     <p class="noprint"><a href="#/fach/${esc(f.id)}">Zurück zur Übersicht: ${esc(f.name)}</a></p>
   </div>`;
 
-  main.querySelectorAll('[data-idee]').forEach((a) =>
-    a.addEventListener('click', (e) => {
-      e.preventDefault();
-      const ziel = main.querySelector(`#${a.dataset.idee}`);
-      if (!ziel) return;
-      ziel.open = true;
-      ziel.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    })
-  );
+  sprungVerbinden(main);
   main.querySelector('#lf-drucken').addEventListener('click', () => druckeAnsicht(main));
   main.querySelectorAll('[data-druck]').forEach((btn) =>
     btn.addEventListener('click', () => druckeBlatt(ideeBlatt(f, m, m.ideen[Number(btn.dataset.druck)])))

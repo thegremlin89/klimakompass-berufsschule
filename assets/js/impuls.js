@@ -2,7 +2,7 @@
 // Leitfrage, Lernziele, Erfolgskriterien, Ablauf mit Zwischencheck, Material, Ergebnis,
 // typische Fehlvorstellung, Aufgabenidee mit Erwartungshorizont, Gestaltungskompetenz.
 // Alle Felder sind optional. Ideen ohne Ausarbeitung zeigen nur die Beschreibung.
-import { esc } from './hilfen.js';
+import { esc, badge, staerkste, bezugHtml } from './hilfen.js';
 
 // Zwölf Teilkompetenzen der Gestaltungskompetenz nach de Haan (Bezeichnungen der BNE-Box der LMU München).
 export const GK = {
@@ -105,4 +105,62 @@ export function ausarbeitungText(i) {
   (i.fehlvorstellungen || []).forEach((f) => z.push(`Typische Fehlvorstellung: „${f.vorstellung}“ Klärung: ${f.klaerung}`));
   if (i.aufgabe) z.push(`Aufgabenidee: ${i.aufgabe.text}`);
   return z;
+}
+
+// ---- Unterrichtsidee als Einheit, Lehrplanbezug an der Idee (Vorbild: Impulse im Klimakompass Gymnasium) ----
+
+// Bezüge einer Einheit (Lernfeld oder Modul), denen die Idee zugeordnet ist (Feld "zu").
+export const ideeBezuege = (einheit, i) => (einheit.bezuege || []).filter((b) => (i.zu || []).includes(b.thema));
+
+// Klasse und Filterdaten der Ideenkarte: Farbe nach dem stärksten Bezug, SDGs aus Idee und Bezügen.
+export function ideeAttr(i, bzs) {
+  const sdg = [...new Set([...(i.sdg || []), ...bzs.flatMap((b) => b.sdg || [])])].sort((a, b) => a - b);
+  return ` st-${bzs.length ? staerkste(bzs) : 'keiner'}"${sdg.length ? ` data-sdg="${sdg.join(',')}"` : ''}`;
+}
+
+// Zeile in der zugeklappten Karte: Art des Bezugs und Thema.
+export function ideeBezugKurz(bzs) {
+  if (!bzs.length) return '';
+  return `<span class="idee-lp"><span class="idee-lp-l">Lehrplan:</span> ${badge(staerkste(bzs))} <span>${bzs.map((b) => esc(b.thema)).join('; ')}</span></span>`;
+}
+
+// Block in der aufgeklappten Idee: jeder Bezug mit Art, Thema, Fundstelle und Sprung zum Wortlaut.
+export function ideeLehrplan(bzs, bzId) {
+  if (!bzs.length) return '';
+  return `<div class="idee-bezug"><h4>Bezug zum Lehrplan</h4><ul>${bzs
+    .map((b) => `<li>${badge(b.stufe)} <b>${esc(b.thema)}</b>${b.fundstelle ? ` <span class="klein">(${esc(b.fundstelle)})</span>` : ''} <a class="klein noprint" href="#${esc(bzId(b))}" data-sprung="${esc(bzId(b))}">Wortlaut</a></li>`)
+    .join('')}</ul></div>`;
+}
+
+// Liste der Bezüge mit Wortlaut, darunter Links zu den Ideen, die den Bezug aufgreifen.
+export function bezuegeListe(einheit, bzId, ideeId) {
+  const ideen = (einheit.ideen || []).map((i, n) => ({ i, n }));
+  return `<ul class="bezuege">${(einheit.bezuege || [])
+    .map((bz) => {
+      const passend = ideen.filter(({ i }) => (i.zu || []).includes(bz.thema));
+      const links = passend.length
+        ? `<p class="bz-ideen-links">${passend.length === 1 ? 'Unterrichtsidee' : 'Unterrichtsideen'}: ${passend
+            .map(({ i, n }) => `<a href="#${esc(ideeId(n))}" data-sprung="${esc(ideeId(n))}">${esc(i.titel)}</a>`)
+            .join(' · ')}</p>`
+        : '';
+      return bezugHtml(bz, links, bzId(bz));
+    })
+    .join('')}</ul>`;
+}
+
+// Sprunglinks innerhalb der Seite: Ziel öffnen (bei einer Idee), hinscrollen, Fokus setzen.
+export function sprungVerbinden(main) {
+  main.querySelectorAll('[data-sprung]').forEach((a) =>
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const ziel = main.querySelector(`#${CSS.escape(a.dataset.sprung)}`);
+      if (!ziel) return;
+      if (ziel.tagName === 'DETAILS') ziel.open = true;
+      ziel.hidden = false;
+      ziel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      (ziel.querySelector('summary') || ziel).focus({ preventScroll: true });
+      ziel.classList.add('angesprungen');
+      setTimeout(() => ziel.classList.remove('angesprungen'), 1600);
+    })
+  );
 }

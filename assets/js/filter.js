@@ -70,6 +70,8 @@ function anwenden(main, sel) {
     b.hidden = !ok;
     if (!ok) aus++;
   });
+  // Unterrichtsideen: SDGs aus der Idee und ihren Lehrplanbezügen, ohne Treffer ausgeblendet.
+  main.querySelectorAll('.idee[data-sdg]').forEach((k) => (k.hidden = !passt(k, sel)));
   // Bedienfeld
   const panel = main.querySelector('.filter-bne');
   if (panel) {

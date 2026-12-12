@@ -73,9 +73,10 @@ export function sdgKurz(nrs) {
 
 // Bezug als Listeneintrag.
 // zusatz: weiteres HTML im Bezug, zum Beispiel die zugehörigen Unterrichtsideen.
-export function bezugHtml(b, zusatz = '') {
+// id: optionaler Sprungpunkt, damit Unterrichtsideen auf den Wortlaut verweisen können.
+export function bezugHtml(b, zusatz = '', id = '') {
   const text = b.zitat ? `<q>${esc(b.text)}</q>` : esc(b.text);
-  return `<li class="bezug st-${b.stufe}"${b.sdg?.length ? ` data-sdg="${b.sdg.join(',')}"` : ''}>
+  return `<li class="bezug st-${b.stufe}"${id ? ` id="${esc(id)}" tabindex="-1"` : ''}${b.sdg?.length ? ` data-sdg="${b.sdg.join(',')}"` : ''}>
     <div class="bz-kopf">${badge(b.stufe)}<strong>${esc(b.thema)}</strong></div>
     <p class="bz-text">${text}${b.zitat ? '' : ' <span class="sinn">(sinngemäß)</span>'}</p>
     ${b.anmerkung ? `<p class="klein bz-anm">${esc(b.anmerkung)}</p>` : ''}
