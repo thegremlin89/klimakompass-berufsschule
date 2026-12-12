@@ -1,9 +1,9 @@
 {
   "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
-  "version": "2026-12-11T18:36",
+  "version": "2026-12-12T08:18",
   "eintraege": [
     {
-      "version": "offen",
+      "version": "2026-12-12T08:18",
       "titel": "Änderungsprotokoll, Musterprompt und BNE-Bericht",
       "punkte": [
         "Änderungsprotokoll mit Version (Datum und Uhrzeit der Veröffentlichung) im Fuß der Seite.",
