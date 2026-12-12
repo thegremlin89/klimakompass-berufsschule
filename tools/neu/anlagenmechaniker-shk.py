@@ -744,7 +744,7 @@ BERUF = {
             'zeilen': [
                 {'fach': 'Religionslehre', 'werte': [1, 1, 1]},
                 {'fach': 'Deutsch', 'werte': [1, 1, 1]},
-                {'fach': 'Sozialkunde', 'werte': [1, 1, 1]},
+                {'fach': 'Politik und Gesellschaft', 'werte': [1, 1, 1]},
                 {'fach': 'Instandhaltung', 'werte': [2.5, 1.5, 1]},
                 {'fach': 'Fertigungstechnik', 'werte': [5, 0, 0]},
                 {'fach': 'Bauelemente', 'werte': [2.5, 2, 1]},
@@ -758,7 +758,7 @@ BERUF = {
             'zeilen': [
                 {'fach': 'Religionslehre', 'werte': [3, 3, 3]},
                 {'fach': 'Deutsch', 'werte': [3, 3, 3]},
-                {'fach': 'Sozialkunde', 'werte': [3, 3, 3]},
+                {'fach': 'Politik und Gesellschaft', 'werte': [3, 3, 3]},
                 {'fach': 'Sport', 'werte': [2, 2, 2]},
                 {'fach': 'Instandhaltung', 'werte': [7, 5, 5]},
                 {'fach': 'Fertigungstechnik', 'werte': [14, 0, 0]},
