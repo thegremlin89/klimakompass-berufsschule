@@ -37,7 +37,11 @@
       "ausbildungsjahr": "1. Ausbildungsjahr",
       "hinweis": "Lernfelder 1 bis 4 im gemeinsamen Lehrplan für das Berufsfeld Elektrotechnik."
     },
-    { "id": "11", "name": "Jahrgangsstufe 11", "ausbildungsjahr": "2. Ausbildungsjahr" },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "ausbildungsjahr": "2. Ausbildungsjahr"
+    },
     {
       "id": "12/13",
       "name": "Jahrgangsstufe 12/13",
@@ -45,40 +49,179 @@
     }
   ],
   "faecher": [
-    { "id": "iet", "name": "Installations- und Energietechnik" },
-    { "id": "sgt", "name": "System- und Gerätetechnik" },
-    { "id": "st", "name": "Steuerungstechnik" },
-    { "id": "bt", "name": "Betriebstechnik" }
+    {
+      "id": "iet",
+      "name": "Installations- und Energietechnik"
+    },
+    {
+      "id": "sgt",
+      "name": "System- und Gerätetechnik"
+    },
+    {
+      "id": "st",
+      "name": "Steuerungstechnik"
+    },
+    {
+      "id": "bt",
+      "name": "Betriebstechnik"
+    }
   ],
   "stundentafel": {
     "fundstelle": "LPR S. 4 und 5",
     "teilzeit": {
       "beschreibung": "Einzeltagesunterricht, Wochenstunden (Jgst. 11: 1,5 Tage, Jgst. 12 und 13: 1 Tag); Jgst. 13: 12 Unterrichtstage",
-      "spalten": ["11", "12", "13"],
+      "spalten": [
+        "11",
+        "12",
+        "13"
+      ],
       "zeilen": [
-        { "fach": "Religionslehre", "werte": [1, 1, 1] },
-        { "fach": "Deutsch", "werte": [1, 1, 1] },
-        { "fach": "Politik und Gesellschaft", "werte": [1, 1, 1] },
-        { "fach": "Installations- und Energietechnik", "werte": [3, 1, 1] },
-        { "fach": "System- und Gerätetechnik", "werte": [2.5, 1, 0] },
-        { "fach": "Steuerungstechnik", "werte": [3.5, 2, 1] },
-        { "fach": "Betriebstechnik", "werte": [0, 2, 4] },
-        { "fach": "Englisch", "werte": [1, 0, 0] }
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Installations- und Energietechnik",
+          "werte": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "System- und Gerätetechnik",
+          "werte": [
+            2.5,
+            1,
+            0
+          ]
+        },
+        {
+          "fach": "Steuerungstechnik",
+          "werte": [
+            3.5,
+            2,
+            1
+          ]
+        },
+        {
+          "fach": "Betriebstechnik",
+          "werte": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            1,
+            0,
+            0
+          ]
+        }
       ]
     },
     "block": {
       "beschreibung": "Blockunterricht, Wochenstunden (Jgst. 11 und 12: je 12 Blockwochen, Jgst. 13: 2 Blockwochen)",
-      "spalten": ["11", "12", "13"],
+      "spalten": [
+        "11",
+        "12",
+        "13"
+      ],
       "zeilen": [
-        { "fach": "Religionslehre", "werte": [3, 3, 3] },
-        { "fach": "Deutsch", "werte": [3, 3, 3] },
-        { "fach": "Politik und Gesellschaft", "werte": [3, 3, 3] },
-        { "fach": "Sport", "werte": [2, 2, 2] },
-        { "fach": "Installations- und Energietechnik", "werte": [8, 6, 6] },
-        { "fach": "System- und Gerätetechnik", "werte": [7, 4, 4] },
-        { "fach": "Steuerungstechnik", "werte": [11, 7, 7] },
-        { "fach": "Betriebstechnik", "werte": [0, 9, 9] },
-        { "fach": "Englisch", "werte": [2, 2, 2] }
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Sport",
+          "werte": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "fach": "Installations- und Energietechnik",
+          "werte": [
+            8,
+            6,
+            6
+          ]
+        },
+        {
+          "fach": "System- und Gerätetechnik",
+          "werte": [
+            7,
+            4,
+            4
+          ]
+        },
+        {
+          "fach": "Steuerungstechnik",
+          "werte": [
+            11,
+            7,
+            7
+          ]
+        },
+        {
+          "fach": "Betriebstechnik",
+          "werte": [
+            0,
+            9,
+            9
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            2,
+            2,
+            2
+          ]
+        }
       ]
     }
   },
@@ -90,7 +233,11 @@
       "text": "Kompetenzen in Arbeitssicherheit, Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder.",
       "zitat": false,
       "fundstelle": "LPR S. 7, Berufsbezogene Vorbemerkungen",
-      "sdg": [3, 8, 12]
+      "sdg": [
+        3,
+        8,
+        12
+      ]
     },
     {
       "stufe": "explizit",
@@ -98,7 +245,11 @@
       "text": "Die Schülerinnen und Schüler beachten ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte und minimieren durch geeignete Materialien, verantwortungsbewusstes Handeln und Umweltschutzvorschriften die negativen Auswirkungen des Arbeitsprozesses auf die Umwelt.",
       "zitat": false,
       "fundstelle": "LPR S. 8, Berufsbezogene Vorbemerkungen",
-      "sdg": [3, 8, 12]
+      "sdg": [
+        3,
+        8,
+        12
+      ]
     },
     {
       "stufe": "indirekt",
@@ -106,7 +257,10 @@
       "text": "Die Schülerinnen und Schüler arbeiten und kommunizieren inner- und außerbetrieblich sowie interdisziplinär mit anderen Personen, auch aus anderen Kulturkreisen, und arbeiten teamorientiert.",
       "zitat": false,
       "fundstelle": "LPR S. 8, Berufsbezogene Vorbemerkungen",
-      "sdg": [4, 10]
+      "sdg": [
+        4,
+        10
+      ]
     },
     {
       "stufe": "explizit",
@@ -114,7 +268,10 @@
       "text": "Bei der Vermittlung ist der Nachhaltigkeitsaspekt zu berücksichtigen.",
       "zitat": true,
       "fundstelle": "AO § 3 Abs. 2",
-      "sdg": [4, 12]
+      "sdg": [
+        4,
+        12
+      ]
     },
     {
       "stufe": "explizit",
@@ -122,7 +279,9 @@
       "text": "Umweltschutz ist eine der gemeinsamen Kernqualifikationen aller industriellen Elektroberufe, die während der gesamten Ausbildung vermittelt werden.",
       "zitat": false,
       "fundstelle": "AO § 3 Abs. 2 Nr. 1 b in Verbindung mit § 11 Abs. 1 Nr. 4",
-      "sdg": [12]
+      "sdg": [
+        12
+      ]
     }
   ],
   "lernfelder": [
@@ -142,7 +301,10 @@
           "text": "Möglichkeiten der Elektroenergieversorgung werden nach funktionalen, ökonomischen und ökologischen Aspekten analysiert und klassifiziert.",
           "zitat": false,
           "fundstelle": "LPR S. 10, Zielformulierung Absatz 1",
-          "sdg": [7, 13]
+          "sdg": [
+            7,
+            13
+          ]
         },
         {
           "stufe": "explizit",
@@ -150,7 +312,10 @@
           "text": "Umweltverträglichkeit",
           "zitat": true,
           "fundstelle": "LPR S. 10, Inhalte",
-          "sdg": [12, 13]
+          "sdg": [
+            12,
+            13
+          ]
         },
         {
           "stufe": "indirekt",
@@ -158,7 +323,10 @@
           "text": "Spannungsebenen, Wechsel- und Drehstromsystem und Netzsysteme bieten einen Anknüpfungspunkt für die Herkunft der elektrischen Energie und die Veränderung der Netze durch erneuerbare Energien.",
           "zitat": false,
           "fundstelle": "LPR S. 10, Inhalte",
-          "sdg": [7, 9]
+          "sdg": [
+            7,
+            9
+          ]
         },
         {
           "stufe": "direkt",
@@ -166,7 +334,10 @@
           "text": "Die Schülerinnen und Schüler kontrollieren bei Errichtung, Inbetriebnahme und Instandhaltung die Einhaltung von Normen, Vorschriften und Regeln zum Schutz gegen elektrischen Schlag, zum Arbeitsschutz und zur Unfallverhütung.",
           "zitat": false,
           "fundstelle": "LPR S. 10, Zielformulierung Absatz 3",
-          "sdg": [3, 8]
+          "sdg": [
+            3,
+            8
+          ]
         }
       ],
       "ideen": [
@@ -175,8 +346,14 @@
           "beschreibung": "Die Klasse vergleicht Kraftwerksarten nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) und berechnet, wie viel CO₂ der Jahresverbrauch einer Maschine aus dem Ausbildungsbetrieb verursacht. Das Ergebnis dient als Bezugsgröße für alle späteren Lernfelder.",
           "dauer": "4 UE",
           "baut_auf": [],
-          "sdg": [7, 13],
-          "zu": ["Energieversorgung ökologisch bewerten", "Umweltverträglichkeit"],
+          "sdg": [
+            7,
+            13
+          ],
+          "zu": [
+            "Energieversorgung ökologisch bewerten",
+            "Umweltverträglichkeit"
+          ],
           "leitfrage": "Wie viel CO₂ verursacht der Betrieb einer Maschine im Ausbildungsbetrieb, und wovon hängt das ab?",
           "ziele": [
             "Die Lernenden vergleichen Arten der Elektroenergieerzeugung nach funktionalen (Verfügbarkeit, Regelbarkeit), ökonomischen (Kosten) und ökologischen (Emissionen, Flächen, Rohstoffe) Aspekten.",
@@ -221,7 +398,10 @@
           },
           "ergebnis": "Vergleichstabelle der Erzeugungsarten und CO₂-Bilanz einer Maschine als Bezugsgröße.",
           "material": {
-            "vorhanden": ["Taschenrechner", "Tabellenbuch"],
+            "vorhanden": [
+              "Taschenrechner",
+              "Tabellenbuch"
+            ],
             "vorbereiten": [
               "Diagramme der Erzeugung an zwei unterschiedlichen Tagen",
               "Informationsblätter je Erzeugungsart",
@@ -261,8 +441,12 @@
           "beschreibung": "Die Spannungsebenen werden als Übertragungsweg der elektrischen Energie dargestellt, ergänzt um Einspeisepunkte für Wind und Photovoltaik. Daran lässt sich erläutern, dass Energie in heutigen Netzen in beide Richtungen fließt.",
           "dauer": "2 UE",
           "baut_auf": [],
-          "sdg": [7],
-          "zu": ["Netze und Spannungsebenen"],
+          "sdg": [
+            7
+          ],
+          "zu": [
+            "Netze und Spannungsebenen"
+          ],
           "leitfrage": "Wie gelangt elektrische Energie aus Wind und Sonne zu den Verbrauchern, und was ändert sich dadurch im Netz?",
           "ziele": [
             "Die Lernenden beschreiben die Spannungsebenen (Höchst-, Hoch-, Mittel- und Niederspannung) mit typischen Spannungen und Aufgaben.",
@@ -301,7 +485,9 @@
           },
           "ergebnis": "Schema der Spannungsebenen mit Einspeisepunkten und Energieflussrichtungen für zwei Situationen.",
           "material": {
-            "vorhanden": ["Tabellenbuch"],
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
             "vorbereiten": [
               "Arbeitsblatt mit leerem Schema der Spannungsebenen",
               "Bilder von Erzeugungsanlagen",
@@ -330,9 +516,16 @@
           "titel": "Schutzmaßnahmen in einer Werkstattinstallation prüfen",
           "beschreibung": "Die Klasse prüft die Schutzmaßnahmen einer Werkstatt- oder Modellinstallation und dokumentiert die Ergebnisse in einem Prüfprotokoll. An einem Fallbeispiel, das die Lehrkraft vorgibt, erörtert sie, welche Folgen eine fehlende Prüfung für Beschäftigte und Betrieb haben kann.",
           "dauer": "4 UE",
-          "baut_auf": [1],
-          "sdg": [3, 8],
-          "zu": ["Schutz gegen elektrischen Schlag, Arbeitsschutz und Unfallverhütung"],
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Schutz gegen elektrischen Schlag, Arbeitsschutz und Unfallverhütung"
+          ],
           "leitfrage": "Woran lässt sich erkennen, dass eine elektrische Anlage sicher übergeben werden kann?",
           "ziele": [
             "Die Lernenden beschreiben den Ablauf der Prüfung nach DIN VDE 0100-600 (Besichtigen, Erproben, Messen) und begründen die Reihenfolge.",
@@ -448,7 +641,9 @@
           "text": "Bei Änderung und Instandsetzung beachten die Schülerinnen und Schüler die Bestimmungen des Arbeits- und Umweltschutzes.",
           "zitat": false,
           "fundstelle": "LPR S. 12, Zielformulierung Absatz 5",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "indirekt",
@@ -456,7 +651,9 @@
           "text": "Instandsetzung von Geräten und Baugruppen ist ein Anknüpfungspunkt für Ressourcenschonung und Kreislaufwirtschaft.",
           "zitat": false,
           "fundstelle": "LPR S. 12, Zielformulierung Absatz 1 und 4",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -464,7 +661,10 @@
           "text": "Der Plan nennt als Inhalte Arbeitsschutz und Gesundheitsschutz sowie Prüfvorschriften und Prüfprotokolle.",
           "zitat": false,
           "fundstelle": "LPR S. 12, Inhalte",
-          "sdg": [3, 8]
+          "sdg": [
+            3,
+            8
+          ]
         }
       ],
       "ideen": [
@@ -473,8 +673,13 @@
           "beschreibung": "Für eine defekte Baugruppe vergleicht die Klasse Instandsetzung und Austausch nach Kosten, Ausfallzeit und Materialaufwand. Sie hält fest, welche Bauteile bei einem Austausch entsorgt würden.",
           "dauer": "2 UE",
           "baut_auf": [],
-          "sdg": [12],
-          "zu": ["Instandsetzung und Ressourcenschonung", "Umweltschutz bei Instandsetzung"],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Instandsetzung und Ressourcenschonung",
+            "Umweltschutz bei Instandsetzung"
+          ],
           "leitfrage": "Instandsetzen oder austauschen: Was ist für Betrieb und Umwelt die bessere Entscheidung?",
           "ziele": [
             "Die Lernenden vergleichen Instandsetzung und Austausch einer defekten Baugruppe nach Kosten, Ausfallzeit und Materialaufwand.",
@@ -513,7 +718,10 @@
           },
           "ergebnis": "Vergleichstabelle Instandsetzung und Austausch mit begründeter Entscheidung und Gegenbedingungen.",
           "material": {
-            "vorhanden": ["Defekte Baugruppe oder Foto davon", "Tabellenbuch"],
+            "vorhanden": [
+              "Defekte Baugruppe oder Foto davon",
+              "Tabellenbuch"
+            ],
             "vorbereiten": [
               "Fallbeschreibung mit Preisen, Stundensätzen und Lieferzeiten (Beispielwerte)",
               "Vorlage Vergleichstabelle",
@@ -542,9 +750,16 @@
           "titel": "Prüfung ortsveränderlicher Geräte im Betrieb",
           "beschreibung": "Die Klasse prüft ortsveränderliche elektrische Geräte aus der Schule nach den Prüfvorschriften und erstellt Prüfprotokolle. Sie stellt dar, wie die wiederkehrende Prüfung Beschäftigte schützt, und vergleicht das Vorgehen mit der Praxis in den Ausbildungsbetrieben.",
           "dauer": "4 UE",
-          "baut_auf": [5],
-          "sdg": [3, 8],
-          "zu": ["Arbeitsschutz und Gesundheitsschutz bei der Prüfung"],
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Arbeitsschutz und Gesundheitsschutz bei der Prüfung"
+          ],
           "leitfrage": "Wie schützt die wiederkehrende Prüfung ortsveränderlicher Geräte die Beschäftigten, und wie wird sie fachgerecht durchgeführt?",
           "ziele": [
             "Die Lernenden beschreiben Zweck und rechtliche Grundlage der wiederkehrenden Prüfung ortsveränderlicher elektrischer Geräte (Betriebssicherheitsverordnung, DGUV Vorschrift 3, DIN VDE 0701-0702).",
@@ -641,7 +856,10 @@
           "text": "Das Anpassen von Steuerungen an veränderte Anforderungen und die Fehlersuche mit prozessbezogenen Daten erlauben es, Energiesparfunktionen wie Abschalten im Leerlauf als Anforderung aufzunehmen.",
           "zitat": false,
           "fundstelle": "LPR S. 14, Zielformulierung Absatz 1, Inhalte",
-          "sdg": [7, 12]
+          "sdg": [
+            7,
+            12
+          ]
         }
       ],
       "ideen": [
@@ -649,9 +867,16 @@
           "titel": "Leerlaufabschaltung in einer Steuerung",
           "beschreibung": "Eine Übungssteuerung (zum Beispiel ein Förderband) erhält als zusätzliche Kundenanforderung eine Leerlaufabschaltung über Zeitfunktion. Mit dem CO₂-Faktor aus LF 5 schätzt die Klasse die Einsparung pro Jahr ab.",
           "dauer": "4 UE",
-          "baut_auf": [5],
-          "sdg": [7, 12],
-          "zu": ["Energiesparfunktionen in Steuerungen"],
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            7,
+            12
+          ],
+          "zu": [
+            "Energiesparfunktionen in Steuerungen"
+          ],
           "leitfrage": "Wie lässt sich ein Förderband so programmieren, dass es im Leerlauf selbstständig abschaltet, und was bringt das?",
           "ziele": [
             "Die Lernenden formulieren eine zusätzliche Kundenanforderung als eindeutige Schaltbedingung mit Zeitfunktion.",
@@ -702,7 +927,10 @@
           },
           "ergebnis": "Getestete und dokumentierte Programmerweiterung mit Abschätzung der Einsparung.",
           "material": {
-            "vorhanden": ["Übungsanlage Förderband oder Simulationssoftware", "Programmiersoftware der Schule"],
+            "vorhanden": [
+              "Übungsanlage Förderband oder Simulationssoftware",
+              "Programmiersoftware der Schule"
+            ],
             "vorbereiten": [
               "Ausgangsprogramm",
               "Vorlage Änderungsprotokoll",
@@ -751,7 +979,10 @@
           "text": "Geräte, Baugruppen und Schutzeinrichtungen werden unter funktionalen, ökonomischen und ökologischen Aspekten ausgewählt und dimensioniert.",
           "zitat": false,
           "fundstelle": "LPR S. 15, Zielformulierung Absatz 3",
-          "sdg": [7, 13]
+          "sdg": [
+            7,
+            13
+          ]
         },
         {
           "stufe": "explizit",
@@ -759,7 +990,9 @@
           "text": "Bei Errichtung und Betrieb elektrischer Antriebe beachten die Schülerinnen und Schüler die Bestimmungen des Arbeits- und Umweltschutzes.",
           "zitat": false,
           "fundstelle": "LPR S. 15, Zielformulierung Absatz 5",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -767,7 +1000,10 @@
           "text": "Drehzahlsteuerung, Anlass- und Bremsverfahren sowie die Wahl der Maschine beeinflussen den Energiebedarf eines Antriebs.",
           "zitat": false,
           "fundstelle": "LPR S. 15, Inhalte",
-          "sdg": [7, 9]
+          "sdg": [
+            7,
+            9
+          ]
         }
       ],
       "ideen": [
@@ -775,9 +1011,17 @@
           "titel": "Lebenszykluskosten eines Motors",
           "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffungskosten gegen Energiekosten und CO₂-Emissionen. Die Klasse ermittelt, welchen Anteil Anschaffung und Energiekosten an den Gesamtkosten haben.",
           "dauer": "3 UE",
-          "baut_auf": [5],
-          "sdg": [7, 9, 13],
-          "zu": ["Antriebe ökologisch auswählen"],
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            7,
+            9,
+            13
+          ],
+          "zu": [
+            "Antriebe ökologisch auswählen"
+          ],
           "leitfrage": "Welcher Motor ist über die Nutzungsdauer wirtschaftlicher und klimafreundlicher, der günstigere oder der effizientere?",
           "ziele": [
             "Die Lernenden ordnen Motoren nach den Effizienzklassen IE1 bis IE4 (IEC 60034-30-1) ein und kennen die Mindestanforderungen der EU-Ökodesign-Verordnung für Elektromotoren in Grundzügen.",
@@ -829,7 +1073,10 @@
           },
           "ergebnis": "Kostenvergleich über zehn Jahre und eine schriftliche Kundenempfehlung.",
           "material": {
-            "vorhanden": ["Tabellenbuch", "Taschenrechner oder Tabellenkalkulation"],
+            "vorhanden": [
+              "Tabellenbuch",
+              "Taschenrechner oder Tabellenkalkulation"
+            ],
             "vorbereiten": [
               "Zwei Datenblätter oder Angebote mit Bemessungsleistung, Wirkungsgrad und Preis",
               "Informationsblatt zu IE-Klassen und Ökodesign-Anforderungen (Stand prüfen)",
@@ -869,8 +1116,13 @@
           "beschreibung": "Am Beispiel eines Lüfters oder einer Pumpe vergleicht die Klasse Drosselung und Drehzahlsteuerung. Die Messwerte aus dem fachpraktischen Teil werden in LF 11 bei umrichtergespeisten Antrieben wieder aufgegriffen.",
           "dauer": "4 UE",
           "baut_auf": [],
-          "sdg": [7, 9],
-          "zu": ["Drehzahlsteuerung"],
+          "sdg": [
+            7,
+            9
+          ],
+          "zu": [
+            "Drehzahlsteuerung"
+          ],
           "leitfrage": "Warum spart eine Drehzahlsteuerung bei Lüftern und Pumpen deutlich mehr Energie als eine Drosselung?",
           "ziele": [
             "Die Lernenden beschreiben die Mengenregelung eines Lüfters oder einer Pumpe durch Drosselung und durch Drehzahländerung.",
@@ -921,7 +1173,10 @@
           },
           "ergebnis": "Diagramm mit beiden Messreihen und Abschätzung der Einsparung für ein Betriebsprofil.",
           "material": {
-            "vorhanden": ["Versuchsstand mit Lüfter oder Pumpe, Drossel und Frequenzumrichter", "Leistungsmessgerät"],
+            "vorhanden": [
+              "Versuchsstand mit Lüfter oder Pumpe, Drossel und Frequenzumrichter",
+              "Leistungsmessgerät"
+            ],
             "vorbereiten": [
               "Informationsblatt zu Mengenregelung und Proportionalitätsgesetzen",
               "Messprotokoll",
@@ -956,9 +1211,15 @@
           "titel": "Checkliste Umweltschutz für einen Antrieb",
           "beschreibung": "Für die Errichtung eines Antriebs im Ausbildungsbetrieb stellt die Klasse aus Herstellerunterlagen und betrieblichen Anweisungen zusammen, welche Regelungen zum Umweltschutz bei Errichtung und Betrieb gelten (zum Beispiel Umgang mit Schmierstoffen, Verpackung, Entsorgung ausgebauter Motoren). Das Ergebnis ist eine Checkliste für die Montage.",
           "dauer": "2 UE",
-          "baut_auf": [6],
-          "sdg": [12],
-          "zu": ["Umweltschutz bei Antrieben"],
+          "baut_auf": [
+            6
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Umweltschutz bei Antrieben"
+          ],
           "leitfrage": "Welche Regeln zum Umweltschutz gelten bei Errichtung und Betrieb eines Antriebs, und wie lassen sie sich bei der Montage sicher einhalten?",
           "ziele": [
             "Die Lernenden entnehmen Herstellerunterlagen und betrieblichen Anweisungen Vorgaben zum Umweltschutz bei Errichtung und Betrieb eines Antriebs.",
@@ -997,7 +1258,9 @@
           },
           "ergebnis": "Checkliste Umweltschutz für die Montage eines Antriebs.",
           "material": {
-            "vorhanden": ["Tabellenbuch"],
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
             "vorbereiten": [
               "Betriebsanleitung eines Getriebemotors (Auszug)",
               "Betriebliche Anweisung zur Abfalltrennung (Beispiel)",
@@ -1047,7 +1310,10 @@
           "text": "Die Schülerinnen und Schüler überprüfen ihre Entscheidungen auf Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit.",
           "zitat": false,
           "fundstelle": "LPR S. 13, Zielformulierung Absatz 1",
-          "sdg": [8, 12]
+          "sdg": [
+            8,
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -1055,7 +1321,10 @@
           "text": "Die Inhalte nennen Licht- und Beleuchtungstechnik. Auswahl und Steuerung der Beleuchtung beeinflussen den Bedarf an elektrischer Energie in Gebäuden.",
           "zitat": false,
           "fundstelle": "LPR S. 13, Inhalte",
-          "sdg": [7, 11]
+          "sdg": [
+            7,
+            11
+          ]
         },
         {
           "stufe": "direkt",
@@ -1063,7 +1332,10 @@
           "text": "Lastmanagement",
           "zitat": true,
           "fundstelle": "LPR S. 13, Inhalte",
-          "sdg": [7, 11]
+          "sdg": [
+            7,
+            11
+          ]
         }
       ],
       "ideen": [
@@ -1071,9 +1343,17 @@
           "titel": "Beleuchtung im Klassenraum messen und bewerten",
           "beschreibung": "Die Klasse misst Beleuchtungsstärke und Leistungsaufnahme der vorhandenen Beleuchtung, vergleicht mit einer LED-Lösung mit Präsenzmelder und bewertet nach den drei Kriterien des Lehrplans (Durchführbarkeit, Wirtschaftlichkeit, Umweltverträglichkeit).",
           "dauer": "4 UE",
-          "baut_auf": [5],
-          "sdg": [7, 11],
-          "zu": ["Beleuchtung", "Umweltverträglichkeit von Entscheidungen"],
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            7,
+            11
+          ],
+          "zu": [
+            "Beleuchtung",
+            "Umweltverträglichkeit von Entscheidungen"
+          ],
           "leitfrage": "Ist die Beleuchtung im Klassenraum ausreichend und effizient, und lohnt sich eine Umrüstung?",
           "ziele": [
             "Die Lernenden messen die Beleuchtungsstärke an Arbeitsplätzen und vergleichen sie mit den Anforderungen für Unterrichtsräume (ASR A3.4 bzw. DIN EN 12464-1).",
@@ -1124,7 +1404,11 @@
           },
           "ergebnis": "Messprotokoll, Vergleichsrechnung und eine begründete Empfehlung zur Beleuchtung des Klassenraums.",
           "material": {
-            "vorhanden": ["Luxmeter", "Zangenstrommessgerät oder Typenschildangaben", "Tabellenbuch"],
+            "vorhanden": [
+              "Luxmeter",
+              "Zangenstrommessgerät oder Typenschildangaben",
+              "Tabellenbuch"
+            ],
             "vorbereiten": [
               "Raster für die Messpunkte",
               "Datenblätter von LED-Leuchten und Präsenzmeldern mit Preisen",
@@ -1176,7 +1460,9 @@
           "text": "Bei Montage und Installation berücksichtigen die Schülerinnen und Schüler insbesondere Sicherheitsregeln, Unfallverhütungsvorschriften und Umweltschutzbestimmungen.",
           "zitat": false,
           "fundstelle": "LPR S. 11, Zielformulierung Absatz 2",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "explizit",
@@ -1184,7 +1470,10 @@
           "text": "Arbeitsabläufe und Arbeitsergebnisse werden nach ökonomischen, ökologischen und sicherheitstechnischen Aspekten kontrolliert und bewertet.",
           "zitat": false,
           "fundstelle": "LPR S. 11, Zielformulierung Absatz 3",
-          "sdg": [8, 12]
+          "sdg": [
+            8,
+            12
+          ]
         },
         {
           "stufe": "explizit",
@@ -1192,7 +1481,9 @@
           "text": "Recycling und Entsorgung",
           "zitat": true,
           "fundstelle": "LPR S. 11, Inhalte",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -1200,7 +1491,10 @@
           "text": "Dezentrale und intelligente Energieversorgungssysteme",
           "zitat": true,
           "fundstelle": "LPR S. 11, Inhalte",
-          "sdg": [7, 13]
+          "sdg": [
+            7,
+            13
+          ]
         },
         {
           "stufe": "direkt",
@@ -1208,7 +1502,10 @@
           "text": "Blindleistungskompensation senkt Leitungsverluste und entlastet das Netz.",
           "zitat": false,
           "fundstelle": "LPR S. 11, Inhalte",
-          "sdg": [7, 9]
+          "sdg": [
+            7,
+            9
+          ]
         },
         {
           "stufe": "indirekt",
@@ -1216,7 +1513,10 @@
           "text": "Messwert- und Datenerfassung, Verarbeitung und Auswertung sind die Grundlage für ein Energiemonitoring.",
           "zitat": false,
           "fundstelle": "LPR S. 11, Inhalte",
-          "sdg": [7, 9]
+          "sdg": [
+            7,
+            9
+          ]
         }
       ],
       "ideen": [
@@ -1224,8 +1524,12 @@
           "titel": "Montage einer Unterverteilung ökologisch bewerten",
           "beschreibung": "Nach der Montage einer Unterverteilung im fachpraktischen Unterricht bewertet die Klasse Arbeitsablauf und Arbeitsergebnis nach den drei Aspekten des Lehrplans (ökonomisch, ökologisch, sicherheitstechnisch). Für den ökologischen Teil erfasst sie Leitungsreste, Verpackung und deren Trennung und leitet Verbesserungen für den nächsten Auftrag ab.",
           "dauer": "2 UE",
-          "baut_auf": [2],
-          "sdg": [12],
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            12
+          ],
           "zu": [
             "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit",
             "Umweltschutzbestimmungen"
@@ -1273,7 +1577,10 @@
               "Waage oder Maßband",
               "Sammelbehälter für Wertstoffe"
             ],
-            "vorbereiten": ["Vorlage Bewertungsbogen", "Informationsblatt zur Abfalltrennung in der Schulwerkstatt"]
+            "vorbereiten": [
+              "Vorlage Bewertungsbogen",
+              "Informationsblatt zur Abfalltrennung in der Schulwerkstatt"
+            ]
           },
           "fehlvorstellungen": [
             {
@@ -1318,7 +1625,10 @@
           "text": "Die Schülerinnen und Schüler überprüfen ihre Entscheidungen auf Durchführbarkeit, Wirtschaftlichkeit und Umweltverträglichkeit.",
           "zitat": false,
           "fundstelle": "LPR S. 17, Zielformulierung Absatz 1",
-          "sdg": [8, 12]
+          "sdg": [
+            8,
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -1326,7 +1636,10 @@
           "text": "Die Inhalte nennen Licht- und Beleuchtungstechnik. Auswahl und Steuerung der Beleuchtung beeinflussen den Bedarf an elektrischer Energie in Gebäuden.",
           "zitat": false,
           "fundstelle": "LPR S. 17, Inhalte",
-          "sdg": [7, 11]
+          "sdg": [
+            7,
+            11
+          ]
         },
         {
           "stufe": "direkt",
@@ -1334,7 +1647,10 @@
           "text": "Lastmanagement",
           "zitat": true,
           "fundstelle": "LPR S. 17, Inhalte",
-          "sdg": [7, 11]
+          "sdg": [
+            7,
+            11
+          ]
         },
         {
           "stufe": "direkt",
@@ -1342,7 +1658,10 @@
           "text": "Gebäudesystemtechnik mit Visualisierung stellt Verbräuche dar und ermöglicht eine bedarfsgerechte Steuerung von Beleuchtung, Heizung und weiteren Verbrauchern.",
           "zitat": false,
           "fundstelle": "LPR S. 17, Inhalte",
-          "sdg": [7, 11]
+          "sdg": [
+            7,
+            11
+          ]
         }
       ],
       "ideen": [
@@ -1350,9 +1669,18 @@
           "titel": "Lastmanagement auf Grundlage eines Lastgangs",
           "beschreibung": "Anhand eines Lastgangs (Schule oder Ausbildungsbetrieb) plant die Klasse ein Lastmanagement. Sie ermittelt Lastspitzen und Grundlast, bestimmt, welche Verbraucher sich zeitlich verschieben oder begrenzen lassen, und setzt das Ergebnis als Szenario in der Gebäudesystemtechnik um. Die Idee lässt sich später mit der Planung einer PV-Anlage in LF 10 verbinden.",
           "dauer": "6 UE",
-          "baut_auf": [5],
-          "sdg": [7, 11, 13],
-          "zu": ["Lastmanagement", "Umweltverträglichkeit von Entscheidungen"],
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            7,
+            11,
+            13
+          ],
+          "zu": [
+            "Lastmanagement",
+            "Umweltverträglichkeit von Entscheidungen"
+          ],
           "leitfrage": "Wie lassen sich Lastspitzen in einem Gebäude senken, ohne dass die Nutzung eingeschränkt wird?",
           "ziele": [
             "Die Lernenden lesen einen Lastgang (Viertelstundenwerte) und bestimmen Grundlast, Spitzenlast und Zeiten hoher Last.",
@@ -1403,7 +1731,10 @@
           },
           "ergebnis": "Auswertung des Lastgangs, Funktionsbeschreibung des Lastmanagements und ein getestetes Szenario.",
           "material": {
-            "vorhanden": ["Gebäudesystemtechnik der Schule oder Simulationssoftware", "Tabellenkalkulation"],
+            "vorhanden": [
+              "Gebäudesystemtechnik der Schule oder Simulationssoftware",
+              "Tabellenkalkulation"
+            ],
             "vorbereiten": [
               "Lastgang als Datei (Schule oder Betrieb, anonymisiert)",
               "Verbraucherliste mit Leistungen",
@@ -1437,9 +1768,16 @@
           "titel": "Verbrauchsanzeige in der Visualisierung",
           "beschreibung": "Die Klasse ergänzt eine Visualisierung um eine Verbrauchsanzeige pro Raum. Die Lichtmessung aus Jgst. 11 dient als Vergleichswert.",
           "dauer": "4 UE",
-          "baut_auf": [9],
-          "sdg": [7, 12],
-          "zu": ["Gebäudesystemtechnik und Visualisierung"],
+          "baut_auf": [
+            9
+          ],
+          "sdg": [
+            7,
+            12
+          ],
+          "zu": [
+            "Gebäudesystemtechnik und Visualisierung"
+          ],
           "leitfrage": "Wie kann eine Visualisierung den Energiebedarf eines Gebäudes so darstellen, dass Nutzer ihr Verhalten anpassen können?",
           "ziele": [
             "Die Lernenden binden Messwerte von Energiezählern oder Aktoren mit Strommessung in eine Visualisierung der Gebäudesystemtechnik ein.",
@@ -1484,7 +1822,10 @@
           },
           "ergebnis": "Visualisierungsseite mit Verbrauchsanzeige pro Raum und gemeinsame Gestaltungsregeln.",
           "material": {
-            "vorhanden": ["Gebäudesystemtechnik mit Visualisierung", "Energiezähler oder Schaltaktoren mit Strommessung"],
+            "vorhanden": [
+              "Gebäudesystemtechnik mit Visualisierung",
+              "Energiezähler oder Schaltaktoren mit Strommessung"
+            ],
             "vorbereiten": [
               "Zwei Beispielanzeigen für den Einstieg",
               "Messwerte der Beleuchtung aus Jgst. 11 als Vergleich",
@@ -1534,7 +1875,9 @@
           "text": "Bei Montage und Installation berücksichtigen die Schülerinnen und Schüler insbesondere Sicherheitsregeln, Unfallverhütungsvorschriften und Umweltschutzbestimmungen.",
           "zitat": false,
           "fundstelle": "LPR S. 16, Zielformulierung Absatz 2",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "explizit",
@@ -1542,7 +1885,10 @@
           "text": "Arbeitsabläufe und Arbeitsergebnisse werden nach ökonomischen, ökologischen und sicherheitstechnischen Aspekten kontrolliert und bewertet.",
           "zitat": false,
           "fundstelle": "LPR S. 16, Zielformulierung Absatz 3",
-          "sdg": [8, 12]
+          "sdg": [
+            8,
+            12
+          ]
         },
         {
           "stufe": "explizit",
@@ -1550,7 +1896,9 @@
           "text": "Recycling und Entsorgung",
           "zitat": true,
           "fundstelle": "LPR S. 16, Inhalte",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -1558,7 +1906,10 @@
           "text": "Dezentrale und intelligente Energieversorgungssysteme",
           "zitat": true,
           "fundstelle": "LPR S. 16, Inhalte",
-          "sdg": [7, 13]
+          "sdg": [
+            7,
+            13
+          ]
         },
         {
           "stufe": "direkt",
@@ -1566,7 +1917,10 @@
           "text": "Blindleistungskompensation senkt Leitungsverluste und entlastet das Netz.",
           "zitat": false,
           "fundstelle": "LPR S. 16, Inhalte",
-          "sdg": [7, 9]
+          "sdg": [
+            7,
+            9
+          ]
         },
         {
           "stufe": "indirekt",
@@ -1574,7 +1928,10 @@
           "text": "Messwert- und Datenerfassung, Verarbeitung und Auswertung sind die Grundlage für ein Energiemonitoring.",
           "zitat": false,
           "fundstelle": "LPR S. 16, Inhalte",
-          "sdg": [7, 9]
+          "sdg": [
+            7,
+            9
+          ]
         }
       ],
       "ideen": [
@@ -1582,8 +1939,13 @@
           "titel": "PV-Anlage mit Speicher für den Betrieb",
           "beschreibung": "Die Klasse plant eine Photovoltaikanlage mit Speicher als Kundenauftrag: Einbindung in die Niederspannungsschaltanlage, Schutzeinrichtungen, erwartete Erträge und CO₂-Einsparung mit dem Faktor aus LF 5.",
           "dauer": "8 UE",
-          "baut_auf": [5],
-          "sdg": [7, 13],
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            7,
+            13
+          ],
           "zu": [
             "Dezentrale und intelligente Energieversorgung",
             "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit"
@@ -1644,7 +2006,11 @@
           },
           "ergebnis": "Übersichtsschaltbild, Ertrags- und Wirtschaftlichkeitsrechnung und eine Kundenempfehlung.",
           "material": {
-            "vorhanden": ["Tabellenbuch", "Tabellenkalkulation", "Lastgang aus LF 9"],
+            "vorhanden": [
+              "Tabellenbuch",
+              "Tabellenkalkulation",
+              "Lastgang aus LF 9"
+            ],
             "vorbereiten": [
               "Kundenauftrag mit Dachfläche und Ausrichtung",
               "Datenblätter von Modulen, Wechselrichter und Speicher mit Preisen (Beispielwerte)",
@@ -1684,8 +2050,13 @@
           "titel": "Blindleistungskompensation bewerten",
           "beschreibung": "Mit Messwerten einer Maschine aus LF 8 berechnet die Klasse Verluste mit und ohne Kompensation und bewertet die Maßnahme ökonomisch und ökologisch.",
           "dauer": "3 UE",
-          "baut_auf": [8],
-          "sdg": [7, 9],
+          "baut_auf": [
+            8
+          ],
+          "sdg": [
+            7,
+            9
+          ],
           "zu": [
             "Kompensation",
             "Messwerterfassung",
@@ -1735,7 +2106,11 @@
           },
           "ergebnis": "Berechnung der Kompensation mit Verlustvergleich und eine ökonomische und ökologische Bewertung.",
           "material": {
-            "vorhanden": ["Messwerte einer Maschine aus LF 8", "Tabellenbuch", "Taschenrechner"],
+            "vorhanden": [
+              "Messwerte einer Maschine aus LF 8",
+              "Tabellenbuch",
+              "Taschenrechner"
+            ],
             "vorbereiten": [
               "Beispieltarif mit Blindarbeitsanteil",
               "Preise für Kompensationsanlagen (Beispielwerte)",
@@ -1764,9 +2139,16 @@
           "titel": "Entsorgungskonzept für eine Schaltanlage",
           "beschreibung": "Beim Rückbau einer Anlage erstellt die Klasse ein Entsorgungskonzept. Sie ordnet die Bauteile nach Elektroaltgeräten, Wertstoffen und gefährlichen Stoffen (zum Beispiel ältere Kondensatoren).",
           "dauer": "2 UE",
-          "baut_auf": [6],
-          "sdg": [12],
-          "zu": ["Recycling und Entsorgung", "Umweltschutzbestimmungen"],
+          "baut_auf": [
+            6
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Recycling und Entsorgung",
+            "Umweltschutzbestimmungen"
+          ],
           "leitfrage": "Was geschieht mit den Bauteilen einer alten Schaltanlage, und wie werden sie sicher und umweltgerecht entsorgt?",
           "ziele": [
             "Die Lernenden ordnen die Bauteile einer Schaltanlage den Gruppen Wiederverwendung, Elektroaltgeräte, Wertstoffe und gefährliche Stoffe zu.",
@@ -1805,7 +2187,10 @@
           },
           "ergebnis": "Entsorgungskonzept mit Bauteilliste, Entsorgungswegen, Schutzmaßnahmen und Ablauf.",
           "material": {
-            "vorhanden": ["Tabellenbuch", "Ausgebaute Bauteile der Schulwerkstatt, falls vorhanden"],
+            "vorhanden": [
+              "Tabellenbuch",
+              "Ausgebaute Bauteile der Schulwerkstatt, falls vorhanden"
+            ],
             "vorbereiten": [
               "Foto oder Stückliste einer alten Schaltanlage",
               "Informationsblatt zu Entsorgungswegen und gefährlichen Stoffen in Altanlagen (Stand prüfen)",
@@ -1854,7 +2239,10 @@
           "text": "Umrichtergespeiste Antriebe ermöglichen es, die Leistung von Antrieben an den tatsächlichen Bedarf anzupassen.",
           "zitat": false,
           "fundstelle": "LPR S. 19, Inhalte",
-          "sdg": [7, 9]
+          "sdg": [
+            7,
+            9
+          ]
         },
         {
           "stufe": "direkt",
@@ -1862,7 +2250,9 @@
           "text": "Datennutzung, Datenanalyse und Datenverarbeitung ermöglichen es, Energieverbräuche einer Anlage zu erfassen und zu optimieren.",
           "zitat": false,
           "fundstelle": "LPR S. 19, Inhalte",
-          "sdg": [9]
+          "sdg": [
+            9
+          ]
         },
         {
           "stufe": "indirekt",
@@ -1870,7 +2260,10 @@
           "text": "Der kontinuierliche Verbesserungsprozess lässt sich mit Energiekennzahlen als Ziel verbinden.",
           "zitat": false,
           "fundstelle": "LPR S. 19, Inhalte",
-          "sdg": [9, 12]
+          "sdg": [
+            9,
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -1878,7 +2271,10 @@
           "text": "Die Schülerinnen und Schüler wenden Normen, Vorschriften und Regeln für Errichtung und Betrieb automatisierter Anlagen sowie Bestimmungen des Arbeitsschutzes an und dokumentieren deren Einhaltung.",
           "zitat": false,
           "fundstelle": "LPR S. 18, Zielformulierung",
-          "sdg": [3, 8]
+          "sdg": [
+            3,
+            8
+          ]
         }
       ],
       "ideen": [
@@ -1886,9 +2282,17 @@
           "titel": "Energiedaten aus dem Umrichter",
           "beschreibung": "Die Klasse liest Leistungs- und Energiewerte aus einem Umrichter über das Bussystem aus und vergleicht sie mit den Messungen zur Drehzahlsteuerung aus LF 8.",
           "dauer": "6 UE",
-          "baut_auf": [8],
-          "sdg": [7, 9],
-          "zu": ["Umrichtergespeiste Antriebe", "Datenanalyse"],
+          "baut_auf": [
+            8
+          ],
+          "sdg": [
+            7,
+            9
+          ],
+          "zu": [
+            "Umrichtergespeiste Antriebe",
+            "Datenanalyse"
+          ],
           "leitfrage": "Welche Energiedaten liefert ein Frequenzumrichter, und wie verlässlich sind sie für die Bewertung eines Antriebs?",
           "ziele": [
             "Die Lernenden lesen Leistungs-, Strom- und Energiewerte eines Frequenzumrichters über ein industrielles Kommunikationssystem in die Steuerung ein.",
@@ -1977,9 +2381,18 @@
           "titel": "Kontinuierliche Verbesserung mit Energiekennzahl",
           "beschreibung": "Für eine automatisierte Anlage legt die Klasse eine Kennzahl fest (zum Beispiel kWh pro gefertigtem Teil), sammelt Verbesserungsvorschläge und bewertet sie nach Aufwand und Wirkung.",
           "dauer": "4 UE",
-          "baut_auf": [7, 10],
-          "sdg": [9, 12],
-          "zu": ["Kontinuierliche Verbesserung", "Datenanalyse"],
+          "baut_auf": [
+            7,
+            10
+          ],
+          "sdg": [
+            9,
+            12
+          ],
+          "zu": [
+            "Kontinuierliche Verbesserung",
+            "Datenanalyse"
+          ],
           "leitfrage": "Wie lässt sich der Energieeinsatz einer automatisierten Anlage messen und schrittweise verbessern?",
           "ziele": [
             "Die Lernenden legen für eine automatisierte Anlage eine aussagekräftige Energiekennzahl fest (zum Beispiel kWh je gefertigtem Teil) und begründen die Bezugsgröße.",
@@ -2024,7 +2437,10 @@
           },
           "ergebnis": "Energiekennzahl mit Zeitreihe, Aufwand-Wirkung-Matrix und PDCA-Plan für eine Maßnahme.",
           "material": {
-            "vorhanden": ["Tabellenkalkulation", "Ergebnisse aus LF 7 und den Energiedaten des Umrichters"],
+            "vorhanden": [
+              "Tabellenkalkulation",
+              "Ergebnisse aus LF 7 und den Energiedaten des Umrichters"
+            ],
             "vorbereiten": [
               "Betriebsdaten einer Anlage über mehrere Wochen (anonymisiert oder Beispieldaten)",
               "Vorlage Aufwand-Wirkung-Matrix",
@@ -2047,16 +2463,28 @@
               "stufe": "ueberpruefbar",
               "lern": "Die Lernenden analysieren Entwicklungen mit Kennzahlen und beurteilen Maßnahmen. Überprüfbar über die Aufgabe."
             },
-            { "nr": 5, "stufe": "gefoerdert", "lern": "Die Gruppe sammelt und bewertet Vorschläge gemeinsam." }
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppe sammelt und bewertet Vorschläge gemeinsam."
+            }
           ]
         },
         {
           "titel": "Sicherheitsfunktionen einer automatisierten Anlage dokumentieren",
           "beschreibung": "Die Klasse untersucht eine automatisierte Anlage aus Schule oder Betrieb auf Sicherheitsfunktionen wie Not-Halt, Schutztüren und Lichtvorhänge. Sie dokumentiert deren Funktion und Prüfung und erläutert, wie sie Beschäftigte bei Betrieb und Instandhaltung schützen.",
           "dauer": "3 UE",
-          "baut_auf": [7, 8],
-          "sdg": [3, 8],
-          "zu": ["Arbeitsschutz an automatisierten Anlagen"],
+          "baut_auf": [
+            7,
+            8
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Arbeitsschutz an automatisierten Anlagen"
+          ],
           "leitfrage": "Welche Sicherheitsfunktionen schützen Beschäftigte an einer automatisierten Anlage, und wie wird ihre Wirksamkeit nachgewiesen?",
           "ziele": [
             "Die Lernenden identifizieren Sicherheitsfunktionen einer automatisierten Anlage (Not-Halt, Schutztürüberwachung, Lichtvorhang, sicher reduzierte Geschwindigkeit, Zweihandschaltung).",
@@ -2095,7 +2523,10 @@
           },
           "ergebnis": "Tabelle der Sicherheitsfunktionen mit Prüfergebnis und eine Kurzanweisung für die Störungsbeseitigung.",
           "material": {
-            "vorhanden": ["Automatisierte Übungsanlage mit Sicherheitsfunktionen", "Betriebsanleitung der Anlage"],
+            "vorhanden": [
+              "Automatisierte Übungsanlage mit Sicherheitsfunktionen",
+              "Betriebsanleitung der Anlage"
+            ],
             "vorbereiten": [
               "Fallbeschreibung eines Arbeitsunfalls (anonymisiert, zum Beispiel aus Veröffentlichungen der Berufsgenossenschaft)",
               "Vorlage Tabelle Sicherheitsfunktionen",
@@ -2144,7 +2575,9 @@
           "text": "Die Schülerinnen und Schüler beachten bei der Projektrealisierung Recyclingmöglichkeiten und Umweltverträglichkeiten.",
           "zitat": false,
           "fundstelle": "LPR S. 20, Zielformulierung Absatz 3",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "indirekt",
@@ -2152,7 +2585,10 @@
           "text": "Anlagen- und Produktgestaltung sowie Wirtschaftlichkeit sind Anknüpfungspunkte für Ökodesign und Lebenszyklusdenken.",
           "zitat": false,
           "fundstelle": "LPR S. 20, Inhalte",
-          "sdg": [9, 12]
+          "sdg": [
+            9,
+            12
+          ]
         }
       ],
       "ideen": [
@@ -2160,9 +2596,21 @@
           "titel": "Energie- und Ressourcenbilanz im Abschlussprojekt",
           "beschreibung": "Jedes Projekt enthält einen Abschnitt zu Energiebedarf, CO₂-Emissionen und Recycling der geplanten Anlage. Die Klasse nutzt dafür die Methoden aus den früheren Lernfeldern: CO₂-Faktor (LF 5), Lebenszykluskosten (LF 8), Entsorgungskonzept (LF 10), Energiekennzahl (LF 11).",
           "dauer": "im Projekt",
-          "baut_auf": [5, 8, 10, 11],
-          "sdg": [9, 12, 13],
-          "zu": ["Recycling und Umweltverträglichkeit im Projekt", "Anlagen- und Produktgestaltung"],
+          "baut_auf": [
+            5,
+            8,
+            10,
+            11
+          ],
+          "sdg": [
+            9,
+            12,
+            13
+          ],
+          "zu": [
+            "Recycling und Umweltverträglichkeit im Projekt",
+            "Anlagen- und Produktgestaltung"
+          ],
           "leitfrage": "Wie wirkt sich das geplante Projekt über seinen Lebensweg auf Energiebedarf, Klima und Ressourcen aus?",
           "ziele": [
             "Die Lernenden ermitteln Energiebedarf und CO₂-Emissionen der im Projekt geplanten Anlage über ein Betriebsjahr und über die Nutzungsdauer.",
@@ -2201,7 +2649,11 @@
           },
           "ergebnis": "Abschnitt „Energie und Ressourcen“ im Projektbericht und Kurzpräsentation.",
           "material": {
-            "vorhanden": ["Projektunterlagen der Gruppen", "Ergebnisse aus LF 5, 8, 10 und 11", "Tabellenkalkulation"],
+            "vorhanden": [
+              "Projektunterlagen der Gruppen",
+              "Ergebnisse aus LF 5, 8, 10 und 11",
+              "Tabellenkalkulation"
+            ],
             "vorbereiten": [
               "Gliederung des Abschnitts „Energie und Ressourcen“",
               "Bewertungskriterien",
@@ -2249,7 +2701,10 @@
           "text": "Instandhaltungskonzepte bestimmen, wie lange Anlagen effizient laufen und wann sie ersetzt werden.",
           "zitat": false,
           "fundstelle": "LPR S. 21, Inhalte",
-          "sdg": [9, 12]
+          "sdg": [
+            9,
+            12
+          ]
         },
         {
           "stufe": "indirekt",
@@ -2257,7 +2712,10 @@
           "text": "Bei Kundenberatung und Einweisung in veränderte Anlagen können Energiesparmöglichkeiten vermittelt werden.",
           "zitat": false,
           "fundstelle": "LPR S. 21, Zielformulierung Absatz 3, Inhalte",
-          "sdg": [7, 12]
+          "sdg": [
+            7,
+            12
+          ]
         }
       ],
       "ideen": [
@@ -2265,9 +2723,20 @@
           "titel": "Modernisierung einer Bestandsanlage",
           "beschreibung": "Für eine ältere Anlage im Betrieb erarbeitet die Klasse einen Änderungsvorschlag (zum Beispiel neue Antriebe oder LED) und präsentiert ihn als Kundenberatung mit Einsparung und Amortisation.",
           "dauer": "4 UE",
-          "baut_auf": [8, 9, 11],
-          "sdg": [9, 12, 13],
-          "zu": ["Kundenberatung", "Instandhaltungskonzepte"],
+          "baut_auf": [
+            8,
+            9,
+            11
+          ],
+          "sdg": [
+            9,
+            12,
+            13
+          ],
+          "zu": [
+            "Kundenberatung",
+            "Instandhaltungskonzepte"
+          ],
           "leitfrage": "Welche Modernisierung einer älteren Anlage lohnt sich für den Kunden, und wie wird sie überzeugend erklärt?",
           "ziele": [
             "Die Lernenden analysieren eine Bestandsanlage auf Möglichkeiten zur Senkung des Energiebedarfs (Antriebe, Beleuchtung, Steuerung, Druckluft).",
@@ -2312,7 +2781,10 @@
           },
           "ergebnis": "Berechnung zweier Modernisierungsmaßnahmen und Beobachtungsbögen der Beratungsgespräche.",
           "material": {
-            "vorhanden": ["Tabellenbuch", "Ergebnisse aus LF 7, 8 und 9"],
+            "vorhanden": [
+              "Tabellenbuch",
+              "Ergebnisse aus LF 7, 8 und 9"
+            ],
             "vorbereiten": [
               "Beschreibung einer Bestandsanlage mit Typenschildern und Betriebsstunden",
               "Preise für Komponenten (Beispielwerte)",
@@ -2347,9 +2819,16 @@
           "titel": "Instandhaltungsstrategien im Vergleich",
           "beschreibung": "Für eine Anlage im Ausbildungsbetrieb vergleicht die Klasse ausfallbedingte, vorbeugende und zustandsorientierte Instandhaltung nach Ausfallzeit, Materialeinsatz und Lebensdauer der Komponenten. Sie legt fest, bei welcher Instandhaltungsmaßnahme der Austausch gegen effizientere Komponenten geprüft wird.",
           "dauer": "3 UE",
-          "baut_auf": [6],
-          "sdg": [9, 12],
-          "zu": ["Instandhaltungskonzepte"],
+          "baut_auf": [
+            6
+          ],
+          "sdg": [
+            9,
+            12
+          ],
+          "zu": [
+            "Instandhaltungskonzepte"
+          ],
           "leitfrage": "Welche Instandhaltungsstrategie passt zu einer Anlage, wenn Ausfallzeit, Kosten und Ressourceneinsatz zählen?",
           "ziele": [
             "Die Lernenden unterscheiden ausfallbedingte, vorbeugende und zustandsorientierte Instandhaltung mit ihren Vor- und Nachteilen.",
@@ -2388,7 +2867,10 @@
           },
           "ergebnis": "Vergleichstabelle der Strategien und Empfehlungen für drei Komponenten mit Prüfanlass für effizientere Komponenten.",
           "material": {
-            "vorhanden": ["Tabellenbuch", "Erfahrungen aus den Ausbildungsbetrieben"],
+            "vorhanden": [
+              "Tabellenbuch",
+              "Erfahrungen aus den Ausbildungsbetrieben"
+            ],
             "vorbereiten": [
               "Informationsblatt zu Instandhaltungsstrategien",
               "Anlagenbeschreibung mit Komponenten und Betriebsdaten",
