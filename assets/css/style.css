@@ -224,8 +224,8 @@ details.kasten > summary .sum-s { font-size: 14px; color: var(--mute); display: 
 details.kasten[open] > summary { margin-bottom: 10px; }
 details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--line)); }
 
-.bezuege { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
-.bezuege:has(.bz-ideen) { gap: 20px; }
+.bezuege { list-style: none; padding: 0; margin: 0; display: grid; gap: 24px; }
+.bezuege:has(.bz-ideen) { gap: 28px; }
 /* Jeder Bezug als eigene Box, links in der Farbe der Einstufung. */
 .bezug { border: 1px solid var(--line); border-left: 6px solid var(--ke); border-radius: 10px; padding: 14px 16px; background: var(--soft); }
 .bezug .idee { background: var(--card); }
@@ -343,7 +343,7 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .meta dd { margin: 0; color: var(--ink); }
 .hinweis-aus { background: var(--au); padding: 10px 14px; border-radius: 10px; }
 .kompetenz { font-size: 18px; }
-.ideen { display: grid; gap: 12px; }
+.ideen { display: grid; gap: 24px; }
 /* Lehrplanbezug in der Ideenkarte */
 .idee-lp { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 15px; color: var(--text); }
 .idee-lp-l { color: var(--mute); }
