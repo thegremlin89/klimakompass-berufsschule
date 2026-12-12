@@ -1888,7 +1888,90 @@
           "dauer": "6 UE",
           "baut_auf": [8],
           "sdg": [7, 9],
-          "zu": ["Umrichtergespeiste Antriebe", "Datenanalyse"]
+          "zu": ["Umrichtergespeiste Antriebe", "Datenanalyse"],
+          "leitfrage": "Welche Energiedaten liefert ein Frequenzumrichter, und wie verlässlich sind sie für die Bewertung eines Antriebs?",
+          "ziele": [
+            "Die Lernenden lesen Leistungs-, Strom- und Energiewerte eines Frequenzumrichters über ein industrielles Kommunikationssystem in die Steuerung ein.",
+            "Die Lernenden verarbeiten die Daten in der Steuerung (Skalierung, Mittelwert, Energiezähler) und stellen sie in einer Bedienoberfläche oder Tabelle dar.",
+            "Die Lernenden vergleichen die Umrichterwerte mit einer externen Messung und mit den Messreihen aus LF 8 und beurteilen Genauigkeit und Aussagekraft."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die benötigten Parameter im Umrichterhandbuch finden und über den Bus auslesen.",
+            "Ich kann Rohwerte richtig skalieren und mit Einheit darstellen.",
+            "Ich kann begründen, wie gut die Umrichterwerte mit einer externen Messung übereinstimmen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Messreihen zu Drosselung und Drehzahlsteuerung aus LF 8 werden gezeigt. Frage: Muss man für solche Daten jedes Mal ein Messgerät anschließen, oder liefert der Antrieb sie selbst?"
+            },
+            {
+              "phase": "Information",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare suchen im Handbuch des Umrichters die Parameter für Ausgangsleistung, Ausgangsstrom, Drehzahl und Energiezähler sowie deren Datentypen und Skalierung. Sie planen die Kommunikation (zum Beispiel PROFINET oder Modbus) und die Datenbausteine in der Steuerung."
+            },
+            {
+              "phase": "Umsetzung",
+              "min": 110,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare konfigurieren die Kommunikation, lesen die Werte zyklisch in die Steuerung ein, skalieren sie und bilden einen Energiezähler für einen Arbeitstakt. Sie stellen die Werte in der Bedienoberfläche oder in einer Tabelle dar."
+            },
+            {
+              "phase": "Messung und Vergleich",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen fahren mehrere Drehzahlen an, vergleichen die Umrichterwerte mit einer Messung am Netzeingang und mit den Messreihen aus LF 8 und bestimmen die Abweichungen. Sie erklären die Unterschiede (Umrichterverluste, Messort, Mittelung)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 40,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen Ergebnisse vor. Die Klasse hält fest, wofür die Umrichterdaten genügen (Trend, Vergleich von Betriebszuständen, Kennzahlen) und wann eine geeichte Messung nötig ist (Abrechnung, Nachweis)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Umsetzung",
+            "text": "Jedes Paar nennt den angezeigten Wert der Ausgangsleistung bei Nenndrehzahl und vergleicht ihn mit dem Typenschild.",
+            "dann": "Weicht der Wert um eine Zehnerpotenz ab, gemeinsam die Skalierung des Parameters im Handbuch prüfen (Datentyp, Normierung, Nachkommastellen)."
+          },
+          "ergebnis": "Programmbausteine zur Erfassung der Energiedaten, Anzeige und ein Vergleich mit externen Messwerten.",
+          "material": {
+            "vorhanden": [
+              "Antriebsplatz mit Frequenzumrichter und Steuerung",
+              "Programmiersoftware",
+              "Leistungsmessgerät",
+              "Messreihen aus LF 8"
+            ],
+            "vorbereiten": [
+              "Auszug aus dem Umrichterhandbuch (Parameterliste, Kommunikation)",
+              "Vorlage Datenbaustein und Messprotokoll"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der vom Umrichter angezeigte Wert ist die Leistung, die der Antrieb aus dem Netz aufnimmt.",
+              "klaerung": "Viele Umrichter zeigen die Ausgangsleistung zum Motor. Die Netzaufnahme ist um die Umrichterverluste höher. Je nach Gerät ist der Wert außerdem berechnet und nicht gemessen. Deshalb lohnt der Vergleich mit einer Messung am Netzeingang."
+            }
+          ],
+          "aufgabe": {
+            "text": "Der Umrichter liefert die Ausgangsleistung als ganze Zahl mit der Einheit 0,01 kW. Ausgelesen wird der Wert 375. Am Netzeingang messen Sie 4,05 kW. Geben Sie die Ausgangsleistung an, berechnen Sie den Wirkungsgrad des Umrichters und nennen Sie zwei Ursachen für Abweichungen zwischen Umrichterwert und Messung.",
+            "erwartung": "375 · 0,01 kW = 3,75 kW. η ≈ 3,75 / 4,05 ≈ 0,93. Ursachen: Umrichterverluste, berechneter statt gemessener Wert, unterschiedliche Mittelungszeit, Messort, Toleranzen der Messgeräte."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Kommunikationstechnik, Programmierung und Energiebewertung. Überprüfbar über Programm und Aufgabe."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden recherchieren Parameter selbstständig im Handbuch."
+            }
+          ]
         },
         {
           "titel": "Kontinuierliche Verbesserung mit Energiekennzahl",
@@ -1896,7 +1979,76 @@
           "dauer": "4 UE",
           "baut_auf": [7, 10],
           "sdg": [9, 12],
-          "zu": ["Kontinuierliche Verbesserung", "Datenanalyse"]
+          "zu": ["Kontinuierliche Verbesserung", "Datenanalyse"],
+          "leitfrage": "Wie lässt sich der Energieeinsatz einer automatisierten Anlage messen und schrittweise verbessern?",
+          "ziele": [
+            "Die Lernenden legen für eine automatisierte Anlage eine aussagekräftige Energiekennzahl fest (zum Beispiel kWh je gefertigtem Teil) und begründen die Bezugsgröße.",
+            "Die Lernenden sammeln Verbesserungsvorschläge und bewerten sie nach Aufwand und Wirkung.",
+            "Die Lernenden planen einen Verbesserungszyklus nach PDCA (planen, umsetzen, überprüfen, handeln) mit Kennzahl als Erfolgsmaßstab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Energiekennzahl bilden und erklären, warum eine Bezugsgröße nötig ist.",
+            "Ich kann Vorschläge in einer Aufwand-Wirkung-Matrix einordnen.",
+            "Ich kann einen PDCA-Zyklus für eine Maßnahme beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Monatswerte des Energiebedarfs einer Anlage werden gezeigt, der zweite ist höher. Frage: Ist die Anlage schlechter geworden? Die Klasse erkennt, dass ohne Bezug zur Produktionsmenge keine Aussage möglich ist."
+            },
+            {
+              "phase": "Erarbeitung 1",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit Betriebsdaten einer Übungsanlage oder eines Betriebs (Energie, Stückzahl, Laufzeit, Leerlaufzeit) bilden die Paare mögliche Kennzahlen, berechnen sie für mehrere Wochen und wählen die aussagekräftigste. Sie nutzen dazu auch die Energiedaten aus dem Umrichter und die Leerlaufabschaltung aus LF 7."
+            },
+            {
+              "phase": "Erarbeitung 2",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln Verbesserungsvorschläge (Leerlauf, Druckluft, Antriebe, Beleuchtung, Programmabläufe), schätzen Aufwand und Wirkung auf die Kennzahl ab und ordnen sie in einer Aufwand-Wirkung-Matrix. Für den besten Vorschlag planen sie einen PDCA-Zyklus."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 70,
+              "sozialform": "Plenum und Einzelarbeit",
+              "text": "Die Gruppen präsentieren Matrix und PDCA-Plan. Die Klasse diskutiert, wie Beschäftigte in den Verbesserungsprozess einbezogen werden können. Jede Person hält in einem Kurzbericht Kennzahl, ausgewählte Maßnahme und Erfolgskontrolle fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung 1",
+            "text": "Jedes Paar nennt seine Kennzahl mit Einheit und den Wert für zwei Wochen.",
+            "dann": "Werden absolute Energiewerte statt Kennzahlen verglichen, am Einstiegsbeispiel gemeinsam die Kennzahl je Stück berechnen."
+          },
+          "ergebnis": "Energiekennzahl mit Zeitreihe, Aufwand-Wirkung-Matrix und PDCA-Plan für eine Maßnahme.",
+          "material": {
+            "vorhanden": ["Tabellenkalkulation", "Ergebnisse aus LF 7 und den Energiedaten des Umrichters"],
+            "vorbereiten": [
+              "Betriebsdaten einer Anlage über mehrere Wochen (anonymisiert oder Beispieldaten)",
+              "Vorlage Aufwand-Wirkung-Matrix",
+              "Vorlage PDCA-Plan"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wenn der Energiebedarf steigt, wurde ineffizienter gearbeitet.",
+              "klaerung": "Steigt die Produktionsmenge, steigt meist auch der Energiebedarf. Erst die Kennzahl, also der Energiebedarf je Stück oder je Betriebsstunde, zeigt, ob die Anlage effizienter oder weniger effizient arbeitet."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Anlage benötigte im März 18.400 kWh für 46.000 Teile, im April 19.800 kWh für 55.000 Teile. Berechnen Sie die Energiekennzahl für beide Monate, beurteilen Sie die Entwicklung und schlagen Sie eine Maßnahme mit Erfolgskontrolle vor.",
+            "erwartung": "März: 0,40 kWh je Teil. April: 0,36 kWh je Teil. Die Anlage arbeitet effizienter, obwohl der absolute Bedarf gestiegen ist (zum Beispiel weniger Leerlauf durch höhere Auslastung). Maßnahme mit Kennzahl als Ziel und Zeitpunkt der Überprüfung, zum Beispiel Leerlaufabschaltung, Ziel unter 0,34 kWh je Teil nach zwei Monaten."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden analysieren Entwicklungen mit Kennzahlen und beurteilen Maßnahmen. Überprüfbar über die Aufgabe."
+            },
+            { "nr": 5, "stufe": "gefoerdert", "lern": "Die Gruppe sammelt und bewertet Vorschläge gemeinsam." }
+          ]
         },
         {
           "titel": "Sicherheitsfunktionen einer automatisierten Anlage dokumentieren",
@@ -1904,7 +2056,74 @@
           "dauer": "3 UE",
           "baut_auf": [7, 8],
           "sdg": [3, 8],
-          "zu": ["Arbeitsschutz an automatisierten Anlagen"]
+          "zu": ["Arbeitsschutz an automatisierten Anlagen"],
+          "leitfrage": "Welche Sicherheitsfunktionen schützen Beschäftigte an einer automatisierten Anlage, und wie wird ihre Wirksamkeit nachgewiesen?",
+          "ziele": [
+            "Die Lernenden identifizieren Sicherheitsfunktionen einer automatisierten Anlage (Not-Halt, Schutztürüberwachung, Lichtvorhang, sicher reduzierte Geschwindigkeit, Zweihandschaltung).",
+            "Die Lernenden beschreiben zu jeder Sicherheitsfunktion Auslöser, Reaktion der Anlage und Rücksetzbedingung.",
+            "Die Lernenden prüfen die Sicherheitsfunktionen nach Vorgabe und dokumentieren das Ergebnis."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Sicherheitsfunktionen einer Anlage benennen und ihren Zweck erklären.",
+            "Ich kann für eine Sicherheitsfunktion Auslöser, Reaktion und Rücksetzung beschreiben.",
+            "Ich kann eine Funktionsprüfung durchführen und dokumentieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Fallbeschreibung eines Arbeitsunfalls bei der Störungsbeseitigung an einer Anlage, bei der eine Schutztür überbrückt war. Frage: Welche technischen und organisatorischen Maßnahmen hätten den Unfall verhindert?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen untersuchen eine automatisierte Anlage der Schule (oder eine Anlagenbeschreibung aus dem Betrieb) und erstellen eine Tabelle der Sicherheitsfunktionen: Gefährdung, Sicherheitsfunktion, Auslöser, Reaktion der Anlage, Rücksetzung. Sie prüfen jede Funktion nach Anweisung der Lehrkraft und dokumentieren das Ergebnis."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 70,
+              "sozialform": "Plenum und Einzelarbeit",
+              "text": "Die Gruppen stellen ihre Tabellen vor. Die Klasse diskutiert, warum Sicherheitsfunktionen manipuliert werden (Zeitdruck, Störungssuche) und welche Folgen das haben kann. Jede Person formuliert eine Kurzanweisung für die Störungsbeseitigung an dieser Anlage."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe beschreibt für den Not-Halt die Reaktion der Anlage und die Rücksetzbedingung.",
+            "dann": "Wird angenommen, dass die Anlage nach dem Entriegeln des Not-Halts selbsttätig weiterläuft, gemeinsam klären, dass nach dem Entriegeln ein bewusster Startbefehl erforderlich ist."
+          },
+          "ergebnis": "Tabelle der Sicherheitsfunktionen mit Prüfergebnis und eine Kurzanweisung für die Störungsbeseitigung.",
+          "material": {
+            "vorhanden": ["Automatisierte Übungsanlage mit Sicherheitsfunktionen", "Betriebsanleitung der Anlage"],
+            "vorbereiten": [
+              "Fallbeschreibung eines Arbeitsunfalls (anonymisiert, zum Beispiel aus Veröffentlichungen der Berufsgenossenschaft)",
+              "Vorlage Tabelle Sicherheitsfunktionen",
+              "Prüfanweisung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Bei der Fehlersuche darf eine Schutzeinrichtung kurz überbrückt werden, wenn man aufpasst.",
+              "klaerung": "Das Überbrücken von Schutzeinrichtungen ist eine häufige Ursache schwerer Unfälle. Für Einricht- und Störungsbetrieb gibt es vorgesehene Betriebsarten mit reduzierter Geschwindigkeit oder Zustimmtaster. Manipulation ist unzulässig."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie für einen Lichtvorhang an einer Zuführstation die Gefährdung, die Reaktion der Anlage bei Unterbrechung und die Rücksetzbedingung. Erläutern Sie, wie Sie die Wirksamkeit prüfen.",
+            "erwartung": "Gefährdung: Eingreifen in den Bewegungsbereich (Quetschen, Scheren). Reaktion: gefahrbringende Bewegung stoppt sicher. Rücksetzung: Lichtvorhang frei und bewusste Quittierung außerhalb des Gefahrbereichs, danach Startbefehl. Prüfung: Prüfstab im Schutzfeld an mehreren Stellen, Kontrolle, dass die Bewegung stoppt und ohne Quittierung nicht wieder anläuft, Dokumentation."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen und beschreiben die schützende Wirkung technischer Maßnahmen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 11,
+              "stufe": "thematisiert",
+              "lern": "Verantwortung für die Gesundheit von Kolleginnen und Kollegen, die an der Anlage arbeiten."
+            }
+          ]
         }
       ],
       "hinweis": "Kein ausdrücklicher Umweltbezug in der Zielformulierung. Die Einstufung als direkt beruht auf den Inhalten Umrichter und Datenanalyse."
@@ -1943,7 +2162,74 @@
           "dauer": "im Projekt",
           "baut_auf": [5, 8, 10, 11],
           "sdg": [9, 12, 13],
-          "zu": ["Recycling und Umweltverträglichkeit im Projekt", "Anlagen- und Produktgestaltung"]
+          "zu": ["Recycling und Umweltverträglichkeit im Projekt", "Anlagen- und Produktgestaltung"],
+          "leitfrage": "Wie wirkt sich das geplante Projekt über seinen Lebensweg auf Energiebedarf, Klima und Ressourcen aus?",
+          "ziele": [
+            "Die Lernenden ermitteln Energiebedarf und CO₂-Emissionen der im Projekt geplanten Anlage über ein Betriebsjahr und über die Nutzungsdauer.",
+            "Die Lernenden bewerten Materialauswahl, Recyclingmöglichkeiten und Rückbau der Anlage.",
+            "Die Lernenden wenden Methoden aus früheren Lernfeldern selbstständig an und stellen die Bilanz im Projektbericht dar."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für mein Projekt Energiebedarf, Kosten und CO₂-Emissionen berechnen.",
+            "Ich kann begründen, welche Bauteile sich recyceln lassen und wie der Rückbau vorbereitet wird.",
+            "Ich kann eine begründete Verbesserung für mein Projekt vorschlagen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einführung",
+              "min": 45,
+              "sozialform": "Plenum",
+              "text": "Zu Beginn der Projektphase stellt die Lehrkraft den Abschnitt „Energie und Ressourcen“ des Projektberichts vor. Die Klasse wiederholt die Methoden aus den früheren Lernfeldern: Emissionsfaktor (LF 5), Lebenszykluskosten (LF 8), Entsorgungskonzept (LF 10), Energiekennzahl (LF 11). Bewertungskriterien werden gemeinsam festgelegt."
+            },
+            {
+              "phase": "Projektarbeit",
+              "min": 90,
+              "sozialform": "Gruppenarbeit",
+              "text": "Im Rahmen der Projektarbeit erstellen die Gruppen ihre Bilanz: Verbraucherliste und Jahresenergiebedarf, CO₂-Emissionen, Lebenszykluskosten der Hauptkomponenten, Materialliste mit Recyclingweg und mindestens eine Variante mit geringerem Energie- oder Materialeinsatz. Die Lehrkraft berät in einer Zwischenbesprechung."
+            },
+            {
+              "phase": "Präsentation",
+              "min": 45,
+              "sozialform": "Plenum",
+              "text": "In der Projektpräsentation stellt jede Gruppe ihre Bilanz in höchstens drei Minuten vor. Die Klasse gibt Rückmeldung nach den vereinbarten Kriterien."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Projektarbeit",
+            "text": "In der Zwischenbesprechung legt jede Gruppe ihre Verbraucherliste und den berechneten Jahresenergiebedarf vor.",
+            "dann": "Fehlen Annahmen zur Nutzungsdauer oder sind sie nicht begründet, mit der Gruppe ein realistisches Nutzungsprofil für die Anlage festlegen."
+          },
+          "ergebnis": "Abschnitt „Energie und Ressourcen“ im Projektbericht und Kurzpräsentation.",
+          "material": {
+            "vorhanden": ["Projektunterlagen der Gruppen", "Ergebnisse aus LF 5, 8, 10 und 11", "Tabellenkalkulation"],
+            "vorbereiten": [
+              "Gliederung des Abschnitts „Energie und Ressourcen“",
+              "Bewertungskriterien",
+              "Aktueller Emissionsfaktor und Arbeitspreis als Beispielwerte"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Bei einem Abschlussprojekt zählt nur, dass die Anlage funktioniert.",
+              "klaerung": "Der Lehrplan verlangt ausdrücklich, Recyclingmöglichkeiten und Umweltverträglichkeit bei der Projektrealisierung zu beachten. Eine Anlage, die funktioniert, aber unnötig viel Energie oder schwer trennbare Materialien nutzt, erfüllt die Anforderungen nur teilweise."
+            }
+          ],
+          "aufgabe": {
+            "text": "Stellen Sie für Ihr Projekt Jahresenergiebedarf, CO₂-Emissionen und Energiekosten dar, nennen Sie drei Bauteile mit Recyclingweg und begründen Sie eine Variante, die Energie oder Material einspart.",
+            "erwartung": "Nachvollziehbare Verbraucherliste mit Annahmen, korrekte Rechnung mit Einheiten, Emissionen mit dem aktuellen Faktor, drei Bauteile mit passendem Entsorgungs- oder Verwertungsweg, Variante mit abgeschätzter Einsparung und Abwägung (Kosten, Funktion)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wenden die Methoden selbstständig im eigenen Projekt an. Überprüfbar über den Projektbericht."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Technische, wirtschaftliche und ökologische Gesichtspunkte werden in einer Bilanz verbunden."
+            }
+          ]
         }
       ]
     },
@@ -1981,7 +2267,81 @@
           "dauer": "4 UE",
           "baut_auf": [8, 9, 11],
           "sdg": [9, 12, 13],
-          "zu": ["Kundenberatung", "Instandhaltungskonzepte"]
+          "zu": ["Kundenberatung", "Instandhaltungskonzepte"],
+          "leitfrage": "Welche Modernisierung einer älteren Anlage lohnt sich für den Kunden, und wie wird sie überzeugend erklärt?",
+          "ziele": [
+            "Die Lernenden analysieren eine Bestandsanlage auf Möglichkeiten zur Senkung des Energiebedarfs (Antriebe, Beleuchtung, Steuerung, Druckluft).",
+            "Die Lernenden berechnen Einsparung, Investition und Amortisationszeit für zwei Maßnahmen.",
+            "Die Lernenden führen ein Beratungsgespräch, in dem sie Nutzen, Kosten und Auswirkungen auf Betrieb und Instandhaltung verständlich darstellen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Ansatzpunkte zur Modernisierung an einer Anlage erkennen.",
+            "Ich kann Einsparung und Amortisationszeit berechnen.",
+            "Ich kann einem Kunden eine Empfehlung ohne Fachjargon erklären."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt eine Bestandsanlage vor (Fotos, Typenschilder, Betriebsstunden), zum Beispiel eine Fertigungslinie mit älteren Motoren, Leuchtstofflampen und einer Steuerung ohne Leerlaufabschaltung. Die Lernenden notieren erste Ansatzpunkte."
+            },
+            {
+              "phase": "Analyse und Berechnung",
+              "min": 75,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare wählen zwei Maßnahmen (zum Beispiel effizienterer Motor nach LF 8, Drehzahlsteuerung, LED mit Präsenzmelder nach LF 9, Leerlaufabschaltung nach LF 7) und berechnen Einsparung an Energie, Kosten und CO₂, Investition und Amortisationszeit. Sie notieren Auswirkungen auf Instandhaltung und Betrieb."
+            },
+            {
+              "phase": "Beratungsgespräch",
+              "min": 60,
+              "sozialform": "Rollenspiel",
+              "text": "In Dreiergruppen führen die Lernenden Beratungsgespräche: eine Person berät, eine Person spielt den Kunden mit vorgegebenen Einwänden (Budget, Stillstandszeit, Skepsis), eine Person beobachtet mit Bogen. Die Rollen wechseln."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Beobachtenden berichten, welche Argumente überzeugt haben. Die Klasse hält fest, wie Energiesparmöglichkeiten in einer Kundenberatung verständlich vermittelt werden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse und Berechnung",
+            "text": "Jedes Paar nennt für eine Maßnahme die Amortisationszeit und die zugrunde gelegten Betriebsstunden.",
+            "dann": "Fehlen die Betriebsstunden oder sind sie unrealistisch hoch, gemeinsam aus dem Schichtmodell des Betriebs ein Nutzungsprofil ableiten."
+          },
+          "ergebnis": "Berechnung zweier Modernisierungsmaßnahmen und Beobachtungsbögen der Beratungsgespräche.",
+          "material": {
+            "vorhanden": ["Tabellenbuch", "Ergebnisse aus LF 7, 8 und 9"],
+            "vorbereiten": [
+              "Beschreibung einer Bestandsanlage mit Typenschildern und Betriebsstunden",
+              "Preise für Komponenten (Beispielwerte)",
+              "Rollenkarten mit Kundeneinwänden",
+              "Beobachtungsbogen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine Anlage, die noch funktioniert, sollte man nicht verändern.",
+              "klaerung": "Bei langen Laufzeiten können die Energiekosten eines älteren Antriebs oder einer älteren Beleuchtung in wenigen Jahren die Kosten einer Modernisierung übersteigen. Eine Modernisierung lässt sich außerdem mit ohnehin geplanten Instandhaltungsarbeiten verbinden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Motor mit 22 kW und Wirkungsgrad 0,89 läuft 5000 Stunden im Jahr bei Nennlast. Ein Ersatzmotor hat einen Wirkungsgrad von 0,94 und kostet einschließlich Einbau 3500 €. Berechnen Sie die jährliche Einsparung bei 0,25 € je kWh (Beispielwert) und die Amortisationszeit. Formulieren Sie zwei Sätze für das Kundengespräch.",
+            "erwartung": "P_auf alt = 22 / 0,89 ≈ 24,72 kW; neu = 22 / 0,94 ≈ 23,40 kW; Differenz ≈ 1,31 kW · 5000 h ≈ 6570 kWh ≈ 1640 € pro Jahr. Amortisation 3500 / 1640 ≈ 2,1 Jahre. Kundensätze verständlich, mit Kosten und Zeitraum, zum Beispiel: Der neue Motor kostet einmalig 3500 €. Durch den geringeren Energiebedarf haben Sie diesen Betrag nach gut zwei Jahren wieder eingespart."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden überzeugen Kunden mit nachvollziehbaren Argumenten von einer Modernisierung."
+            },
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen Kosten und Einsparungen über die Nutzungsdauer ab. Überprüfbar über die Aufgabe."
+            }
+          ]
         },
         {
           "titel": "Instandhaltungsstrategien im Vergleich",
@@ -1989,7 +2349,74 @@
           "dauer": "3 UE",
           "baut_auf": [6],
           "sdg": [9, 12],
-          "zu": ["Instandhaltungskonzepte"]
+          "zu": ["Instandhaltungskonzepte"],
+          "leitfrage": "Welche Instandhaltungsstrategie passt zu einer Anlage, wenn Ausfallzeit, Kosten und Ressourceneinsatz zählen?",
+          "ziele": [
+            "Die Lernenden unterscheiden ausfallbedingte, vorbeugende und zustandsorientierte Instandhaltung mit ihren Vor- und Nachteilen.",
+            "Die Lernenden vergleichen die Strategien für eine Anlage nach Ausfallzeit, Kosten, Materialeinsatz und Lebensdauer der Komponenten.",
+            "Die Lernenden legen fest, bei welchen Instandhaltungsmaßnahmen der Austausch gegen effizientere Komponenten geprüft wird."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die drei Instandhaltungsstrategien erklären und je ein Beispiel nennen.",
+            "Ich kann begründen, welche Strategie für eine bestimmte Komponente geeignet ist.",
+            "Ich kann erklären, wie Instandhaltung zur Ressourcenschonung beitragen kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Drei Aussagen aus Betrieben: „Wir reparieren, wenn es kaputt ist.“ „Wir tauschen alle Lager nach 10.000 Stunden.“ „Wir messen die Schwingungen und tauschen bei Bedarf.“ Die Lernenden ordnen die Aussagen ihren Ausbildungsbetrieben zu."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 70,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten mit einem Informationsblatt die drei Strategien und vergleichen sie für eine Anlage (zum Beispiel Pumpenstation oder Förderanlage) in einer Tabelle: Ausfallzeit, Kosten, Materialeinsatz, Nutzung der Lebensdauer, Sicherheit. Für drei Komponenten (Lager, Motor, Leuchtmittel) empfehlen sie eine Strategie und legen fest, bei welcher Gelegenheit der Ersatz durch effizientere Komponenten geprüft wird."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 50,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Empfehlungen vor. Die Klasse diskutiert, warum vorbeugender Austausch nach festen Intervallen Ressourcen verschwenden kann und welche Voraussetzungen zustandsorientierte Instandhaltung hat (Messtechnik, Daten aus LF 11). Abschluss: Kundenberatung zur Instandhaltung in zwei Sätzen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt für das Lager ihre Strategie und die Begründung.",
+            "dann": "Wird vorbeugender Austausch ohne Begründung gewählt, gemeinsam überlegen, wie viel Restlebensdauer beim festen Intervall ungenutzt bleibt und welche Messgröße den Zustand anzeigen würde."
+          },
+          "ergebnis": "Vergleichstabelle der Strategien und Empfehlungen für drei Komponenten mit Prüfanlass für effizientere Komponenten.",
+          "material": {
+            "vorhanden": ["Tabellenbuch", "Erfahrungen aus den Ausbildungsbetrieben"],
+            "vorbereiten": [
+              "Informationsblatt zu Instandhaltungsstrategien",
+              "Anlagenbeschreibung mit Komponenten und Betriebsdaten",
+              "Vorlage Vergleichstabelle"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Vorbeugender Austausch nach festen Intervallen ist immer die sicherste und beste Strategie.",
+              "klaerung": "Fester Austausch vermeidet viele Ausfälle, ersetzt aber auch Teile mit großer Restlebensdauer. Das kostet Geld und Material. Zustandsorientierte Instandhaltung nutzt die Lebensdauer besser, erfordert aber Messtechnik und Auswertung. Für sicherheitsrelevante Teile können feste Intervalle vorgeschrieben sein."
+            }
+          ],
+          "aufgabe": {
+            "text": "Empfehlen Sie für einen Lüftermotor in einer Produktionshalle eine Instandhaltungsstrategie und begründen Sie sie mit je einem Argument zu Ausfallzeit, Kosten und Ressourceneinsatz. Nennen Sie den Zeitpunkt, zu dem der Austausch gegen einen effizienteren Motor geprüft werden sollte.",
+            "erwartung": "Zum Beispiel zustandsorientiert: Schwingungs- und Temperaturüberwachung erkennt Lagerschäden frühzeitig (kurze, planbare Ausfallzeit), keine unnötigen Austauschteile (Kosten, Ressourcen). Prüfung eines effizienteren Motors bei einem anstehenden größeren Schaden oder einer Wicklungsreparatur, mit Vergleich der Lebenszykluskosten nach LF 8."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Strategien nach ihren Folgen über die Nutzungsdauer. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Ausfallsicherheit, Kosten und Ressourcenschonung werden gegeneinander abgewogen."
+            }
+          ]
         }
       ],
       "hinweis": "Kein ausdrücklicher Umweltbezug im Lernfeld. Die durchgängigen Ziele (LPR S. 7) gelten trotzdem."
