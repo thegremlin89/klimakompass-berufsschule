@@ -34,7 +34,7 @@ export async function startAnsicht(main) {
 
   main.innerHTML = `<div class="wrap">
     <section class="hero">
-      <h1>Bildung für nachhaltige Entwicklung im Lehrplan der Ausbildungsberufe</h1>
+      <h1>Nachhaltige Entwicklung im Lehrplan der Ausbildungsberufe</h1>
       <p class="lead">Wo der Lehrplan ökologische, soziale und ökonomische Nachhaltigkeit anspricht, in welcher Reihenfolge und mit Ideen für den Unterricht. Für Lehrkräfte an bayerischen Berufsschulen. Erklärungen stehen in den <a href="#/faq">FAQ</a>.</p>
     </section>
 

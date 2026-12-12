@@ -673,7 +673,7 @@ h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-l
   .lf-seite .idee { border-left-width: 3px; }
 }
 
-/* Bericht BNE im Lehrplan (Bildschirm und A4) */
+/* Bericht Nachhaltige Entwicklung im Lehrplan (Bildschirm und A4) */
 .bericht { max-width: 960px; }
 .br-kopf { border-bottom: 3px solid var(--ink); padding-bottom: 10px; margin-bottom: 8px; }
 .br-kopf p { margin: 2px 0; }

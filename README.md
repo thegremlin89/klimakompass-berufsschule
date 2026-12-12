@@ -2,7 +2,7 @@
 
 BNE in den Lernfeldern der Berufsschule.
 
-Wo steckt Bildung für nachhaltige Entwicklung im Lehrplan meines Ausbildungsberufs, und wie greife ich sie im Unterricht auf? Die Seite zeigt es pro Beruf, Lernfeld für Lernfeld, in der Reihenfolge der Ausbildung.
+Wo greift der Lehrplan meines Ausbildungsberufs nachhaltige Entwicklung auf, und wie lässt sich das im Unterricht für BNE nutzen? Die Seite zeigt es pro Beruf, Lernfeld für Lernfeld, in der Reihenfolge der Ausbildung.
 
 Für Lehrkräfte an bayerischen Berufsschulen. Ein Projekt von Simon Dümig.
 
@@ -15,7 +15,7 @@ Für Lehrkräfte an bayerischen Berufsschulen. Ein Projekt von Simon Dümig.
 - **Lernfeld**: Kompetenz, alle Bezüge mit Fundstelle, Unterrichtsideen mit Verweisen auf frühere Lernfelder, SDGs.
 - **Stundenabläufe**: einzelne Unterrichtsideen ausgearbeitet mit Leitfrage, Zielen, Erfolgskriterien, Ablauf, Zwischencheck, Fehlvorstellung, Aufgabenidee und Gestaltungskompetenz nach de Haan (`assets/js/impuls.js`), als PDF zum Herunterladen (`unterrichtsideen/`, erzeugt mit `node tools/ideen-pdf.cjs`).
 - **Grundlagen** (`#/grundlagen`): Gestaltungskompetenz, guter Unterricht, Beutelsbacher Konsens, Sprechen ohne Angst, Fehlvorstellungen, Quellen.
-- **BNE im Lehrplan als PDF** pro Beruf (`berichte/`, erzeugt mit `node tools/bericht.cjs`).
+- **Nachhaltige Entwicklung im Lehrplan als PDF** pro Beruf (`berichte/`, erzeugt mit `node tools/bericht.cjs`).
 - **Musterprompt** zum Weiterentwickeln einer Unterrichtsidee mit einem KI-Sprachmodell, bei jeder Idee.
 - **Änderungen** (`data/aenderungen.json`) mit Version im Fuß der Seite.
 - **Merkliste** für Unterrichtsideen, gesammelt druckbar (je Idee ein A4-Blatt), gespeichert nur im eigenen Browser.

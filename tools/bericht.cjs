@@ -1,4 +1,4 @@
-// Erzeugt für jeden erfassten Beruf die PDF "BNE im Lehrplan" in berichte/<id>.pdf.
+// Erzeugt für jeden erfassten Beruf die PDF "Nachhaltige Entwicklung im Lehrplan" in berichte/<id>.pdf.
 // Aufruf im Hauptordner: node tools/bericht.cjs
 // Braucht Playwright mit Chromium (nur zum Erzeugen, nicht für die Website).
 // Nach jeder Änderung an den Daten eines Berufs neu ausführen.

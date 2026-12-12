@@ -3,7 +3,7 @@ import { legende } from './hilfen.js';
 
 const FRAGEN = [
   ['Was zeigt „Nachhaltig unterrichten“?',
-    `<p>Die Seite zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Bildung für nachhaltige Entwicklung im Lehrplan eines Ausbildungsberufs verankert ist, ökologisch, sozial und ökonomisch, zugeordnet zu den 17 Zielen für nachhaltige Entwicklung (SDGs). Sie zeigt, in welcher Reihenfolge die Themen in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>`],
+    `<p>Die Seite zeigt für Lehrkräfte an bayerischen Berufsschulen, wo der Lehrplan eines Ausbildungsberufs Themen nachhaltiger Entwicklung enthält, ökologisch, sozial und ökonomisch, zugeordnet zu den 17 Zielen für nachhaltige Entwicklung (SDGs). Sie zeigt, in welcher Reihenfolge die Themen in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>`],
   ['Wie ist die Seite eines Berufs aufgebaut?',
     `<p>Unter der Beschreibung des Berufs stehen die Stundentafel und der Verlauf der Ausbildung: Die Jahrgangsstufen stehen untereinander und lassen sich einzeln aufklappen. Darin sind die Lernfelder in der Reihenfolge des Lehrplans nach Unterrichtsfach geordnet. Darunter folgen die Bezüge für den gesamten Unterricht aus den Vorbemerkungen der Lehrpläne und aus der Ausbildungsordnung sowie die Quellen. Beim Zeigen mit der Maus auf eine Farbmarke (explizit, direkt, indirekt) erscheint ihre Bedeutung.</p>
      <p>Die Detailansicht eines Lernfelds beginnt mit der Kompetenzbeschreibung. Darunter folgen die Unterrichtsideen. Jede Idee nennt schon zugeklappt die Art und das Thema ihres Lehrplanbezugs, aufgeklappt auch die Fundstelle. Merken, Drucken und PDF stehen bei ausgearbeiteten Ideen oben und unten. Am Ende stehen die Bezüge im Lehrplan mit Wortlaut, jeweils mit Link zu den passenden Ideen. Mit den Knöpfen am Ende der Detailansicht lässt sich zum vorigen und zum nächsten Lernfeld blättern.</p>`],
@@ -30,8 +30,8 @@ const FRAGEN = [
   ['Was ist der Musterprompt bei einer Unterrichtsidee?',
     `<p>Die Unterrichtsideen sind Impulse. Unter jeder Idee steht in einer aufklappbaren Box „Mit KI weiterentwickeln“ ein Musterprompt. Er enthält bereits Beruf, Lernfeld, Lehrplanbezug mit Fundstelle, SDGs und die Idee. Nach dem Kopieren werden die Angaben in eckigen Klammern ergänzt (zum Beispiel Unterrichtszeit, Zusammensetzung der Klasse, Ausstattung). Ein KI-Sprachmodell schlägt dann Ablauf, Arbeitsblatt und Differenzierung vor. Ist die Idee bereits ausgearbeitet, enthält der Prompt den Stundenablauf, und das Sprachmodell passt ihn an.</p>
      <p>Dafür ist ein leistungsfähiges, aktuelles Sprachmodell nötig. Personenbezogene Daten von Schülerinnen und Schülern gehören nicht in den Prompt. Die Ergebnisse sind fachlich zu prüfen.</p>`],
-  ['Gibt es eine Übersicht zum Nachweis der BNE im Lehrplan?',
-    `<p>Ja. Auf der Seite eines Berufs öffnet „BNE im Lehrplan (PDF)“ eine Übersicht mit allen Bezügen, Fundstellen und SDGs sowie einer Darstellung, welche SDGs im Ausbildungsverlauf vertreten sind. Sie eignet sich zum Beispiel für Schulprogramm, Fachbetreuung oder die Bewerbung als Klimaschule.</p>`],
+  ['Gibt es eine Übersicht zu nachhaltiger Entwicklung im Lehrplan eines Berufs?',
+    `<p>Ja. Auf der Seite eines Berufs öffnet „Nachhaltige Entwicklung im Lehrplan (PDF)“ eine Übersicht mit allen Bezügen, Fundstellen und SDGs sowie einer Darstellung, welche SDGs im Ausbildungsverlauf vertreten sind. Sie eignet sich zum Beispiel für Schulprogramm, Fachbetreuung oder die Bewerbung als Klimaschule.</p>`],
   ['Was hat sich zuletzt geändert?',
     `<p>Neue Funktionen und Inhalte stehen auf der Seite <a href="#/aenderungen">Änderungen</a>. Die Version (Datum und Uhrzeit der Veröffentlichung) steht im Fuß jeder Seite.</p>`],
   ['Wo werden Jahresplanung und Merkliste gespeichert?',
