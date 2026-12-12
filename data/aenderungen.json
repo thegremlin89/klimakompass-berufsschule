@@ -1,15 +1,16 @@
 {
   "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
-  "version": "2026-12-12T10:19",
+  "version": "2026-12-12T16:27",
   "eintraege": [
     {
-      "version": "offen",
+      "version": "2026-12-12T16:27",
       "titel": "Alle Unterrichtsideen mit Stundenablauf",
       "punkte": [
         "Alle Unterrichtsideen sind jetzt als Stundenablauf ausgearbeitet und als PDF herunterladbar: Elektronikerinnen und Elektroniker für Betriebstechnik (einschließlich Jahrgangsstufe 10) sowie Politik und Gesellschaft.",
         "Merken, Drucken und PDF stehen bei ausgearbeiteten Ideen zusätzlich oben in der aufgeklappten Idee.",
         "Lernfelder beginnen wieder mit der Kompetenzbeschreibung, danach folgen Unterrichtsideen und Bezüge im Lehrplan.",
-        "LF 9 und LF 10 Teil 1: Bezüge ergänzt, die der Plan in beiden Teilen nennt (Lastmanagement, Recycling und Entsorgung, dezentrale Energieversorgung, Kompensation, Messwerterfassung). Stundentafel und Stand der Ausbildungsordnung präzisiert."
+        "LF 9 und LF 10 Teil 1: Bezüge ergänzt, die der Plan in beiden Teilen nennt (Lastmanagement, Recycling und Entsorgung, dezentrale Energieversorgung, Kompensation, Messwerterfassung). Stundentafel und Stand der Ausbildungsordnung präzisiert.",
+        "Jede Idee nennt im Kopf ihre SDGs und den Zeitansatz mit Umrechnung in Minuten (zum Beispiel 3 UE, 135 Minuten), auch eingeklappt."
       ]
     },
     {
