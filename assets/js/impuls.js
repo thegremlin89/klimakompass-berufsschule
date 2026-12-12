@@ -59,14 +59,14 @@ function material(m) {
 export function ausarbeitung(i, ctx = {}) {
   const summe = (i.ablauf || []).reduce((s, a) => s + (Number.isFinite(a.min) ? a.min : 0), 0);
   const ablauf = i.ablauf?.length
-    ? `<h4>Ablauf</h4><ol class="im-ablauf">${i.ablauf
+    ? `<div class="im-ablauf-block"><h4>Ablauf</h4><ol class="im-ablauf">${i.ablauf
         .map((a) => {
           const check = i.zwischencheck && i.zwischencheck.phase === a.phase
             ? `<div class="im-check"><b>Zwischencheck</b> ${esc(i.zwischencheck.text)}${i.zwischencheck.dann ? `<span class="im-dann">${esc(i.zwischencheck.dann)}</span>` : ''}</div>`
             : '';
           return `<li><span class="im-ph"><b>${esc(a.phase)}</b><span>${esc([minuten(a), a.sozialform].filter(Boolean).join(' · '))}</span></span><span class="im-tx">${esc(a.text)}${check}</span></li>`;
         })
-        .join('')}</ol>${summe ? `<p class="klein im-zeit">Zusammen ${summe} Minuten${ctx.stunden ? `, im Rahmen des Zeitrichtwerts von ${ctx.stunden} Stunden. Die Idee ersetzt Unterricht zu diesem Thema und kommt nicht zusätzlich hinzu.` : '.'}</p>` : ''}`
+        .join('')}</ol>${summe ? `<p class="klein im-zeit">Zusammen ${summe} Minuten${ctx.stunden ? `, im Rahmen des Zeitrichtwerts von ${ctx.stunden} Stunden. Die Idee ersetzt Unterricht zu diesem Thema und kommt nicht zusätzlich hinzu.` : '.'}</p>` : ''}</div>`
     : '';
   const ziele = i.ziele?.length ? `<h4>Lernziele</h4>${liste(i.ziele)}` : '';
   const ek = i.erfolgskriterien?.length ? `<h4>Erfolgskriterien für die Lernenden</h4>${liste(i.erfolgskriterien, 'punkte im-ek')}` : '';
@@ -80,11 +80,11 @@ export function ausarbeitung(i, ctx = {}) {
         .join('')}</dl>`
     : '';
   const aufgabe = i.aufgabe
-    ? `<h4>Aufgabenidee</h4><p>${esc(i.aufgabe.text)}</p>${i.aufgabe.erwartung
+    ? `<div class="im-aufgabe"><h4>Aufgabenidee</h4><p>${esc(i.aufgabe.text)}</p>${i.aufgabe.erwartung
         ? ctx.druck
           ? `<p class="im-eh-druck"><b>Erwartungshorizont:</b> ${esc(i.aufgabe.erwartung)}</p>`
           : `<details class="im-eh"><summary>Erwartungshorizont</summary><p>${esc(i.aufgabe.erwartung)}</p></details>`
-        : ''}`
+        : ''}</div>`
     : '';
   const gk = i.gestaltungskompetenz?.length
     ? `<h4>Gestaltungskompetenz nach de Haan${ctx.druck ? '' : ' <a class="klein" href="#/grundlagen/gestaltungskompetenz">Was ist das?</a>'}</h4><ul class="im-gk">${i.gestaltungskompetenz

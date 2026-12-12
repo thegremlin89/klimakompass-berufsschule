@@ -66,8 +66,8 @@ const server = http.createServer((req, res) => {
       printBackground: true,
       displayHeaderFooter: true,
       headerTemplate: '<span></span>',
-      footerTemplate: `<div style="font-size:7.5pt;color:#555;width:100%;padding:0 12mm;display:flex;justify-content:space-between;font-family:sans-serif"><span>Nachhaltig unterrichten · Unterrichtsidee · ${a.titel.replace(/</g, '&lt;')}</span><span>Seite <span class="pageNumber"></span> von <span class="totalPages"></span></span></div>`,
-      margin: { top: '12mm', bottom: '16mm', left: '12mm', right: '12mm' }
+      footerTemplate: `<div style="font-size:7.5pt;color:#555;width:100%;padding:0 16mm;display:flex;justify-content:space-between;font-family:sans-serif"><span>Nachhaltig unterrichten · Unterrichtsidee · ${a.titel.replace(/</g, '&lt;')}</span><span>Seite <span class="pageNumber"></span> von <span class="totalPages"></span></span></div>`,
+      margin: { top: '15mm', bottom: '18mm', left: '16mm', right: '16mm' }
     });
     await page.emulateMedia({ media: 'screen' });
     console.log(`${datei} erstellt`);
