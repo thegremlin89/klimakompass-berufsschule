@@ -1,6 +1,6 @@
 // Einstieg: Klimastreifen zeichnen, Hash-Routen auswerten, Ansicht rendern.
 import { verzeichnis, gemeinsam, aenderungen, Ladefehler } from './daten.js';
-import { esc } from './hilfen.js';
+import { esc, STREIFEN } from './hilfen.js';
 import { startAnsicht } from './ansicht-start.js';
 import { berufAnsicht } from './ansicht-beruf.js';
 import { lernfeldAnsicht } from './ansicht-lernfeld.js';
@@ -15,7 +15,6 @@ import { berichtAnsicht } from './ansicht-bericht.js';
 import { merkLesen, merkUmschalten, merkAktualisieren } from './merkliste.js';
 
 // Klimastreifen nach Ed Hawkins (Farbskala von kalt nach warm).
-const STREIFEN = ['#08306b', '#08519c', '#2171b5', '#4292c6', '#6baed6', '#9ecae1', '#c6dbef', '#deebf7', '#fee0d2', '#fcbba1', '#fc9272', '#fb6a4a', '#ef3b2c', '#cb181d', '#a50f15', '#67000d'];
 document.querySelector('.stripes').innerHTML = STREIFEN.map((c) => `<i style="background:${c}"></i>`).join('');
 
 const main = document.getElementById('inhalt');

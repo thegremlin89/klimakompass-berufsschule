@@ -134,3 +134,20 @@ export function druckeAnsicht(wurzel) {
 }
 
 export const heute = () => new Date().toLocaleDateString('de-DE');
+
+// Klimastreifen (Ed Hawkins) für den Kopf der Seite und der Ausdrucke.
+export const STREIFEN = ['#08306b', '#08519c', '#2171b5', '#4292c6', '#6baed6', '#9ecae1', '#c6dbef', '#deebf7', '#fee0d2', '#fcbba1', '#fc9272', '#fb6a4a', '#ef3b2c', '#cb181d', '#a50f15', '#67000d'];
+export const SEITE = 'thegremlin89.github.io/klimakompass-berufsschule';
+
+// Kopf für Druckblätter, PDFs und Bericht wie auf der Website: Klimastreifen, Erdkugel, Name, Untertitel.
+// art: Art des Dokuments rechts im Kopf (zum Beispiel "Unterrichtsidee").
+export function druckKopf(art, cls = '') {
+  return `<div class="druck-kopf${cls ? ` ${cls}` : ''}">
+    <div class="dk-streifen" aria-hidden="true">${STREIFEN.map((c) => `<i style="background:${c}"></i>`).join('')}</div>
+    <div class="dk-zeile">
+      <img class="dk-erde" src="assets/img/erde.svg" alt="" width="34" height="34">
+      <span class="dk-text"><span class="dk-name">Nachhaltig unterrichten</span><span class="dk-sub">BNE in den Lernfeldern der Berufsschule</span></span>
+      <span class="dk-art">${esc(art)}<span class="dk-url">${SEITE}</span></span>
+    </div>
+  </div>`;
+}

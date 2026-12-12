@@ -1,7 +1,7 @@
 // Detailansicht eines Lernfelds. Aufgeteilte Lernfelder (Teil 1 und 2) stehen gemeinsam auf einer Seite.
 // Jede Unterrichtsidee lässt sich als eigenes A4-Blatt drucken, das ganze Lernfeld ebenfalls.
 import { beruf, lfNummern, lfTeile } from './daten.js';
-import { esc, badge, lfStufe, pruefHinweis, sdgListe, staerkste, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
+import { esc, badge, lfStufe, pruefHinweis, sdgListe, staerkste, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute, druckKopf } from './hilfen.js';
 import { nichtGefunden } from './ansicht-beruf.js';
 import { filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
@@ -83,8 +83,8 @@ export function ideeBlatt(b, lf, i) {
     i.dauer ? `Umfang der Idee: ${i.dauer}` : ''
   ].filter(Boolean);
   return `<article class="blatt${ausgearbeitet(i) ? ' lang' : ''}">
+    ${druckKopf('Unterrichtsidee')}
     <header class="bl-kopf">
-      <p class="bl-marke">Nachhaltig unterrichten · Unterrichtsidee</p>
       <p class="bl-beruf">${esc(b.grundstufe && lf.jgst === '10' ? `${b.grundstufe.titel.replace(/^Lehrplanrichtlinien /, '')} (gemeinsam für die Berufe des Berufsfelds)` : b.name)}</p>
       <p class="bl-lf">Lernfeld ${lf.nr}${lf.teil ? ` (Teil ${lf.teil})` : ''}: ${esc(lf.titel)}</p>
       <p class="bl-meta">${meta.map(esc).join(' · ')}</p>

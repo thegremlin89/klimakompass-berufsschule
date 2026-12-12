@@ -1,7 +1,7 @@
 // Bericht "BNE im Lehrplan" eines Berufs: alle Bezüge mit Fundstellen und die SDG-Abdeckung.
 // Die Seite ist für den Druck auf A4 gestaltet. tools/bericht.cjs erzeugt daraus die PDF-Datei in berichte/.
 import { beruf } from './daten.js';
-import { esc, SDG, DIMENSIONEN, STUFEN, STUFE_INFO, badge, lfStufe, heute } from './hilfen.js';
+import { esc, SDG, DIMENSIONEN, STUFEN, STUFE_INFO, badge, lfStufe, heute, druckKopf } from './hilfen.js';
 import { nichtGefunden } from './ansicht-beruf.js';
 
 const quelleKurz = (q) => `${q.titel}${q.stand ? `, Stand ${q.stand}` : ''}`;
@@ -50,7 +50,8 @@ export async function berichtAnsicht(main, r) {
   main.innerHTML = `<div class="wrap bericht">
     <p class="noprint brot"><a href="#/beruf/${esc(b.id)}">Zurück zum Verlauf</a></p>
     <header class="br-kopf">
-      <p class="br-marke">Nachhaltig unterrichten · BNE in den Lernfeldern der Berufsschule</p>
+      ${druckKopf('BNE im Lehrplan', 'druck-only')}
+      <p class="br-marke noprint">Nachhaltig unterrichten · BNE in den Lernfeldern der Berufsschule</p>
       <h1>Bildung für nachhaltige Entwicklung im Lehrplan</h1>
       <p class="br-beruf">${esc(b.name)}</p>
       <p class="br-meta">${esc(feld?.name ? `Berufsfeld ${feld.name}` : '')}${b.jahrgangsstufen.length ? ` · ${esc(b.jahrgangsstufen.map((j) => j.name).join(', '))}` : ''}</p>

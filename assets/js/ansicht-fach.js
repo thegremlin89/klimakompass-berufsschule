@@ -5,7 +5,7 @@ import { filterPanel, filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
 import { musterprompt, promptBox } from './prompt.js';
 import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden, pdfKnopf } from './impuls.js';
-import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
+import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute, druckKopf } from './hilfen.js';
 
 const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
 // Alle SDGs der Bezüge eines Eintrags (für den Filter).
@@ -142,8 +142,8 @@ export function ideeBlatt(f, m, i) {
   const vorher = (i.baut_auf || []).map((nr) => `<li><b>Modul ${esc(nr)}</b> ${esc(modulTitel(f, nr))}</li>`);
   const meta = [`Jahrgangsstufe ${m.jgst}`, ART[m.art], `Zeitrichtwert ${m.stunden} Std.`, i.dauer ? `Umfang der Idee: ${i.dauer}` : ''].filter(Boolean);
   return `<article class="blatt${ausgearbeitet(i) ? ' lang' : ''}">
+    ${druckKopf('Unterrichtsidee')}
     <header class="bl-kopf">
-      <p class="bl-marke">Nachhaltig unterrichten · Unterrichtsidee</p>
       <p class="bl-beruf">${esc(f.name)}</p>
       <p class="bl-lf">Modul ${esc(m.nr)}: ${esc(m.titel)}</p>
       <p class="bl-meta">${meta.map(esc).join(' · ')}</p>
