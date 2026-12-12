@@ -1,6 +1,8 @@
-# BNE-Kompass Berufsschule
+# Nachhaltig unterrichten
 
-Wo steckt Bildung für nachhaltige Entwicklung im Lehrplan meines Ausbildungsberufs, und wie greife ich sie im Unterricht auf? Der BNE-Kompass zeigt es pro Beruf, Lernfeld für Lernfeld, in der Reihenfolge der Ausbildung.
+BNE in den Lernfeldern der Berufsschule.
+
+Wo steckt Bildung für nachhaltige Entwicklung im Lehrplan meines Ausbildungsberufs, und wie greife ich sie im Unterricht auf? Die Seite zeigt es pro Beruf, Lernfeld für Lernfeld, in der Reihenfolge der Ausbildung.
 
 Für Lehrkräfte an bayerischen Berufsschulen. Ein Projekt von Simon Dümig.
 

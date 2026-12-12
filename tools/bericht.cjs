@@ -37,7 +37,7 @@ const server = http.createServer((req, res) => {
       printBackground: true,
       displayHeaderFooter: true,
       headerTemplate: '<span></span>',
-      footerTemplate: `<div style="font-size:7.5pt;color:#555;width:100%;padding:0 14mm;display:flex;justify-content:space-between;font-family:sans-serif"><span>BNE-Kompass Berufsschule · ${b.name.replace(/</g, '&lt;')}</span><span>Seite <span class="pageNumber"></span> von <span class="totalPages"></span></span></div>`,
+      footerTemplate: `<div style="font-size:7.5pt;color:#555;width:100%;padding:0 14mm;display:flex;justify-content:space-between;font-family:sans-serif"><span>Nachhaltig unterrichten · ${b.name.replace(/</g, '&lt;')}</span><span>Seite <span class="pageNumber"></span> von <span class="totalPages"></span></span></div>`,
       margin: { top: '14mm', bottom: '16mm', left: '14mm', right: '14mm' }
     });
     const eintrag = vz.berufe.find((x) => x.id === b.id);

@@ -111,7 +111,7 @@ export function ideeBlatt(b, lf, i) {
   ].filter(Boolean);
   return `<article class="blatt">
     <header class="bl-kopf">
-      <p class="bl-marke">BNE-Kompass Berufsschule · Unterrichtsidee</p>
+      <p class="bl-marke">Nachhaltig unterrichten · Unterrichtsidee</p>
       <p class="bl-beruf">${esc(b.name)}</p>
       <p class="bl-lf">Lernfeld ${lf.nr}${lf.teil ? ` (Teil ${lf.teil})` : ''}: ${esc(lf.titel)}</p>
       <p class="bl-meta">${meta.map(esc).join(' · ')}</p>
@@ -124,7 +124,7 @@ export function ideeBlatt(b, lf, i) {
     ${vorher.length ? `<section><h2>Baut auf</h2><ul class="bl-liste">${vorher.join('')}</ul></section>` : ''}
     ${i.sdg?.length ? `<section><h2>Nachhaltigkeitsziele (SDGs)</h2><p>${i.sdg.map((n) => `${n} ${esc(SDG[n])}`).join(' · ')}</p></section>` : ''}
     <section class="bl-notiz"><h2>Notizen</h2><div class="linien"></div></section>
-    <footer class="bl-fuss">Vorschlag aus dem BNE-Kompass Berufsschule, nicht Teil des Lehrplans. Bezüge nach: ${esc(lpr ? `${lpr.titel} (${lpr.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
+    <footer class="bl-fuss">Vorschlag aus „Nachhaltig unterrichten“, nicht Teil des Lehrplans. Bezüge nach: ${esc(lpr ? `${lpr.titel} (${lpr.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
   </article>`;
 }
 
@@ -186,7 +186,7 @@ export async function lernfeldAnsicht(main, r) {
     ${filterLeiste()}
     ${mehrteilig ? `<p class="teil-info"><span aria-hidden="true">⇄</span> Dieses Lernfeld ist auf ${teile.map((t) => `Jgst. ${esc(t.jgst)} (${t.stunden || '?'} Std.)`).join(' und ')} verteilt. Beide Teile stehen hier untereinander.</p>` : ''}
     ${teile.map((t) => teilHtml(b, t, mehrteilig)).join('')}
-    <p class="druck-only bl-fuss">BNE-Kompass Berufsschule. Unterrichtsideen sind Vorschläge und nicht Teil des Lehrplans. Gedruckt am ${heute()}.</p>
+    <p class="druck-only bl-fuss">Nachhaltig unterrichten. Unterrichtsideen sind Vorschläge und nicht Teil des Lehrplans. Gedruckt am ${heute()}.</p>
     <nav class="blaettern noprint" aria-label="Lernfelder blättern">
       ${vor != null ? blattLink(b, vor, 'prev') : '<span></span>'}
       ${nach != null ? blattLink(b, nach, 'next') : '<span></span>'}

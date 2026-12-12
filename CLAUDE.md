@@ -1,4 +1,4 @@
-# BNE-Kompass Berufsschule
+# Nachhaltig unterrichten (BNE in den Lernfeldern der Berufsschule)
 
 Arbeitsanweisungen für Claude Code in diesem Repository. Das Gesamtziel steht in `docs/ZIEL.md`, das Datenformat in `docs/DATENMODELL.md`.
 
@@ -16,7 +16,8 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 - Erstes allgemeinbildendes Fach: Politik und Gesellschaft (Lehrplan Januar 2021, Jgst. 10 bis 12) in `data/faecher/politik-und-gesellschaft.json`, verlinkt über `data/gemeinsam.json` (Startseite, „Für alle Berufe“), eigene Seite `#/fach/politik-und-gesellschaft`.
 - Quellen mit Textauszug liegen in `quellen/`. Für Fundstellen immer die `.txt` nutzen, die PDF nur für Scans (Anhang).
 - Offene Punkte für Simon: `docs/OFFEN.md`. Neue Unsicherheiten dort ergänzen.
-- Name seit Dezember 2026: **BNE-Kompass Berufsschule** (vorher Klimakompass). Repository und Adresse heißen weiter `klimakompass-berufsschule`, damit geteilte Links gültig bleiben.
+- Name seit 12.12.2026: **Nachhaltig unterrichten**, Untertitel „BNE in den Lernfeldern der Berufsschule“ (vorher BNE-Kompass Berufsschule, davor Klimakompass). Der Name soll später auch für andere Schularten passen, dann ändert sich nur der Untertitel. Logo ist die Erdkugel in den Klimastreifen als SVG (`assets/img/erde.svg`, auch Favicon), nie ein Emoji. Repository und Adresse heißen vorerst weiter `klimakompass-berufsschule`.
+- Nächste Ausbaustufe (ausgearbeitete Unterrichtsimpulse nach Vorbild Gymnasium): `docs/AUSBAU.md`, wartet auf Simons Antworten.
 - Erste Ausbaustufe der Website steht (`index.html`, `assets/`, `impressum.html`, `datenschutz.html`), siehe `README.md`. Ziel und spätere Ausbaustufen: `docs/ZIEL.md`.
 - **Version und Änderungen:** Vor jedem Push auf `main` in `data/aenderungen.json` das Feld `version` auf Datum und Uhrzeit (Europe/Berlin, Format `2026-12-12T14:30`) setzen und neue Funktionen oder Inhalte als Eintrag mit dieser Version ergänzen (Eintrag mit `"version": "offen"` sammelt bis dahin, er wird nicht angezeigt). Reine Designänderungen kommen nicht ins Protokoll.
 - `_config.yml` hält `referenz/`, `quellen/`, `docs/`, `tools/` und die Markdown-Dateien aus GitHub Pages heraus. Neue Arbeitsordner dort ergänzen.

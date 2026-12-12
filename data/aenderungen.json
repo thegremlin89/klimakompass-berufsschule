@@ -3,6 +3,13 @@
   "version": "2026-12-12T08:18",
   "eintraege": [
     {
+      "version": "offen",
+      "titel": "Neuer Name",
+      "punkte": [
+        "Neuer Name: Nachhaltig unterrichten. BNE in den Lernfeldern der Berufsschule (vorher BNE-Kompass Berufsschule). Der Name passt später auch für andere Schularten."
+      ]
+    },
+    {
       "version": "2026-12-12T08:18",
       "titel": "Änderungsprotokoll, Musterprompt und BNE-Bericht",
       "punkte": [

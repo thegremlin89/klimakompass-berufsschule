@@ -4,6 +4,9 @@ Fragen und Unsicherheiten, die Simon klären muss. Erledigtes mit Datum abhaken.
 
 ## Website
 
+- [x] **Name (2026-12-12):** „Nachhaltig unterrichten“ mit Untertitel „BNE in den Lernfeldern der Berufsschule“, Erdkugel in den Klimastreifen als SVG statt Emoji. Geprüft per Websuche: „BNE-Kompass“, „Klimakompass“ und „Zukunftsatlas“ sind belegt, „for Future“ ist politisch besetzt. Vor dem eigenen Hosting noch DPMAregister und Domain prüfen. Repository-Name bleibt vorerst `klimakompass-berufsschule`.
+- [ ] **Ausgearbeitete Unterrichtsimpulse:** Vergleich mit dem Gymnasium und drei offene Fragen (Fachwissen, Umfang, Pilot) in `docs/AUSBAU.md`. Danach entsteht der Plan.
+
 - [ ] **E-Mail-Adresse für Rückmeldungen:** bleibt vorerst Platzhalter. Sobald die Seite auf einer eigenen Homepage liegt, trägt Simon eine Adresse ein (Rückmeldelink und Impressum).
 - [x] **Musterprompt (2026-12-12):** Simon hat ihn an LF 5 mit ChatGPT getestet („funktioniert wirklich super“). Jetzt bei allen Ideen, auch in Politik und Gesellschaft (dort ergänzt die Lehrkraft den Ausbildungsberuf).
 - [x] **Changelog und Versionierung (2026-12-12 umgesetzt: `data/aenderungen.json`, Seite `#/aenderungen`, Version im Fuß):** Eine Versionsangabe mit Datum und Uhrzeit des Pushs auf `main` (zum Beispiel im Fuß der Seite) und ein Changelog. Im Changelog die wesentlichen Änderungen festhalten, vor allem neue Funktionen und neue Inhalte (Berufe, Fächer), weniger Designänderungen. Die Einträge sollen auch rückwirkend den bisherigen Stand abdecken (Start der Website, Politik und Gesellschaft, BNE-Erweiterung mit SDGs und Filter, Merkliste).

@@ -9,7 +9,7 @@ export function musterprompt(k) {
   const z = [];
   z.push('Du bist eine erfahrene Lehrkraft an einer bayerischen Berufsschule und unterstützt mich bei der Planung einer Unterrichtssequenz zu Bildung für nachhaltige Entwicklung (BNE).');
   z.push('');
-  z.push('KONTEXT AUS DEM LEHRPLAN (BNE-Kompass Berufsschule)');
+  z.push('KONTEXT AUS DEM LEHRPLAN (aus „Nachhaltig unterrichten“)');
   z.push(`Ausbildungsberuf: ${k.beruf || '[Ausbildungsberuf der Klasse]'}`);
   z.push(`Jahrgangsstufe: ${k.jgst}${k.fach ? `, Unterrichtsfach: ${k.fach}` : ''}`);
   z.push(`${k.einheit}${k.stunden ? ` (Zeitrichtwert ${k.stunden} Stunden)` : ''}`);

@@ -50,7 +50,7 @@ export async function berichtAnsicht(main, r) {
   main.innerHTML = `<div class="wrap bericht">
     <p class="noprint brot"><a href="#/beruf/${esc(b.id)}">Zurück zum Verlauf</a></p>
     <header class="br-kopf">
-      <p class="br-marke">BNE-Kompass Berufsschule</p>
+      <p class="br-marke">Nachhaltig unterrichten · BNE in den Lernfeldern der Berufsschule</p>
       <h1>Bildung für nachhaltige Entwicklung im Lehrplan</h1>
       <p class="br-beruf">${esc(b.name)}</p>
       <p class="br-meta">${esc(feld?.name ? `Berufsfeld ${feld.name}` : '')}${b.jahrgangsstufen.length ? ` · ${esc(b.jahrgangsstufen.map((j) => j.name).join(', '))}` : ''}</p>
@@ -62,7 +62,7 @@ export async function berichtAnsicht(main, r) {
         <li><b>${lfs.length}</b> Lernfeldeinträge, davon <b>${mitBezug}</b> mit Bezug</li>
         <li><b>${alle.length}</b> Bezüge: ${STUFEN.map((s) => `${zahl[s]} ${STUFE_INFO[s].name}`).join(', ')}</li>
         <li><b>${vertreten}</b> von 17 SDGs vertreten</li>
-        <li><b>${ideen}</b> Unterrichtsideen im BNE-Kompass</li>
+        <li><b>${ideen}</b> Unterrichtsideen</li>
       </ul>
       <ul class="br-legende">${STUFEN.map((s) => `<li>${badge(s)} ${esc(STUFE_INFO[s].erkl)}</li>`).join('')}</ul>
     </section>
@@ -94,7 +94,7 @@ export async function berichtAnsicht(main, r) {
     <section class="br-abschnitt">
       <h2>Quellen</h2>
       <ul class="br-quellen">${b.quellen.map((q) => `<li>${esc(quelleKurz(q))}</li>`).join('')}</ul>
-      <p class="br-klein">Erstellt mit dem BNE-Kompass Berufsschule (thegremlin89.github.io/klimakompass-berufsschule), ein Projekt von Simon Dümig. Kein offizielles Angebot des ISB. Maßgeblich sind immer die Lehrpläne selbst. Stand ${heute()}.</p>
+      <p class="br-klein">Erstellt mit „Nachhaltig unterrichten“ (thegremlin89.github.io/klimakompass-berufsschule), ein Projekt von Simon Dümig. Kein offizielles Angebot des ISB. Maßgeblich sind immer die Lehrpläne selbst. Stand ${heute()}.</p>
     </section>
   </div>`;
 }

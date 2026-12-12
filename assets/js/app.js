@@ -118,7 +118,7 @@ async function render() {
   const h1 = main.querySelector('h1');
   const teil = { beruf: 'Verlauf', planung: 'Jahresplanung', faq: 'FAQ' }[r.ansicht];
   const fachName = r.fach && main.querySelector('.druck-beruf')?.textContent;
-  document.title = h1 && r.ansicht !== 'start' ? [teil, r.ansicht === 'faq' ? '' : h1.textContent.trim(), fachName, 'BNE-Kompass Berufsschule'].filter(Boolean).join(' | ') : 'BNE-Kompass Berufsschule';
+  document.title = h1 && r.ansicht !== 'start' ? [teil, r.ansicht === 'faq' ? '' : h1.textContent.trim(), fachName, 'Nachhaltig unterrichten'].filter(Boolean).join(' | ') : 'Nachhaltig unterrichten | BNE in den Lernfeldern der Berufsschule';
 }
 
 window.addEventListener('hashchange', render);

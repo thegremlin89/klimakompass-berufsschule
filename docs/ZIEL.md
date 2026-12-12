@@ -19,4 +19,6 @@ Baue im Repository `klimakompass-berufsschule` eine statische Website für GitHu
 9. Ein Impressum und eine Datenschutzerklärung als eigene Seiten vorhanden sind (Platzhalter für Simons Angaben, keine erfundenen Daten).
 10. `README.md` beschreibt, wie ein weiterer Beruf ergänzt wird.
 
+**Nächste Ausbaustufe:** ausgearbeitete Unterrichtsimpulse, siehe `docs/AUSBAU.md`.
+
 **Danach (spätere Ausbaustufen):** weitere Berufe in Wellen nach Berufsfeldern, Vergleich zwischen Berufen eines Berufsfelds, Export der Jahresplanung als Datei, Materialsammlung pro Lernfeld.

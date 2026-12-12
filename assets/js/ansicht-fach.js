@@ -148,7 +148,7 @@ export function ideeBlatt(f, m, i) {
   const meta = [`Jahrgangsstufe ${m.jgst}`, ART[m.art], `Zeitrichtwert ${m.stunden} Std.`, i.dauer ? `Umfang der Idee: ${i.dauer}` : ''].filter(Boolean);
   return `<article class="blatt">
     <header class="bl-kopf">
-      <p class="bl-marke">BNE-Kompass Berufsschule · Unterrichtsidee</p>
+      <p class="bl-marke">Nachhaltig unterrichten · Unterrichtsidee</p>
       <p class="bl-beruf">${esc(f.name)}</p>
       <p class="bl-lf">Modul ${esc(m.nr)}: ${esc(m.titel)}</p>
       <p class="bl-meta">${meta.map(esc).join(' · ')}</p>
@@ -161,7 +161,7 @@ export function ideeBlatt(f, m, i) {
     ${vorher.length ? `<section><h2>Baut auf</h2><ul class="bl-liste">${vorher.join('')}</ul></section>` : ''}
     ${i.sdg?.length ? `<section><h2>Nachhaltigkeitsziele (SDGs)</h2><p>${i.sdg.map((n) => `${n} ${esc(SDG[n])}`).join(' · ')}</p></section>` : ''}
     <section class="bl-notiz"><h2>Notizen</h2><div class="linien"></div></section>
-    <footer class="bl-fuss">Vorschlag aus dem BNE-Kompass Berufsschule, nicht Teil des Lehrplans. Bezüge nach: ${esc(q ? `${q.titel} (${q.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
+    <footer class="bl-fuss">Vorschlag aus „Nachhaltig unterrichten“, nicht Teil des Lehrplans. Bezüge nach: ${esc(q ? `${q.titel} (${q.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
   </article>`;
 }
 
@@ -231,7 +231,7 @@ export async function modulAnsicht(main, r) {
       </section>
       ${m.hinweis ? `<p class="anm"><span class="anm-l">Anmerkung:</span> ${esc(m.hinweis)}</p>` : ''}
     </section>
-    <p class="druck-only bl-fuss">BNE-Kompass Berufsschule. Unterrichtsideen sind Vorschläge und nicht Teil des Lehrplans. Gedruckt am ${heute()}.</p>
+    <p class="druck-only bl-fuss">Nachhaltig unterrichten. Unterrichtsideen sind Vorschläge und nicht Teil des Lehrplans. Gedruckt am ${heute()}.</p>
     <nav class="blaettern noprint" aria-label="Module blättern">
       ${vor ? blattLink(f, vor.nr, 'prev') : '<span></span>'}
       ${nach ? blattLink(f, nach.nr, 'next') : '<span></span>'}

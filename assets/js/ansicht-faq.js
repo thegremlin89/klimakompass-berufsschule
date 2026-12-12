@@ -1,9 +1,9 @@
-// FAQ: Aufbau und Bedienung des BNE-Kompasses als eigene Seite.
+// FAQ: Aufbau und Bedienung der Seite als eigene Seite.
 import { legende } from './hilfen.js';
 
 const FRAGEN = [
-  ['Was zeigt der BNE-Kompass?',
-    `<p>Der BNE-Kompass zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Bildung für nachhaltige Entwicklung im Lehrplan eines Ausbildungsberufs verankert ist, ökologisch, sozial und ökonomisch, zugeordnet zu den 17 Zielen für nachhaltige Entwicklung (SDGs). Er zeigt, in welcher Reihenfolge die Themen in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>`],
+  ['Was zeigt „Nachhaltig unterrichten“?',
+    `<p>Die Seite zeigt für Lehrkräfte an bayerischen Berufsschulen, wo Bildung für nachhaltige Entwicklung im Lehrplan eines Ausbildungsberufs verankert ist, ökologisch, sozial und ökonomisch, zugeordnet zu den 17 Zielen für nachhaltige Entwicklung (SDGs). Sie zeigt, in welcher Reihenfolge die Themen in der Ausbildung behandelt werden und wie sie sich im Unterricht aufgreifen lassen.</p>`],
   ['Wie ist die Seite eines Berufs aufgebaut?',
     `<p>Unter der Beschreibung des Berufs stehen die Stundentafel und der Verlauf der Ausbildung: Die Jahrgangsstufen stehen untereinander und lassen sich einzeln aufklappen. Darin sind die Lernfelder in der Reihenfolge des Lehrplans nach Unterrichtsfach geordnet. Darunter folgen die Bezüge für den gesamten Unterricht aus den Vorbemerkungen der Lehrpläne und aus der Ausbildungsordnung sowie die Quellen. Beim Zeigen mit der Maus auf eine Farbmarke (explizit, direkt, indirekt) erscheint ihre Bedeutung.</p>
      <p>Die Detailansicht eines Lernfelds enthält die Fundstellen im Lehrplan und zu jedem Bezug passende Unterrichtsideen. Mit den Knöpfen am Ende der Detailansicht lässt sich zum vorigen und zum nächsten Lernfeld blättern.</p>`],
@@ -42,7 +42,7 @@ const FRAGEN = [
 export function faqAnsicht(main) {
   main.innerHTML = `<div class="wrap faq">
     <h1>Häufige Fragen</h1>
-    <p class="lead">Aufbau des BNE-Kompasses, Einstufung der Lehrplanbezüge und Hinweise zur Nutzung.</p>
+    <p class="lead">Aufbau der Seite, Einstufung der Lehrplanbezüge und Hinweise zur Nutzung.</p>
     <div class="faq-liste">
       ${FRAGEN.map(([f, a]) => `<details class="kasten">
         <summary><span class="sum-t">${f}</span></summary>

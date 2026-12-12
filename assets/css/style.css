@@ -85,8 +85,12 @@ abbr { text-decoration: none; }
 /* Kopf und Fuß */
 .top { border-bottom: 1px solid var(--line); }
 .top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; min-height: 60px; }
-.brand { font-size: 20px; font-weight: 300; color: var(--ink); text-decoration: none; padding: 10px 0; }
-.brand b { font-weight: 700; }
+.brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; padding: 10px 0; }
+.brand .erde { width: 36px; height: 36px; flex: none; }
+.brand-text { display: grid; line-height: 1.2; }
+.brand-name { font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+.brand-sub { font-size: 14px; font-weight: 400; color: var(--mute); }
+@media (max-width: 480px) { .brand-name { font-size: 19px; } .brand-sub { font-size: 12.5px; } .brand .erde { width: 32px; height: 32px; } }
 .filter label[hidden], .fi-status:empty, .bezug[hidden], .filter-leiste[hidden], .fi-weg[hidden] { display: none; }
 /* Kontextleiste: gewählter Beruf oder Fach mit seinen Seiten */
 .kontext { background: var(--soft); border-top: 1px solid var(--line); }

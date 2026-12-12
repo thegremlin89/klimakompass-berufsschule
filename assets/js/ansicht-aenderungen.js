@@ -13,7 +13,7 @@ export async function aenderungenAnsicht(main) {
   const liste = a.eintraege.filter((e) => versionText(e.version));
   main.innerHTML = `<div class="wrap aenderungen">
     <h1>Änderungen</h1>
-    <p class="lead">Neue Funktionen und Inhalte des BNE-Kompasses. Aktuelle Version: ${esc(versionText(a.version))}.</p>
+    <p class="lead">Neue Funktionen und Inhalte. Aktuelle Version: ${esc(versionText(a.version))}.</p>
     ${liste.map((e) => `<section class="ae-eintrag">
       <h2><span class="ae-titel">${esc(e.titel)}</span> <span class="ae-version">${esc(versionText(e.version))}</span></h2>
       <ul class="punkte">${e.punkte.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>
