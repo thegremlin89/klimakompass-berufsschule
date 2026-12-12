@@ -63,7 +63,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 ## Sprache und Stil
 
 - Alle Texte auf Deutsch, sachlich und fachsprachlich für Lehrkräfte. Die Seite ist ein seriöses Nachschlagewerk.
-- Oberfläche ohne direkte Anrede (weder du noch Sie), unpersönlich formulieren („Einzelne Ideen lassen sich bei der Idee drucken“). Ausnahme: Datenschutzerklärung in der Sie-Form.
+- Oberfläche ohne direkte Anrede (weder du noch Sie), unpersönlich formulieren („Einzelne Ideen lassen sich bei der Idee drucken“). Ausnahmen in der Sie-Form: Datenschutzerklärung und der Einleitungssatz der Startseite (Wunsch von Simon, 12.12.2026).
 - **Titel von Unterrichtsideen und Bezügen** als sachliche Fachbegriffe oder Nominalgruppen („Leerlaufabschaltung in einer Steuerung“, „Blindleistungskompensation bewerten“). Keine Wortspiele, keine Umgangssprache, keine Fragen, keine Werbesprache („Die Anlage schläft mit“, „Lastspitzen kappen“, „Blindleistung kostet“ sind Beispiele, wie es nicht sein soll).
 - Keine unbelegten Wertungen oder Superlative („die wichtigste Technik“, „einer der größten Hebel“). Was nicht im Plan steht, vorsichtig und überprüfbar formulieren.
 - Keine Umgangssprache, auch nicht in Beschreibungen und Hinweisen: „berechnet“ statt „rechnet aus“, „erhält“ statt „bekommt“, „stellt dar“ statt „macht sichtbar“, „elektrische Energie“ statt „Strom“, wo es fachlich genauer ist.

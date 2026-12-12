@@ -1,7 +1,9 @@
-// Startseite: Berufsauswahl mit Suche und Filter nach Berufsfeld.
+// Startseite: Berufsauswahl mit Suche und Filter nach Berufsfeld. Die Suche findet
+// außerdem Lernfelder, Bezüge und Unterrichtsideen aller Berufe und Fächer (suche.js).
 import { verzeichnis, gemeinsam } from './daten.js';
 import { gemeinsamHtml } from './ansicht-beruf.js';
-import { esc } from './hilfen.js';
+import { esc, STUFE_INFO } from './hilfen.js';
+import { suchen, norm } from './suche.js';
 
 const zustand = { q: '', feld: '' };
 
@@ -11,7 +13,15 @@ const STATUS = {
   geplant: 'geplant'
 };
 
-const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ß/g, 'ss');
+const ZEIGEN = 20;
+
+function trefferHtml(liste, alle) {
+  const zeige = alle ? liste : liste.slice(0, ZEIGEN);
+  return zeige.map((e) => `<li><a href="${esc(e.href)}">
+      <span class="sx-art">${esc(e.art)}${e.stufe && STUFE_INFO[e.stufe] ? ` · ${esc(STUFE_INFO[e.stufe].name)}` : ''}</span>
+      <strong>${esc(e.titel)}</strong>
+      <span class="sx-ort">${esc(e.quelle)} · ${esc(e.ort)}</span></a></li>`).join('');
+}
 
 function karte(b, feldName) {
   const st = STATUS[b.status] || '';
@@ -35,15 +45,15 @@ export async function startAnsicht(main) {
   main.innerHTML = `<div class="wrap">
     <section class="hero">
       <h1>Nachhaltige Entwicklung im Lehrplan der Ausbildungsberufe</h1>
-      <p class="lead">Wo der Lehrplan ökologische, soziale und ökonomische Nachhaltigkeit anspricht, in welcher Reihenfolge und mit Ideen für den Unterricht. Für Lehrkräfte an bayerischen Berufsschulen. Erklärungen stehen in den <a href="#/faq">FAQ</a>.</p>
+      <p class="lead">Hier sehen Sie, wo der Lehrplan Ihres Berufs ökologische, soziale und ökonomische Nachhaltigkeit anspricht und in welcher Reihenfolge, und Sie finden Ideen für Ihren Unterricht. Für Lehrkräfte an bayerischen Berufsschulen. Antworten auf häufige Fragen stehen in den <a href="#/faq">FAQ</a>.</p>
     </section>
 
 
     <section aria-labelledby="h-wahl" class="wahl">
       <h2 id="h-wahl">Beruf wählen</h2>
       <div class="filter">
-        <label class="f-suche">Suche nach Beruf
-          <input type="search" id="q" autocomplete="off" placeholder="zum Beispiel Elektroniker" value="${esc(zustand.q)}">
+        <label class="f-suche">Suche nach Beruf oder Thema
+          <input type="search" id="q" autocomplete="off" placeholder="zum Beispiel Elektroniker oder Wärmepumpe" value="${esc(zustand.q)}" aria-describedby="q-hinw">
         </label>
         <label class="f-feld"${mitFeld ? '' : ' hidden'}>Berufsfeld
           <select id="feld">
@@ -52,9 +62,16 @@ export async function startAnsicht(main) {
           </select>
         </label>
       </div>
+      <p class="klein" id="q-hinw">Die Suche findet Berufe sowie Lernfelder, Bezüge im Lehrplan und Unterrichtsideen aller Berufe und Fächer.</p>
       <p class="treffer" id="treffer" aria-live="polite"></p>
       <ul class="bliste" id="bliste">${sichtbar.map((b) => karte(b, felder.get(b.berufsfeld) || '')).join('')}</ul>
-      <p class="leer" id="leer" hidden>Kein Beruf gefunden. Bisher ${erfasst === 1 ? 'ist ein Beruf' : `sind ${erfasst} Berufe`} erfasst, weitere folgen nach und nach.</p>
+      <p class="leer" id="leer" hidden>Kein Beruf mit diesem Namen. Bisher ${erfasst === 1 ? 'ist ein Beruf' : `sind ${erfasst} Berufe`} erfasst, weitere folgen nach und nach.</p>
+      <section class="suchtreffer" id="themen" aria-labelledby="h-themen" hidden>
+        <h3 id="h-themen">Treffer in Lehrplänen und Unterrichtsideen</h3>
+        <p class="treffer" id="themen-zahl" aria-live="polite"></p>
+        <ul class="sx-liste" id="themen-liste"></ul>
+        <button type="button" class="knopf" id="themen-alle" hidden>Alle Treffer anzeigen</button>
+      </section>
     </section>
 
     ${gemeinsamHtml(g)}
@@ -76,7 +93,49 @@ export async function startAnsicht(main) {
     main.querySelector('#leer').hidden = n > 0;
     main.querySelector('#treffer').textContent = nq || feld.value ? `${n} ${n === 1 ? 'Beruf' : 'Berufe'} gefunden` : '';
   };
+  // Themensuche: verzögert, damit nicht bei jedem Tastendruck gesucht wird.
+  const themen = main.querySelector('#themen');
+  const tListe = main.querySelector('#themen-liste');
+  const tZahl = main.querySelector('#themen-zahl');
+  const tAlle = main.querySelector('#themen-alle');
+  let letzte = [];
+  let lauf = 0;
+  let zeit = 0;
+  const themenSuchen = async () => {
+    const text = q.value.trim();
+    const nr = ++lauf;
+    if (norm(text).replace(/\s/g, '').length < 3) {
+      themen.hidden = true;
+      return;
+    }
+    try {
+      letzte = await suchen(text);
+    } catch {
+      letzte = [];
+    }
+    if (nr !== lauf) return;
+    themen.hidden = false;
+    tZahl.textContent = letzte.length ? `${letzte.length} Treffer${letzte.length > ZEIGEN ? `, die ersten ${ZEIGEN} angezeigt` : ''}` : 'Keine Treffer in Lehrplänen und Unterrichtsideen.';
+    tListe.innerHTML = trefferHtml(letzte, false);
+    tAlle.hidden = letzte.length <= ZEIGEN;
+    // Nur Themen gefunden, kein Beruf: Hinweis auf fehlende Berufe ausblenden.
+    const keinBeruf = [...main.querySelectorAll('#bliste > li')].every((li) => li.hidden);
+    if (keinBeruf && letzte.length) {
+      main.querySelector('#leer').hidden = true;
+      main.querySelector('#treffer').textContent = '';
+    }
+  };
+  tAlle.addEventListener('click', () => {
+    tListe.innerHTML = trefferHtml(letzte, true);
+    tZahl.textContent = `${letzte.length} Treffer`;
+    tAlle.hidden = true;
+  });
+  q.addEventListener('input', () => {
+    clearTimeout(zeit);
+    zeit = setTimeout(themenSuchen, 250);
+  });
   q.addEventListener('input', filtern);
   feld.addEventListener('change', filtern);
   filtern();
+  themenSuchen();
 }

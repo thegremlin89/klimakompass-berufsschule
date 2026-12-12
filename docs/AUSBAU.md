@@ -34,7 +34,7 @@ Gut übertragbar:
 1. Kern- und Ausbauideen (was jede Klasse erleben sollte, was bei Zeit dazukommt).
 2. Jahresplanung mit Verantwortlichen, Stand (geplant, erprobt, verankert), eigenen Einheiten der Fachschaft, Sichern und Laden als Datei, Teilen per Link.
 3. „Mein Beruf, meine Klassen“: einmal auswählen, dann zuerst die eigenen Ideen.
-4. Suche mit Vorschlägen beim Tippen über alle Berufe und Fächer.
+4. Suche mit Vorschlägen beim Tippen über alle Berufe und Fächer. **Umgesetzt 12.12.2026** (`assets/js/suche.js`): Das Suchfeld der Startseite findet Berufe sowie Lernfelder, Module, Bezüge und Unterrichtsideen; ein Treffer öffnet die Idee über `?ziel=` direkt.
 5. Fächerverbindungen mit Partnerstelle (bei uns: Lernfeld und Politik und Gesellschaft).
 6. Fachpfade bzw. Konzeptspirale (bei uns teilweise über „Baut auf“).
 7. Vom Lehrplan aus suchen (bei uns im Grunde über die Lernfeldseite vorhanden).

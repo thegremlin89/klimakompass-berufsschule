@@ -115,6 +115,16 @@ async function render() {
     window.scrollTo(0, 0);
     letzteRoute = schluessel;
   }
+  // Sprung zu einer Idee oder einem Bezug, zum Beispiel #/beruf/x/lf/5?ziel=idee-5-0-1 (aus der Suche).
+  const ziel = new URLSearchParams(location.hash.split('?')[1] || '').get('ziel');
+  if (ziel && r.ansicht !== 'start') {
+    const el = main.querySelector(`#${CSS.escape(ziel)}`);
+    if (el) {
+      if (el.tagName === 'DETAILS') el.open = true;
+      el.scrollIntoView({ block: 'start' });
+      el.classList.add('gesucht');
+    }
+  }
   // Sprung zu einem Abschnitt der Startseite, zum Beispiel #/?abschnitt=alle-berufe.
   const abschnitt = r.ansicht === 'start' && r.q.get('abschnitt');
   if (abschnitt) main.querySelector(`#${CSS.escape(abschnitt)}`)?.scrollIntoView({ block: 'start' });
