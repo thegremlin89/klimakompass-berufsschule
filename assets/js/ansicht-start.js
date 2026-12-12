@@ -52,9 +52,13 @@ export async function startAnsicht(main) {
     <section aria-labelledby="h-wahl" class="wahl">
       <h2 id="h-wahl">Beruf wählen</h2>
       <div class="filter">
-        <label class="f-suche">Suche nach Beruf oder Thema
-          <input type="search" id="q" autocomplete="off" placeholder="zum Beispiel Elektroniker oder Wärmepumpe" value="${esc(zustand.q)}" aria-describedby="q-hinw">
-        </label>
+        <div class="f-suche">
+          <label for="q">Suche nach Beruf oder Thema</label>
+          <span class="q-feld">
+            <input type="search" id="q" autocomplete="off" placeholder="zum Beispiel Elektroniker oder Wärmepumpe" value="${esc(zustand.q)}" aria-describedby="q-hinw">
+            <button type="button" class="q-weg" id="q-weg" title="Suche löschen" aria-label="Suche löschen"${zustand.q ? '' : ' hidden'}>×</button>
+          </span>
+        </div>
         <label class="f-feld"${mitFeld ? '' : ' hidden'}>Berufsfeld
           <select id="feld">
             <option value="">Alle Berufsfelder</option>
@@ -145,6 +149,17 @@ export async function startAnsicht(main) {
     zeit = setTimeout(themenSuchen, 250);
   });
   q.addEventListener('input', filtern);
+  // Suche löschen: Knopf im Feld oder Escape-Taste.
+  const weg = main.querySelector('#q-weg');
+  const knopfZeigen = () => { weg.hidden = !q.value; };
+  const loeschen = () => {
+    q.value = '';
+    q.dispatchEvent(new Event('input'));
+    q.focus();
+  };
+  q.addEventListener('input', knopfZeigen);
+  weg.addEventListener('click', loeschen);
+  q.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && q.value) { ev.preventDefault(); loeschen(); } });
   feld.addEventListener('change', filtern);
   filtern();
   themenSuchen();

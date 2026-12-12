@@ -3,6 +3,13 @@
   "version": "2026-12-12T23:17",
   "eintraege": [
     {
+      "version": "offen",
+      "titel": "Suche löschen",
+      "punkte": [
+        "Im Suchfeld auf der Startseite löscht ein Knopf mit × die Suche, ebenso die Escape-Taste."
+      ]
+    },
+    {
       "version": "2026-12-12T23:17",
       "titel": "Neue Berufe im Berufsfeld Wirtschaft und Verwaltung",
       "punkte": [
