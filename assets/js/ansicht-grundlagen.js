@@ -3,17 +3,7 @@
 // Inhalte und Quellen von Simon am 12.12.2026 freigegeben, Vorbild ist die Grundlagenseite des Klimakompasses Gymnasium.
 import { verzeichnis, gemeinsam, beruf, fach } from './daten.js';
 import { esc, druckeAnsicht } from './hilfen.js';
-import { GK, GK_GRUPPEN, ausgearbeitet } from './impuls.js';
-
-const ABSCHNITTE = [
-  ['ideen', 'Ausgearbeitete Unterrichtsideen'],
-  ['gestaltungskompetenz', 'Gestaltungskompetenz nach de Haan'],
-  ['unterricht', 'Guter Unterricht und BNE'],
-  ['fair', 'Fachlich sicher und fair unterrichten'],
-  ['angst', 'Über Nachhaltigkeit sprechen, ohne Angst zu machen'],
-  ['fehlvorstellungen', 'Häufige Fehlvorstellungen'],
-  ['quellen', 'Quellen']
-];
+import { GK, GK_GRUPPEN, ausgearbeitet, ideeDatei } from './impuls.js';
 
 const link = (url, text) => `<a href="${esc(url)}" rel="noopener">${esc(text)}</a>`;
 
@@ -50,22 +40,26 @@ const QUELLEN = [
   ]]
 ];
 
+const pdf = (i) => `<a class="klein" href="${esc(ideeDatei(i.titel))}" download>PDF</a>`;
+
 // Liste aller ausgearbeiteten Ideen (Berufe und allgemeinbildende Fächer) mit Link zur Fundstelle.
 async function ideenListe() {
   const zeilen = [];
+  const gesehen = new Set();
   const vz = await verzeichnis();
   for (const e of vz.berufe.filter((x) => x.datei)) {
     const d = await beruf(e.id);
     for (const lf of d?.beruf.lernfelder || [])
       for (const i of lf.ideen || [])
-        if (ausgearbeitet(i)) zeilen.push(`<li><a href="#/beruf/${esc(e.id)}/lf/${lf.nr}">${esc(i.titel)}</a> <span class="klein">${esc(d.beruf.name)}, Jgst. ${esc(lf.jgst)}, LF ${lf.nr}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span></li>`);
+        // Ideen der gemeinsamen Jgst. 10 nur einmal (beim ersten Beruf des Berufsfelds).
+        if (ausgearbeitet(i) && !gesehen.has(i.titel) && gesehen.add(i.titel)) zeilen.push(`<li><a href="#/beruf/${esc(e.id)}/lf/${lf.nr}">${esc(i.titel)}</a> <span class="klein">${esc(d.beruf.name)}, Jgst. ${esc(lf.jgst)}, LF ${lf.nr}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span> ${pdf(i)}</li>`);
   }
   const g = await gemeinsam();
   for (const a of (g.allgemeinbildung || []).filter((x) => x.id && x.datei)) {
     const f = await fach(a.id);
     for (const m of f?.module || [])
       for (const i of m.ideen || [])
-        if (ausgearbeitet(i)) zeilen.push(`<li><a href="#/fach/${esc(a.id)}/modul/${esc(m.nr)}">${esc(i.titel)}</a> <span class="klein">${esc(f.name)}, Modul ${esc(m.nr)}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span></li>`);
+        if (ausgearbeitet(i)) zeilen.push(`<li><a href="#/fach/${esc(a.id)}/modul/${esc(m.nr)}">${esc(i.titel)}</a> <span class="klein">${esc(f.name)}, Modul ${esc(m.nr)}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span> ${pdf(i)}</li>`);
   }
   return zeilen.length ? `<ul class="gl-ideen">${zeilen.join('')}</ul>` : '<p>Noch keine.</p>';
 }
@@ -74,22 +68,25 @@ export async function grundlagenAnsicht(main) {
   const gruppen = GK_GRUPPEN.map(([name, nrs]) => `<div class="gl-gruppe"><h3>${esc(name)}</h3><ol class="gl-gk">${nrs
     .map((n) => `<li><span class="im-gk-nr" aria-hidden="true">${n}</span><span>${esc(GK[n])}</span></li>`)
     .join('')}</ol></div>`).join('');
-  main.innerHTML = `<div class="wrap grundlagen">
+  main.innerHTML = `<div class="wrap faq grundlagen">
     <h1>Grundlagen</h1>
     <p class="lead">Worauf die ausgearbeiteten Unterrichtsideen beruhen und wie Themen nachhaltiger Entwicklung fachlich sicher und fair unterrichtet werden.</p>
-    <nav class="gl-inhalt noprint" aria-label="Inhalt dieser Seite"><ul>${ABSCHNITTE.map(([k, t]) => `<li><a href="#/grundlagen/${k}">${esc(t)}</a></li>`).join('')}</ul></nav>
     <p class="noprint"><button type="button" class="knopf" id="drucken">Seite drucken</button></p>
+    <div class="faq-liste">
 
-    <section id="gl-ideen" class="abschnitt">
-      <h2>Ausgearbeitete Unterrichtsideen</h2>
+    <details class="kasten" id="gl-ideen">
+      <summary><span class="sum-t">Ausgearbeitete Unterrichtsideen</span></summary>
+      <div class="faq-a">
       <p>Zu jedem Bezug im Lehrplan gibt es mindestens eine Unterrichtsidee. Einzelne Ideen sind zusätzlich als Stundenablauf ausgearbeitet und tragen das Etikett „mit Stundenablauf“. Sie enthalten Leitfrage, Lernziele, Erfolgskriterien in „Ich kann“-Form, einen Ablauf mit Zeiten und Sozialformen, einen Zwischencheck, Material, eine typische Fehlvorstellung, eine Aufgabenidee mit Erwartungshorizont und die geförderte Gestaltungskompetenz.</p>
       <p>Die Ausarbeitungen gehen über den Lehrplan hinaus und bringen Fachwissen ein. Sie sind Vorschläge, die an die eigene Klasse angepasst werden. Zahlen wie Preise oder Emissionsfaktoren sind Beispielwerte und vor dem Einsatz zu prüfen. Die Zeit ist Teil des Zeitrichtwerts des Lernfelds und kommt nicht hinzu.</p>
       <h3>Bisher ausgearbeitet</h3>
       <div id="gl-ideen-liste"><p class="klein">Wird geladen.</p></div>
-    </section>
+      </div>
+    </details>
 
-    <section id="gl-gestaltungskompetenz" class="abschnitt">
-      <h2>Gestaltungskompetenz nach de Haan</h2>
+    <details class="kasten" id="gl-gestaltungskompetenz">
+      <summary><span class="sum-t">Gestaltungskompetenz nach de Haan</span></summary>
+      <div class="faq-a">
       <p>Bildung für nachhaltige Entwicklung soll nicht nur Wissen vermitteln, sondern befähigen, nachhaltige Entwicklung mitzugestalten. Der Erziehungswissenschaftler Gerhard de Haan hat dafür den Begriff Gestaltungskompetenz geprägt. Er umfasst Wissen darüber, wie nachhaltige Entwicklung vorankommt und woran nicht nachhaltige Entwicklung zu erkennen ist, sowie die Werte und Fähigkeiten, die zu eigenem und gemeinsamem Handeln motivieren. Die Gestaltungskompetenz gliedert sich in zwölf Teilkompetenzen in drei Bereichen. Die Bezeichnungen folgen der BNE-Box der LMU München.</p>
       <div class="gl-gruppen">${gruppen}</div>
       <h3>Wie stark eine Teilkompetenz angesprochen wird</h3>
@@ -101,10 +98,12 @@ export async function grundlagenAnsicht(main) {
       </dl>
       <p>Eine Aufgabe zeigt nur, was sich in einer Antwort zeigt. „Überprüfbar“ gilt deshalb nur für Teilkompetenzen mit kognitivem Kern (1 bis 4, 8, 9, 12). Gemeinsam planen, an Entscheidungen teilhaben und selbstständig handeln (5, 6, 10) zeigen sich höchstens in einem Lernprodukt oder in der Beobachtung, andere motivieren sowie Empathie und Solidarität (7, 11) gelten höchstens als „gefördert“. Aus der Teilnahme an einer Aktivität wird kein gesicherter Kompetenzerwerb abgeleitet.</p>
       <p>Im handlungsorientierten Unterricht nach dem Lernfeldkonzept (Informieren, Planen, Entscheiden, Durchführen, Kontrollieren, Bewerten) bieten vor allem Planen, Entscheiden und Bewerten Gelegenheiten für die Gestaltungskompetenz.</p>
-    </section>
+      </div>
+    </details>
 
-    <section id="gl-unterricht" class="abschnitt">
-      <h2>Guter Unterricht und BNE</h2>
+    <details class="kasten" id="gl-unterricht">
+      <summary><span class="sum-t">Guter Unterricht und BNE</span></summary>
+      <div class="faq-a">
       <p>Methoden wie Planspiel, Projekt oder Zukunftswerkstatt sind zunächst die äußere Form des Unterrichts. Ob Lernende dabei etwas lernen, entscheidet sich an den Tiefenstrukturen. Die deutschsprachige Unterrichtsforschung fasst sie in drei Basisdimensionen der Unterrichtsqualität zusammen (Klieme u. a. 2001, Praetorius u. a. 2020).</p>
       <dl class="gl-stufen">
         <dt>Klassenführung</dt><dd>Klarer Ablauf, gut genutzte Lernzeit, eindeutige Arbeitsaufträge. In den Ideen: Phasen mit Zeiten und Sozialformen, vorbereitetes Material.</dd>
@@ -115,10 +114,12 @@ export async function grundlagenAnsicht(main) {
       <p>John Hattie (2009) hat in einer Synthese vieler Metaanalysen herausgearbeitet, was Lernen besonders fördert. Für die Praxis hilfreich ist die Kernbotschaft: Lernziele und Erfolgskriterien sind für die Lernenden sichtbar, und Lehrkräfte wie Lernende erhalten laufend Rückmeldung über den Lernstand. Deshalb nennen die ausgearbeiteten Ideen Erfolgskriterien in „Ich kann“-Form und einen Zwischencheck. Hatties Ranglisten von Effektstärken sind methodisch umstritten (Bergeron und Rivard 2017) und nicht als genaue Messwerte zu lesen. Als Orientierung für die Planung sind die Grundsätze dennoch nützlich.</p>
       <h3>Was die Forschung zur Wirksamkeit von BNE sagt</h3>
       <p>Eine schwedische Studie mit über 2.400 Schülerinnen und Schülern zeigt, dass BNE das Nachhaltigkeitsbewusstsein von Lernenden beeinflussen kann (Boeve-de Pauw u. a. 2015). Neuere Studien betonen, dass es auf den Unterricht in der einzelnen Klasse ankommt (Sass u. a. 2023). BNE wirkt also nicht durch das Thema allein, sondern durch die Qualität des Unterrichts.</p>
-    </section>
+      </div>
+    </details>
 
-    <section id="gl-fair" class="abschnitt">
-      <h2>Fachlich sicher und fair unterrichten</h2>
+    <details class="kasten" id="gl-fair">
+      <summary><span class="sum-t">Fachlich sicher und fair unterrichten</span></summary>
+      <div class="faq-a">
       <p>Für kontroverse Fragen gelten die Grundsätze des Beutelsbacher Konsenses (Wehling 1977):</p>
       <dl class="gl-stufen">
         <dt>Überwältigungsverbot</dt><dd>Lernende werden nicht im Sinne erwünschter Meinungen überrumpelt. Sie bilden sich ein eigenes Urteil.</dd>
@@ -134,10 +135,12 @@ export async function grundlagenAnsicht(main) {
       </ul>
       <h3>Besonderheiten der Berufsschule</h3>
       <p>Auszubildende stehen in einem Ausbildungsverhältnis. Ausbildungsbetrieb, Branche oder Beruf von Angehörigen werden im Unterricht nicht bloßgestellt, etwa in der Automobilindustrie, der Energiewirtschaft oder der Landwirtschaft. Beispiele aus dem eigenen Betrieb sind freiwillig und lassen sich anonymisieren. Fallbeispiele, die die Lehrkraft vorgibt, arbeiten mit erfundenen Betrieben. Sichtweisen von Betrieb, Beschäftigten, Kundschaft und Umwelt stehen gleichberechtigt nebeneinander, Zielkonflikte zwischen ihnen werden benannt.</p>
-    </section>
+      </div>
+    </details>
 
-    <section id="gl-angst" class="abschnitt">
-      <h2>Über Nachhaltigkeit sprechen, ohne Angst zu machen</h2>
+    <details class="kasten" id="gl-angst">
+      <summary><span class="sum-t">Über Nachhaltigkeit sprechen, ohne Angst zu machen</span></summary>
+      <div class="faq-a">
       <p>Viele junge Menschen machen sich große Sorgen um das Klima. In einer Befragung von 10.000 jungen Menschen zwischen 16 und 25 Jahren in zehn Ländern waren 59 Prozent sehr oder extrem besorgt, rund 45 Prozent gaben an, dass diese Gefühle ihren Alltag beeinträchtigen (Hickman u. a. 2021). Sorge ist eine verständliche Reaktion auf eine reale Bedrohung. Unterricht kann sie verstärken oder in Verständnis und Handlungsfähigkeit überführen.</p>
       <h3>Fünf Grundsätze</h3>
       <dl class="gl-stufen">
@@ -148,19 +151,25 @@ export async function grundlagenAnsicht(main) {
         <dt>Fair bleiben.</dt><dd>Nach dem Beutelsbacher Konsens werden Lernende nicht überwältigt, und niemand wird für den eigenen Betrieb, die Branche oder private Entscheidungen bloßgestellt.</dd>
       </dl>
       <p><b>Wenn es jemandem nicht gut geht:</b> aufmerksam bleiben, ein Gespräch unter vier Augen anbieten und bei anhaltender Belastung Beratungslehrkraft, Schulpsychologie oder, wo vorhanden, Schulsozialarbeit einbeziehen. Unterstützung bieten auch die Staatlichen Schulberatungsstellen in Bayern.</p>
-    </section>
+      </div>
+    </details>
 
-    <section id="gl-fehlvorstellungen" class="abschnitt">
-      <h2>Häufige Fehlvorstellungen</h2>
+    <details class="kasten" id="gl-fehlvorstellungen">
+      <summary><span class="sum-t">Häufige Fehlvorstellungen</span></summary>
+      <div class="faq-a">
       <p>Fehlvorstellungen sind oft gut begründete Alltagserfahrungen. Sie lassen sich nicht einfach durch die richtige Antwort ersetzen, sondern werden im Unterricht aufgegriffen, geprüft und geklärt. Die ausgearbeiteten Ideen nennen jeweils die Fehlvorstellungen, die zu ihrem Thema passen. Übergreifend begegnen häufig:</p>
       <dl class="im-fehl">${FEHL.map(([v, k]) => `<dt>„${esc(v)}“</dt><dd>${esc(k)}</dd>`).join('')}</dl>
-    </section>
+      </div>
+    </details>
 
-    <section id="gl-quellen" class="abschnitt">
-      <h2>Quellen</h2>
+    <details class="kasten" id="gl-quellen">
+      <summary><span class="sum-t">Quellen</span></summary>
+      <div class="faq-a">
       ${QUELLEN.map(([t, xs]) => `<h3>${esc(t)}</h3><ul class="gl-quellen">${xs.map((x) => `<li>${x}</li>`).join('')}</ul>`).join('')}
       <p class="klein">Grundlage der Lehrplanbezüge sind ausschließlich die Lehrpläne, Rahmenlehrpläne und Ausbildungsordnungen, die bei jedem Beruf unter „Quellen“ stehen.</p>
-    </section>
+      </div>
+    </details>
+    </div>
   </div>`;
   main.querySelector('#drucken').addEventListener('click', () => druckeAnsicht(main));
   // Liste nachladen, ohne das Springen zu einem Abschnitt zu verzögern.

@@ -6,7 +6,7 @@ import { nichtGefunden } from './ansicht-beruf.js';
 import { filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
 import { musterprompt, promptBox } from './prompt.js';
-import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden } from './impuls.js';
+import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden, pdfKnopf } from './impuls.js';
 
 const lfTitel = (b, nr) => b.lernfelder.find((x) => x.nr === nr)?.titel || '';
 const lfLink = (b, nr, zusatz = '') => `<a href="#/beruf/${esc(b.id)}/lf/${nr}">LF ${nr}${zusatz}</a>`;
@@ -37,7 +37,7 @@ function ideeHtml(b, lf, i, n) {
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `${lfLink(b, x)} <span class="klein">${esc(lfTitel(b, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
       ${promptBox(ideePrompt(b, lf, i))}
-      <p class="idee-akt noprint">${merkKnopf(merkSchluessel('beruf', b.id, lf.nr, lf.teil, i.titel))}<button type="button" class="knopf klein-k" data-druck="${esc(`${lf.nr}|${lf.teil || 0}|${n}`)}">Diese Idee drucken</button></p>
+      <p class="idee-akt noprint">${merkKnopf(merkSchluessel('beruf', b.id, lf.nr, lf.teil, i.titel))}<button type="button" class="knopf klein-k" data-druck="${esc(`${lf.nr}|${lf.teil || 0}|${n}`)}">Diese Idee drucken</button>${pdfKnopf(i)}</p>
     </div>
   </details>`;
 }
@@ -85,16 +85,16 @@ export function ideeBlatt(b, lf, i) {
   return `<article class="blatt${ausgearbeitet(i) ? ' lang' : ''}">
     <header class="bl-kopf">
       <p class="bl-marke">Nachhaltig unterrichten · Unterrichtsidee</p>
-      <p class="bl-beruf">${esc(b.name)}</p>
+      <p class="bl-beruf">${esc(b.grundstufe && lf.jgst === '10' ? `${b.grundstufe.titel.replace(/^Lehrplanrichtlinien /, '')} (gemeinsam für die Berufe des Berufsfelds)` : b.name)}</p>
       <p class="bl-lf">Lernfeld ${lf.nr}${lf.teil ? ` (Teil ${lf.teil})` : ''}: ${esc(lf.titel)}</p>
       <p class="bl-meta">${meta.map(esc).join(' · ')}</p>
     </header>
     <h1>${esc(i.titel)}</h1>
     ${leitfrage(i)}
-    <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i, { stunden: lf.stunden, druck: true })}</section>
     ${bezuegeIdee.length ? `<section><h2>Bezug zum Lehrplan</h2><ul class="bl-bezuege">${bezuegeIdee
       .map((x) => `<li><span class="bl-st">${esc(STUFE_INFO[x.stufe].name)}</span><span><b>${esc(x.thema)}:</b> ${x.zitat ? `„${esc(x.text)}“` : esc(x.text)} <span class="klein">(${esc(x.fundstelle || '')})</span></span></li>`)
       .join('')}</ul></section>` : ''}
+    <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i, { stunden: lf.stunden, druck: true })}</section>
     ${vorher.length ? `<section><h2>Baut auf</h2><ul class="bl-liste">${vorher.join('')}</ul></section>` : ''}
     ${i.sdg?.length ? `<section><h2>Nachhaltigkeitsziele (SDGs)</h2><p>${i.sdg.map((n) => `${n} ${esc(SDG[n])}`).join(' · ')}</p></section>` : ''}
     <section class="bl-notiz"><h2>Notizen</h2><div class="linien"></div></section>

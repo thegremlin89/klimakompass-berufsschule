@@ -34,6 +34,18 @@ export const gkGruppe = (nr) => GK_GRUPPEN.find(([, n]) => n.includes(Number(nr)
 const minuten = (a) => (Number.isFinite(a.min) ? `${a.min} min` : a.dauer || '');
 export const ausgearbeitet = (i) => Boolean(i.leitfrage && i.ablauf?.length);
 
+// PDF einer ausgearbeiteten Idee zum Herunterladen, erzeugt mit tools/ideen-pdf.cjs.
+// Der Dateiname ergibt sich aus dem Titel, damit neue Ideen ohne Änderung am Code eine PDF erhalten.
+export function ideeDatei(titel) {
+  const s = String(titel).toLowerCase()
+    .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return `unterrichtsideen/${s}.pdf`;
+}
+export const pdfKnopf = (i) =>
+  ausgearbeitet(i) ? `<a class="knopf klein-k" href="${esc(ideeDatei(i.titel))}" download>PDF herunterladen</a>` : '';
+
 const liste = (xs, cls = 'punkte') => `<ul class="${cls}">${xs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
 
 // Material: entweder Liste (ältere Form) oder { vorhanden, vorbereiten }.

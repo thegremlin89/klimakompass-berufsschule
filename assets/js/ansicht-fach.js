@@ -4,7 +4,7 @@ import { fach } from './daten.js';
 import { filterPanel, filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
 import { musterprompt, promptBox } from './prompt.js';
-import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden } from './impuls.js';
+import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden, pdfKnopf } from './impuls.js';
 import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
 
 const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
@@ -130,7 +130,7 @@ function ideeHtml(f, m, i, n) {
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `<a href="${modulLink(f, x)}">Modul ${esc(x)}</a> <span class="klein">${esc(modulTitel(f, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
       ${promptBox(ideePrompt(f, m, i))}
-      <p class="idee-akt noprint">${merkKnopf(merkSchluessel('fach', f.id, m.nr, 0, i.titel))}<button type="button" class="knopf klein-k" data-druck="${n}">Diese Idee drucken</button></p>
+      <p class="idee-akt noprint">${merkKnopf(merkSchluessel('fach', f.id, m.nr, 0, i.titel))}<button type="button" class="knopf klein-k" data-druck="${n}">Diese Idee drucken</button>${pdfKnopf(i)}</p>
     </div>
   </details>`;
 }
@@ -150,10 +150,10 @@ export function ideeBlatt(f, m, i) {
     </header>
     <h1>${esc(i.titel)}</h1>
     ${leitfrage(i)}
-    <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i, { stunden: m.stunden, druck: true })}</section>
     ${bz.length ? `<section><h2>Bezug zum Lehrplan</h2><ul class="bl-bezuege">${bz
       .map((x) => `<li><span class="bl-st">${esc(STUFE_INFO[x.stufe].name)}</span><span><b>${esc(x.thema)}:</b> ${x.zitat ? `„${esc(x.text)}“` : esc(x.text)} <span class="klein">(${esc(x.fundstelle || '')})</span></span></li>`)
       .join('')}</ul></section>` : ''}
+    <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i, { stunden: m.stunden, druck: true })}</section>
     ${vorher.length ? `<section><h2>Baut auf</h2><ul class="bl-liste">${vorher.join('')}</ul></section>` : ''}
     ${i.sdg?.length ? `<section><h2>Nachhaltigkeitsziele (SDGs)</h2><p>${i.sdg.map((n) => `${n} ${esc(SDG[n])}`).join(' · ')}</p></section>` : ''}
     <section class="bl-notiz"><h2>Notizen</h2><div class="linien"></div></section>

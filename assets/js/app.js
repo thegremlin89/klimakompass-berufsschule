@@ -120,7 +120,13 @@ async function render() {
   const abschnitt = r.ansicht === 'start' && r.q.get('abschnitt');
   if (abschnitt) main.querySelector(`#${CSS.escape(abschnitt)}`)?.scrollIntoView({ block: 'start' });
   // Abschnitt der Grundlagen, zum Beispiel #/grundlagen/gestaltungskompetenz.
-  if (r.ansicht === 'grundlagen' && r.abschnitt) main.querySelector(`#gl-${CSS.escape(r.abschnitt)}`)?.scrollIntoView({ block: 'start' });
+  if (r.ansicht === 'grundlagen' && r.abschnitt) {
+    const k = main.querySelector(`#gl-${CSS.escape(r.abschnitt)}`);
+    if (k) {
+      k.open = true;
+      k.scrollIntoView({ block: 'start' });
+    }
+  }
   const h1 = main.querySelector('h1');
   const teil = { beruf: 'Verlauf', planung: 'Jahresplanung', faq: 'FAQ', grundlagen: 'Grundlagen' }[r.ansicht];
   const fachName = r.fach && main.querySelector('.druck-beruf')?.textContent;

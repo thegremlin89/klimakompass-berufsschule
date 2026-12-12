@@ -297,10 +297,6 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .faq-liste { display: grid; gap: 12px; max-width: 900px; margin-top: 24px; }
 .faq-a { max-width: 70ch; }
 /* Grundlagen */
-.grundlagen p, .grundlagen dl, .grundlagen ul { max-width: 75ch; }
-.gl-inhalt ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.gl-inhalt a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
-.gl-inhalt a:hover, .gl-inhalt a:focus-visible { border-color: var(--ink); }
 .gl-gruppen { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px 28px; }
 .gl-gruppe h3 { margin-bottom: 6px; }
 .gl-gk { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
@@ -607,7 +603,8 @@ h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-l
   .bl-liste li { margin-bottom: 3px; }
   .blatt .ablauf li { grid-template-columns: 35mm 1fr; border-color: #ccc; }
   /* Ausgearbeitete Idee: darf über zwei Seiten gehen, Notizfeld fest am Ende. */
-  .blatt.lang { height: auto; display: block; font-size: 9.5pt; line-height: 1.35; }
+  .blatt.lang { height: auto; display: block; font-size: 9.5pt; line-height: 1.3; }
+  .blatt.lang .bl-fuss { margin-top: 6px; }
   .blatt.lang h1 { font-size: 17pt; margin: 6px 0 6px; }
   .blatt.lang h2 { font-size: 10pt; margin: 8px 0 2px; padding-top: 4px; }
   .blatt.lang h4 { margin: 6px 0 1px; }

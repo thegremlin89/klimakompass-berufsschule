@@ -8,6 +8,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const WURZEL = join(dirname(fileURLToPath(import.meta.url)), '..');
+const { ausgearbeitet, ideeDatei } = await import('../assets/js/impuls.js');
 const DATA = join(WURZEL, 'data');
 const STUFEN = ['explizit', 'direkt', 'indirekt'];
 const STATUS = ['fertig', 'in-arbeit', 'geplant'];
@@ -98,6 +99,8 @@ function textListe(i, f, ort) {
   liste(i, f, ort, false).forEach((z, k) => { if (!istText(z)) F(`${ort}.${f}[${k}]`, 'muss Text sein.'); });
 }
 function ausarbeitung(i, ort) {
+  if (ausgearbeitet(i) && !existsSync(join(WURZEL, ideeDatei(i.titel))))
+    W(ort, `PDF ${ideeDatei(i.titel)} fehlt. node tools/ideen-pdf.cjs ausführen.`);
   text(i, 'leitfrage', ort, false);
   text(i, 'ergebnis', ort, false);
   textListe(i, 'ziele', ort);
