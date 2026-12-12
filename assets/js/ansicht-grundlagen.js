@@ -1,4 +1,5 @@
-// Grundlagen: worauf die ausgearbeiteten Unterrichtsideen beruhen (Gestaltungskompetenz, Unterrichtsqualität,
+// Grundlagen: worauf die ausgearbeiteten Unterrichtsideen beruhen (Nachhaltigkeit und BNE, Fußabdruck und Handabdruck,
+// Gestaltungskompetenz, Unterrichtsqualität,
 // Beutelsbacher Konsens, Sprechen über Nachhaltigkeit ohne Angst, typische Fehlvorstellungen) und Quellen.
 // Inhalte und Quellen von Simon am 12.12.2026 freigegeben, Vorbild ist die Grundlagenseite des Klimakompasses Gymnasium.
 import { verzeichnis, gemeinsam, beruf, fach } from './daten.js';
@@ -15,12 +16,17 @@ const FEHL = [
   ['Nachhaltigkeit kostet den Betrieb nur Geld.',
     'Eine Betrachtung über die Nutzungsdauer (Lebenszykluskosten) zeigt oft, dass höhere Anschaffungskosten durch niedrigere Betriebskosten ausgeglichen werden. Es gibt aber auch echte Zielkonflikte. Sie werden im Unterricht offen benannt und nicht übergangen.'],
   ['Allein lässt sich ohnehin nichts bewirken.',
-    'Fachkräfte treffen oder beeinflussen im Beruf Entscheidungen mit langer Wirkung: bei Auswahl, Planung, Installation, Wartung und in der Beratung von Kundinnen und Kunden. Persönliches Verhalten und betriebliche oder gesellschaftliche Entscheidungen gehören zusammen.'],
+    'Fachkräfte treffen oder beeinflussen im Beruf Entscheidungen mit langer Wirkung: bei Auswahl, Planung, Installation, Wartung und in der Beratung von Kundinnen und Kunden. Persönliches Verhalten und betriebliche oder gesellschaftliche Entscheidungen gehören zusammen. Der Blick auf den Handabdruck macht diese Wirkung sichtbar.'],
   ['Wenn ein Gerät aus ist, nimmt es keine Leistung auf.',
     'Viele Geräte nehmen im Bereitschaftsbetrieb weiter Leistung auf. Erst die Trennung vom Netz beendet die Aufnahme. Die Idee „Leistungsaufnahme von Geräten messen“ (Jgst. 10, LF 1) macht das messbar.']
 ];
 
 const QUELLEN = [
+  ['Nachhaltigkeit, BNE und Handabdruck', [
+    'Hauff, V. (Hrsg.) (1987): Unsere gemeinsame Zukunft. Der Brundtland-Bericht der Weltkommission für Umwelt und Entwicklung. Greven: Eggenkamp.',
+    'Vare, P.; Scott, W. (2007): Learning for a Change. Exploring the Relationship Between Education and Sustainable Development. Journal of Education for Sustainable Development 1(2), 191 bis 198.',
+    'Germanwatch e. V.: Handabdruck. Ansatz und Materialien zum Handabdruck für nachhaltige Entwicklung (der Ansatz geht auf das Centre for Environment Education in Indien zurück).'
+  ]],
   ['Gestaltungskompetenz', [
     `de Haan, G.: Die zwölf Teilkompetenzen der Gestaltungskompetenz. ${link('https://www.globaleslernen.de/sites/default/files/files/link-elements/die_zwoelf_kompetenzen_der_bne_de_haan.pdf', 'globaleslernen.de (PDF)')}.`,
     `LMU München: BNE-Box, BNE-Kompetenzen. ${link('https://www.bne-box.lehrerbildung-at-lmu.mzl.lmu.de/bne-kompetenzen/', 'bne-box.lehrerbildung-at-lmu.mzl.lmu.de')} (Bezeichnungen und Gruppen der Teilkompetenzen).`
@@ -83,10 +89,39 @@ export async function grundlagenAnsicht(main) {
     <details class="kasten" id="gl-ideen">
       <summary><span class="sum-t">Ausgearbeitete Unterrichtsideen</span></summary>
       <div class="faq-a">
-      <p>Zu jedem Bezug im Lehrplan gibt es mindestens eine Unterrichtsidee. Die Ideen sind als Stundenablauf ausgearbeitet und tragen das Etikett „mit Stundenablauf“. Sie enthalten Leitfrage, Lernziele, Erfolgskriterien in „Ich kann“-Form, einen Ablauf mit Zeiten und Sozialformen, einen Zwischencheck, Material, eine typische Fehlvorstellung, eine Aufgabenidee mit Erwartungshorizont und die geförderte Gestaltungskompetenz.</p>
+      <p>Zu jedem Bezug im Lehrplan gibt es mindestens eine Unterrichtsidee. Die Ideen sind als Stundenablauf ausgearbeitet und tragen das Etikett „mit Stundenablauf“. Sie enthalten Leitfrage, Lernziele, Erfolgskriterien in „Ich kann“-Form, einen Ablauf mit Zeiten und Sozialformen, einen Zwischencheck, Material, eine typische Fehlvorstellung, eine Aufgabenidee mit Erwartungshorizont und die geförderte Gestaltungskompetenz. Wo es passt, endet eine Idee mit einem Schritt, der über den Unterricht hinaus wirkt (Wirkung, Handabdruck).</p>
       <p>Die Ausarbeitungen gehen über den Lehrplan hinaus und bringen Fachwissen ein. Sie sind Vorschläge, die an die eigene Klasse angepasst werden. Zahlen wie Preise oder Emissionsfaktoren sind Beispielwerte und vor dem Einsatz zu prüfen. Die Zeit ist Teil des Zeitrichtwerts des Lernfelds und kommt nicht hinzu.</p>
       <h3>Bisher ausgearbeitet</h3>
       <div id="gl-ideen-liste"><p class="klein">Wird geladen.</p></div>
+      </div>
+    </details>
+
+    <details class="kasten" id="gl-handabdruck">
+      <summary><span class="sum-t">Nachhaltigkeit, BNE und Handabdruck</span></summary>
+      <div class="faq-a">
+      <p><b>Nachhaltigkeit</b> beschreibt ein Ziel: die Bedürfnisse der heutigen Generation decken, ohne die Möglichkeiten künftiger Generationen zu gefährden (Brundtland-Bericht 1987). Sie hat eine ökologische, eine soziale und eine ökonomische Dimension. Die Lehrplanbezüge auf dieser Seite zeigen, wo solche Themen im Plan stehen.</p>
+      <p><b>Bildung für nachhaltige Entwicklung</b> beschreibt einen Bildungsprozess. Lernende übernehmen nicht ein vorgegebenes Verhalten, sondern verstehen Zusammenhänge, wägen Zielkonflikte ab und entscheiden und handeln begründet selbst. De Haan nennt das Gestaltungskompetenz. Das Wort Entwicklung zeigt: Das Ziel steht nicht ein für alle Mal fest, es wird immer wieder neu ausgehandelt. Der Lehrplan liefert das Thema, die Bildung geschieht im Unterricht.</p>
+      <dl class="gl-stufen">
+        <dt>Verhalten lenken</dt><dd>Der Unterricht vermittelt, was richtig ist, und zielt auf erwünschtes Verhalten, zum Beispiel Energie sparen oder Abfall trennen. Das ist bei gesichertem Wissen sinnvoll, wirkt aber schnell belehrend.</dd>
+        <dt>Urteilsfähigkeit stärken</dt><dd>Der Unterricht befähigt, selbst zu prüfen, abzuwägen und zu entscheiden, auch wenn das Ergebnis anders ausfällt als erwartet. Guter Unterricht verbindet beides (Vare und Scott 2007).</dd>
+      </dl>
+      <h3>Fußabdruck und Handabdruck</h3>
+      <dl class="gl-stufen">
+        <dt>Fußabdruck</dt><dd>Wie stark belastet das eigene Handeln Umwelt und Mitmenschen? Der Fußabdruck zeigt, wo Wirkung entsteht. Allein betrachtet führt er leicht zu Verzicht, schlechtem Gewissen und dem Gefühl, gegen große Probleme nichts ausrichten zu können.</dd>
+        <dt>Handabdruck</dt><dd>Was bewirkt das eigene Handeln positiv, vor allem wenn es Bedingungen verändert, die das Handeln vieler prägen? Der Handabdruck baut auf der Analyse des Fußabdrucks auf und richtet den Blick auf Gestaltung (Germanwatch).</dd>
+      </dl>
+      <p>Auszubildende haben im Beruf einen Handabdruck, der über das Private hinausgeht: Sie wählen Betriebsmittel aus, beraten Kundschaft, bringen Verbesserungsvorschläge ein, wirken in der Jugend- und Auszubildendenvertretung mit und gestalten die eigene Schule. Eine gut begründete Empfehlung an eine Kundin kann mehr bewirken als viele kleine Verzichte.</p>
+      <h3>Selbstwirksamkeit in den Unterrichtsideen</h3>
+      <p>Selbstwirksamkeit entsteht, wenn Lernende erleben, dass ihr Handeln etwas bewirkt. Die Unterrichtsideen greifen das so auf:</p>
+      <ul class="punkte">
+        <li><b>Eigener Fall, wo es passt:</b> Klassenraum, Schulwerkstatt, Gemeinde oder, freiwillig, der Ausbildungsbetrieb. Ein vorbereiteter Musterfall steht immer zur Verfügung.</li>
+        <li><b>Echter Adressat:</b> Das Ergebnis geht an jemanden, der darüber entscheidet, etwa Schulleitung, Hausmeister, Systembetreuung oder Gemeinde, oder die Klasse setzt selbst etwas um.</li>
+        <li><b>Offenes Ergebnis:</b> Die Klasse entscheidet selbst, was sie empfiehlt. Auch „lohnt sich nicht“ ist eine gute, begründete Antwort (Beutelsbacher Konsens).</li>
+        <li><b>Rückmeldung aufgreifen:</b> Die Antwort wird später besprochen, auch eine Ablehnung. Dann wird geklärt, wer entscheidet und warum.</li>
+        <li><b>Betriebe als Partner:</b> Beispiele aus dem Betrieb sind freiwillig, Vorschläge an Ausbildende sind ein Angebot und kein Auftrag. Die Schule bewertet Betriebe nicht.</li>
+        <li><b>Nur wo es Sinn ergibt:</b> Beim Prüfen von Schutzmaßnahmen oder beim Aufbau von Grundlagenwissen bleibt es bei einer klaren Leitfrage.</li>
+      </ul>
+      <p>Ideen mit einem solchen Schritt nennen unter „Wirkung (Handabdruck)“, an wen sich das Ergebnis richtet und was geschieht.</p>
       </div>
     </details>
 

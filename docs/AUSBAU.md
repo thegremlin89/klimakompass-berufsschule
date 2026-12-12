@@ -64,3 +64,7 @@ Eher später: fächerverbindende Jahrgangsmodule, schulweite Projekttage, Invent
 ## Nächste Schritte
 
 Alle 57 Ideen (22 Elektroniker/-in für Betriebstechnik einschließlich Jgst. 10, 27 Politik und Gesellschaft, dazu die drei Pilotideen) sind ausgearbeitet, je mit PDF. Offen: Rückmeldung von Simon und Erprobung im Unterricht. Ausblick aus dem Vergleich oben: Übersicht der Gestaltungskompetenz je Beruf, Begriffe kurz erklärt.
+
+## Handabdruck (12.12.2026)
+
+Simon wünscht, dass die Lernenden Selbstwirksamkeit erfahren (Handabdruck statt nur Fußabdruck), ohne dass die Schule mit erhobenem Zeigefinger gegenüber den Betrieben auftritt. Umgesetzt: Abschnitt „Nachhaltigkeit, BNE und Handabdruck“ auf der Grundlagenseite, optionales Feld `wirkung` (Darstellung in `assets/js/impuls.js`, Prüfung in `tools/pruefen.mjs`), positiv formulierte Leitfragen und ein Schritt „Wirkung“ bei den Ideen, wo er Sinn ergibt.

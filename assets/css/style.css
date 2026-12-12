@@ -367,6 +367,9 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .im-leit { font-size: 18px; font-weight: 600; color: var(--ink); margin: 4px 0 10px; padding-left: 12px; border-left: 4px solid var(--ink); }
 .im-zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
 @media screen and (max-width: 720px) { .im-zwei { grid-template-columns: 1fr; } }
+.im-wirkung { border-left: 3px solid var(--ex); padding: 2px 0 2px 12px; margin: 12px 0 8px; }
+.im-wirkung h4 { margin-top: 0; }
+.im-wirkung p { margin: 4px 0; }
 .im-ek li::marker { content: "☐  "; }
 .im-ablauf { list-style: none; padding: 0; margin: 4px 0 6px; }
 .im-ablauf li { display: grid; grid-template-columns: minmax(120px, 170px) 1fr; gap: 14px; padding: 10px 0; border-top: 1px solid var(--line); }

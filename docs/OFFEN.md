@@ -75,3 +75,9 @@ Geprüft gegen `quellen/elektroniker-betriebstechnik_lpr-bayern-2018.txt` und de
 
 - [ ] **Standardberufsbildposition „Umweltschutz und Nachhaltigkeit“:** Wortlaut der sechs Lernziele gegen die BIBB-Empfehlung prüfen (`geprueft: false`).
 - [ ] **Allgemeinbildende Fächer:** Lehrpläne für Politik und Gesellschaft, Deutsch, Religionslehre, Ethik und Sport an der Berufsschule liefern.
+
+## Handabdruck und Selbstwirksamkeit (12.12.2026)
+
+- [ ] **Quellen auf der Grundlagenseite prüfen:** Germanwatch (Handabdruck) steht ohne Link, weil die Adresse von hier aus nicht erreichbar war. Bitte die passende Seite oder Broschüre nennen. Vare und Scott (2007) und der Brundtland-Bericht (Hauff 1987) sind aus eigenem Fachwissen zitiert.
+- [ ] **Überarbeitete Ideen ansehen:** 14 Ideen haben jetzt das Feld „Wirkung (Handabdruck)“, viele weitere eine neue Leitfrage. Ohne Wirkung bleiben bewusst Ideen zu Sicherheit (Schutzmaßnahmen, Sicherheitsfunktionen) und zu Grundlagenwissen. Passt die Auswahl?
+- [ ] **Betriebe:** Beispiele aus dem Betrieb sind überall freiwillig, Vorschläge an Ausbildende ein Angebot. Ist das zurückhaltend genug, oder soll der Betrieb an manchen Stellen ganz herausbleiben?

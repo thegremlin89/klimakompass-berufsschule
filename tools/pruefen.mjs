@@ -134,6 +134,13 @@ function ausarbeitung(i, ort) {
     text(f, 'vorstellung', `${ort}.fehlvorstellungen[${k}]`);
     text(f, 'klaerung', `${ort}.fehlvorstellungen[${k}]`);
   });
+  if (i.wirkung !== undefined) {
+    if (!i.wirkung || typeof i.wirkung !== 'object' || Array.isArray(i.wirkung)) F(ort, '"wirkung" muss {an, text} sein.');
+    else {
+      text(i.wirkung, 'text', `${ort}.wirkung`);
+      text(i.wirkung, 'an', `${ort}.wirkung`, false);
+    }
+  }
   if (i.aufgabe !== undefined) {
     text(i.aufgabe, 'text', `${ort}.aufgabe`);
     text(i.aufgabe, 'erwartung', `${ort}.aufgabe`, false);

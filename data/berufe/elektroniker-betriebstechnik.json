@@ -354,7 +354,7 @@
             "Energieversorgung ökologisch bewerten",
             "Umweltverträglichkeit"
           ],
-          "leitfrage": "Wie viel CO₂ verursacht der Betrieb einer Maschine im Ausbildungsbetrieb, und wovon hängt das ab?",
+          "leitfrage": "Wovon hängt ab, wie viel CO₂ der Betrieb einer Maschine verursacht, und wo lässt es sich senken?",
           "ziele": [
             "Die Lernenden vergleichen Arten der Elektroenergieerzeugung nach funktionalen (Verfügbarkeit, Regelbarkeit), ökonomischen (Kosten) und ökologischen (Emissionen, Flächen, Rohstoffe) Aspekten.",
             "Die Lernenden erklären den Emissionsfaktor des Strommix als durchschnittliche CO₂-Emission je Kilowattstunde.",
@@ -680,7 +680,7 @@
             "Instandsetzung und Ressourcenschonung",
             "Umweltschutz bei Instandsetzung"
           ],
-          "leitfrage": "Instandsetzen oder austauschen: Was ist für Betrieb und Umwelt die bessere Entscheidung?",
+          "leitfrage": "Wann ist Instandsetzen für Betrieb und Umwelt die bessere Entscheidung, und wann der Austausch?",
           "ziele": [
             "Die Lernenden vergleichen Instandsetzung und Austausch einer defekten Baugruppe nach Kosten, Ausfallzeit und Materialaufwand.",
             "Die Lernenden benennen die Bauteile und Stoffe, die bei einem Austausch entsorgt würden, und die dabei geltenden Regeln.",
@@ -702,7 +702,7 @@
               "phase": "Erarbeitung",
               "min": 45,
               "sozialform": "Gruppenarbeit",
-              "text": "Die Gruppen stellen für beide Lösungen Arbeitszeit, Material- und Gerätekosten, Ausfallzeit der Maschine, Gewährleistung und Materialaufwand gegenüber. Sie listen auf, was beim Austausch entsorgt wird (Leiterplatte, Gehäuse, Bauteile) und welche Entsorgungswege gelten (Elektro- und Elektronikaltgeräte, betriebliche Regelungen)."
+              "text": "Die Gruppen stellen für beide Lösungen Arbeitszeit, Material- und Gerätekosten, Ausfallzeit der Maschine, Gewährleistung und Materialaufwand gegenüber. Sie listen auf, was beim Austausch entsorgt wird (Leiterplatte, Gehäuse, Bauteile) und welche Entsorgungswege gelten (Elektro- und Elektronikaltgeräte, betriebliche Regelungen). Statt des Fallbeispiels kann eine Gruppe einen Reparaturfall bearbeiten, den Lernende freiwillig aus dem Betrieb mitbringen."
             },
             {
               "phase": "Sicherung",
@@ -836,7 +836,11 @@
               "stufe": "thematisiert",
               "lern": "Verantwortung für die Sicherheit anderer Beschäftigter, die das Gerät nutzen."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "Schule, über die Lehrkraft",
+            "text": "Die Liste der Mängel geht über die Lehrkraft an die Schule, damit die Geräte instand gesetzt oder ersetzt werden. Die Prüfung im Unterricht ersetzt nicht die vorgeschriebene Prüfung, die eine befähigte Person verantwortet."
+          }
         }
       ]
     },
@@ -877,7 +881,7 @@
           "zu": [
             "Energiesparfunktionen in Steuerungen"
           ],
-          "leitfrage": "Wie lässt sich ein Förderband so programmieren, dass es im Leerlauf selbstständig abschaltet, und was bringt das?",
+          "leitfrage": "Wie programmiert die Klasse ein Förderband so, dass es im Leerlauf selbstständig abschaltet, und was bewirkt das?",
           "ziele": [
             "Die Lernenden formulieren eine zusätzliche Kundenanforderung als eindeutige Schaltbedingung mit Zeitfunktion.",
             "Die Lernenden ergänzen ein bestehendes Steuerungsprogramm um eine Leerlaufabschaltung, testen und dokumentieren sie.",
@@ -917,7 +921,7 @@
               "phase": "Sicherung",
               "min": 25,
               "sozialform": "Plenum",
-              "text": "Zwei Paare stellen Programm und Rechnung vor. Die Klasse diskutiert, welche Gesichtspunkte gegen eine Abschaltung sprechen können (Anlaufverschleiß, Taktzeit, Sicherheit beim Wiederanlauf)."
+              "text": "Zwei Paare stellen Programm und Rechnung vor. Die Klasse diskutiert, welche Gesichtspunkte gegen eine Abschaltung sprechen können (Anlaufverschleiß, Taktzeit, Sicherheit beim Wiederanlauf). Abschluss: An welchen Anlagen aus dem Berufsalltag wäre eine solche Funktion denkbar? Wer eine Anlage kennt, kann die Idee freiwillig mit den Ausbildenden besprechen."
             }
           ],
           "zwischencheck": {
@@ -1009,7 +1013,7 @@
       "ideen": [
         {
           "titel": "Lebenszykluskosten eines Motors",
-          "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffungskosten gegen Energiekosten und CO₂-Emissionen. Die Klasse ermittelt, welchen Anteil Anschaffung und Energiekosten an den Gesamtkosten haben.",
+          "beschreibung": "Zwei Motoren mit unterschiedlichem Wirkungsgrad werden über zehn Betriebsjahre verglichen: Anschaffungskosten gegen Energiekosten und CO₂-Emissionen. Wer möchte, rechnet mit einem Antrieb aus dem eigenen Ausbildungsbetrieb. Am Ende steht eine Kurzbewertung im Format eines betrieblichen Verbesserungsvorschlags, deren Ergebnis offen ist.",
           "dauer": "3 UE",
           "baut_auf": [
             5
@@ -1022,7 +1026,7 @@
           "zu": [
             "Antriebe ökologisch auswählen"
           ],
-          "leitfrage": "Welcher Motor ist über die Nutzungsdauer wirtschaftlicher und klimafreundlicher, der günstigere oder der effizientere?",
+          "leitfrage": "Welcher Motor ist über die Nutzungsdauer die bessere Wahl, und wie lässt sich das einem Betrieb nachvollziehbar darstellen?",
           "ziele": [
             "Die Lernenden ordnen Motoren nach den Effizienzklassen IE1 bis IE4 (IEC 60034-30-1) ein und kennen die Mindestanforderungen der EU-Ökodesign-Verordnung für Elektromotoren in Grundzügen.",
             "Die Lernenden berechnen aus Wirkungsgrad, Bemessungsleistung und Betriebsstunden die aufgenommene Leistung, den Energiebedarf und die Energiekosten pro Jahr.",
@@ -1039,7 +1043,7 @@
               "phase": "Einstieg",
               "min": 10,
               "sozialform": "Plenum",
-              "text": "Kundenanfrage als Lernsituation: Ein Betrieb ersetzt den Antrieb einer Pumpe (11 kW) und erhält zwei Angebote, einen günstigeren Motor und einen teureren mit höherem Wirkungsgrad. Die Lernenden geben eine spontane Empfehlung ab, die an der Tafel festgehalten wird."
+              "text": "Kundenanfrage als Lernsituation: Ein Betrieb ersetzt den Antrieb einer Pumpe (11 kW) und erhält zwei Angebote, einen günstigeren Motor und einen teureren mit höherem Wirkungsgrad. Die Lernenden geben eine spontane Empfehlung ab, die an der Tafel festgehalten wird. Lernende, die freiwillig Daten eines Antriebs aus dem Ausbildungsbetrieb mitgebracht haben (Typenschild und Laufzeit, nach Rücksprache mit den Ausbildenden, ohne Firmennamen), stellen ihn kurz vor und rechnen ab der Erarbeitung mit ihrem Antrieb. Alle anderen rechnen mit dem Musterfall."
             },
             {
               "phase": "Information",
@@ -1060,10 +1064,10 @@
               "text": "Die Gruppen variieren die Betriebsstunden (500, 2000 und 6000 Stunden pro Jahr) und ermitteln, wie sich die Amortisationszeit ändert. Mit einem Emissionsfaktor für den Strommix, den die Lehrkraft aus einer aktuellen Veröffentlichung des Umweltbundesamts vorgibt, berechnen sie die vermiedenen CO₂-Emissionen über zehn Jahre. Vertiefung für schnelle Gruppen: Wann bringt eine Drehzahlregelung mit Frequenzumrichter mehr als ein effizienterer Motor?"
             },
             {
-              "phase": "Sicherung",
+              "phase": "Empfehlung",
               "min": 35,
               "sozialform": "Partnerarbeit",
-              "text": "Die Paare verfassen eine kurze Kundenempfehlung (Entscheidung, Kosten, Amortisation, CO₂, Bedingungen). Zwei Empfehlungen werden vorgestellt und mit der spontanen Empfehlung aus dem Einstieg verglichen. Abschluss: Unter welchen Bedingungen ist der günstigere Motor vertretbar, und welche Zielkonflikte bestehen zwischen Anschaffungsbudget und Betriebskosten?"
+              "text": "Die Paare verfassen eine Kurzbewertung im Format eines betrieblichen Verbesserungsvorschlags: Ist-Zustand, Vorschlag, Kosten, Amortisation, CO₂, Bedingungen. Bei kurzer Laufzeit darf das Ergebnis auch lauten, dass sich ein Austausch erst beim nächsten Defekt lohnt. Partner prüfen gegenseitig Rechnung und Argumente. Zwei Bewertungen werden vorgestellt und mit der spontanen Empfehlung aus dem Einstieg verglichen. Ob jemand die Bewertung im Betrieb als Anregung einbringt, entscheidet jede Person selbst."
             }
           ],
           "zwischencheck": {
@@ -1071,7 +1075,7 @@
             "text": "Nach der ersten Rechnung kurze Abfrage: Welche Leistung ist größer, die aufgenommene oder die abgegebene? Um wie viel kW unterscheiden sich die beiden Motoren bei der aufgenommenen Leistung?",
             "dann": "Wird mit der Bemessungsleistung als aufgenommener Leistung gerechnet, an der Tafel das Leistungsflussbild mit Verlusten skizzieren und P_auf = P_ab / η gemeinsam herleiten."
           },
-          "ergebnis": "Kostenvergleich über zehn Jahre und eine schriftliche Kundenempfehlung.",
+          "ergebnis": "Kostenvergleich über zehn Jahre und eine Kurzbewertung im Format eines Verbesserungsvorschlags.",
           "material": {
             "vorhanden": [
               "Tabellenbuch",
@@ -1105,11 +1109,15 @@
               "lern": "Die Lernenden berechnen die Kostenentwicklung über die Nutzungsdauer und beurteilen, wie Betriebsstunden und Wirkungsgrad die Entscheidung verändern. Überprüfbar über die Aufgabe."
             },
             {
-              "nr": 8,
+              "nr": 7,
               "stufe": "gefoerdert",
-              "lern": "Die Lernenden wägen Anschaffungsbudget, Betriebskosten und CO₂-Emissionen gegeneinander ab und benennen Bedingungen, unter denen eine andere Entscheidung vertretbar ist."
+              "lern": "Die Lernenden formulieren einen Vorschlag so, dass er Entscheidende im Betrieb überzeugen kann, und benennen dabei ehrlich die Bedingungen, unter denen er sich nicht lohnt."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "freiwillig: Ausbildende, betriebliches Vorschlagswesen",
+            "text": "Wer mit einem Antrieb aus dem eigenen Betrieb gerechnet hat, kann die Kurzbewertung dort als Anregung einbringen. Einige Wochen später tauschen sich die Lernenden kurz über Rückmeldungen aus."
+          }
         },
         {
           "titel": "Drosselung und Drehzahlsteuerung im Vergleich",
@@ -1220,7 +1228,7 @@
           "zu": [
             "Umweltschutz bei Antrieben"
           ],
-          "leitfrage": "Welche Regeln zum Umweltschutz gelten bei Errichtung und Betrieb eines Antriebs, und wie lassen sie sich bei der Montage sicher einhalten?",
+          "leitfrage": "Mit welcher Checkliste gelingt der Umweltschutz bei Errichtung und Betrieb eines Antriebs zuverlässig?",
           "ziele": [
             "Die Lernenden entnehmen Herstellerunterlagen und betrieblichen Anweisungen Vorgaben zum Umweltschutz bei Errichtung und Betrieb eines Antriebs.",
             "Die Lernenden ordnen die Vorgaben den Arbeitsschritten Anlieferung, Montage, Inbetriebnahme, Betrieb und Demontage zu.",
@@ -1248,7 +1256,7 @@
               "phase": "Sicherung",
               "min": 35,
               "sozialform": "Plenum",
-              "text": "Die Gruppen führen ihre Ergebnisse zu einer gemeinsamen Checkliste zusammen (Arbeitsschritt, Vorgabe, erledigt). Die Klasse prüft die Checkliste am Einstiegsfoto auf Vollständigkeit und Verständlichkeit."
+              "text": "Die Gruppen führen ihre Ergebnisse zu einer gemeinsamen Checkliste zusammen (Arbeitsschritt, Vorgabe, erledigt). Die Klasse prüft die Checkliste am Einstiegsfoto auf Vollständigkeit und Verständlichkeit. Sie wird in der Schulwerkstatt für künftige Montagen genutzt. Wer möchte, nimmt sie als Arbeitshilfe in den Betrieb mit."
             }
           ],
           "zwischencheck": {
@@ -1289,7 +1297,11 @@
               "stufe": "ueberpruefbar",
               "lern": "Die Lernenden kennen Entsorgungswege und Umweltvorgaben bei der Montage. Überprüfbar über die Aufgabe."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "Schulwerkstatt, freiwillig Ausbildungsbetrieb",
+            "text": "Die Checkliste wird bei den nächsten Montagen im fachpraktischen Unterricht eingesetzt und nach der ersten Nutzung von der Klasse verbessert."
+          }
         }
       ]
     },
@@ -1341,7 +1353,7 @@
       "ideen": [
         {
           "titel": "Beleuchtung im Klassenraum messen und bewerten",
-          "beschreibung": "Die Klasse misst Beleuchtungsstärke und Leistungsaufnahme der vorhandenen Beleuchtung, vergleicht mit einer LED-Lösung mit Präsenzmelder und bewertet nach den drei Kriterien des Lehrplans (Durchführbarkeit, Wirtschaftlichkeit, Umweltverträglichkeit).",
+          "beschreibung": "Die Klasse misst Beleuchtungsstärke und Leistungsaufnahme der vorhandenen Beleuchtung, vergleicht mit einer LED-Lösung mit Präsenzmelder und bewertet nach den drei Kriterien des Lehrplans (Durchführbarkeit, Wirtschaftlichkeit, Umweltverträglichkeit). Ihre Empfehlung legt sie als Kurzgutachten der Schulleitung vor, das Ergebnis ist offen.",
           "dauer": "4 UE",
           "baut_auf": [
             5
@@ -1354,7 +1366,7 @@
             "Beleuchtung",
             "Umweltverträglichkeit von Entscheidungen"
           ],
-          "leitfrage": "Ist die Beleuchtung im Klassenraum ausreichend und effizient, und lohnt sich eine Umrüstung?",
+          "leitfrage": "Welche Beleuchtung empfiehlt die Klasse für ihren eigenen Raum, und wie bringt sie die Empfehlung an die richtige Stelle?",
           "ziele": [
             "Die Lernenden messen die Beleuchtungsstärke an Arbeitsplätzen und vergleichen sie mit den Anforderungen für Unterrichtsräume (ASR A3.4 bzw. DIN EN 12464-1).",
             "Die Lernenden ermitteln Leistungsaufnahme und Jahresenergiebedarf der vorhandenen Beleuchtung und einer LED-Lösung mit Präsenzmelder und Tageslichtsteuerung.",
@@ -1363,38 +1375,39 @@
           "erfolgskriterien": [
             "Ich kann die Beleuchtungsstärke fachgerecht messen und mit einem Sollwert vergleichen.",
             "Ich kann den Energiebedarf und die Amortisationszeit einer Umrüstung berechnen.",
-            "Ich kann eine Empfehlung nach den drei Kriterien des Lehrplans begründen."
+            "Ich kann eine Empfehlung nach den drei Kriterien des Lehrplans begründen.",
+            "Ich kann eine Empfehlung so darstellen, dass Entscheidende in der Schule sie nachvollziehen können."
           ],
           "ablauf": [
             {
               "phase": "Einstieg",
               "min": 15,
               "sozialform": "Plenum",
-              "text": "Frage: Ist es in diesem Raum hell genug? Die Lernenden schätzen die Beleuchtungsstärke an ihrem Platz, die Lehrkraft misst an einem Platz. Danach wird die Leistungsaufnahme der Beleuchtung auf dem Typenschild oder mit der Zangenmessung im Verteiler ermittelt."
+              "text": "Die Klasse kennt diesen Raum am besten. Die Lernenden schätzen die Beleuchtungsstärke an ihrem Platz und notieren, was ihnen am Licht auffällt (Blendung, dunkle Ecken, Licht, das bei Sonne eingeschaltet bleibt). Die Lehrkraft misst an einem Platz, danach wird die Leistungsaufnahme der Beleuchtung auf dem Typenschild oder mit der Zangenmessung im Verteiler ermittelt. Daraus entsteht der Auftrag: ein Kurzgutachten für die Schulleitung."
             },
             {
               "phase": "Messung",
-              "min": 50,
+              "min": 45,
               "sozialform": "Gruppenarbeit",
               "text": "Die Gruppen messen die Beleuchtungsstärke in einem Raster auf Tischhöhe, einmal nur mit Kunstlicht (verdunkelt), einmal mit Tageslicht. Sie berechnen Mittelwert und Gleichmäßigkeit und vergleichen mit dem Sollwert für Unterrichtsräume."
             },
             {
               "phase": "Planung",
-              "min": 50,
+              "min": 45,
               "sozialform": "Partnerarbeit",
               "text": "Die Paare planen eine LED-Lösung mit vergleichbarem Lichtstrom aus Datenblättern, ergänzt um Präsenzmelder und tageslichtabhängige Regelung. Sie berechnen die Leistungsaufnahme beider Lösungen, den Jahresenergiebedarf bei einem angenommenen Nutzungsprofil, die Energiekosten, die CO₂-Emissionen mit dem Faktor aus LF 5 und die Amortisationszeit."
             },
             {
               "phase": "Bewertung",
-              "min": 35,
+              "min": 30,
               "sozialform": "Gruppenarbeit",
               "text": "Die Gruppen bewerten die Umrüstung nach den drei Kriterien des Lehrplans: Durchführbarkeit (Montageaufwand, Bestand der Leitungen, Unterbrechung des Unterrichts), Wirtschaftlichkeit (Amortisation) und Umweltverträglichkeit (Energie, Entsorgung der Altleuchten)."
             },
             {
-              "phase": "Sicherung",
-              "min": 30,
-              "sozialform": "Plenum",
-              "text": "Die Gruppen stellen ihre Empfehlung vor. Die Klasse fasst eine gemeinsame Empfehlung für den Sachaufwandsträger zusammen."
+              "phase": "Wirkung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit und Plenum",
+              "text": "Die Klasse entscheidet selbst, was sie empfiehlt. Bei langer Amortisation kann die begründete Empfehlung auch lauten: keine vollständige Umrüstung, nur Präsenzmelder, oder Umrüstung bei der nächsten Sanierung. Die Gruppen teilen die Aufgaben auf: ein einseitiges Kurzgutachten mit Messwerten, Rechnung und Empfehlung, eine Präsentation von fünf Minuten für Schulleitung oder Hausmeister (in die Stunde eingeladen oder als Termin danach) und eine Maßnahme, die die Klasse sofort selbst umsetzt, zum Beispiel eine Regel für das Licht bei ausreichendem Tageslicht. Deren Wirkung wird mit den Messwerten der Stunde abgeschätzt."
             }
           ],
           "zwischencheck": {
@@ -1402,7 +1415,7 @@
             "text": "Jede Gruppe nennt den Mittelwert der Beleuchtungsstärke mit Kunstlicht.",
             "dann": "Liegen die Werte weit auseinander, gemeinsam die Messbedingungen klären: Messhöhe, Ausrichtung des Sensors, Tageslichtanteil, Schatten durch die messende Person."
           },
-          "ergebnis": "Messprotokoll, Vergleichsrechnung und eine begründete Empfehlung zur Beleuchtung des Klassenraums.",
+          "ergebnis": "Messprotokoll, Vergleichsrechnung, Kurzgutachten mit begründeter Empfehlung und eine Maßnahme, die die Klasse selbst umsetzt.",
           "material": {
             "vorhanden": [
               "Luxmeter",
@@ -1435,10 +1448,14 @@
             },
             {
               "nr": 6,
-              "stufe": "thematisiert",
-              "lern": "Die Klasse formuliert eine Empfehlung an den Sachaufwandsträger der Schule."
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse bringt eine eigene, begründete Empfehlung in eine Entscheidung der Schule ein und wertet die Rückmeldung aus."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "Schulleitung, Hausmeister, Sachaufwandsträger",
+            "text": "Das Kurzgutachten wird übergeben und vorgestellt. Die Antwort der Schule wird später in der Klasse besprochen, auch wenn sie ablehnend ausfällt. Dann wird geklärt, wer über die Beleuchtung entscheidet und nach welchen Gesichtspunkten."
+          }
         }
       ],
       "hinweis": "Das Lernfeld ist auf Jgst. 11 (24 Std.) und Jgst. 12/13 (56 Std.) aufgeteilt, Zielformulierung und Inhalte sind gleich."
@@ -1534,7 +1551,7 @@
             "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit",
             "Umweltschutzbestimmungen"
           ],
-          "leitfrage": "Wie lassen sich Arbeitsablauf und Ergebnis einer Montage nicht nur nach Kosten und Sicherheit, sondern auch ökologisch bewerten?",
+          "leitfrage": "Wie bewertet die Klasse ihre eigene Montage ökologisch, ökonomisch und sicherheitstechnisch, und was macht sie beim nächsten Auftrag besser?",
           "ziele": [
             "Die Lernenden bewerten Arbeitsablauf und Arbeitsergebnis einer Montage nach ökonomischen, ökologischen und sicherheitstechnischen Kriterien.",
             "Die Lernenden erfassen Materialreste und Verpackung, trennen sie nach Wertstoffen und bestimmen den Anteil verwertbarer Reste.",
@@ -1562,7 +1579,7 @@
               "phase": "Sicherung",
               "min": 35,
               "sozialform": "Plenum",
-              "text": "Die Gruppen stellen ihre Bewertung und je eine Verbesserung vor (zum Beispiel Leitungslängen vorher planen, Reststücke sammeln, Mehrwegbehälter, Kupferreste getrennt sammeln). Die Klasse beschließt zwei Regeln für den nächsten Auftrag in der Schulwerkstatt."
+              "text": "Die Gruppen stellen ihre Bewertung und je eine Verbesserung vor (zum Beispiel Leitungslängen vorher planen, Reststücke sammeln, Mehrwegbehälter, Kupferreste getrennt sammeln). Die Klasse beschließt zwei Regeln für den nächsten Auftrag in der Schulwerkstatt und vereinbart, die Reste dann erneut zu wiegen oder zu zählen."
             }
           ],
           "zwischencheck": {
@@ -1603,7 +1620,11 @@
               "stufe": "gefoerdert",
               "lern": "Die Klasse vereinbart gemeinsame Regeln für die Schulwerkstatt."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "Klasse selbst, Schulwerkstatt",
+            "text": "Die beiden Regeln gelten beim nächsten Auftrag. Der Vergleich der Restmengen zeigt, was die Regeln bewirkt haben."
+          }
         }
       ],
       "hinweis": "Kurzer Einstieg (12 Std.) in Jgst. 11, Schwerpunkt in Jgst. 12/13. Zielformulierung und Inhalte sind in beiden Teilen gleich, die Bezüge stehen deshalb bei beiden Teilen. Weitere Unterrichtsideen stehen bei Teil 2."
@@ -1681,7 +1702,7 @@
             "Lastmanagement",
             "Umweltverträglichkeit von Entscheidungen"
           ],
-          "leitfrage": "Wie lassen sich Lastspitzen in einem Gebäude senken, ohne dass die Nutzung eingeschränkt wird?",
+          "leitfrage": "Wie lassen sich Lastspitzen im Gebäude senken, ohne dass die Nutzung eingeschränkt wird, und wer entscheidet über die Umsetzung?",
           "ziele": [
             "Die Lernenden lesen einen Lastgang (Viertelstundenwerte) und bestimmen Grundlast, Spitzenlast und Zeiten hoher Last.",
             "Die Lernenden ordnen Verbraucher nach Verschiebbarkeit und Priorität und planen Maßnahmen des Lastmanagements (Verschieben, Begrenzen, Staffeln).",
@@ -1721,7 +1742,7 @@
               "phase": "Sicherung",
               "min": 50,
               "sozialform": "Plenum",
-              "text": "Die Gruppen präsentieren Szenario und Testergebnis. Die Klasse diskutiert den Nutzen des Lastmanagements für den Betrieb (Leistungspreis), für das Netz (geringere Spitzen) und für die Umwelt (bessere Nutzung von Zeiten mit hoher Einspeisung erneuerbarer Energien) sowie die Grenzen (Komfort, Prozesssicherheit). Ausblick auf LF 10: Verbindung mit einer eigenen PV-Anlage."
+              "text": "Die Gruppen präsentieren Szenario und Testergebnis. Die Klasse diskutiert den Nutzen des Lastmanagements für den Betrieb (Leistungspreis), für das Netz (geringere Spitzen) und für die Umwelt (bessere Nutzung von Zeiten mit hoher Einspeisung erneuerbarer Energien) sowie die Grenzen (Komfort, Prozesssicherheit). Stammt der Lastgang von der Schule, fasst die Klasse ihre Vorschläge für Hausmeister und Sachaufwandsträger zusammen. Ausblick auf LF 10: Verbindung mit einer eigenen PV-Anlage."
             }
           ],
           "zwischencheck": {
@@ -1762,7 +1783,11 @@
               "stufe": "gefoerdert",
               "lern": "Die Lernenden wägen Kosten, Netzentlastung und Komfort der Nutzer ab."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "Hausmeister, Sachaufwandsträger (bei einem Lastgang der Schule)",
+            "text": "Die Klasse übergibt Auswertung und Vorschläge. Die Rückmeldung zeigt, welche Gesichtspunkte bei Entscheidungen über ein Gebäude zählen."
+          }
         },
         {
           "titel": "Verbrauchsanzeige in der Visualisierung",
@@ -1778,7 +1803,7 @@
           "zu": [
             "Gebäudesystemtechnik und Visualisierung"
           ],
-          "leitfrage": "Wie kann eine Visualisierung den Energiebedarf eines Gebäudes so darstellen, dass Nutzer ihr Verhalten anpassen können?",
+          "leitfrage": "Wie gestaltet die Klasse eine Verbrauchsanzeige, die Nutzerinnen und Nutzer zu einem sparsamen Umgang mit Energie anregt?",
           "ziele": [
             "Die Lernenden binden Messwerte von Energiezählern oder Aktoren mit Strommessung in eine Visualisierung der Gebäudesystemtechnik ein.",
             "Die Lernenden gestalten eine Verbrauchsanzeige pro Raum, die aktuelle Leistung, Tageswert und einen Vergleichswert verständlich darstellt.",
@@ -1950,7 +1975,7 @@
             "Dezentrale und intelligente Energieversorgung",
             "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit"
           ],
-          "leitfrage": "Wie wird eine PV-Anlage mit Speicher sicher in die Energieversorgung eines Betriebs eingebunden, und was bringt sie wirtschaftlich und für das Klima?",
+          "leitfrage": "Welche PV-Anlage mit Speicher empfiehlt die Klasse einem Betrieb, wie wird sie sicher eingebunden, und was bringt sie wirtschaftlich und für das Klima?",
           "ziele": [
             "Die Lernenden planen die Einbindung einer PV-Anlage mit Speicher in eine Niederspannungsschaltanlage (Wechselrichter, Speicher, Zähler, Netz- und Anlagenschutz, Überspannungsschutz).",
             "Die Lernenden schätzen Jahresertrag, Eigenverbrauchsanteil und Autarkiegrad aus vorgegebenen Daten ab.",
@@ -2062,7 +2087,7 @@
             "Messwerterfassung",
             "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit"
           ],
-          "leitfrage": "Lohnt sich die Kompensation der Blindleistung einer Maschine wirtschaftlich und ökologisch?",
+          "leitfrage": "Wann lohnt sich die Kompensation der Blindleistung einer Maschine wirtschaftlich und ökologisch?",
           "ziele": [
             "Die Lernenden erklären Wirk-, Blind- und Scheinleistung und den Leistungsfaktor am Leistungsdreieck.",
             "Die Lernenden berechnen die Stromstärke und die Leitungsverluste einer Maschine mit und ohne Kompensation aus Messwerten.",
@@ -2393,7 +2418,7 @@
             "Kontinuierliche Verbesserung",
             "Datenanalyse"
           ],
-          "leitfrage": "Wie lässt sich der Energieeinsatz einer automatisierten Anlage messen und schrittweise verbessern?",
+          "leitfrage": "Wie lässt sich der Energieeinsatz einer automatisierten Anlage messen und gemeinsam mit den Beschäftigten schrittweise verbessern?",
           "ziele": [
             "Die Lernenden legen für eine automatisierte Anlage eine aussagekräftige Energiekennzahl fest (zum Beispiel kWh je gefertigtem Teil) und begründen die Bezugsgröße.",
             "Die Lernenden sammeln Verbesserungsvorschläge und bewerten sie nach Aufwand und Wirkung.",
@@ -2611,7 +2636,7 @@
             "Recycling und Umweltverträglichkeit im Projekt",
             "Anlagen- und Produktgestaltung"
           ],
-          "leitfrage": "Wie wirkt sich das geplante Projekt über seinen Lebensweg auf Energiebedarf, Klima und Ressourcen aus?",
+          "leitfrage": "Wie wirkt sich das eigene Projekt über seinen Lebensweg auf Energiebedarf, Klima und Ressourcen aus, und welche sparsamere Variante lässt sich anbieten?",
           "ziele": [
             "Die Lernenden ermitteln Energiebedarf und CO₂-Emissionen der im Projekt geplanten Anlage über ein Betriebsjahr und über die Nutzungsdauer.",
             "Die Lernenden bewerten Materialauswahl, Recyclingmöglichkeiten und Rückbau der Anlage.",
@@ -2681,7 +2706,11 @@
               "stufe": "gefoerdert",
               "lern": "Die Lernenden wenden die Methoden selbstständig im eigenen Projekt an."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "Auftraggeber des Projekts",
+            "text": "Ist das Projekt ein realer Auftrag aus Schule oder Betrieb, wird die Variante mit geringerem Energie- oder Materialeinsatz dem Auftraggeber als Option vorgelegt. Die Entscheidung bleibt beim Auftraggeber."
+          }
         }
       ]
     },
@@ -2753,7 +2782,7 @@
               "phase": "Einstieg",
               "min": 15,
               "sozialform": "Plenum",
-              "text": "Die Lehrkraft stellt eine Bestandsanlage vor (Fotos, Typenschilder, Betriebsstunden), zum Beispiel eine Fertigungslinie mit älteren Motoren, Leuchtstofflampen und einer Steuerung ohne Leerlaufabschaltung. Die Lernenden notieren erste Ansatzpunkte."
+              "text": "Die Lehrkraft stellt eine Bestandsanlage vor (Fotos, Typenschilder, Betriebsstunden), zum Beispiel eine Fertigungslinie mit älteren Motoren, Leuchtstofflampen und einer Steuerung ohne Leerlaufabschaltung. Lernende können stattdessen freiwillig eine Anlage aus dem eigenen Betrieb vorstellen (ohne Firmennamen). Die Lernenden notieren erste Ansatzpunkte."
             },
             {
               "phase": "Analyse und Berechnung",

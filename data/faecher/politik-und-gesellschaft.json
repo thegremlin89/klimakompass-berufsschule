@@ -83,7 +83,7 @@
           "dauer": "1 Unterrichtsstunde",
           "sdg": [8],
           "zu": ["Schutz Jugendlicher in Ausbildung und Arbeit"],
-          "leitfrage": "Werden die Regeln des Jugendarbeitsschutzgesetzes im eigenen Ausbildungsalltag eingehalten?",
+          "leitfrage": "Welche Rechte schützen Jugendliche in der Ausbildung, und wie lassen sie sich im eigenen Ausbildungsalltag wahrnehmen?",
           "ziele": [
             "Die Lernenden wenden zentrale Regelungen des Jugendarbeitsschutzgesetzes (Arbeitszeit, Pausen, Freizeit, Berufsschulzeiten, Urlaub) auf Arbeitssituationen an.",
             "Die Lernenden begründen den besonderen Schutz Jugendlicher als Schutz des schwächeren Vertragspartners.",
@@ -111,7 +111,7 @@
               "phase": "Sicherung",
               "min": 10,
               "sozialform": "Plenum",
-              "text": "Die Fälle werden besprochen. Die Klasse formuliert, warum der Gesetzgeber Jugendliche besonders schützt, und hält Ansprechpartner fest (Ausbildende, Jugend- und Auszubildendenvertretung, Betriebsrat, Kammer, Gewerbeaufsicht)."
+              "text": "Die Fälle werden besprochen. Die Klasse formuliert, warum der Gesetzgeber Jugendliche besonders schützt, und hält Ansprechpartner fest (Ausbildende, Jugend- und Auszubildendenvertretung, Betriebsrat, Kammer, Gewerbeaufsicht). Zum Abschluss formulieren die Lernenden einen sachlichen Gesprächseinstieg, mit dem sich eine Frage zu Arbeitszeit oder Pausen im Betrieb ansprechen lässt."
             }
           ],
           "zwischencheck": {
@@ -352,7 +352,7 @@
           "baut_auf": ["10.1.3"],
           "sdg": [8, 16],
           "zu": ["Mitbestimmung im Betrieb"],
-          "leitfrage": "Wie können Beschäftigte und Auszubildende im eigenen Betrieb mitbestimmen?",
+          "leitfrage": "Wie können Auszubildende im eigenen Betrieb mitbestimmen und eigene Anliegen einbringen?",
           "ziele": [
             "Die Lernenden benennen Aufgaben und Rechte von Betriebsrat und Jugend- und Auszubildendenvertretung (Information, Anhörung, Mitwirkung, Mitbestimmung).",
             "Die Lernenden vergleichen die gesetzlichen Regelungen mit der Situation in ihren Ausbildungsbetrieben.",
@@ -380,7 +380,7 @@
               "phase": "Sicherung",
               "min": 10,
               "sozialform": "Plenum",
-              "text": "Die Klasse sammelt Anliegen von Auszubildenden (zum Beispiel Ausbildungsplan, Werkzeug, Arbeitszeiten, Übernahme) und ordnet zu, wer sie aufgreifen kann. Für Betriebe ohne Vertretung werden andere Wege besprochen (Ausbildende, Kammer, Gewerkschaft)."
+              "text": "Die Klasse sammelt Anliegen von Auszubildenden (zum Beispiel Ausbildungsplan, Werkzeug, Arbeitszeiten, Übernahme) und ordnet zu, wer sie aufgreifen kann. Für Betriebe ohne Vertretung werden andere Wege besprochen (Ausbildende, Kammer, Gewerkschaft). Jede Person notiert ein eigenes Anliegen mit passendem Ansprechpartner und entscheidet selbst, ob sie es einbringt."
             }
           ],
           "zwischencheck": {
@@ -389,6 +389,7 @@
             "dann": "Werden Anhörung und Mitbestimmung verwechselt, am Beispiel Kündigung (Anhörung) und Arbeitszeitregelung (Mitbestimmung) den Unterschied klären."
           },
           "ergebnis": "Übersicht der Beteiligungsrechte und Liste von Anliegen mit Ansprechpartnern.",
+          "wirkung": { "an": "freiwillig: Jugend- und Auszubildendenvertretung, Betriebsrat, Ausbildende", "text": "Die Lernenden kennen den Weg für ein eigenes Anliegen. Ob sie es einbringen, entscheiden sie selbst. Erfahrungen können später freiwillig in der Klasse geteilt werden." },
           "material": {
             "vorhanden": ["Auszug aus dem Betriebsverfassungsgesetz (aktuelle Fassung)"],
             "vorbereiten": ["Arbeitsauftrag zur Erkundung im Betrieb (eine Woche vorher)", "Beispielkarten für die Zuordnung"]
@@ -610,7 +611,7 @@
           "dauer": "2 Unterrichtsstunden",
           "sdg": [1, 3, 10],
           "zu": ["Solidarität und Verantwortung in der sozialen Sicherung"],
-          "leitfrage": "Wer zahlt in die Sozialversicherung ein, wer erhält Leistungen, und wie lange trägt dieses System noch?",
+          "leitfrage": "Wer zahlt in die Sozialversicherung ein, wer erhält Leistungen, und wie lässt sich das System für die Zukunft sichern?",
           "ziele": [
             "Die Lernenden ordnen die Beiträge ihrer Ausbildungsvergütung den Zweigen der Sozialversicherung zu.",
             "Die Lernenden erklären Solidaritäts-, Versicherungs- und Generationenprinzip an Fallbeispielen.",
@@ -1069,7 +1070,7 @@
           "dauer": "1 Unterrichtsstunde",
           "sdg": [16],
           "zu": ["Schutz der Demokratie"],
-          "leitfrage": "Woran erkennt man Angriffe auf die Demokratie, und wie kann man im Alltag reagieren?",
+          "leitfrage": "Woran lassen sich Angriffe auf die Demokratie erkennen, und wie kann jede und jeder im Alltag für sie eintreten?",
           "ziele": [
             "Die Lernenden ordnen Beispiele extremistischer Aussagen und Aktionsformen den Merkmalen aus dem Plan zu.",
             "Die Lernenden benennen die Grundwerte, die jeweils angegriffen werden.",
@@ -1097,7 +1098,7 @@
               "phase": "Sicherung",
               "min": 15,
               "sozialform": "Plenum",
-              "text": "Die Klasse sammelt Handlungsmöglichkeiten für Situationen im Betrieb und im Freundeskreis (widersprechen, Betroffene unterstützen, melden, Hilfe holen) und ordnet sie nach Aufwand und Risiko. Hinweis auf Beratungsangebote."
+              "text": "Die Klasse sammelt Handlungsmöglichkeiten für Situationen im Betrieb und im Freundeskreis (widersprechen, Betroffene unterstützen, melden, Hilfe holen) und ordnet sie nach Aufwand und Risiko. In Partnerarbeit erproben die Lernenden an einer kurzen Situation eine Reaktion, die zu ihnen passt. Hinweis auf Beratungsangebote."
             }
           ],
           "zwischencheck": {
@@ -1427,7 +1428,7 @@
               "phase": "Einstieg",
               "min": 10,
               "sozialform": "Plenum",
-              "text": "Ein aktuelles Umwelt- oder Klimathema aus einer Gemeinde der Lernenden wird vorgestellt (zum Beispiel Radweg, Grünfläche, Windkraftanlage, Energieversorgung). Die Lernenden notieren, wer darüber entscheidet."
+              "text": "Die Lernenden nennen aktuelle Umwelt- oder Klimathemen aus ihren Gemeinden (zum Beispiel Radweg, Grünfläche, Windkraftanlage, Energieversorgung). Die Klasse wählt ein Thema aus und notiert, wer darüber entscheidet."
             },
             {
               "phase": "Erarbeitung",
@@ -1445,7 +1446,7 @@
               "phase": "Sicherung",
               "min": 20,
               "sozialform": "Plenum",
-              "text": "Die Gruppen stellen ihren Schritt vor. Die Klasse diskutiert, was realistisch erreichbar ist und woran Beteiligung scheitern kann. Die Lehrkraft achtet darauf, dass unterschiedliche Positionen zum Thema zulässig sind."
+              "text": "Die Gruppen stellen ihren Schritt vor. Die Klasse diskutiert, was realistisch erreichbar ist und woran Beteiligung scheitern kann. Wer möchte, setzt den Schritt außerhalb des Unterrichts um, eine Pflicht dazu besteht nicht. Die Lehrkraft achtet darauf, dass unterschiedliche Positionen zum Thema zulässig sind."
             }
           ],
           "zwischencheck": {
@@ -1454,6 +1455,7 @@
             "dann": "Werden beide gleichgesetzt, gemeinsam den Ablauf als Schema darstellen: Das Bürgerbegehren beantragt den Bürgerentscheid."
           },
           "ergebnis": "Übersicht der Beteiligungsformen, Aufwand-Erfolg-Matrix und ein geplanter Beteiligungsschritt.",
+          "wirkung": { "an": "freiwillig: Gemeinde (Gemeinderat, Bürgerversammlung, Jugendvertretung)", "text": "Lernende, die ihren Beteiligungsschritt umsetzen, berichten einige Wochen später kurz, welche Antwort sie erhalten haben. Die Klasse wertet aus, was gewirkt hat und warum." },
           "material": {
             "vorhanden": ["Lehrbuch"],
             "vorbereiten": [
@@ -1570,7 +1572,7 @@
               "phase": "Sicherung",
               "min": 15,
               "sozialform": "Plenum",
-              "text": "Die Entscheidungen und Gewichtungen werden gesammelt und mit den Einstiegswerten verglichen. Die Klasse diskutiert, warum Einstellung und Verhalten auseinanderfallen können (Preis, Gewohnheit, fehlende Information) und was Kaufentscheidungen erleichtert."
+              "text": "Die Entscheidungen und Gewichtungen werden gesammelt und mit den Einstiegswerten verglichen. Die Klasse diskutiert ohne Wertung, warum Einstellung und Verhalten auseinanderfallen können (Preis, Gewohnheit, fehlende Information), und sammelt, was Kaufentscheidungen erleichtert: im eigenen Verhalten und bei Bedingungen, die andere gestalten (Reparaturangebote, verlässliche Kennzeichnung, Beratung im Handel)."
             }
           ],
           "zwischencheck": {
@@ -1641,7 +1643,7 @@
           "dauer": "1 Unterrichtsstunde",
           "sdg": [12],
           "zu": ["Ökologische Verantwortung von Unternehmen"],
-          "leitfrage": "Wie kann ein Unternehmen Gewinn, sichere Arbeitsplätze und ökologische Verantwortung gleichzeitig verfolgen?",
+          "leitfrage": "Wie kann ein Unternehmen Gewinn, sichere Arbeitsplätze und ökologische Verantwortung gleichzeitig verfolgen, und welche Maßnahmen erfüllen mehrere Ziele zugleich?",
           "ziele": [
             "Die Lernenden unterscheiden erwerbswirtschaftliche und gemeinwirtschaftliche Ziele sowie ökonomische, soziale und ökologische Unternehmensziele.",
             "Die Lernenden stellen Zielharmonien und Zielkonflikte ihres Ausbildungsbetriebs in einer Matrix dar.",
@@ -1669,7 +1671,7 @@
               "phase": "Sicherung",
               "min": 15,
               "sozialform": "Plenum",
-              "text": "Die Gruppen stellen ihre Entscheidung vor. Die Klasse hält fest, dass Effizienzmaßnahmen oft ökonomische und ökologische Ziele zugleich erfüllen, während andere Maßnahmen echte Zielkonflikte erzeugen."
+              "text": "Die Gruppen stellen ihre Entscheidung vor. Die Klasse hält fest, dass Effizienzmaßnahmen oft ökonomische und ökologische Ziele zugleich erfüllen, während andere Maßnahmen echte Zielkonflikte erzeugen. Jede Gruppe nennt eine Maßnahme, die mehrere Ziele zugleich erfüllt, und überlegt, wer sie in einem Betrieb anstoßen könnte, auch Auszubildende."
             }
           ],
           "zwischencheck": {
@@ -2082,7 +2084,7 @@
               "phase": "Sicherung",
               "min": 15,
               "sozialform": "Plenum",
-              "text": "Die Karten werden verglichen. Die Klasse diskutiert, wie Lieferengpässe den eigenen Betrieb betreffen können und welche Verantwortung Unternehmen für Arbeits- und Umweltbedingungen in der Lieferkette tragen (zum Beispiel Lieferkettengesetz, aktuellen Stand prüfen)."
+              "text": "Die Karten werden verglichen. Die Klasse diskutiert, wie Lieferengpässe den eigenen Betrieb betreffen können und welche Verantwortung Unternehmen für Arbeits- und Umweltbedingungen in der Lieferkette tragen (zum Beispiel Lieferkettengesetz, aktuellen Stand prüfen). Abschluss: Wo können Fachkräfte selbst Einfluss nehmen, etwa bei Reparatur statt Neukauf, bei der Auswahl von Material oder in der Beratung von Kundschaft?"
             }
           ],
           "zwischencheck": {
@@ -2190,7 +2192,7 @@
               "phase": "Sicherung",
               "min": 15,
               "sozialform": "Plenum",
-              "text": "Die Lösungsansätze werden den Rollen Wählerin und Wähler, Verbraucherin und Verbraucher sowie Berufstätige zugeordnet. Die Klasse hält fest, welche Ansätze die größte Wirkung entfalten und dass individuelle und politische Lösungen sich ergänzen."
+              "text": "Die Lösungsansätze werden den Rollen Wählerin und Wähler, Verbraucherin und Verbraucher sowie Berufstätige zugeordnet. Die Lehrkraft führt die Begriffe Fußabdruck (eigene Belastung senken) und Handabdruck (Bedingungen verändern, die das Handeln vieler prägen) ein, die Klasse ordnet die Ansätze zu. Sie hält fest, dass individuelle und politische Lösungen sich ergänzen. Jede Gruppe benennt einen Handabdruck, der im eigenen Beruf möglich ist."
             }
           ],
           "zwischencheck": {
@@ -2198,7 +2200,7 @@
             "text": "Jede Gruppe zeigt die Verbindung zwischen einer Ursache und einer Folge.",
             "dann": "Fehlen Zwischenschritte (zum Beispiel vom CO₂-Ausstoß direkt zum Meeresspiegel), gemeinsam die Kette über Treibhauseffekt, Erwärmung, Schmelzen und Ausdehnung des Wassers ergänzen."
           },
-          "ergebnis": "Plakate mit Wirkungsketten und eine Zuordnung der Lösungsansätze zu drei Rollen.",
+          "ergebnis": "Plakate mit Wirkungsketten, eine Zuordnung der Lösungsansätze zu drei Rollen sowie zu Fußabdruck und Handabdruck.",
           "material": {
             "vorhanden": ["Plakate und Stifte in zwei Farben"],
             "vorbereiten": [
@@ -2240,7 +2242,7 @@
           "baut_auf": ["12.1.1"],
           "sdg": [12, 13],
           "zu": ["Begrenzte Ressourcen und Belastbarkeit von Ökosystemen"],
-          "leitfrage": "In welchen Rollen bin ich von Umweltproblemen betroffen, und welche Verantwortung habe ich für nachfolgende Generationen?",
+          "leitfrage": "In welchen Rollen bin ich von Umweltproblemen betroffen, und wo kann ich für nachfolgende Generationen etwas bewirken?",
           "ziele": [
             "Die Lernenden beschreiben ihre Rollen als Betroffene, Leidtragende und Handelnde bei einem Umweltproblem.",
             "Die Lernenden begründen, warum Ressourcen und die Belastbarkeit von Ökosystemen begrenzt sind.",
@@ -2326,13 +2328,13 @@
       ],
       "ideen": [
         {
-          "titel": "Alltagsverhalten auf Nachhaltigkeit prüfen",
-          "beschreibung": "Die Lernenden führen eine Woche lang ein kurzes Protokoll zu Einkauf, Abfall und Wegen. Im Unterricht ordnen sie ihre Einträge den Beiträgen aus dem Plan zu, wählen eine Änderung aus, die ohne großen Aufwand möglich ist, und begründen sie. Die Ergebnisse der Klasse werden zusammengeführt, um die Wirkung vieler kleiner Beiträge darzustellen.",
+          "titel": "Fußabdruck und Handabdruck im eigenen Alltag",
+          "beschreibung": "Die Lernenden führen eine Woche lang ein kurzes Protokoll zu Einkauf, Abfall und Wegen. Im Unterricht ordnen sie ihre Einträge den Beiträgen aus dem Plan zu. Danach wählen sie entweder eine eigene Änderung (Fußabdruck) oder einen Schritt, der Bedingungen für andere verändert (Handabdruck), zum Beispiel einen Vorschlag für Fahrradstellplätze oder ein Mehrwegangebot in Schule oder Betrieb. Die Ergebnisse der Klasse werden zusammengeführt, um die Wirkung vieler Beiträge darzustellen.",
           "dauer": "2 Unterrichtsstunden",
           "baut_auf": ["12.2.1"],
           "sdg": [12],
           "zu": ["Individuelle Beiträge zum Umweltschutz"],
-          "leitfrage": "Welche Änderung im eigenen Alltag ist ohne großen Aufwand möglich, und was bewirkt sie, wenn viele sie umsetzen?",
+          "leitfrage": "Welche Änderung im eigenen Alltag oder im eigenen Umfeld ist ohne großen Aufwand möglich, und was bewirkt sie, wenn viele mitmachen?",
           "ziele": [
             "Die Lernenden ordnen Einträge aus einem Wochenprotokoll den individuellen Beiträgen aus dem Plan zu (Recycling, Müllvermeidung, regionaler und saisonaler Einkauf, Energiesparen, Mobilität).",
             "Die Lernenden wählen eine realistische Änderung aus und begründen sie.",
@@ -2360,13 +2362,13 @@
               "phase": "Zusammenführung",
               "min": 25,
               "sozialform": "Plenum",
-              "text": "Die Änderungen werden in einer Tabelle gesammelt und für die ganze Klasse und ein Jahr hochgerechnet. Die Klasse vergleicht die Summe mit einer strukturellen Maßnahme (zum Beispiel Umstellung der Schule auf erneuerbare Energie) und diskutiert, wie sich individuelle und strukturelle Beiträge ergänzen."
+              "text": "Die Änderungen werden in einer Tabelle gesammelt und für die ganze Klasse und ein Jahr hochgerechnet. Die Klasse vergleicht die Summe mit einer strukturellen Maßnahme (zum Beispiel Umstellung der Schule auf erneuerbare Energie). Die Lehrkraft führt die Begriffe Fußabdruck und Handabdruck ein. Die Klasse sammelt Schritte, die Bedingungen für viele verändern (Fahrgemeinschaften organisieren, Vorschlag für Fahrradstellplätze, Mehrwegangebot in der Pausenverpflegung, Reparaturtag)."
             },
             {
               "phase": "Sicherung",
               "min": 15,
               "sozialform": "Einzelarbeit",
-              "text": "Jede Person notiert ihre Änderung als Vorsatz mit Zeitraum. Eine Überprüfung nach vier Wochen wird vereinbart."
+              "text": "Jede Person wählt eine eigene Änderung oder einen Handabdruck-Schritt, allein oder mit anderen, und notiert ihn als Vorsatz mit Zeitraum und, wo nötig, Ansprechpartner. Eine kurze Rückschau nach vier Wochen wird vereinbart. Dabei zählt auch, was nicht geklappt hat und warum."
             }
           ],
           "zwischencheck": {
@@ -2374,7 +2376,8 @@
             "text": "Drei Lernende nennen ihre Änderung und die geschätzte Wirkung mit Einheit.",
             "dann": "Ist die Änderung zu allgemein (mehr auf die Umwelt achten), gemeinsam konkret und überprüfbar formulieren."
           },
-          "ergebnis": "Wochenprotokoll mit Zuordnung, Klassentabelle mit Hochrechnung und persönlicher Vorsatz.",
+          "ergebnis": "Wochenprotokoll mit Zuordnung, Klassentabelle mit Hochrechnung und ein persönlicher Vorsatz für eine Änderung oder einen Handabdruck-Schritt.",
+          "wirkung": { "an": "eigenes Umfeld: Schule, Betrieb, Familie, Verein", "text": "Die Lernenden setzen ihren Vorsatz freiwillig um. Die Rückschau nach vier Wochen zeigt, was gewirkt hat und welche Bedingungen geholfen oder gehindert haben." },
           "material": {
             "vorhanden": ["Wochenprotokolle der Lernenden"],
             "vorbereiten": [
@@ -2767,7 +2770,7 @@
               "phase": "Sicherung",
               "min": 25,
               "sozialform": "Plenum",
-              "text": "Die Ergebnisse werden zusammengeführt. Die Klasse hält Chancen und Probleme der Migration für Gesellschaft und Betriebe fest. Die Lehrkraft achtet auf respektvolle Sprache und darauf, dass kontroverse Positionen sachlich dargestellt werden."
+              "text": "Die Ergebnisse werden zusammengeführt. Die Klasse hält Chancen und Probleme der Migration für Gesellschaft und Betriebe fest und sammelt, was jede und jeder selbst beitragen kann, wenn neue Mitschülerinnen, Mitschüler oder Kollegen ankommen (Ansprechperson sein, Fachbegriffe erklären, einbeziehen). Die Lehrkraft achtet auf respektvolle Sprache und darauf, dass kontroverse Positionen sachlich dargestellt werden."
             }
           ],
           "zwischencheck": {

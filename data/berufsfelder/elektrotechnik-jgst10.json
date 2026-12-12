@@ -180,7 +180,7 @@
           "zu": [
             "Elektrische Grundgrößen und Messverfahren"
           ],
-          "leitfrage": "Wie viel elektrische Energie nimmt ein Gerät auf, wenn es scheinbar ausgeschaltet ist?",
+          "leitfrage": "Wo nehmen Geräte in der Schule unbemerkt Leistung auf, und welche Maßnahme setzt die Klasse selbst um?",
           "ziele": [
             "Die Lernenden messen die Wirkleistung von Geräten im Betrieb und im Bereitschaftsbetrieb fachgerecht und sicher.",
             "Die Lernenden unterscheiden Leistung (W) und elektrische Arbeit (Wh, kWh) und berechnen den Energiebedarf mit W = P · t.",
@@ -189,7 +189,8 @@
           "erfolgskriterien": [
             "Ich kann ein Zwischenstecker-Energiemessgerät richtig einsetzen und den Messwert ablesen.",
             "Ich kann erklären, warum Watt und Kilowattstunde nicht dasselbe sind.",
-            "Ich kann aus einer gemessenen Leistung und einer Nutzungsdauer den Energiebedarf pro Jahr berechnen."
+            "Ich kann aus einer gemessenen Leistung und einer Nutzungsdauer den Energiebedarf pro Jahr berechnen.",
+            "Ich kann eine Maßnahme gegen unnötigen Bereitschaftsbetrieb begründet auswählen und umsetzen."
           ],
           "ablauf": [
             {
@@ -220,7 +221,7 @@
               "phase": "Sicherung",
               "min": 20,
               "sozialform": "Plenum",
-              "text": "Die Gruppen stellen ihr auffälligstes Ergebnis vor. Gemeinsam werden Maßnahmen gesammelt (schaltbare Steckdosenleiste, Abschaltung nach Arbeitsende, Beachtung der Bereitschaftsleistung beim Kauf) und eingeordnet, welche davon im Ausbildungsbetrieb umsetzbar sind. Ausblick: In LF 2 dienen die Messwerte als Grundlage für die Ermittlung des Energiebedarfs."
+              "text": "Die Gruppen stellen ihr auffälligstes Ergebnis vor. Gemeinsam werden Maßnahmen gesammelt (schaltbare Steckdosenleiste, Abschaltung nach Arbeitsende, Beachtung der Bereitschaftsleistung beim Kauf). Die Klasse wählt eine Maßnahme, die sie in der Schulwerkstatt oder im Klassenraum selbst umsetzt, zum Beispiel eine Abschaltroutine am Ende des Unterrichtstags, und legt fest, wer daran erinnert. Wer möchte, nimmt die Messwerte als Anregung in den Ausbildungsbetrieb mit. Ausblick: In LF 2 dienen die Messwerte als Grundlage für die Ermittlung des Energiebedarfs, dort wird die Wirkung der Maßnahme abgeschätzt."
             }
           ],
           "zwischencheck": {
@@ -266,7 +267,11 @@
               "stufe": "thematisiert",
               "lern": "Die Lernenden leiten aus ihren Messwerten eine Maßnahme für den eigenen Arbeitsplatz oder Ausbildungsbetrieb ab."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "Klasse selbst, Schulwerkstatt",
+            "text": "Die Klasse setzt eine selbst gewählte Maßnahme gegen unnötigen Bereitschaftsbetrieb um und schätzt in LF 2 ab, wie viel elektrische Energie sie spart. Die Weitergabe an den Ausbildungsbetrieb ist freiwillig."
+          }
         },
         {
           "titel": "Gefährdungen an einem Arbeitsplatz der Schulwerkstatt",
@@ -280,7 +285,7 @@
           "zu": [
             "Arbeitsschutz und Gefahren des elektrischen Stromes"
           ],
-          "leitfrage": "Welche Gefährdungen bestehen an einem Arbeitsplatz der Schulwerkstatt, und mit welchen Maßnahmen lassen sie sich vermeiden?",
+          "leitfrage": "Wie gestaltet die Klasse einen Arbeitsplatz der Schulwerkstatt so, dass dort sicher gearbeitet werden kann?",
           "ziele": [
             "Die Lernenden beschreiben die Wirkung des elektrischen Stromes auf den menschlichen Körper und nennen die Faktoren, die die Gefährdung bestimmen (Stromstärke, Einwirkdauer, Stromweg).",
             "Die Lernenden wenden die fünf Sicherheitsregeln in der richtigen Reihenfolge auf einen konkreten Arbeitsauftrag an.",
@@ -314,7 +319,7 @@
               "phase": "Sicherung",
               "min": 25,
               "sozialform": "Plenum",
-              "text": "Die Gruppen gestalten einen Aushang für ihren Arbeitsplatz (Gefährdung, Maßnahme, Verantwortlichkeit) und stellen ihn kurz vor. Abschluss: Warum schützt Arbeitsschutz nicht nur vor Unfällen, sondern auch die Arbeitsfähigkeit über ein ganzes Berufsleben?"
+              "text": "Die Gruppen gestalten einen Aushang für ihren Arbeitsplatz (Gefährdung, Maßnahme, Verantwortlichkeit), stellen ihn kurz vor und bringen ihn am Arbeitsplatz an. Mängel, die die Klasse nicht selbst beheben kann, gehen als Liste an die für die Werkstatt verantwortliche Lehrkraft. Abschluss: Warum schützt Arbeitsschutz nicht nur vor Unfällen, sondern auch die Arbeitsfähigkeit über ein ganzes Berufsleben?"
             }
           ],
           "zwischencheck": {
@@ -356,7 +361,11 @@
               "stufe": "gefoerdert",
               "lern": "Die Gruppen untersuchen einen gemeinsamen Arbeitsplatz und legen Verantwortlichkeiten fest."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "Schulwerkstatt, verantwortliche Lehrkraft",
+            "text": "Die Aushänge hängen an den Arbeitsplätzen und gelten für alle Klassen, die dort arbeiten. Die Mängelliste wird weitergegeben, später prüft die Klasse, was behoben wurde."
+          }
         }
       ],
       "hinweis": "Der Plan nummeriert die Lernfelder der Jgst. 10 nicht. Die Nummern 1 bis 4 folgen der Reihenfolge in der Übersicht (LPR 10 S. 5) und schließen an die Nummerierung der Jgst. 11 bis 13 an."
@@ -419,7 +428,7 @@
             "Energiebedarf",
             "Kostenberechnung und Angebot"
           ],
-          "leitfrage": "Wie viel elektrische Energie benötigt ein Werkstattraum im Jahr, und was kostet das den Kunden?",
+          "leitfrage": "Wie stellt die Klasse einem Kunden den Energiebedarf seines Werkstattraums verständlich dar, und welche Empfehlungen helfen ihm, Kosten zu senken?",
           "ziele": [
             "Die Lernenden ermitteln aus Bemessungsleistung, Gleichzeitigkeit und Nutzungsdauer den jährlichen Energiebedarf der Verbraucher eines Raums.",
             "Die Lernenden berechnen die jährlichen Energiekosten und stellen sie übersichtlich in einem Angebot dar.",
@@ -515,7 +524,7 @@
           "zu": [
             "Komponenten ökologisch auswählen"
           ],
-          "leitfrage": "Welche Leuchte sollte der Kunde wählen, wenn neben Funktion und Preis auch die Umwelt zählt?",
+          "leitfrage": "Welche Leuchte empfiehlt die Klasse dem Kunden, wenn neben Funktion und Preis auch die Umwelt zählt?",
           "ziele": [
             "Die Lernenden entnehmen Datenblättern die für die Auswahl wichtigen Kenndaten (Lichtstrom, Leistung, Lichtausbeute, Lebensdauer, Schutzart).",
             "Die Lernenden vergleichen zwei Betriebsmittel nach funktionalen, ökonomischen und ökologischen Kriterien in einer gewichteten Bewertungsmatrix.",
@@ -632,7 +641,7 @@
           "zu": [
             "Sensoren, Aktoren und Betriebswerte"
           ],
-          "leitfrage": "Wie lässt sich eine bestehende Steuerung so ändern, dass ein Verbraucher nur dann läuft, wenn er gebraucht wird?",
+          "leitfrage": "Wie ändert die Klasse eine Steuerung so, dass ein Verbraucher nur dann läuft, wenn er gebraucht wird?",
           "ziele": [
             "Die Lernenden analysieren eine bestehende Steuerung und beschreiben, wann ein Aktor unnötig eingeschaltet bleibt.",
             "Die Lernenden ergänzen die Steuerung um einen Sensor, der den Aktor bedarfsgerecht schaltet, und nehmen die Änderung in Betrieb.",
@@ -666,7 +675,7 @@
               "phase": "Sicherung",
               "min": 45,
               "sozialform": "Einzelarbeit",
-              "text": "Jede Person dokumentiert die Änderung (geänderter Plan oder Programm, neue Schaltbedingung, Messwerte) und berechnet die Einsparung für ein Jahr unter angenommenen Nutzungszeiten. Abschluss im Plenum: Wo im Betrieb gibt es vergleichbare Verbraucher?"
+              "text": "Jede Person dokumentiert die Änderung (geänderter Plan oder Programm, neue Schaltbedingung, Messwerte) und berechnet die Einsparung für ein Jahr unter angenommenen Nutzungszeiten. Abschluss im Plenum: Wo in Schule oder Betrieb gibt es vergleichbare Verbraucher? Lernende, die ein Beispiel aus dem Betrieb kennen, können es freiwillig als Idee mit ihren Ausbildenden besprechen."
             }
           ],
           "zwischencheck": {
@@ -769,7 +778,7 @@
             "Umweltverträglichkeit bei der Auswahl",
             "Beschaffung und Konfiguration"
           ],
-          "leitfrage": "Welcher Arbeitsplatzrechner erfüllt das Pflichtenheft und ist zugleich umweltverträglich?",
+          "leitfrage": "Welche Arbeitsplatzrechner empfiehlt die Klasse, damit das Pflichtenheft erfüllt und die Umwelt geschont wird?",
           "ziele": [
             "Die Lernenden leiten aus einem Pflichtenheft funktionale Anforderungen an einen Arbeitsplatzrechner ab.",
             "Die Lernenden vergleichen Angebote nach den Kriterien des Lehrplans Funktion, Leistung, Kompatibilität, Ökonomie und Umweltverträglichkeit in einer gewichteten Bewertungsmatrix.",
@@ -854,7 +863,7 @@
         },
         {
           "titel": "Energieeinstellungen eines Arbeitsplatzrechners",
-          "beschreibung": "Die Klasse konfiguriert die Energieoptionen eines Arbeitsplatzrechners und misst die Leistungsaufnahme in den Betriebszuständen mit den Messverfahren aus LF 1. Sie dokumentiert die empfohlenen Einstellungen für die Übergabe an den Kunden.",
+          "beschreibung": "Die Klasse konfiguriert die Energieoptionen eines Arbeitsplatzrechners und misst die Leistungsaufnahme in den Betriebszuständen mit den Messverfahren aus LF 1. Sie hält die empfohlenen Einstellungen auf einem Übergabeblatt fest, das sich an Kunden und an die Systembetreuung der Schule richtet.",
           "dauer": "2 UE",
           "baut_auf": [
             1
@@ -866,7 +875,7 @@
           "zu": [
             "Beschaffung und Konfiguration"
           ],
-          "leitfrage": "Wie viel elektrische Energie lässt sich an einem Arbeitsplatzrechner allein durch die Einstellungen sparen?",
+          "leitfrage": "Welche Energieeinstellungen empfiehlt die Klasse für die Rechner der Schule, und wie viel elektrische Energie sparen sie?",
           "ziele": [
             "Die Lernenden konfigurieren die Energieoptionen eines Betriebssystems (Bildschirmabschaltung, Energiesparmodus, Ruhezustand).",
             "Die Lernenden messen die Leistungsaufnahme in den Betriebszuständen und berechnen den Energiebedarf pro Jahr.",
@@ -894,7 +903,7 @@
               "phase": "Sicherung",
               "min": 40,
               "sozialform": "Einzelarbeit",
-              "text": "Jede Person berechnet für ein typisches Nutzungsprofil (zum Beispiel 8 Stunden Arbeitszeit, davon 2 Stunden Pausen und Leerlauf) den Energiebedarf pro Jahr mit und ohne Energieoptionen und hält die empfohlenen Einstellungen auf einem Übergabeblatt für den Kunden fest. Zwei Ergebnisse werden im Plenum verglichen."
+              "text": "Jede Person berechnet für ein typisches Nutzungsprofil (zum Beispiel 8 Stunden Arbeitszeit, davon 2 Stunden Pausen und Leerlauf) den Energiebedarf pro Jahr mit und ohne Energieoptionen und hält die empfohlenen Einstellungen auf einem Übergabeblatt fest. Zwei Ergebnisse werden im Plenum verglichen. Die Klasse fasst die Empfehlung für die Rechnerräume der Schule zusammen und übergibt sie mit den Messwerten der Systembetreuung."
             }
           ],
           "zwischencheck": {
@@ -902,7 +911,7 @@
             "text": "Jedes Paar nennt die Leistungsaufnahme im Leerlauf und im Energiesparmodus.",
             "dann": "Sind die Werte im Energiesparmodus kaum niedriger, gemeinsam prüfen, ob der Modus tatsächlich aktiv war und ob der Bildschirm mitgemessen wurde."
           },
-          "ergebnis": "Messprotokoll und Übergabeblatt mit empfohlenen Energieeinstellungen.",
+          "ergebnis": "Messprotokoll, Übergabeblatt mit empfohlenen Energieeinstellungen und eine Empfehlung an die Systembetreuung der Schule.",
           "material": {
             "vorhanden": [
               "Arbeitsplatzrechner mit Bildschirm",
@@ -930,7 +939,11 @@
               "stufe": "gefoerdert",
               "lern": "Die Lernenden konfigurieren und messen eigenständig und leiten eine Empfehlung ab."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "Systembetreuung der Schule",
+            "text": "Die Klasse übergibt Messwerte und empfohlene Einstellungen als Vorschlag für die Rechnerräume. Ob und wie er umgesetzt wird, entscheidet die Systembetreuung, die Rückmeldung wird in der Klasse besprochen."
+          }
         },
         {
           "titel": "Ergonomie eines Bildschirmarbeitsplatzes prüfen",
@@ -946,7 +959,7 @@
           "zu": [
             "Ergonomische Arbeitsplatzgestaltung"
           ],
-          "leitfrage": "Wie muss ein Bildschirmarbeitsplatz gestaltet sein, damit er die Gesundheit über viele Berufsjahre schützt?",
+          "leitfrage": "Wie richtet jede und jeder einen Bildschirmarbeitsplatz so ein, dass er die Gesundheit über viele Berufsjahre schützt?",
           "ziele": [
             "Die Lernenden prüfen einen Bildschirmarbeitsplatz mit einer Checkliste auf Sitzhöhe, Tischhöhe, Bildschirmposition, Beleuchtung und Blendung.",
             "Die Lernenden schlagen begründete Verbesserungen vor und setzen einfache Maßnahmen direkt um.",
@@ -1014,7 +1027,11 @@
               "stufe": "gefoerdert",
               "lern": "Die Lernenden richten ihren eigenen Arbeitsplatz selbstständig ein."
             }
-          ]
+          ],
+          "wirkung": {
+            "an": "eigener Arbeitsplatz, Schule",
+            "text": "Was sich einstellen lässt, stellen die Lernenden sofort selbst ein. Die übrigen Mängel gehen als Liste an die zuständige Stelle der Schule. Wer möchte, prüft mit derselben Checkliste den eigenen Arbeitsplatz im Betrieb."
+          }
         }
       ]
     }

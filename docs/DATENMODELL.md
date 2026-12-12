@@ -99,6 +99,7 @@ Optional kann eine Idee als Stundenablauf ausgearbeitet werden (Vorbild: Unterri
   ],
   "zwischencheck": { "phase": "Messung", "text": "Frage an die Klasse ...", "dann": "Wenn unklar: ..." },
   "ergebnis": "Messprotokoll und Hochrechnung je Gerät",
+  "wirkung": { "an": "Schulleitung, Hausmeister", "text": "Was über den Unterricht hinaus geschieht ..." },
   "material": { "vorhanden": ["..."], "vorbereiten": ["..."] },
   "fehlvorstellungen": [{ "vorstellung": "Ausgeschaltet heißt ...", "klaerung": "..." }],
   "aufgabe": { "text": "Aufgabe für Übung oder Leistungsnachweis", "erwartung": "Erwartungshorizont" },
@@ -109,6 +110,7 @@ Optional kann eine Idee als Stundenablauf ausgearbeitet werden (Vorbild: Unterri
 - `ablauf[].min` in Minuten. Die ältere Form `"dauer": "15 min"` funktioniert weiter. Die Summe der Minuten soll zu `dauer` der Idee passen (1 UE = 45 Minuten, `pruefen.mjs` gibt sonst einen Hinweis). Die Idee ersetzt Unterricht im Rahmen des Zeitrichtwerts und kommt nicht hinzu.
 - `zwischencheck.phase` muss eine Phase aus `ablauf` sein. Der Check erscheint dort.
 - `material` darf auch eine einfache Liste sein.
+- `wirkung` (Handabdruck, Simon 12.12.2026): nur, wenn das Ergebnis tatsächlich jemanden außerhalb der Klasse erreicht oder die Klasse selbst etwas umsetzt. `an` nennt den Adressaten, `text` beschreibt, was geschieht. Das Ergebnis bleibt offen, auch „lohnt sich nicht“ ist eine gute Empfehlung. Betriebe werden nicht bewertet: Beispiele aus dem Betrieb sind freiwillig, Vorschläge an Ausbildende ein Angebot, kein Auftrag. Wo es keinen Sinn ergibt (zum Beispiel beim Prüfen von Schutzmaßnahmen), entfällt das Feld. Im Ablauf heißt die zugehörige Phase meist „Wirkung“. Angezeigt als „Wirkung (Handabdruck)“ neben Material und Ergebnis.
 - `gestaltungskompetenz`: höchstens zwei Teilkompetenzen nach de Haan (`nr` 1 bis 12). `stufe` ist `thematisiert`, `gefoerdert` oder `ueberpruefbar` (angezeigt als „gefördert und überprüfbar“). Teilkompetenzen 5, 6, 7, 10 und 11 lassen sich kaum überprüfen, dafür höchstens `gefoerdert`.
 - Fachwissen über den Lehrplan hinaus ist in Ausarbeitungen erlaubt (Simon, 12.12.2026). Zahlen wie Preise oder Emissionsfaktoren nur als Beispielwerte, die die Lehrkraft aktuell prüft.
 

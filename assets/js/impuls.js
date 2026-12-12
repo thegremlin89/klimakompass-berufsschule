@@ -1,6 +1,6 @@
 // Ausgearbeitete Unterrichtsidee (Stundenablauf nach Vorbild des Klimakompasses Gymnasium):
 // Leitfrage, Lernziele, Erfolgskriterien, Ablauf mit Zwischencheck, Material, Ergebnis,
-// typische Fehlvorstellung, Aufgabenidee mit Erwartungshorizont, Gestaltungskompetenz.
+// Wirkung über den Unterricht hinaus (Handabdruck), typische Fehlvorstellung, Aufgabenidee mit Erwartungshorizont, Gestaltungskompetenz.
 // Alle Felder sind optional. Ideen ohne Ausarbeitung zeigen nur die Beschreibung.
 import { esc, badge, staerkste, bezugHtml, SDG } from './hilfen.js';
 
@@ -71,8 +71,12 @@ export function ausarbeitung(i, ctx = {}) {
   const ziele = i.ziele?.length ? `<h4>Lernziele</h4>${liste(i.ziele)}` : '';
   const ek = i.erfolgskriterien?.length ? `<h4>Erfolgskriterien für die Lernenden</h4>${liste(i.erfolgskriterien, 'punkte im-ek')}` : '';
   const ergebnis = i.ergebnis ? `<h4>Ergebnis</h4><p>${esc(i.ergebnis)}</p>` : '';
+  // Wirkung über den Unterricht hinaus: echter Adressat, offenes Ergebnis (Handabdruck, siehe Grundlagen).
+  const wirkung = i.wirkung
+    ? `<div class="im-wirkung"><h4>Wirkung (Handabdruck)${ctx.druck ? '' : ' <a class="klein" href="#/grundlagen/handabdruck">Was ist das?</a>'}</h4>${i.wirkung.an ? `<p><b>An:</b> ${esc(i.wirkung.an)}</p>` : ''}<p>${esc(i.wirkung.text)}</p></div>`
+    : '';
   const links = ziele + ek;
-  const rechts = material(i.material) + ergebnis;
+  const rechts = material(i.material) + ergebnis + wirkung;
   const kopf = links && rechts ? `<div class="im-zwei"><div>${links}</div><div>${rechts}</div></div>` : links + rechts;
   const fehl = i.fehlvorstellungen?.length
     ? `<h4>${i.fehlvorstellungen.length === 1 ? 'Typische Fehlvorstellung' : 'Typische Fehlvorstellungen'}</h4><dl class="im-fehl">${i.fehlvorstellungen
@@ -114,6 +118,7 @@ export function ausarbeitungText(i) {
     if (m.vorbereiten?.length) z.push(`Vorzubereiten: ${m.vorbereiten.join('; ')}`);
   }
   if (i.ergebnis) z.push(`Ergebnis: ${i.ergebnis}`);
+  if (i.wirkung) z.push(`Wirkung über den Unterricht hinaus${i.wirkung.an ? ` (an: ${i.wirkung.an})` : ''}: ${i.wirkung.text}`);
   (i.fehlvorstellungen || []).forEach((f) => z.push(`Typische Fehlvorstellung: „${f.vorstellung}“ Klärung: ${f.klaerung}`));
   if (i.aufgabe) z.push(`Aufgabenidee: ${i.aufgabe.text}`);
   return z;
