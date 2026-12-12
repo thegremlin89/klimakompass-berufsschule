@@ -24,7 +24,7 @@
     {
       "art": "Ausbildungsordnung",
       "titel": "Verordnung über die Berufsausbildung in den industriellen Elektroberufen",
-      "stand": "vom 03.07.2003, zuletzt geändert 2018 und 2021 (konsolidierte Fassung des BIBB im Anhang der LPR)",
+      "stand": "Neufassung vom 28.06.2018, gültig ab 01.08.2018 (Scan im Anhang der LPR)",
       "url": "",
       "kuerzel": "AO"
     }
@@ -53,7 +53,7 @@
   "stundentafel": {
     "fundstelle": "LPR S. 4 und 5",
     "teilzeit": {
-      "beschreibung": "Einzeltagesunterricht, Wochenstunden (Jgst. 11: 1,5 Tage, Jgst. 12 und 13: 1 Tag)",
+      "beschreibung": "Einzeltagesunterricht, Wochenstunden (Jgst. 11: 1,5 Tage, Jgst. 12 und 13: 1 Tag); Jgst. 13: 12 Unterrichtstage",
       "spalten": ["11", "12", "13"],
       "zeilen": [
         { "fach": "Religionslehre", "werte": [1, 1, 1] },
@@ -549,6 +549,14 @@
           "zitat": false,
           "fundstelle": "LPR S. 13, Inhalte",
           "sdg": [7, 11]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Lastmanagement",
+          "text": "Lastmanagement",
+          "zitat": true,
+          "fundstelle": "LPR S. 13, Inhalte",
+          "sdg": [7, 11]
         }
       ],
       "ideen": [
@@ -589,6 +597,38 @@
           "zitat": false,
           "fundstelle": "LPR S. 11, Zielformulierung Absatz 3",
           "sdg": [8, 12]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Recycling und Entsorgung",
+          "text": "Recycling und Entsorgung",
+          "zitat": true,
+          "fundstelle": "LPR S. 11, Inhalte",
+          "sdg": [12]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Dezentrale und intelligente Energieversorgung",
+          "text": "Dezentrale und intelligente Energieversorgungssysteme",
+          "zitat": true,
+          "fundstelle": "LPR S. 11, Inhalte",
+          "sdg": [7, 13]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Kompensation",
+          "text": "Blindleistungskompensation senkt Leitungsverluste und entlastet das Netz.",
+          "zitat": false,
+          "fundstelle": "LPR S. 11, Inhalte",
+          "sdg": [7, 9]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Messwerterfassung",
+          "text": "Messwert- und Datenerfassung, Verarbeitung und Auswertung sind die Grundlage für ein Energiemonitoring.",
+          "zitat": false,
+          "fundstelle": "LPR S. 11, Inhalte",
+          "sdg": [7, 9]
         }
       ],
       "ideen": [
@@ -604,7 +644,7 @@
           ]
         }
       ],
-      "hinweis": "Kurzer Einstieg (12 Std.) in Jgst. 11, Schwerpunkt in Jgst. 12/13. Weitere Unterrichtsideen stehen bei Teil 2."
+      "hinweis": "Kurzer Einstieg (12 Std.) in Jgst. 11, Schwerpunkt in Jgst. 12/13. Zielformulierung und Inhalte sind in beiden Teilen gleich, die Bezüge stehen deshalb bei beiden Teilen. Weitere Unterrichtsideen stehen bei Teil 2."
     },
     {
       "nr": 9,
@@ -624,6 +664,14 @@
           "zitat": false,
           "fundstelle": "LPR S. 17, Zielformulierung Absatz 1",
           "sdg": [8, 12]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Beleuchtung",
+          "text": "Die Inhalte nennen Licht- und Beleuchtungstechnik. Auswahl und Steuerung der Beleuchtung beeinflussen den Bedarf an elektrischer Energie in Gebäuden.",
+          "zitat": false,
+          "fundstelle": "LPR S. 17, Inhalte",
+          "sdg": [7, 11]
         },
         {
           "stufe": "direkt",
@@ -660,7 +708,7 @@
           "zu": ["Gebäudesystemtechnik und Visualisierung"]
         }
       ],
-      "hinweis": "Zweiter Teil des Lernfelds 9."
+      "hinweis": "Zweiter Teil des Lernfelds 9. Zielformulierung und Inhalte sind in beiden Teilen gleich, die Bezüge stehen deshalb bei beiden Teilen."
     },
     {
       "nr": 10,

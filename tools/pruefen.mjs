@@ -203,7 +203,9 @@ function lernfelder(lfs, ort0, { jgstIds, fachIds, nrsAlle }) {
       zu.forEach((t, n) => { if (!themen.includes(t)) F(`${o}.zu[${n}]`, `kein Bezug mit dem Thema ${JSON.stringify(t)} in diesem Lernfeld.`); else zugeordnet.add(t); });
       if (themen.length && !zu.length) W(o, `Idee "${d?.titel}" ist keinem Bezug zugeordnet (Feld "zu").`);
     });
-    if ((lf.ideen || []).length) for (const t of themen) if (!zugeordnet.has(t)) W(ort, `Bezug "${t}" hat keine Unterrichtsidee.`);
+    // Bei aufgeteilten Lernfeldern genügt eine Idee zum selben Thema im anderen Teil.
+    const andererTeil = (t) => lf.teil && lfs.some((x) => x !== lf && x?.nr === lf.nr && (x.ideen || []).some((d) => (d?.zu || []).includes(t)));
+    if ((lf.ideen || []).length) for (const t of themen) if (!zugeordnet.has(t) && !andererTeil(t)) W(ort, `Bezug "${t}" hat keine Unterrichtsidee.`);
     if (lf.hinweis !== undefined && typeof lf.hinweis !== 'string') F(ort, '"hinweis" muss Text sein.');
   });
   // Aufgeteilte Lernfelder: Teile vollständig und mit gleichem Titel.
