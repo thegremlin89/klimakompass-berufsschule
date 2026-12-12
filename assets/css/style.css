@@ -364,7 +364,7 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .idee-hinw { font-size: 13px; color: var(--mute); }
 .idee-tag2 { display: inline-flex; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); font-size: 13px; font-weight: 600; }
 /* Ausgearbeitete Idee (Stundenablauf), siehe assets/js/impuls.js */
-.im-leit { font-size: 18px; font-weight: 600; color: var(--ink); margin: 4px 0 10px; padding-left: 12px; border-left: 4px solid var(--di); }
+.im-leit { font-size: 18px; font-weight: 600; color: var(--ink); margin: 4px 0 10px; padding-left: 12px; border-left: 4px solid var(--ink); }
 .im-zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
 @media screen and (max-width: 720px) { .im-zwei { grid-template-columns: 1fr; } }
 .im-ek li::marker { content: "☐  "; }
