@@ -1,0 +1,1939 @@
+{
+  "id": "verkaeufer",
+  "name": "Verkäufer/-in",
+  "berufsfeld": "wirtschaft",
+  "dauer_monate": 24,
+  "stand": "2026-12-12",
+  "quellen": [
+    {
+      "art": "Lehrplanrichtlinien Bayern",
+      "titel": "Lehrplanrichtlinien für die Berufsschule, Fachklassen Kaufmann im Einzelhandel/Kauffrau im Einzelhandel, Verkäufer/Verkäuferin, Jahrgangsstufen 10 bis 12",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2017-07",
+      "gueltig_ab": "Schuljahr 2017/18 (Verfügung vom 12.07.2017)",
+      "url": "https://www.isb.bayern.de",
+      "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für die Ausbildungsberufe Kaufmann im Einzelhandel und Kauffrau im Einzelhandel, Verkäufer und Verkäuferin",
+      "stand": "Beschluss vom 18.06.2004 in der Fassung vom 16.09.2016 (in der LPR genannt, nicht beigefügt)",
+      "url": "",
+      "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildungen zum Verkäufer und zur Verkäuferin sowie zum Kaufmann im Einzelhandel und zur Kauffrau im Einzelhandel",
+      "stand": "vom 13.03.2017, BGBl. I Nr. 13, S. 458 (im Anhang der LPR)",
+      "url": "",
+      "kuerzel": "AO"
+    }
+  ],
+  "standardberufsbildposition_nachhaltigkeit": false,
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "ausbildungsjahr": "1. Ausbildungsjahr"
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "ausbildungsjahr": "2. Ausbildungsjahr"
+    }
+  ],
+  "faecher": [
+    {
+      "id": "ehp",
+      "name": "Einzelhandelsprozesse"
+    },
+    {
+      "id": "kv",
+      "name": "Kundenorientiertes Verkaufen"
+    },
+    {
+      "id": "ksk",
+      "name": "Kaufmännische Steuerung und Kontrolle"
+    }
+  ],
+  "stundentafel": {
+    "fundstelle": "LPR S. 7 und 8",
+    "teilzeit": {
+      "beschreibung": "Einzeltagesunterricht, Wochenstunden (Jgst. 10: 1,5 Tage, Jgst. 11: 1 Tag)",
+      "spalten": [
+        "10",
+        "11"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Einzelhandelsprozesse",
+          "werte": [
+            6,
+            2
+          ]
+        },
+        {
+          "fach": "Kundenorientiertes Verkaufen",
+          "werte": [
+            3,
+            2
+          ]
+        },
+        {
+          "fach": "Kaufmännische Steuerung und Kontrolle",
+          "werte": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    "block": {
+      "beschreibung": "Blockunterricht, Wochenstunden (Jgst. 10 und 11: je 13 Blockwochen)",
+      "spalten": [
+        "10",
+        "11"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Sport",
+          "werte": [
+            2,
+            2
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Einzelhandelsprozesse",
+          "werte": [
+            14,
+            11
+          ]
+        },
+        {
+          "fach": "Kundenorientiertes Verkaufen",
+          "werte": [
+            7,
+            8
+          ]
+        },
+        {
+          "fach": "Kaufmännische Steuerung und Kontrolle",
+          "werte": [
+            4,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  "einleitung": "Verkäuferinnen und Verkäufer verkaufen Waren, beraten Kundinnen und Kunden, kassieren und wirken bei Warenpräsentation, Beschaffung und Lagerung mit. Sie beeinflussen, wie Kundinnen und Kunden über Waren informiert werden und wie viel Verpackung und Abfall im Geschäft anfallen. Die Lehrplanrichtlinien nennen die Dimensionen der Nachhaltigkeit Ökonomie, Ökologie und Soziales für alle Aktionsbereiche des Einzelhandels. Wörtlich genannt sind ökologische Aspekte bei Unternehmenszielen (LF 1), Verpackung und Zustellung (LF 5), Beschaffung (LF 6) sowie Lager und Verpackung (LF 7). Soziale Themen sind Tarifverträge, Mitbestimmung und soziale Sicherung (LF 1) sowie Kundinnen und Kunden mit besonderen Bedürfnissen (LF 10).",
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Dimensionen der Nachhaltigkeit in allen Lernfeldern",
+      "text": "Die Dimensionen der Nachhaltigkeit Ökonomie, Ökologie und Soziales erstrecken sich auf alle Aktionsbereiche des Einzelhandels und werden in die Lernfelder integriert. Sie bieten vielfältige Anlässe für wirtschafts- und warenethische Bezüge.",
+      "zitat": true,
+      "fundstelle": "LPR S. 12, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        8,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Kundeninformation unter Aspekten der Nachhaltigkeit",
+      "text": "Kunden über Eigenschaften und Möglichkeiten der Verwendung von Waren aus dem Warenbereich, in dem ausgebildet wird, unter Berücksichtigung von Aspekten der Nachhaltigkeit informieren",
+      "zitat": true,
+      "fundstelle": "AO, Ausbildungsrahmenplan Anlage 1 und 2, Abschnitt A, Lfd. Nr. 1 d",
+      "sdg": [
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Umweltschutz in der Ausbildungsordnung",
+      "text": "Umweltschutz ist eine Berufsbildposition, die während der gesamten Ausbildung vermittelt wird, unter anderem: Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen, Abfälle vermeiden sowie Stoffe und Materialien einer umweltschonenden Entsorgung zuführen.",
+      "zitat": false,
+      "fundstelle": "AO § 4 Absatz 4 Nummer 5 und Ausbildungsrahmenplan, Abschnitt C, Lfd. Nr. 5",
+      "sdg": [
+        12,
+        13
+      ]
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 1,
+      "titel": "Das Einzelhandelsunternehmen repräsentieren",
+      "jgst": "10",
+      "fach": "ehp",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 13 und 14",
+      "kompetenz": "Den Ausbildungsbetrieb mit Leitbild, Zielen und Organisation präsentieren, Betriebsformen vergleichen, die Rollen im dualen System, Tarifverträge, Mitbestimmung und soziale Sicherung beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ökonomische und ökologische Ziele und gesellschaftliche Verantwortung",
+          "text": "Sie erläutern das Unternehmensleitbild, die ökonomischen und ökologischen Zielsetzungen sowie die gesamtgesellschaftliche Verantwortung des Unternehmens.",
+          "zitat": true,
+          "fundstelle": "LPR S. 13, Zielformulierung Absatz 1; Inhalte: Nachhaltigkeit",
+          "sdg": [
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Tarifverträge, Mitbestimmung und soziale Sicherung",
+          "text": "Die Schülerinnen und Schüler beurteilen die Bedeutung von Tarifverträgen und die Rolle der Sozialpartner, reflektieren die mitbestimmungsrechtlichen Regelungen und erkennen die Notwendigkeit der sozialen Sicherung und der privaten Vorsorge.",
+          "zitat": false,
+          "fundstelle": "LPR S. 13, Zielformulierung Absatz 2",
+          "sdg": [
+            1,
+            8,
+            10
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Arbeitssicherheit, Umweltschutz und Jugendarbeitsschutz",
+          "text": "Arbeitssicherheit und Umweltschutz; Jugendarbeitsschutz",
+          "zitat": true,
+          "fundstelle": "LPR S. 13 und 14, Inhalte",
+          "sdg": [
+            3,
+            8,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Ziele und Verantwortung des Ausbildungsbetriebs vorstellen",
+          "beschreibung": "Die Lernenden stellen in einem Steckbrief Leitbild, ökonomische und ökologische Ziele und gesellschaftliche Verantwortung ihres Ausbildungsbetriebs dar. Sie nutzen dafür öffentlich zugängliche Informationen und Gespräche im Betrieb. Die Klasse vergleicht die Betriebe und arbeitet heraus, woran sich Ziele erkennen und überprüfen lassen.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Ökonomische und ökologische Ziele und gesellschaftliche Verantwortung"
+          ],
+          "leitfrage": "Welche ökonomischen, ökologischen und sozialen Ziele verfolgen die Ausbildungsbetriebe der Klasse, und woran zeigen sie sich im Alltag?",
+          "ziele": [
+            "Die Lernenden beschreiben Leitbild und Ziele ihres Ausbildungsbetriebs in den drei Dimensionen der Nachhaltigkeit.",
+            "Die Lernenden unterscheiden überprüfbare Ziele von allgemeinen Aussagen.",
+            "Die Lernenden vergleichen Betriebe sachlich und respektvoll."
+          ],
+          "erfolgskriterien": [
+            "Ich kann je ein ökonomisches, ökologisches und soziales Ziel meines Ausbildungsbetriebs nennen.",
+            "Ich kann erklären, woran man ein überprüfbares Ziel erkennt.",
+            "Ich kann einen Steckbrief strukturiert präsentieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt zwei kurze Aussagen aus Leitbildern von Handelsunternehmen, eine allgemeine („Wir übernehmen Verantwortung“) und eine überprüfbare („Bis 2030 halbieren wir den Verpackungsabfall in unseren Filialen“). Frage: Welche Aussage hilft Kundinnen und Kunden mehr?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 50,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden erstellen einen Steckbrief ihres Ausbildungsbetriebs: Betriebsform, Sortiment, Leitbild, je ein Ziel in den drei Dimensionen, ein Beispiel aus dem eigenen Arbeitsalltag. Grundlage sind Internetauftritt, Nachhaltigkeitsbericht (falls vorhanden) und vorbereitete Fragen an die Ausbildungsverantwortlichen. Was nicht bekannt ist, bleibt offen."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "In Gruppen mit Betrieben unterschiedlicher Betriebsformen stellen die Lernenden ihre Steckbriefe vor. Sie ordnen die Ziele in eine Tabelle nach Dimensionen ein und markieren überprüfbare Ziele."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen nennen Gemeinsamkeiten und Unterschiede. Die Klasse hält fest, woran sich überprüfbare Ziele erkennen lassen (Messgröße, Zeitpunkt, Zuständigkeit). Hinweis der Lehrkraft: Die Betriebe sind unterschiedlich groß und haben unterschiedliche Möglichkeiten. Der Vergleich dient dem Verstehen, nicht der Bewertung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Jede Gruppe nennt ein überprüfbares Ziel aus ihren Steckbriefen.",
+            "dann": "Findet eine Gruppe keines, gemeinsam ein allgemeines Ziel in ein überprüfbares umformulieren."
+          },
+          "ergebnis": "Steckbriefe der Ausbildungsbetriebe und eine Tabelle der Ziele nach Dimensionen.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Vorlage Steckbrief",
+              "Vorbereitete Fragen für das Gespräch im Betrieb",
+              "Zwei Leitbildaussagen für den Einstieg"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Nachhaltigkeit betrifft nur die Umwelt.",
+              "klaerung": "Nachhaltigkeit hat eine ökologische, eine soziale und eine ökonomische Dimension. Dazu gehören etwa auch faire Arbeitsbedingungen und ein dauerhaft wirtschaftlicher Betrieb."
+            },
+            {
+              "vorstellung": "Kleine Betriebe haben keine Nachhaltigkeitsziele.",
+              "klaerung": "Auch kleine Betriebe verfolgen solche Ziele, oft ohne sie so zu nennen, etwa regionale Lieferanten, langfristige Beschäftigung oder sparsamer Energieeinsatz."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie die Aussage „Wir achten auf die Umwelt“ in ein überprüfbares Ziel für einen Einzelhandelsbetrieb um. Nennen Sie außerdem je ein mögliches soziales und ökonomisches Ziel.",
+            "erwartung": "Zum Beispiel: Bis Ende des nächsten Jahres senkt die Filiale ihren Bedarf an elektrischer Energie für die Beleuchtung um 20 Prozent gegenüber dem Vorjahr, zuständig ist die Filialleitung. Sozial: Alle Auszubildenden erhalten eine feste Ansprechperson. Ökonomisch: Abschriften im Frischebereich sinken um ein Viertel."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beschaffen sich Informationen über ihren Betrieb und ordnen sie den Dimensionen der Nachhaltigkeit zu. Überprüfbar über Steckbrief und Aufgabe."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren Leitbilder und unterscheiden Aussagen von überprüfbaren Zielen."
+            }
+          ]
+        },
+        {
+          "titel": "Tarifvertrag, Mitbestimmung und soziale Sicherung im Einzelhandel",
+          "beschreibung": "Die Klasse untersucht an einer Beispielabrechnung und an Auszügen aus einem Tarifvertrag des Einzelhandels, was Tarifbindung, Betriebsrat und Sozialversicherung für Beschäftigte bedeuten. Sie vergleicht zwei Beschäftigte mit und ohne Tarifbindung.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            1,
+            8,
+            10
+          ],
+          "zu": [
+            "Tarifverträge, Mitbestimmung und soziale Sicherung"
+          ],
+          "leitfrage": "Was regeln Tarifvertrag, Betriebsrat und Sozialversicherung für die eigene Arbeit im Einzelhandel, und wie können Beschäftigte mitwirken?",
+          "ziele": [
+            "Die Lernenden erklären Aufgaben von Tarifvertrag, Sozialpartnern und Betriebsrat.",
+            "Die Lernenden lesen eine Entgeltabrechnung und ordnen die Sozialversicherungsbeiträge zu.",
+            "Die Lernenden beurteilen die Bedeutung der sozialen Sicherung und der privaten Vorsorge."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Regelungen nennen, die ein Tarifvertrag enthält.",
+            "Ich kann die Zweige der Sozialversicherung auf einer Entgeltabrechnung finden.",
+            "Ich kann erklären, wie Beschäftigte über den Betriebsrat mitbestimmen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Verkäuferinnen mit gleicher Tätigkeit verdienen unterschiedlich viel und haben unterschiedlich viele Urlaubstage. Frage: Wie kann das sein?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Arbeitsteilig erarbeiten die Gruppen Tarifvertrag und Tarifverhandlungen (Sozialpartner, Tarifbindung, Arbeitskampf), Mitbestimmung (Betriebsrat, Jugend- und Auszubildendenvertretung) und soziale Sicherung (fünf Zweige der Sozialversicherung, private Vorsorge). Grundlage sind Auszüge aus Gesetzen und einem Tarifvertrag."
+            },
+            {
+              "phase": "Anwendung",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare werten eine Beispielentgeltabrechnung aus (Brutto, Beiträge, Netto) und vergleichen zwei Fälle mit und ohne Tarifbindung (Beispielwerte). Sie berechnen den Unterschied im Jahr und beschreiben, welche Leistungen die Beiträge absichern."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält fest, wie Beschäftigte mitwirken können (Wahl von Betriebsrat und Jugend- und Auszubildendenvertretung, Gewerkschaft, Gespräch im Betrieb) und warum private Vorsorge die gesetzliche Rente ergänzt. Verbindung zu Politik und Gesellschaft."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Anwendung",
+            "text": "Wie hoch ist der Unterschied im Jahresbrutto zwischen den beiden Fällen?",
+            "dann": "Bei Abweichungen gemeinsam Sonderzahlungen und Monatszahl prüfen."
+          },
+          "ergebnis": "Übersicht zu Tarifvertrag, Mitbestimmung und Sozialversicherung und eine ausgewertete Entgeltabrechnung.",
+          "material": {
+            "vorhanden": [
+              "Gesetzestexte oder Auszüge (Betriebsverfassungsgesetz, Sozialgesetzbuch)"
+            ],
+            "vorbereiten": [
+              "Auszug aus einem Tarifvertrag des Einzelhandels",
+              "Beispielentgeltabrechnungen mit Beispielwerten (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der Tarifvertrag gilt automatisch für alle Beschäftigten im Einzelhandel.",
+              "klaerung": "Ein Tarifvertrag gilt für tarifgebundene Betriebe und ihre Gewerkschaftsmitglieder, viele Betriebe wenden ihn auch freiwillig oder über Bezugnahme im Arbeitsvertrag an. Ohne Tarifbindung gelten der Arbeitsvertrag und die gesetzlichen Mindeststandards."
+            },
+            {
+              "vorstellung": "Sozialversicherungsbeiträge sind verlorenes Geld.",
+              "klaerung": "Die Beiträge sichern Leistungen bei Krankheit, Pflege, Arbeitslosigkeit, Unfall und im Alter. Auch Arbeitgeber zahlen Beiträge."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie drei Regelungen, die ein Tarifvertrag für Beschäftigte im Einzelhandel enthalten kann, und die fünf Zweige der Sozialversicherung. Erläutern Sie, wie eine Auszubildende über die Jugend- und Auszubildendenvertretung mitwirken kann.",
+            "erwartung": "Tarifvertrag: Entgelt nach Tätigkeit, Ausbildungsvergütung, Arbeitszeit, Urlaub, Sonderzahlungen, Zuschläge. Sozialversicherung: Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung. Jugend- und Auszubildendenvertretung: Sie vertritt die Interessen der Jugendlichen und Auszubildenden gegenüber dem Betriebsrat, die Auszubildende kann sie wählen, sich zur Wahl stellen oder Anliegen einbringen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden setzen sich mit Fragen gerechter Entlohnung und sozialer Sicherung auseinander."
+            },
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden lernen Wege kennen, an Entscheidungen im Betrieb mitzuwirken."
+            }
+          ]
+        },
+        {
+          "titel": "Arbeitsschutz, Umweltschutz und Jugendarbeitsschutz im Verkaufsalltag",
+          "beschreibung": "Die Klasse sammelt typische Situationen aus dem Arbeitsalltag im Einzelhandel (Heben von Lasten, Leitern, Cuttermesser, lange Stehzeiten, Abfall und Kartonagen, Kühlmöbel) und ordnet sie Regeln des Arbeitsschutzes, des Umweltschutzes und des Jugendarbeitsschutzes zu. Daraus entsteht eine Merkkarte für den Ausbildungsalltag.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            8,
+            12
+          ],
+          "zu": [
+            "Arbeitssicherheit, Umweltschutz und Jugendarbeitsschutz"
+          ],
+          "leitfrage": "Wie schützt die Klasse im Verkaufsalltag die eigene Gesundheit und die Umwelt, und welche Rechte haben junge Beschäftigte?",
+          "ziele": [
+            "Die Lernenden erkennen Gefährdungen im Verkaufsalltag und nennen Schutzmaßnahmen.",
+            "Die Lernenden beschreiben Maßnahmen des betrieblichen Umweltschutzes im Einzelhandel.",
+            "Die Lernenden wenden Regelungen des Jugendarbeitsschutzes auf Beispielfälle an."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Gefährdungen im Verkaufsalltag und passende Schutzmaßnahmen nennen.",
+            "Ich kann zwei Maßnahmen des Umweltschutzes in einer Filiale beschreiben.",
+            "Ich kann prüfen, ob ein Arbeitsplan das Jugendarbeitsschutzgesetz einhält."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden notieren auf Karten Situationen aus ihrem Arbeitsalltag, in denen sie sich unsicher, erschöpft oder überfordert gefühlt haben, und Situationen, in denen viel Abfall anfällt."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ordnen die Karten drei Bereichen zu und erarbeiten mit Informationsblättern Maßnahmen: Arbeitsschutz (richtiges Heben, Leitern, Schneidwerkzeuge, Pausen), Umweltschutz (Kartonagen und Folien trennen, Energie bei Beleuchtung und Kühlung, Retourenverpackungen), Jugendarbeitsschutz (Arbeitszeit, Pausen, Berufsschultage, Ruhezeiten)."
+            },
+            {
+              "phase": "Anwendung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare prüfen einen Beispieldienstplan einer 17-jährigen Auszubildenden auf Verstöße gegen das Jugendarbeitsschutzgesetz und schlagen Änderungen vor."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse erstellt eine Merkkarte mit je drei Punkten zu Arbeits-, Umwelt- und Jugendarbeitsschutz und klärt, an wen sich Auszubildende bei Fragen wenden können (Ausbildungsverantwortliche, Jugend- und Auszubildendenvertretung, Kammer)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Anwendung",
+            "text": "Welchen Verstoß hat jedes Paar im Dienstplan gefunden?",
+            "dann": "Fehlt der Berufsschultag, gemeinsam die Anrechnung der Berufsschulzeit nachlesen."
+          },
+          "ergebnis": "Merkkarte für den Ausbildungsalltag und ein korrigierter Dienstplan.",
+          "material": {
+            "vorhanden": [
+              "Jugendarbeitsschutzgesetz (Auszug)"
+            ],
+            "vorbereiten": [
+              "Informationsblätter Arbeitsschutz und Umweltschutz im Einzelhandel",
+              "Beispieldienstplan mit eingebauten Verstößen",
+              "Moderationskarten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Im Verkauf gibt es kaum Unfallgefahren.",
+              "klaerung": "Häufige Ursachen von Verletzungen im Handel sind Stolpern, Stürze von Leitern, Schnitte beim Öffnen von Kartons und Belastungen durch Heben und Tragen."
+            },
+            {
+              "vorstellung": "Wer freiwillig länger bleibt, verstößt nicht gegen das Jugendarbeitsschutzgesetz.",
+              "klaerung": "Die Grenzen des Jugendarbeitsschutzgesetzes gelten unabhängig von der Freiwilligkeit. Sie schützen die Gesundheit junger Beschäftigter."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine 17-jährige Auszubildende soll am Berufsschultag (sechs Unterrichtsstunden ab 8 Uhr) anschließend von 14 bis 19 Uhr im Verkauf arbeiten. Beurteilen Sie den Plan nach dem Jugendarbeitsschutzgesetz und nennen Sie eine Maßnahme des Umweltschutzes, die die Auszubildende in ihrer Schicht umsetzen kann.",
+            "erwartung": "Ein Berufsschultag mit mehr als fünf Unterrichtsstunden von mindestens 45 Minuten wird einmal in der Woche mit der vollen Arbeitszeit angerechnet. An diesem Tag darf sie dann nicht mehr beschäftigt werden. Der Plan ist in diesem Fall unzulässig (Regelung im aktuellen Gesetz prüfen). Umweltschutz: Kartonagen und Folien getrennt sammeln, Beleuchtung in Nebenräumen ausschalten, Kühlmöbel geschlossen halten."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen und Rechtsverstöße und leiten Maßnahmen ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen tragen Erfahrungen zusammen und erstellen gemeinsam eine Merkkarte."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 2,
+      "titel": "Verkaufsgespräche kundenorientiert führen",
+      "jgst": "10",
+      "fach": "kv",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 18",
+      "kompetenz": "Verkaufsgespräche mit Waren-, Kommunikations- und Verkaufskenntnissen zur Zufriedenheit der Kunden und des Unternehmens führen, Verkaufsargumente entwickeln, auf Einwände reagieren und Gesprächssituationen beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Warenkenntnisse und Verkaufsargumente",
+          "text": "Beim Verkaufsgespräch nutzen die Schülerinnen und Schüler ihre Warenkenntnisse, um geeignete Verkaufsargumente zu entwickeln. Daran lässt sich die Beratung zu nachhaltigkeitsbezogenen Merkmalen von Waren anschließen, die der Ausbildungsrahmenplan ausdrücklich nennt.",
+          "zitat": false,
+          "fundstelle": "LPR S. 18, Zielformulierung Absatz 1; AO Anlage 1 und 2, Lfd. Nr. 1 d",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Nachhaltigkeitsmerkmale im Beratungsgespräch",
+          "beschreibung": "Die Lernenden erarbeiten für eine Ware aus ihrem Sortiment nachhaltigkeitsbezogene Merkmale (Herkunft, Material, Siegel, Haltbarkeit, Reparierbarkeit, Pflege) und bauen sie glaubwürdig in ein Verkaufsgespräch ein. Im Rollenspiel üben sie, Fragen ehrlich zu beantworten und Übertreibungen zu vermeiden.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Warenkenntnisse und Verkaufsargumente"
+          ],
+          "leitfrage": "Wie beraten die Lernenden Kundinnen und Kunden zu nachhaltigen Merkmalen einer Ware so, dass die Beratung ehrlich und überzeugend ist?",
+          "ziele": [
+            "Die Lernenden ermitteln nachhaltigkeitsbezogene Merkmale einer Ware aus Warenkennzeichnung und Herstellerangaben.",
+            "Die Lernenden formulieren Verkaufsargumente nach dem Muster Merkmal, Vorteil, Nutzen.",
+            "Die Lernenden reagieren im Rollenspiel sachlich auf kritische Fragen und Einwände."
+          ],
+          "erfolgskriterien": [
+            "Ich kann ein Siegel erklären und sagen, was es garantiert und was nicht.",
+            "Ich kann ein Nachhaltigkeitsmerkmal in einen Kundennutzen übersetzen.",
+            "Ich kann ehrlich antworten, wenn ich etwas nicht weiß."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Kurzszene: Ein Kunde fragt bei einer Jacke, ob sie „nachhaltig“ sei. Die Verkäuferin antwortet „Ja, total“. Frage: Was ist an dieser Antwort problematisch, und wie wäre eine bessere Antwort?"
+            },
+            {
+              "phase": "Warenkunde",
+              "min": 50,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare wählen eine Ware aus einem Ausbildungssortiment und ermitteln mit Etikett, Herstellerangaben und Informationsblatt zu Siegeln Merkmale: Material, Herkunft, Siegel, Haltbarkeit, Pflege, Reparatur, Rücknahme. Sie unterscheiden belegte Angaben von Werbeaussagen."
+            },
+            {
+              "phase": "Argumente",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare formulieren drei Verkaufsargumente nach dem Muster Merkmal, Vorteil, Nutzen (zum Beispiel: Die Naht ist doppelt verarbeitet, sie hält länger, die Jacke begleitet Sie mehrere Winter). Sie sammeln mögliche Einwände (Preis, Zweifel an Siegeln) und Antworten."
+            },
+            {
+              "phase": "Rollenspiel",
+              "min": 60,
+              "sozialform": "Rollenspiel",
+              "text": "In Dreiergruppen werden Verkaufsgespräche geführt und beobachtet, wenn möglich mit Videoaufnahme. Die Beobachtung nutzt einen gemeinsam erstellten Kriterienkatalog (Bedarfsermittlung, Argumente, Ehrlichkeit, Umgang mit Einwänden)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält fest: Nachhaltigkeit ist ein Verkaufsargument, wenn sie belegbar ist. Gute Beratung lässt die Entscheidung bei der Kundin oder dem Kunden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Argumente",
+            "text": "Jedes Paar liest ein Argument vor. Ist das Merkmal belegt?",
+            "dann": "Bei unbelegten Aussagen gemeinsam nach der Quelle auf Etikett oder in Herstellerangaben suchen."
+          },
+          "ergebnis": "Warenkarte mit Nachhaltigkeitsmerkmalen, Verkaufsargumente und ein beobachtetes Verkaufsgespräch.",
+          "material": {
+            "vorhanden": [
+              "Waren oder Abbildungen mit Etiketten aus den Ausbildungssortimenten",
+              "Kamera oder Tablet"
+            ],
+            "vorbereiten": [
+              "Informationsblatt zu verbreiteten Siegeln mit Angabe, wer sie vergibt",
+              "Vorlage Kriterienkatalog"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein grünes Etikett bedeutet, dass die Ware umweltfreundlich ist.",
+              "klaerung": "Farbe und Gestaltung sind keine Belege. Aussagekräftig sind überprüfbare Angaben und Siegel mit unabhängiger Vergabe und offenen Kriterien."
+            },
+            {
+              "vorstellung": "Nachhaltige Argumente schrecken wegen des Preises ab.",
+              "klaerung": "Haltbarkeit, Pflege und Reparierbarkeit sind oft auch wirtschaftliche Argumente. Viele Kundinnen und Kunden fragen gezielt nach solchen Merkmalen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie für eine Ware Ihrer Wahl zwei Verkaufsargumente zu Nachhaltigkeitsmerkmalen nach dem Muster Merkmal, Vorteil, Nutzen. Eine Kundin fragt, ob das Siegel auf der Ware „wirklich etwas bringt“. Formulieren Sie eine ehrliche Antwort.",
+            "erwartung": "Zum Beispiel Wanderschuh: Die Sohle ist austauschbar, der Schuh kann neu besohlt werden, die Kundin nutzt ihn länger und spart Geld. Antwort zum Siegel: Erklärung, wer das Siegel vergibt und was es prüft, Grenzen nennen, bei Unsicherheit anbieten, die Kriterien nachzuschauen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beschaffen sich Informationen über Waren und bewerten deren Aussagekraft. Überprüfbar über Warenkarte und Aufgabe."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden beraten so, dass Kundinnen und Kunden informiert selbst entscheiden können."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 3,
+      "titel": "Kunden im Servicebereich Kasse betreuen",
+      "jgst": "10",
+      "fach": "ksk",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 20",
+      "kompetenz": "Tätigkeiten im Kassenbereich durchführen, Kaufverträge abschließen, Zahlungsarten beurteilen, Kassiervorgänge abwickeln, Kassenabrechnungen erstellen und das Kassensystem zur Erfassung von Verkaufsdaten nutzen.",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Kein Bezug zu nachhaltiger Entwicklung im Plantext gefunden. Der Wortlaut von S. 20 wurde aus dem Seitenbild gelesen, weil der Textauszug dort unvollständig ist."
+    },
+    {
+      "nr": 4,
+      "titel": "Waren präsentieren",
+      "jgst": "10",
+      "fach": "kv",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 19",
+      "kompetenz": "Waren kundengerecht, verkaufswirksam und betriebswirtschaftlich sinnvoll platzieren und präsentieren, Kriterien und Konzepte für die Warenpräsentation entwickeln und bewerten.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Kundengerechte Ladengestaltung",
+          "text": "Kundengerechte Warenpräsentation, Ladengestaltung, Warenträger und Regalzonen sind Anknüpfungspunkte, um Barrieren für ältere Menschen oder Menschen mit Behinderung abzubauen und Material und Energie bei der Präsentation zu sparen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 19, Zielformulierung und Inhalte",
+          "sdg": [
+            10,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Barrierearme und materialsparende Warenpräsentation",
+          "beschreibung": "Die Klasse prüft eine Warenpräsentation im Schulhaus oder an Fotos aus den Ausbildungsbetrieben aus der Sicht verschiedener Kundengruppen (Rollstuhl, Kinderwagen, Sehbeeinträchtigung, ältere Menschen) und nach Materialeinsatz (Dekoration, Einwegdisplays, Beleuchtung). Sie entwickelt ein verbessertes Konzept nach eigenen Kriterien.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            10,
+            12
+          ],
+          "zu": [
+            "Kundengerechte Ladengestaltung"
+          ],
+          "leitfrage": "Wie gestaltet die Klasse eine Warenpräsentation, die alle Kundengruppen erreicht und mit wenig Material auskommt?",
+          "ziele": [
+            "Die Lernenden erarbeiten Kriterien für eine kundengerechte Warenpräsentation unter Einbezug verschiedener Kundengruppen.",
+            "Die Lernenden bewerten eine bestehende Präsentation nach diesen Kriterien.",
+            "Die Lernenden entwickeln ein verbessertes Konzept und begründen es."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Regalzonen aus der Sicht verschiedener Kundengruppen beurteilen.",
+            "Ich kann Möglichkeiten nennen, bei Dekoration und Displays Material zu sparen.",
+            "Ich kann ein Präsentationskonzept mit Kriterien begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Foto eines Regals: Die beliebteste Ware steht in Sichthöhe, Preisschilder sind klein, im Gang steht ein Aufsteller. Frage: Für wen ist dieses Regal gut, für wen schwierig?"
+            },
+            {
+              "phase": "Kriterien",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen nehmen je eine Kundengruppe ein und erarbeiten Kriterien (Greifhöhe, Gangbreite, Lesbarkeit von Preisauszeichnung, Kontraste, Sitzmöglichkeiten). Eine Gruppe erarbeitet Kriterien zum Materialeinsatz (Mehrwegwarenträger, langlebige Dekoration, Beleuchtung nach Bedarf)."
+            },
+            {
+              "phase": "Bewertung und Konzept",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bewerten eine Präsentation (Fotos aus Ausbildungsbetrieben, freiwillig eingebracht, oder ein Aufbau in der Schule) mit den gesammelten Kriterien und skizzieren ein verbessertes Konzept, das verkaufswirksam bleibt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Konzepte vor. Die Klasse diskutiert Zielkonflikte (Verkaufswirkung der Sichtzone, Platz, Kosten) und hält zwei Kriterien fest, die in jedes Präsentationskonzept gehören."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Bewertung und Konzept",
+            "text": "Welches Kriterium ist bei der bewerteten Präsentation am schlechtesten erfüllt?",
+            "dann": "Fällt die Bewertung schwer, gemeinsam ein Kriterium messbar machen (zum Beispiel Greifhöhe in Zentimetern)."
+          },
+          "ergebnis": "Kriterienliste und skizziertes Präsentationskonzept.",
+          "material": {
+            "vorhanden": [
+              "Maßband"
+            ],
+            "vorbereiten": [
+              "Fotos von Warenpräsentationen (freiwillig aus den Betrieben oder vorbereitet)",
+              "Vorlage Kriterienliste"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Barrierefreiheit betrifft nur Rollstuhlfahrende.",
+              "klaerung": "Viele Menschen profitieren von barrierearmer Gestaltung, etwa ältere Menschen, Menschen mit Sehbeeinträchtigung, Eltern mit Kinderwagen oder Menschen mit schwerem Einkauf."
+            },
+            {
+              "vorstellung": "Eine aufwendige Dekoration verkauft immer besser.",
+              "klaerung": "Verkaufswirksam ist eine klare, gut erreichbare Präsentation. Langlebige, wiederverwendbare Dekoration kann ebenso wirken und spart Material und Kosten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beurteilen Sie ein Regal, in dem Grundnahrungsmittel ausschließlich in der Bückzone und Streckzone stehen, aus Sicht einer älteren Kundin. Schlagen Sie zwei Änderungen vor und nennen Sie einen möglichen Zielkonflikt.",
+            "erwartung": "Für ältere Menschen sind Bück- und Streckzone schwer erreichbar. Vorschläge: häufig gekaufte Grundnahrungsmittel in Griffhöhe, Greifhilfe oder Serviceklingel, gut lesbare Preisschilder. Zielkonflikt: In der Sicht- und Griffzone platzierte Ware wird häufiger gekauft, der Betrieb nutzt sie gern für margenstarke Artikel."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in die Lage verschiedener Kundengruppen."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Verkaufswirkung, Zugänglichkeit und Materialeinsatz ab. Überprüfbar über die Aufgabe."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 5,
+      "titel": "Werben und den Verkauf fördern",
+      "jgst": "10",
+      "fach": "ehp",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 15",
+      "kompetenz": "Einen Werbeplan erstellen, Werbemaßnahmen unter Beachtung rechtlicher, wirtschaftlicher und ethischer Grenzen entwickeln und bewerten, Maßnahmen der Verkaufsförderung beurteilen sowie Verpackung und Zustellung auswählen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Verpackung und Warenzustellung",
+          "text": "Sie wählen Verpackungsmaterialien und Möglichkeiten der Warenzustellung nach ökonomischen und ökologischen Gesichtspunkten aus.",
+          "zitat": true,
+          "fundstelle": "LPR S. 15, Zielformulierung Absatz 2; Inhalte: Verpackungsverordnung",
+          "sdg": [
+            12,
+            13
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Ethische Grenzen der Werbung",
+          "text": "Die Schülerinnen und Schüler artikulieren eigene Wertvorstellungen, berücksichtigen wirtschaftliche, rechtliche und ethische Grenzen der Werbung und wägen die Wirkung von Werbearten auf die Verbraucher ab.",
+          "zitat": false,
+          "fundstelle": "LPR S. 15, Zielformulierung Absatz 1; Inhalte: UWG",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Verpackung und Warenzustellung nach ökonomischen und ökologischen Gesichtspunkten auswählen",
+          "beschreibung": "Die Klasse vergleicht Verpackungen und Zustellwege für einen Einkauf oder eine Onlinebestellung (Tragetasche, Versandkarton, Mehrwegversandtasche, Abholung, Zustellung) nach Kosten, Materialeinsatz, Entsorgung und Emissionen und bewertet die Verpackungen des Schulkiosks oder der Schulverpflegung.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            12,
+            13
+          ],
+          "zu": [
+            "Verpackung und Warenzustellung"
+          ],
+          "leitfrage": "Welche Verpackung und welche Zustellung empfiehlt die Klasse, wenn Kosten und Umwelt zählen?",
+          "ziele": [
+            "Die Lernenden vergleichen Verpackungsmaterialien nach Funktion, Kosten, Materialeinsatz und Entsorgung.",
+            "Die Lernenden vergleichen Zustellwege nach Kosten und Emissionen mit Beispielwerten.",
+            "Die Lernenden beschreiben die Pflichten des Handels nach dem Verpackungsrecht."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Verpackungen nach mindestens drei Kriterien vergleichen.",
+            "Ich kann Emissionen von Zustellwegen mit Beispielwerten abschätzen.",
+            "Ich kann eine Empfehlung für Verpackung und Zustellung begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Auf dem Tisch liegen verschiedene Verpackungen: Papiertüte, Kunststofftüte, Versandkarton mit Füllmaterial für einen kleinen Artikel, Mehrwegversandtasche. Frage: Welche ist die beste, und wofür?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bewerten die Verpackungen nach Schutzfunktion, Kosten (Beispielwerte), Materialeinsatz, Wiederverwendbarkeit und Entsorgung. Sie erarbeiten die Grundzüge des Verpackungsrechts (Pflichten des Handels, Systembeteiligung, Rücknahme). Die Lehrkraft weist darauf hin, dass die im Plan genannte Verpackungsverordnung inzwischen durch das Verpackungsgesetz ersetzt ist."
+            },
+            {
+              "phase": "Zustellung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen Zustellwege für ein Paket (Abholung durch die Kundin mit dem Auto, Zustellung durch Paketdienst, Abholstation, Lastenrad in der Innenstadt) mit Beispielwerten für Emissionen und Kosten und formulieren eine Empfehlung für einen Betrieb."
+            },
+            {
+              "phase": "Wirkung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bewerten Verpackungen des Schulkiosks oder der Schulverpflegung mit ihren Kriterien und formulieren höchstens drei Vorschläge. Die Klasse entscheidet, ob sie die Vorschläge dem Betreiber übergibt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Welche Verpackung schneidet bei welchem Kriterium am besten ab?",
+            "dann": "Wird nur eine Verpackung als beste genannt, gemeinsam klären, dass das Ergebnis vom Einsatzzweck abhängt."
+          },
+          "ergebnis": "Bewertungstabelle der Verpackungen, Empfehlung für einen Zustellweg und Vorschläge für den Schulkiosk.",
+          "wirkung": {
+            "an": "Betreiber des Schulkiosks oder der Schulverpflegung",
+            "text": "Die Klasse übergibt ihre Vorschläge zu Verpackungen, wenn sie das möchte, dem Betreiber. Die Entscheidung bleibt beim Betreiber."
+          },
+          "material": {
+            "vorhanden": [
+              "Verschiedene Verpackungen"
+            ],
+            "vorbereiten": [
+              "Informationsblatt Verpackungsgesetz (aktuellen Stand prüfen)",
+              "Beispielwerte für Kosten und Emissionen von Zustellwegen",
+              "Absprache mit dem Betreiber des Schulkiosks"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Papier ist immer umweltfreundlicher als Kunststoff.",
+              "klaerung": "Papiertüten benötigen in der Herstellung oft mehr Material und Energie als dünne Kunststofftüten. Entscheidend sind Wiederverwendung, Nutzungsdauer und Entsorgung."
+            },
+            {
+              "vorstellung": "Die Zustellung nach Hause verursacht immer mehr Emissionen als der Einkauf im Geschäft.",
+              "klaerung": "Das hängt davon ab, wie die Kundin anreist und wie viele Pakete der Zusteller auf einer Tour ausliefert. Eine Autofahrt nur für einen Einkauf kann mehr Emissionen verursachen als die gebündelte Zustellung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Onlinehändler versendet kleine Artikel bisher in großen Kartons mit Füllmaterial. Schlagen Sie zwei Änderungen vor und begründen Sie sie ökonomisch und ökologisch. Nennen Sie eine Pflicht des Händlers nach dem Verpackungsrecht.",
+            "erwartung": "Passende Kartongrößen oder Versandtaschen (weniger Material, geringere Versandkosten durch kleinere Pakete), Mehrwegversandtaschen mit Rücksendung (Material sparen, eventuell Kundenbindung), Füllmaterial aus Recyclingpapier. Pflicht: Beteiligung der Verkaufs- und Versandverpackungen an einem System zur Rücknahme und Verwertung (Stand des Verpackungsgesetzes prüfen)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Kosten, Schutzfunktion und Umweltwirkung ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse entwickelt eigene Vorschläge für einen echten Adressaten."
+            }
+          ]
+        },
+        {
+          "titel": "Umweltaussagen in der Werbung prüfen",
+          "beschreibung": "Die Klasse untersucht Werbung mit Umweltaussagen („klimaneutral“, „umweltfreundlich“, „aus recyceltem Material“) auf Belegbarkeit und Irreführung, ordnet sie den rechtlichen Grenzen des Wettbewerbsrechts zu und gestaltet eine eigene Werbung, die nur belegbare Aussagen enthält.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Ethische Grenzen der Werbung"
+          ],
+          "leitfrage": "Woran erkennt die Klasse glaubwürdige Umweltaussagen in der Werbung, und wie wirbt sie selbst ehrlich?",
+          "ziele": [
+            "Die Lernenden unterscheiden belegbare von allgemeinen oder irreführenden Umweltaussagen.",
+            "Die Lernenden ordnen Werbeaussagen den rechtlichen und ethischen Grenzen der Werbung zu.",
+            "Die Lernenden gestalten eine Werbung mit belegbaren Aussagen und artikulieren ihre Wertvorstellungen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum „umweltfreundlich“ ohne Beleg problematisch ist.",
+            "Ich kann eine Werbeaussage auf Irreführung prüfen.",
+            "Ich kann eine Werbung ehrlich und trotzdem ansprechend formulieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt drei Werbeaussagen mit Umweltbezug. Die Lernenden ordnen sie auf einer Skala von „glaubwürdig“ bis „nicht glaubwürdig“ ein und begründen kurz."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit einem Informationsblatt zum Gesetz gegen den unlauteren Wettbewerb und zu aktuellen Regeln für Umweltaussagen untersuchen die Paare gesammelte Werbebeispiele: Was wird behauptet? Gibt es einen Beleg? Was erfährt die Kundin nicht?"
+            },
+            {
+              "phase": "Gestaltung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen gestalten eine Werbung für eine Ware mit nachweisbaren Nachhaltigkeitsmerkmalen, auch mit geeigneter Software. Sie verwenden nur Aussagen, die sie belegen können, und notieren die Belege."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Galeriegang mit Rückmeldung nach den Kriterien Belegbarkeit, Verständlichkeit, Wirkung. Die Klasse diskutiert, welche Werbung sie selbst überzeugt und warum, und respektiert unterschiedliche Wertvorstellungen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jedes Paar nennt eine Aussage, die es für irreführend hält, und begründet.",
+            "dann": "Fällt die Begründung schwer, gemeinsam fragen: Was müsste man wissen, um die Aussage zu prüfen?"
+          },
+          "ergebnis": "Bewertete Werbebeispiele und eine eigene Werbung mit Belegen.",
+          "material": {
+            "vorhanden": [
+              "Software zur Gestaltung von Werbemitteln"
+            ],
+            "vorbereiten": [
+              "Gesammelte Werbebeispiele mit Umweltaussagen",
+              "Informationsblatt UWG und Regeln für Umweltaussagen (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Was in der Werbung steht, ist geprüft.",
+              "klaerung": "Werbeaussagen werden nicht vorab amtlich geprüft. Irreführende Aussagen sind verboten, werden aber erst im Streitfall überprüft."
+            },
+            {
+              "vorstellung": "Klimaneutral bedeutet, dass bei der Herstellung kein CO₂ entstanden ist.",
+              "klaerung": "Oft werden Emissionen durch Ausgleichsprojekte rechnerisch ausgeglichen. Ob das die Aussage rechtfertigt, ist umstritten, und die rechtlichen Anforderungen an solche Aussagen haben sich verschärft."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Geschäft wirbt mit „Unsere Tüten sind umweltfreundlich“. Beurteilen Sie die Aussage und formulieren Sie eine belegbare Alternative.",
+            "erwartung": "Die Aussage ist allgemein und ohne Beleg und kann irreführend sein. Belegbare Alternative zum Beispiel: Unsere Tüten bestehen zu 80 Prozent aus Recyclingpapier und sind mit dem Siegel X gekennzeichnet. Bringen Sie sie gern wieder mit."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren Wertvorstellungen in der Werbung und eigene Maßstäbe. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erkennen das Risiko irreführender Aussagen für Kunden und Unternehmen."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 6,
+      "titel": "Waren beschaffen",
+      "jgst": "10",
+      "fach": "ehp",
+      "stunden": 60,
+      "fpl": null,
+      "fundstelle": "LPR S. 16",
+      "kompetenz": "Waren auf der Grundlage warenwirtschaftlicher Daten beschaffen, Bezugsquellen und Angebote vergleichen, Kaufverträge abschließen und ökonomische, rechtliche und ökologische Aspekte berücksichtigen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ökonomische, rechtliche und ökologische Aspekte der Beschaffung",
+          "text": "Die Schülerinnen und Schüler beschaffen Waren und berücksichtigen ökonomische, rechtliche und ökologische Aspekte.",
+          "zitat": true,
+          "fundstelle": "LPR S. 16, Zielformulierung Absatz 1",
+          "sdg": [
+            8,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Angebotsvergleich mit ökologischen und sozialen Kriterien",
+          "beschreibung": "Die Klasse vergleicht drei Angebote für eine Ware erst mit der Bezugskalkulation und dann mit einer Nutzwertanalyse, die auch Transportweg, Verpackung, Siegel und Arbeitsbedingungen in der Herstellung berücksichtigt. Sie stellt fest, wann sich die Entscheidung ändert.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Ökonomische, rechtliche und ökologische Aspekte der Beschaffung"
+          ],
+          "leitfrage": "Bei welchem Lieferanten bestellt die Klasse, wenn neben dem Preis auch Umwelt und Arbeitsbedingungen zählen?",
+          "ziele": [
+            "Die Lernenden berechnen Bezugspreise mit der Bezugskalkulation.",
+            "Die Lernenden führen eine Nutzwertanalyse mit quantitativen und qualitativen Kriterien durch.",
+            "Die Lernenden begründen eine Beschaffungsentscheidung und benennen Zielkonflikte."
+          ],
+          "erfolgskriterien": [
+            "Ich kann einen Bezugspreis berechnen.",
+            "Ich kann eine Nutzwertanalyse mit Gewichtung durchführen.",
+            "Ich kann erklären, warum sich eine Entscheidung je nach Gewichtung ändert."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Ein Sportgeschäft bestellt 200 Trinkflaschen. Angebot A ist am günstigsten, Angebot B kommt aus der Region, Angebot C trägt ein Sozialsiegel. Frage: Welche Informationen braucht die Einkaufsabteilung, um zu entscheiden?"
+            },
+            {
+              "phase": "Bezugskalkulation",
+              "min": 40,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden berechnen für die drei Angebote den Bezugspreis (Listenpreis, Rabatt, Skonto, Bezugskosten)."
+            },
+            {
+              "phase": "Nutzwertanalyse",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen legen Kriterien und Gewichtung fest (Bezugspreis, Lieferzeit, Transportweg, Verpackung, Siegel und Arbeitsbedingungen, Zuverlässigkeit) und bewerten die Angebote. Jede Gruppe erhält eine andere Ausgangsgewichtung (Preis sehr wichtig, ausgewogen, Nachhaltigkeit sehr wichtig)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen vergleichen ihre Ergebnisse. Die Klasse diskutiert, wann sich die Entscheidung ändert und wie der Betrieb die Gewichtung aus seinen Zielen ableiten kann (Verbindung zu LF 1)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Nutzwertanalyse",
+            "text": "Welches Angebot liegt bei jeder Gruppe vorn?",
+            "dann": "Unterscheiden sich die Ergebnisse, gemeinsam die Gewichtungen vergleichen."
+          },
+          "ergebnis": "Bezugskalkulation, Nutzwertanalysen mit unterschiedlicher Gewichtung und eine begründete Entscheidung.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Drei Angebote mit Beispielwerten",
+              "Informationsblatt zu Siegeln und Lieferketten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Das günstigste Angebot ist immer das wirtschaftlichste.",
+              "klaerung": "Lieferzeit, Zuverlässigkeit, Qualität, Reklamationen und Kundenwünsche beeinflussen den wirtschaftlichen Erfolg ebenfalls."
+            },
+            {
+              "vorstellung": "Regional bedeutet automatisch umweltfreundlicher.",
+              "klaerung": "Kurze Transportwege sparen Emissionen. Herstellung, Verpackung und Transportmittel können aber stärker ins Gewicht fallen. Regionalität ist ein Kriterium unter mehreren."
+            }
+          ],
+          "aufgabe": {
+            "text": "Angebot A: Listenpreis 4,00 € je Stück, 10 % Rabatt, 2 % Skonto, Bezugskosten 40 € für 200 Stück. Angebot C: Listenpreis 4,50 €, 5 % Rabatt, kein Skonto, frei Haus. Berechnen Sie die Bezugspreise je Stück. Nennen Sie zwei Gründe, warum der Betrieb trotz des höheren Preises Angebot C wählen könnte.",
+            "erwartung": "A: 4,00 € · 0,9 = 3,60 €; · 0,98 = 3,528 €; + 0,20 € = 3,728 € ≈ 3,73 €. C: 4,50 € · 0,95 = 4,275 € ≈ 4,28 €. Gründe: Sozialsiegel passt zum Leitbild, Kundinnen und Kunden fragen danach, höhere Qualität und weniger Reklamationen, Verkaufsargument."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Preis, Umwelt und Arbeitsbedingungen in einer Entscheidung ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 12,
+              "stufe": "thematisiert",
+              "lern": "Die Klasse bespricht Arbeitsbedingungen in Lieferketten als Kriterium."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 7,
+      "titel": "Waren annehmen, lagern und pflegen",
+      "jgst": "10",
+      "fach": "ehp",
+      "stunden": 60,
+      "fpl": null,
+      "fundstelle": "LPR S. 17",
+      "kompetenz": "Den Wareneingang prüfen, Pflichtverletzungen der Lieferer bearbeiten, Waren sachgerecht lagern und pflegen, Lagerkennziffern analysieren und Optimierungsmöglichkeiten aufzeigen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ökonomische, rechtliche und ökologische Aspekte bei Lager und Verpackung",
+          "text": "Im Lager und beim Umgang mit Verpackungen berücksichtigen sie ökonomische, rechtliche und ökologische Aspekte.",
+          "zitat": true,
+          "fundstelle": "LPR S. 17, Zielformulierung Absatz 2",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Sicherheit im Lager",
+          "text": "Lager- und Transportvorschriften, Sicherheit im Lager",
+          "zitat": true,
+          "fundstelle": "LPR S. 17, Inhalte",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Abschriften mit Lagerkennziffern und Warenpflege verringern",
+          "beschreibung": "Die Klasse wertet Lagerkennziffern eines Sortimentsbereichs aus, ermittelt Ursachen für Abschriften (Verderb, Beschädigung, Überbestände) und entwickelt Maßnahmen bei Bestellmenge, Lagerung und Warenpflege. Sie bespricht Wege für nicht mehr verkaufsfähige, aber noch nutzbare Ware.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            6
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Ökonomische, rechtliche und ökologische Aspekte bei Lager und Verpackung"
+          ],
+          "leitfrage": "Wie verringert die Klasse Abschriften so, dass weniger Ware weggeworfen wird und der Betrieb Geld spart?",
+          "ziele": [
+            "Die Lernenden berechnen Umschlagshäufigkeit und durchschnittliche Lagerdauer.",
+            "Die Lernenden ermitteln Ursachen von Abschriften und ordnen Maßnahmen zu.",
+            "Die Lernenden beschreiben Wege für nicht verkaufsfähige, aber noch nutzbare Ware."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Umschlagshäufigkeit und Lagerdauer berechnen und deuten.",
+            "Ich kann drei Ursachen von Abschriften und passende Maßnahmen nennen.",
+            "Ich kann erklären, warum weniger Abschriften ökonomisch und ökologisch sinnvoll sind."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Foto eines Rollwagens mit abgeschriebener Ware (Lebensmittel, beschädigte Verpackungen, Saisonware). Frage: Was kostet dieser Wagen den Betrieb, und was die Umwelt?"
+            },
+            {
+              "phase": "Kennziffern",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen für zwei Artikelgruppen Umschlagshäufigkeit und Lagerdauer aus Beispieldaten und vergleichen mit Abschriftenquoten."
+            },
+            {
+              "phase": "Ursachen und Maßnahmen",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ermitteln Ursachen (zu große Bestellmengen, falsche Lagerung, fehlende Rotation nach dem Prinzip „first in, first out“, Beschädigungen) und entwickeln Maßnahmen: Bestellmengen, Mindest- und Meldebestand, Warenpflege, Kühlung, frühzeitige Preisreduzierung, Weitergabe an gemeinnützige Organisationen unter Beachtung rechtlicher Vorgaben."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen Maßnahmen vor. Die Klasse ordnet sie nach Wirkung und Aufwand. Wer möchte, berichtet von Lösungen aus dem eigenen Ausbildungsbetrieb."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Kennziffern",
+            "text": "Welche Artikelgruppe hat die längere Lagerdauer, und passt das zur Abschriftenquote?",
+            "dann": "Bei Unklarheiten gemeinsam die Formel für die Lagerdauer (360 Tage geteilt durch Umschlagshäufigkeit) wiederholen."
+          },
+          "ergebnis": "Berechnete Kennziffern, Ursachen-Maßnahmen-Tabelle und eine Rangfolge der Maßnahmen.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Beispieldaten zu Lagerbewegungen und Abschriften",
+              "Informationsblatt zur Weitergabe von Lebensmitteln (rechtliche Hinweise, aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Abschriften sind unvermeidbar und deshalb einkalkuliert.",
+              "klaerung": "Ein Teil lässt sich nicht vermeiden. Mit passenden Bestellmengen, guter Warenpflege und frühzeitiger Preisreduzierung sinken Abschriften oft deutlich."
+            },
+            {
+              "vorstellung": "Abgelaufene Ware ist verdorben.",
+              "klaerung": "Das Mindesthaltbarkeitsdatum ist kein Verfallsdatum. Viele Produkte sind danach noch genießbar. Anders ist es beim Verbrauchsdatum, nach dem die Ware nicht mehr verkauft werden darf."
+            }
+          ],
+          "aufgabe": {
+            "text": "Der Wareneinsatz einer Artikelgruppe beträgt 120.000 € im Jahr, der durchschnittliche Lagerbestand zu Einstandspreisen 20.000 €. Berechnen Sie Umschlagshäufigkeit und durchschnittliche Lagerdauer. Nennen Sie zwei Maßnahmen, um Abschriften in dieser Artikelgruppe zu verringern.",
+            "erwartung": "Umschlagshäufigkeit 120.000 € / 20.000 € = 6; Lagerdauer 360 / 6 = 60 Tage. Maßnahmen: kleinere Bestellmengen und häufigere Lieferungen, Rotation nach „first in, first out“, Warenpflege und richtige Lagerung, frühzeitige Preisreduzierung vor Ablauf."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schließen aus Kennziffern auf künftige Abschriften und Maßnahmen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Verfügbarkeit, Kosten und Verluste ab."
+            }
+          ]
+        },
+        {
+          "titel": "Sicherheit im Lager",
+          "beschreibung": "Die Klasse prüft ein Lager (Schulwerkstatt, Lehrmittellager oder Fotos aus Ausbildungsbetrieben, freiwillig eingebracht) auf Gefährdungen beim Lagern und Transportieren und übt rückenschonendes Heben und den sicheren Umgang mit Leitern und Handhubwagen.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Sicherheit im Lager"
+          ],
+          "leitfrage": "Wie gestaltet die Klasse Lagerarbeiten so, dass niemand verletzt wird?",
+          "ziele": [
+            "Die Lernenden erkennen Gefährdungen im Lager und ordnen Schutzmaßnahmen zu.",
+            "Die Lernenden wenden Lagergrundsätze und Regeln für das Heben und Tragen an.",
+            "Die Lernenden beurteilen die Sicherheit eines Lagerbereichs."
+          ],
+          "erfolgskriterien": [
+            "Ich kann vier Gefährdungen im Lager nennen.",
+            "Ich kann rückenschonend heben und tragen.",
+            "Ich kann einen Lagerbereich mit einer Checkliste prüfen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Foto eines unordentlichen Reservelagers. Die Lernenden finden in zwei Minuten so viele Gefährdungen wie möglich."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten mit einem Informationsblatt Lagergrundsätze (schwere Ware unten, Verkehrswege frei, Standsicherheit), den sicheren Umgang mit Leitern, Tritten und Handhubwagen und Regeln für das Heben und Tragen."
+            },
+            {
+              "phase": "Übung und Prüfung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen üben rückenschonendes Heben mit Kartons und prüfen einen Lagerbereich der Schule oder Fotos mit einer Checkliste. Sie notieren Mängel und Maßnahmen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält die fünf wichtigsten Regeln fest und klärt, wer im Betrieb für die Sicherheit im Lager zuständig ist und an wen Mängel gemeldet werden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Übung und Prüfung",
+            "text": "Jede Gruppe nennt den schwerwiegendsten Mangel und die Maßnahme.",
+            "dann": "Werden nur Ordnungsmängel genannt, gemeinsam nach Absturz- und Quetschgefahren suchen."
+          },
+          "ergebnis": "Ausgefüllte Checkliste mit Maßnahmen und fünf Regeln für sicheres Arbeiten im Lager.",
+          "material": {
+            "vorhanden": [
+              "Kartons zum Üben",
+              "Tritt oder Leiter"
+            ],
+            "vorbereiten": [
+              "Informationsblatt Sicherheit im Lager",
+              "Checkliste Lager",
+              "Fotos von Lagerbereichen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mit einem geraden Rücken ist jede Last unbedenklich.",
+              "klaerung": "Auch bei richtiger Technik gibt es Grenzen für Gewicht, Häufigkeit und Haltung. Hilfsmittel wie Hubwagen und Rollwagen entlasten zusätzlich."
+            },
+            {
+              "vorstellung": "Ein Karton als Tritt reicht für kurze Arbeiten.",
+              "klaerung": "Kartons, Stühle oder Regalböden sind keine Aufstiegshilfen. Für Arbeiten in der Höhe werden geprüfte Tritte und Leitern verwendet."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie vier Mängel, die in einem Reservelager häufig vorkommen, und je eine Maßnahme. Erläutern Sie, warum schwere Ware unten gelagert wird.",
+            "erwartung": "Zum Beispiel: Kartons im Fluchtweg (freiräumen), schwere Ware oben (umlagern), Karton als Tritt (geprüften Tritt bereitstellen), beschädigte Palette (aussortieren), schlechte Beleuchtung (melden). Schwere Ware unten: Standsicherheit des Regals, geringeres Risiko beim Herunterfallen, rückenschonendes Entnehmen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen und leiten Maßnahmen ab. Überprüfbar über Checkliste und Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen prüfen gemeinsam und einigen sich auf Maßnahmen."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 8,
+      "titel": "Geschäftsprozesse erfassen und kontrollieren",
+      "jgst": "11",
+      "fach": "ksk",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 24",
+      "kompetenz": "Informations-, Geld- und Werteflüsse erfassen, Belege bearbeiten, Vermögens- und Finanzlage darstellen, den Erfolg ermitteln und Warendaten mit Kennziffern im Zeit- und Betriebsvergleich auswerten.",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Kein Bezug zu nachhaltiger Entwicklung im Plantext gefunden."
+    },
+    {
+      "nr": 9,
+      "titel": "Preispolitische Maßnahmen vorbereiten und durchführen",
+      "jgst": "11",
+      "fach": "ehp",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 21",
+      "kompetenz": "Preispolitische Maßnahmen vorbereiten und durchführen, Einflüsse auf Preise bestimmen, Preise kalkulieren, Preisstrategien bewerten und Gründe für Nachfrageverhalten unter Berücksichtigung gesellschaftlicher Veränderungen beschreiben.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Nachfrageverhalten und gesellschaftliche Veränderungen",
+          "text": "Die Schülerinnen und Schüler beschreiben Gründe für unterschiedliches Nachfrageverhalten auch unter Berücksichtigung gesellschaftlicher und wirtschaftlicher Veränderungen. Daran lässt sich die Nachfrage nach nachhaltig hergestellten Waren und deren Preisgestaltung anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 21, Zielformulierung Absatz 2",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Preisgestaltung für fair gehandelte und regionale Waren",
+          "beschreibung": "Die Klasse kalkuliert Verkaufspreise für eine fair gehandelte und eine konventionelle Ware, vergleicht kosten-, nachfrage- und konkurrenzorientierte Preisgestaltung und diskutiert, wie sich veränderte Kundenwünsche auf Sortiment und Preise auswirken.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            6
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Nachfrageverhalten und gesellschaftliche Veränderungen"
+          ],
+          "leitfrage": "Wie gestaltet die Klasse Preise für nachhaltig hergestellte Waren so, dass sie für den Betrieb tragfähig und für Kundinnen und Kunden attraktiv sind?",
+          "ziele": [
+            "Die Lernenden kalkulieren Verkaufspreise mit Vorwärts- und Rückwärtskalkulation.",
+            "Die Lernenden vergleichen Preisstrategien für eine fair gehandelte Ware.",
+            "Die Lernenden beschreiben Gründe für veränderte Nachfrage nach nachhaltig hergestellten Waren."
+          ],
+          "erfolgskriterien": [
+            "Ich kann einen Verkaufspreis mit Kalkulationszuschlag berechnen.",
+            "Ich kann mit der Rückwärtskalkulation den höchstmöglichen Einkaufspreis bestimmen.",
+            "Ich kann eine Preisstrategie für eine nachhaltige Ware begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Tafeln Schokolade liegen nebeneinander, eine mit Fairtrade-Siegel für 2,29 €, eine ohne für 1,19 €. Frage: Wer kauft welche Tafel, und warum?"
+            },
+            {
+              "phase": "Kalkulation",
+              "min": 50,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare kalkulieren mit Beispielwerten die Verkaufspreise beider Waren (Vorwärtskalkulation mit Kalkulationszuschlag) und bestimmen mit der Rückwärtskalkulation, welchen Einkaufspreis die faire Ware bei einem Zielverkaufspreis höchstens haben darf."
+            },
+            {
+              "phase": "Strategien",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bewerten Preisstrategien für die faire Ware (gleicher Kalkulationszuschlag, geringerer Zuschlag mit Mischkalkulation, Hochpreisstrategie) und beschreiben, welche gesellschaftlichen Veränderungen die Nachfrage beeinflussen (Bewusstsein für Arbeitsbedingungen, Einkommen, Preissteigerungen)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Strategie vor. Die Klasse diskutiert, ob ein Händler mit einem geringeren Zuschlag auf faire Waren seine Ziele aus LF 1 unterstützen kann und was das wirtschaftlich bedeutet."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Kalkulation",
+            "text": "Wie hoch ist der Verkaufspreis der fairen Ware bei gleichem Kalkulationszuschlag?",
+            "dann": "Bei Abweichungen gemeinsam prüfen, ob die Umsatzsteuer berücksichtigt wurde."
+          },
+          "ergebnis": "Kalkulationen beider Waren und eine begründete Preisstrategie.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Beispielwerte für Einstandspreise und Kalkulationszuschlag",
+              "Zwei Vergleichsprodukte für den Einstieg"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Fair gehandelte Waren sind teuer, weil der Handel mehr verdient.",
+              "klaerung": "Der höhere Preis entsteht vor allem durch höhere Preise für Erzeugerinnen und Erzeuger und Kosten der Zertifizierung. Der Handel kann seinen Aufschlag unterschiedlich gestalten."
+            },
+            {
+              "vorstellung": "Nachhaltige Waren kaufen nur wenige Menschen.",
+              "klaerung": "Die Nachfrage hängt von Preis, Bekanntheit, Platzierung und Einkommen ab und hat sich in vielen Sortimenten verändert. Daten aus dem Warenwirtschaftssystem zeigen, wie es im eigenen Betrieb aussieht."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine fair gehandelte Kaffeesorte hat einen Bezugspreis von 4,20 € je Packung. Der Kalkulationszuschlag beträgt 40 %, die Umsatzsteuer 7 %. Berechnen Sie den Bruttoverkaufspreis. Die Konkurrenz verkauft vergleichbaren Kaffee für 6,29 €. Beurteilen Sie zwei Möglichkeiten der Preisgestaltung.",
+            "erwartung": "4,20 € · 1,40 = 5,88 €; · 1,07 ≈ 6,29 €. Der Preis entspricht dem der Konkurrenz. Möglichkeiten: Preis halten und mit Siegel und Qualität werben, oder Zuschlag senken und den Kaffee als Profilartikel mit Mischkalkulation führen. Gute Antworten nennen die Auswirkungen auf die Handelsspanne."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Wirtschaftlichkeit, Kundennachfrage und faire Erzeugerpreise ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden schätzen ab, wie sich Nachfrage und Sortiment verändern können."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 10,
+      "titel": "Besondere Verkaufssituationen bewältigen",
+      "jgst": "11",
+      "fach": "kv",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 23",
+      "kompetenz": "Bei Sonderfällen im Verkauf situations- und fachgerecht handeln, auf das Verhalten der Kunden eingehen, Umtausch und Reklamation rechtlich und betrieblich korrekt bearbeiten, Konflikte und Stresssituationen bewältigen.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Individuelle Ansprüche der Kunden",
+          "text": "Die Schülerinnen und Schüler werden den individuellen Ansprüchen ihrer Kunden gerecht und reagieren in unterschiedlichen Situationen angemessen auf das Verhalten ihrer Kunden, gegebenenfalls auch mit fremdsprachlichen Kenntnissen und technischen Hilfsmitteln.",
+          "zitat": false,
+          "fundstelle": "LPR S. 23, Zielformulierung",
+          "sdg": [
+            10
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Konflikte und Stresssituationen",
+          "text": "In der Beratungssituation erkennen sie mögliche Konflikte, bewältigen Stresssituationen und tragen durch situationsadäquates Verhalten zu deren Lösung bei.",
+          "zitat": false,
+          "fundstelle": "LPR S. 23, Zielformulierung; Inhalte: Konfliktlösungsverhalten",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Reklamation, Gewährleistung und Kulanz",
+          "text": "Umtausch, Reklamation, Gewährleistung, Garantie und Kulanz sind Anknüpfungspunkte, um Reparatur und längere Nutzung von Waren als Lösung anzubieten.",
+          "zitat": false,
+          "fundstelle": "LPR S. 23, Zielformulierung und Inhalte",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Kundinnen und Kunden mit besonderen Bedürfnissen beraten",
+          "beschreibung": "Die Klasse erarbeitet Verhaltensweisen für die Beratung von Menschen mit Seh-, Hör- oder Mobilitätseinschränkungen, älteren Menschen, Kundinnen und Kunden in Begleitung und Menschen mit geringen Deutschkenntnissen und übt sie im Rollenspiel.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            10
+          ],
+          "zu": [
+            "Individuelle Ansprüche der Kunden"
+          ],
+          "leitfrage": "Wie berät die Klasse Kundinnen und Kunden mit besonderen Bedürfnissen so, dass sie selbstbestimmt einkaufen können?",
+          "ziele": [
+            "Die Lernenden beschreiben Bedürfnisse verschiedener Kundengruppen.",
+            "Die Lernenden wenden verbale und nonverbale Ausdrucksmöglichkeiten und Hilfsmittel situationsgerecht an.",
+            "Die Lernenden reflektieren ihr eigenes Verhalten im Rollenspiel."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für drei Kundengruppen passende Verhaltensweisen nennen.",
+            "Ich kann einer Kundin mit Sehbeeinträchtigung eine Ware beschreiben, ohne sie zu bevormunden.",
+            "Ich kann einfache Hilfsmittel wie Übersetzungsprogramme oder Bilder in der Beratung nutzen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Kurzszene: Eine Verkäuferin spricht mit der Begleitperson statt mit dem Kunden im Rollstuhl. Frage: Wie fühlt sich der Kunde, und was wäre besser?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Arbeitsteilig erarbeiten die Gruppen Verhaltensweisen für je eine Kundengruppe (Sehbeeinträchtigung, Hörbeeinträchtigung, Mobilitätseinschränkung, ältere Menschen, geringe Deutschkenntnisse, Kunden mit Kindern). Grundsatz: die Person direkt ansprechen, Hilfe anbieten und nicht aufdrängen."
+            },
+            {
+              "phase": "Rollenspiel",
+              "min": 60,
+              "sozialform": "Rollenspiel",
+              "text": "Die Gruppen spielen Beratungssituationen mit Rollenkarten, teilweise mit einfachen Hilfsmitteln (Brille mit eingeschränkter Sicht, Ohrstöpsel, Übersetzungsprogramm). Beobachtende achten auf Ansprache, Tempo, Verständlichkeit und Selbstbestimmung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt Erfahrungen aus beiden Rollen und hält zehn Regeln für eine inklusive Beratung fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Rollenspiel",
+            "text": "Was war in der Rolle der Kundin oder des Kunden am angenehmsten, was am schwierigsten?",
+            "dann": "Werden nur technische Hilfen genannt, gemeinsam auf Haltung und Ansprache achten."
+          },
+          "ergebnis": "Zehn Regeln für eine inklusive Beratung und Beobachtungsbögen der Rollenspiele.",
+          "material": {
+            "vorhanden": [
+              "Waren für die Rollenspiele",
+              "Smartphone mit Übersetzungsprogramm"
+            ],
+            "vorbereiten": [
+              "Rollenkarten",
+              "Einfache Hilfsmittel zur Simulation",
+              "Beobachtungsbogen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Menschen mit Behinderung brauchen immer Hilfe.",
+              "klaerung": "Viele kaufen selbstständig ein. Gute Beratung bietet Hilfe an, fragt nach und respektiert die Antwort."
+            },
+            {
+              "vorstellung": "Langsam und laut sprechen hilft allen.",
+              "klaerung": "Bei Hörbeeinträchtigung hilft deutliches Sprechen mit Blickkontakt, lautes Rufen dagegen nicht. Bei geringen Deutschkenntnissen helfen kurze Sätze, Zeigen und Bilder."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie, wie Sie eine Kundin mit starker Sehbeeinträchtigung bei der Auswahl eines Pullovers beraten. Nennen Sie drei Verhaltensweisen und begründen Sie sie.",
+            "erwartung": "Sich mit Namen vorstellen und die Kundin direkt ansprechen, Hilfe anbieten und nachfragen, wie sie unterstützt werden möchte; Ware in die Hand geben und Material, Farbe und Muster genau beschreiben; Wege und Umgebung beschreiben, nicht einfach ziehen oder führen; Preis und Pflegehinweise vorlesen. Begründung: Selbstbestimmung, Orientierung, Vertrauen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in die Lage von Kundinnen und Kunden mit besonderen Bedürfnissen."
+            },
+            {
+              "nr": 12,
+              "stufe": "thematisiert",
+              "lern": "Die Klasse bespricht gleichberechtigte Teilhabe am Einkaufen."
+            }
+          ]
+        },
+        {
+          "titel": "Stresssituationen und Konflikte im Verkauf bewältigen",
+          "beschreibung": "Die Klasse analysiert typische Stresssituationen im Verkauf (Hochbetrieb, Ladenschluss, aufgebrachte Kundschaft, Ladendiebstahl) und erarbeitet Strategien zur Deeskalation und zum Umgang mit eigener Belastung. Sie übt die Strategien im Rollenspiel.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Konflikte und Stresssituationen"
+          ],
+          "leitfrage": "Wie bleibt die Klasse in schwierigen Verkaufssituationen ruhig und handlungsfähig, und was schützt die eigene Gesundheit?",
+          "ziele": [
+            "Die Lernenden erkennen Auslöser von Stress und Konflikten im Verkauf.",
+            "Die Lernenden wenden Techniken der Deeskalation an.",
+            "Die Lernenden nennen Möglichkeiten, mit Belastungen umzugehen und Unterstützung zu holen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Techniken zur Deeskalation anwenden.",
+            "Ich kann erkennen, wann ich Unterstützung holen sollte.",
+            "Ich kann eine Möglichkeit zum Abbau von Stress nach der Schicht nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden schätzen auf einer Skala ein, wie belastend sie typische Situationen empfinden (Kunde schreit, lange Schlange, Diebstahl beobachtet, kurz vor Ladenschluss)."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten mit einem Informationsblatt Techniken der Deeskalation (ruhige Stimme, aktives Zuhören, Ich-Botschaften, Lösungen anbieten, Abstand, Hilfe holen) und das richtige Verhalten bei Ladendiebstahl nach den betrieblichen Regeln."
+            },
+            {
+              "phase": "Rollenspiel",
+              "min": 40,
+              "sozialform": "Rollenspiel",
+              "text": "In Dreiergruppen werden zwei Situationen gespielt und beobachtet. Danach wechseln die Rollen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt Strategien für den Umgang mit Belastung (Pausen, Gespräch im Team, Unterstützung durch Vorgesetzte) und hält fest, dass niemand sich in Gefahr bringen muss."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Rollenspiel",
+            "text": "Welche Technik hat die Situation am stärksten beruhigt?",
+            "dann": "Eskaliert eine Szene, gemeinsam den Moment suchen, an dem eine andere Reaktion möglich gewesen wäre."
+          },
+          "ergebnis": "Beobachtungsbögen und eine Sammlung von Strategien zur Deeskalation und Entlastung.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Informationsblatt Deeskalation",
+              "Rollenkarten für Stresssituationen",
+              "Beobachtungsbogen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer gestresst ist, ist nicht belastbar genug.",
+              "klaerung": "Stress ist eine normale Reaktion auf hohe Anforderungen. Entscheidend ist, wie Betriebe Arbeit organisieren und wie Beschäftigte mit Belastungen umgehen und Unterstützung erhalten."
+            },
+            {
+              "vorstellung": "Bei Ladendiebstahl muss man die Person festhalten.",
+              "klaerung": "Die betrieblichen Regeln legen fest, wer wie handelt. Die eigene Sicherheit geht vor. Meist wird die zuständige Person informiert."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde beschwert sich lautstark über eine lange Wartezeit an der Kasse. Beschreiben Sie Ihr Vorgehen in drei Schritten und formulieren Sie einen Satz, den Sie zum Kunden sagen.",
+            "erwartung": "Ruhig bleiben und zuhören, Verständnis zeigen, Lösung anbieten (zweite Kasse öffnen lassen, Kollegin rufen). Beispielsatz: Ich verstehe, dass Sie das Warten ärgert. Ich rufe sofort eine Kollegin, damit eine zweite Kasse öffnet."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden entwickeln Strategien, um in belastenden Situationen handlungsfähig zu bleiben."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nehmen die Perspektive aufgebrachter Kundinnen und Kunden ein."
+            }
+          ]
+        },
+        {
+          "titel": "Reklamation mit Reparatur und Ersatzteilen lösen",
+          "beschreibung": "Die Klasse bearbeitet Reklamationsfälle nach Gewährleistung, Garantie und Kulanz und prüft, wann eine Reparatur, ein Ersatzteil oder ein Pflegehinweis für Kundin und Betrieb die bessere Lösung als ein Austausch ist.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Reklamation, Gewährleistung und Kulanz"
+          ],
+          "leitfrage": "Wann bietet die Klasse bei einer Reklamation Reparatur statt Austausch an, und wie überzeugt sie die Kundschaft davon?",
+          "ziele": [
+            "Die Lernenden unterscheiden Gewährleistung, Garantie und Kulanz.",
+            "Die Lernenden bearbeiten Reklamationen rechtlich korrekt.",
+            "Die Lernenden beurteilen Reparatur und Austausch aus Sicht von Kundin, Betrieb und Umwelt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Rechte einer Kundin bei einem Sachmangel nennen.",
+            "Ich kann eine Reparatur als Lösung anbieten, ohne Rechte einzuschränken.",
+            "Ich kann begründen, warum eine längere Nutzung Ressourcen spart."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Ein Kunde bringt einen Rucksack mit gerissenem Reißverschluss zurück, gekauft vor acht Monaten. Frage: Welche Lösungen gibt es?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten Gewährleistung (Nacherfüllung durch Nachbesserung oder Ersatzlieferung, weitere Rechte), Garantie und Kulanz und ordnen vier Reklamationsfälle zu."
+            },
+            {
+              "phase": "Lösungen",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln für jeden Fall eine Lösung und vergleichen Reparatur und Austausch nach Kosten für den Betrieb, Zufriedenheit der Kundin und Ressourcenverbrauch. Sie formulieren Sätze für das Kundengespräch."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält fest: Die Kundin entscheidet im Rahmen ihrer Rechte, eine gute Beratung zeigt die Vorteile einer Reparatur auf. Wer möchte, berichtet von Reparaturangeboten im eigenen Betrieb."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Lösungen",
+            "text": "Bei welchem Fall ist eine Reparatur rechtlich möglich und sinnvoll?",
+            "dann": "Bei Unsicherheit gemeinsam die Rechte bei Sachmängeln nachlesen."
+          },
+          "ergebnis": "Bearbeitete Reklamationsfälle mit Lösungen und Formulierungen für das Kundengespräch.",
+          "material": {
+            "vorhanden": [
+              "Bürgerliches Gesetzbuch (Auszug Kaufrecht)"
+            ],
+            "vorbereiten": [
+              "Reklamationsfälle",
+              "Informationsblatt Gewährleistung, Garantie, Kulanz (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Bei einem Mangel muss der Händler immer eine neue Ware geben.",
+              "klaerung": "Bei einem Sachmangel hat die Kundin zunächst Anspruch auf Nacherfüllung. Sie kann zwischen Nachbesserung und Ersatzlieferung wählen, in bestimmten Fällen darf der Händler eine Art verweigern."
+            },
+            {
+              "vorstellung": "Garantie und Gewährleistung sind dasselbe.",
+              "klaerung": "Die Gewährleistung ist gesetzlich geregelt und richtet sich an den Verkäufer. Eine Garantie ist eine freiwillige Zusage, meist des Herstellers, mit eigenen Bedingungen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Kundin reklamiert nach vier Monaten einen Wasserkocher, dessen Schalter nicht mehr einrastet. Nennen Sie ihre Rechte, schlagen Sie eine Lösung vor und begründen Sie sie aus Sicht der Kundin, des Betriebs und der Umwelt.",
+            "erwartung": "Sachmangel, Anspruch auf Nacherfüllung nach Wahl der Kundin (Nachbesserung oder Ersatzlieferung). Lösungsvorschlag: Reparatur über den Hersteller oder Ersatzlieferung, je nach Wunsch und Dauer. Kundin: funktionierendes Gerät; Betrieb: Kosten und Kundenbindung; Umwelt: Reparatur spart Material und Abfall, wenn sie schnell und zuverlässig möglich ist."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Kundenzufriedenheit, Kosten und Ressourcenverbrauch ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 4,
+              "stufe": "thematisiert",
+              "lern": "Die Klasse bespricht Risiken für Kundenbeziehung und Betrieb bei unterschiedlichen Lösungen."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 12,
+      "titel": "Mit Marketingkonzepten Kunden gewinnen und binden",
+      "jgst": "11",
+      "fach": "ehp",
+      "stunden": 40,
+      "fpl": null,
+      "fundstelle": "LPR S. 22",
+      "kompetenz": "Marketing als zentrale Aufgabe erschließen, Marktinformationen und Kundendaten auswerten, die Marktposition im stationären und Onlinehandel bewerten, Marketing- und Servicekonzepte entwickeln und Onlineshops beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Onlinehandel und Servicepolitik",
+          "text": "Wechselwirkungen zwischen Onlinehandel und stationärem Handel sowie Maßnahmen zur Servicepolitik sind Anknüpfungspunkte für Retouren, Zustellung, Reparatur- und Rücknahmeangebote und die Belebung von Innenstädten.",
+          "zitat": false,
+          "fundstelle": "LPR S. 22 und 25, Zielformulierung Absatz 2 und 3",
+          "sdg": [
+            11,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Retouren im Onlinehandel verringern",
+          "beschreibung": "Die Klasse untersucht Ursachen von Retouren im Onlinehandel, schätzt Kosten und Umweltwirkungen mit Beispielwerten ab und entwickelt Maßnahmen für einen Onlineshop oder ein Multi-Channel-Konzept (Größenberatung, Produktbilder, Kundenbewertungen, Abholung und Beratung im Geschäft).",
+          "dauer": "3 UE",
+          "baut_auf": [
+            5,
+            7
+          ],
+          "sdg": [
+            11,
+            12
+          ],
+          "zu": [
+            "Onlinehandel und Servicepolitik"
+          ],
+          "leitfrage": "Wie gestaltet die Klasse einen Onlineshop so, dass Kundinnen und Kunden seltener zurücksenden müssen?",
+          "ziele": [
+            "Die Lernenden beschreiben Ursachen von Retouren und deren Folgen für Betrieb und Umwelt.",
+            "Die Lernenden bewerten Onlineshops nach Informationen, die Fehlkäufe vermeiden.",
+            "Die Lernenden entwickeln Maßnahmen und nutzen dabei die Verbindung von stationärem und Onlinehandel."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Ursachen von Retouren nennen.",
+            "Ich kann Kosten einer Retourenquote mit Beispielwerten abschätzen.",
+            "Ich kann zwei Maßnahmen begründen, die Retouren verringern."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Umfrage in der Klasse: Wer hat in den letzten drei Monaten etwas zurückgeschickt, und warum? Die Gründe werden gesammelt."
+            },
+            {
+              "phase": "Analyse",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare bewerten zwei Onlineshops anhand ausgewählter Produktseiten (Größentabellen, Produktbilder, Beschreibungen, Kundenbewertungen) und berechnen mit Beispielwerten die Kosten einer Retourenquote für einen Händler."
+            },
+            {
+              "phase": "Konzept",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln Maßnahmen für einen Onlineshop eines Ausbildungsbetriebs oder ein fiktives Unternehmen: bessere Produktinformationen, Beratung per Chat, Abholung und Anprobe im Geschäft, Umgang mit zurückgesandter Ware (Wiederverkauf, Aufbereitung). Sie berücksichtigen rechtliche Vorschriften zum Widerrufsrecht."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Maßnahmen vor. Die Klasse diskutiert, welche Maßnahmen zugleich Kundenbindung, Wirtschaftlichkeit und Umwelt dienen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Welche Information hat auf den untersuchten Produktseiten gefehlt?",
+            "dann": "Fällt die Antwort schwer, gemeinsam aus den Gründen des Einstiegs ableiten, welche Information die Rücksendung verhindert hätte."
+          },
+          "ergebnis": "Bewertung zweier Onlineshops, Kostenabschätzung und ein Maßnahmenkonzept.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Beispielwerte für Retourenkosten und Retourenquoten",
+              "Informationsblatt Widerrufsrecht (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Zurückgesandte Ware wird einfach wieder verkauft.",
+              "klaerung": "Ein Teil der Ware muss geprüft, aufbereitet oder neu verpackt werden, manches lässt sich nur reduziert oder gar nicht mehr verkaufen. Jede Retoure verursacht Kosten und Transporte."
+            },
+            {
+              "vorstellung": "Kostenlose Rücksendung schadet nur dem Händler.",
+              "klaerung": "Retouren verursachen auch zusätzliche Transporte, Verpackung und Arbeitszeit. Weniger Fehlkäufe nützen Kundschaft, Betrieb und Umwelt."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Onlineshop verschickt 10.000 Pakete im Monat, die Retourenquote beträgt 30 %. Eine Retoure kostet den Händler im Durchschnitt 8 € (Beispielwert). Berechnen Sie die monatlichen Retourenkosten und die Ersparnis, wenn die Quote durch bessere Größenberatung auf 25 % sinkt. Nennen Sie zwei weitere Maßnahmen.",
+            "erwartung": "Retouren 3000 · 8 € = 24.000 € im Monat. Bei 25 %: 2500 · 8 € = 20.000 €. Ersparnis 4000 € im Monat. Maßnahmen: bessere Produktbilder und Beschreibungen, Kundenbewertungen zur Passform, Abholung und Anprobe im Geschäft, Beratung per Chat."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Marketing, Logistik, Recht und Umweltwirkungen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Kundenservice, Kosten und Umwelt ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": "In der LPR „Teil 1“. Teil 2 in Jgst. 12 gilt nur für Kaufleute im Einzelhandel."
+    }
+  ]
+}

@@ -2,7 +2,8 @@
   "stand": "2026-12-11",
   "berufsfelder": [
     { "id": "elektrotechnik", "name": "Elektrotechnik", "grundstufe": "berufsfelder/elektrotechnik-jgst10.json" },
-    { "id": "metalltechnik", "name": "Metalltechnik" }
+    { "id": "metalltechnik", "name": "Metalltechnik" },
+    { "id": "wirtschaft", "name": "Wirtschaft und Verwaltung" }
   ],
   "berufe": [
     {
@@ -31,6 +32,24 @@
       "bericht": "berichte/anlagenmechaniker-shk.pdf",
       "status": "in-arbeit",
       "hinweis": "Jgst. 10 bis 13 erfasst. Lernfeldnummern in der Reihenfolge der LPR."
+    },
+    {
+      "id": "kaufmann-einzelhandel",
+      "name": "Kaufmann/-frau im Einzelhandel",
+      "berufsfeld": "wirtschaft",
+      "datei": "berufe/kaufmann-einzelhandel.json",
+      "bericht": "berichte/kaufmann-einzelhandel.pdf",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 12 erfasst. Gemeinsame LPR mit Verkäufer/-in, Lernfeldnummern des Rahmenlehrplans."
+    },
+    {
+      "id": "verkaeufer",
+      "name": "Verkäufer/-in",
+      "berufsfeld": "wirtschaft",
+      "datei": "berufe/verkaeufer.json",
+      "bericht": "berichte/verkaeufer.pdf",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 und 11 erfasst. Gemeinsame LPR mit Kaufleuten im Einzelhandel, Lernfeldnummern des Rahmenlehrplans."
     }
   ]
 }
