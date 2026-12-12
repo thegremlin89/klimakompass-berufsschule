@@ -37,7 +37,7 @@ function ausarbeitung(i) {
 function ideeHtml(b, lf, i, n) {
   const bauen = i.baut_auf || [];
   return `<details class="idee" id="${esc(ideeId(lf, n))}">
-    <summary><span class="idee-t">${esc(i.titel)}</span>${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}</summary>
+    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span><span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span><span class="idee-fuss">${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
     <div class="idee-body">
       <p>${esc(i.beschreibung)}</p>
       ${ausarbeitung(i)}
@@ -82,7 +82,7 @@ function bezuegeMitIdeen(b, lf) {
       return ideeHtml(b, lf, i, n);
     });
     const zusatz = teile.length
-      ? `<div class="bz-ideen"><p class="bz-ideen-l">${passend.length === 1 ? 'Unterrichtsidee' : 'Unterrichtsideen'} <span>(Vorschlag, nicht Teil des Lehrplans)</span></p>${teile.join('')}</div>`
+      ? `<div class="bz-ideen">${teile.join('')}</div>`
       : '';
     return bezugHtml(bz, zusatz);
   });
@@ -150,7 +150,7 @@ function teilHtml(b, lf, mehrteilig) {
     ${bz ? abschnitt(bz.rest.length < (lf.ideen || []).length ? 'Bezüge im Lehrplan und Unterrichtsideen' : 'Bezüge im Lehrplan',
         bz.bezuege)
       : lf.ausstehend ? '' : abschnitt('Bezüge im Lehrplan', '<p class="klein">Im Lehrplantext dieses Lernfelds wurde kein Anknüpfungspunkt gefunden. Die übergreifenden Bezüge gelten trotzdem.</p>')}
-    ${restIdeen.length ? abschnitt(bz && restIdeen.length < lf.ideen.length ? 'Weitere Unterrichtsideen' : 'Unterrichtsideen', `<p class="klein">Vorschläge, nicht Teil des Lehrplans.</p><div class="ideen">${restIdeen.map(({ i, n }) => ideeHtml(b, lf, i, n)).join('')}</div>`) : ''}
+    ${restIdeen.length ? abschnitt(bz && restIdeen.length < lf.ideen.length ? 'Weitere Unterrichtsideen' : 'Unterrichtsideen', `<div class="ideen">${restIdeen.map(({ i, n }) => ideeHtml(b, lf, i, n)).join('')}</div>`) : ''}
     ${lf.hinweis ? (lf.ausstehend ? pruefHinweis(lf.hinweis) : `<p class="anm"><span class="anm-l">Anmerkung:</span> ${esc(lf.hinweis)}</p>`) : ''}
   </section>`;
 }

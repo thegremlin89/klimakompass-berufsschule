@@ -128,7 +128,7 @@ function ideePrompt(f, m, i) {
 function ideeHtml(f, m, i, n) {
   const bauen = i.baut_auf || [];
   return `<details class="idee" id="${esc(ideeId(m, n))}">
-    <summary><span class="idee-t">${esc(i.titel)}</span>${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}</summary>
+    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span><span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span><span class="idee-fuss">${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
     <div class="idee-body">
       <p>${esc(i.beschreibung)}</p>
       ${ausarbeitung(i)}
@@ -176,7 +176,7 @@ function bezuegeMitIdeen(f, m) {
       gezeigt.add(n);
       return ideeHtml(f, m, i, n);
     });
-    const zusatz = teile.length ? `<div class="bz-ideen"><p class="bz-ideen-l">${passend.length === 1 ? 'Unterrichtsidee' : 'Unterrichtsideen'} <span>(Vorschlag, nicht Teil des Lehrplans)</span></p>${teile.join('')}</div>` : '';
+    const zusatz = teile.length ? `<div class="bz-ideen">${teile.join('')}</div>` : '';
     return bezugHtml(bz, zusatz);
   });
   const rest = ideen.filter(({ n }) => !gezeigt.has(n));

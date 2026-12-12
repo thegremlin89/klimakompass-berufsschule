@@ -232,7 +232,6 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .bz-kopf strong { font-size: 17px; }
 .bz-text { margin: 0; }
 .bz-ideen { display: grid; gap: 8px; margin: 12px 0 4px; }
-.bz-ideen-l { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); }
 .idee-verweis { margin: 0; font-size: 15px; color: var(--mute); }
 
 .umschalter { display: inline-flex; border: 1.5px solid var(--ink); border-radius: 999px; padding: 2px; margin: 0 0 10px; }
@@ -331,12 +330,18 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .kompetenz { font-size: 18px; }
 .ideen { display: grid; gap: 10px; }
 .idee { border: 1px solid var(--line); border-left: 4px solid var(--ink); border-radius: 10px; padding: 12px 16px; background: var(--card); }
-.idee summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; align-items: baseline; min-height: 32px; }
+.idee summary { cursor: pointer; list-style: none; display: grid; gap: 6px; }
 .idee summary::-webkit-details-marker { display: none; }
-.idee-t { font-weight: 700; font-size: 18px; color: var(--ink); }
-.idee-t::before { content: "▸ "; color: var(--mute); }
-.idee[open] .idee-t::before { content: "▾ "; }
+.idee-kopf { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.idee-tag { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; background: var(--ink); color: var(--card); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.idee-hinw { font-size: 13px; color: var(--mute); }
+.idee-t { font-weight: 700; font-size: 18px; color: var(--ink); line-height: 1.35; }
+.idee-fuss { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px; }
 .idee-d { font-size: 14px; color: var(--mute); }
+.idee-auf { margin-left: auto; font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.idee-auf::after { content: "Idee öffnen ▾"; }
+.idee[open] .idee-auf::after { content: "Schließen ▴"; }
+.idee summary:hover .idee-t { text-decoration: underline; text-underline-offset: 3px; }
 .idee-body { margin-top: 8px; }
 .idee-akt { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .prompt-box { margin: 14px 0 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); }
@@ -368,7 +373,6 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .bz-sdg { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; font-size: 13.5px; }
 .bz-sdg-n { display: inline-flex; gap: 6px; align-items: center; border: 1px solid var(--line); border-radius: 14px; padding: 2px 10px; color: var(--text); }
 .bz-sdg-z { color: var(--mute); font-size: 11px; }
-.bz-ideen-l span { font-weight: 400; text-transform: none; letter-spacing: 0; }
 .filter-bne { margin: 14px 0 18px; }
 .fi-kopf { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
 .fi-l { font-weight: 600; font-size: 15px; color: var(--mute); }
@@ -503,6 +507,8 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
   .nachher { margin-top: 14px; }
   .gemeinsam { margin-top: 18px; }
   .idee { break-inside: avoid; background: none; }
+  .idee-auf, .idee-hinw { display: none; }
+  .idee-tag { background: none; color: #14202b; border: 1px solid #14202b; padding: 0 6px; font-size: 8pt; }
   body[data-ansicht="planung"] { page: quer; }
   body[data-ansicht="planung"] .stripes { display: none; }
   .planung .kicker { margin: 0; }
