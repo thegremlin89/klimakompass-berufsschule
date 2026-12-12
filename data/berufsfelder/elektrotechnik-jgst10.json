@@ -15,25 +15,84 @@
     }
   ],
   "faecher": [
-    { "id": "sgt", "name": "System- und Gerätetechnik" },
-    { "id": "iet", "name": "Installations- und Energietechnik" },
-    { "id": "st", "name": "Steuerungstechnik" },
-    { "id": "it", "name": "IT-Systeme" }
+    {
+      "id": "sgt",
+      "name": "System- und Gerätetechnik"
+    },
+    {
+      "id": "iet",
+      "name": "Installations- und Energietechnik"
+    },
+    {
+      "id": "st",
+      "name": "Steuerungstechnik"
+    },
+    {
+      "id": "it",
+      "name": "IT-Systeme"
+    }
   ],
   "stundentafel": {
     "fundstelle": "LPR 10 S. 3",
     "beschreibung": "Blockunterricht, 12 Blockwochen, Wochenstunden in Jgst. 10. Englisch nach dem Lehrplan Englisch für gewerblich-technische Berufe.",
-    "spalten": ["10"],
+    "spalten": [
+      "10"
+    ],
     "zeilen": [
-      { "fach": "Religionslehre", "werte": [3] },
-      { "fach": "Deutsch", "werte": [3] },
-      { "fach": "Sozialkunde", "werte": [3] },
-      { "fach": "Sport", "werte": [2] },
-      { "fach": "System- und Gerätetechnik", "werte": [7] },
-      { "fach": "Installations- und Energietechnik", "werte": [7] },
-      { "fach": "Steuerungstechnik", "werte": [6] },
-      { "fach": "IT-Systeme", "werte": [6] },
-      { "fach": "Englisch", "werte": [2] }
+      {
+        "fach": "Religionslehre",
+        "werte": [
+          3
+        ]
+      },
+      {
+        "fach": "Deutsch",
+        "werte": [
+          3
+        ]
+      },
+      {
+        "fach": "Sozialkunde",
+        "werte": [
+          3
+        ]
+      },
+      {
+        "fach": "Sport",
+        "werte": [
+          2
+        ]
+      },
+      {
+        "fach": "System- und Gerätetechnik",
+        "werte": [
+          7
+        ]
+      },
+      {
+        "fach": "Installations- und Energietechnik",
+        "werte": [
+          7
+        ]
+      },
+      {
+        "fach": "Steuerungstechnik",
+        "werte": [
+          6
+        ]
+      },
+      {
+        "fach": "IT-Systeme",
+        "werte": [
+          6
+        ]
+      },
+      {
+        "fach": "Englisch",
+        "werte": [
+          2
+        ]
+      }
     ]
   },
   "uebergreifend": [
@@ -43,7 +102,11 @@
       "text": "Die Berufsschule weist auf die mit der Berufsausübung verbundenen Umweltbedrohungen hin und zeigt Möglichkeiten zu ihrer Vermeidung auf. Als Kernproblem der Zeit nennt der Plan die Erhaltung der natürlichen Lebensgrundlagen.",
       "zitat": false,
       "fundstelle": "LPR 10 S. 1, Bildungs- und Erziehungsauftrag",
-      "sdg": [12, 13, 15]
+      "sdg": [
+        12,
+        13,
+        15
+      ]
     },
     {
       "stufe": "explizit",
@@ -51,7 +114,11 @@
       "text": "Im Unterricht ist zu achten auf Sparsamkeit beim Ressourceneinsatz und die gewissenhafte Beachtung aller Maßnahmen, die der Unfallverhütung und dem Umweltschutz dienen.",
       "zitat": false,
       "fundstelle": "LPR 10 S. 4, Leitgedanken für den Unterricht",
-      "sdg": [3, 8, 12]
+      "sdg": [
+        3,
+        8,
+        12
+      ]
     },
     {
       "stufe": "explizit",
@@ -59,7 +126,11 @@
       "text": "Die Schülerinnen und Schüler beachten ergonomische, ökonomische, ökologische und gesellschaftliche Aspekte und minimieren durch geeignete Materialien und unter Beachtung von Vorschriften des Umweltschutzes negative Auswirkungen des Arbeitsprozesses auf die Umwelt.",
       "zitat": false,
       "fundstelle": "LPR 10 S. 6, Berufsbezogene Vorbemerkungen",
-      "sdg": [3, 8, 12]
+      "sdg": [
+        3,
+        8,
+        12
+      ]
     }
   ],
   "lernfelder": [
@@ -79,7 +150,10 @@
           "text": "Bei den elektrischen Grundgrößen und Messverfahren lassen sich Leistungsaufnahme und Energiebedarf von Betriebsmitteln einführen. Darauf bauen die späteren Lernfelder auf.",
           "zitat": false,
           "fundstelle": "LPR 10 S. 8, Inhalte",
-          "sdg": [7, 12]
+          "sdg": [
+            7,
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -87,7 +161,10 @@
           "text": "Der Plan nennt als Inhalte Gefahren des elektrischen Stromes, Sicherheitsregeln und Arbeitsschutz sowie Teamarbeit.",
           "zitat": false,
           "fundstelle": "LPR 10 S. 8, Inhalte",
-          "sdg": [3, 8]
+          "sdg": [
+            3,
+            8
+          ]
         }
       ],
       "ideen": [
@@ -96,8 +173,13 @@
           "beschreibung": "Die Klasse misst Spannung, Stromstärke und Leistungsaufnahme ausgewählter Geräte im Betrieb und im Bereitschaftsbetrieb und hält die Werte in einem Messprotokoll fest. Die Messwerte dienen in LF 2 als Grundlage für die Ermittlung des Energiebedarfs.",
           "dauer": "3 UE",
           "baut_auf": [],
-          "sdg": [7, 12],
-          "zu": ["Elektrische Grundgrößen und Messverfahren"],
+          "sdg": [
+            7,
+            12
+          ],
+          "zu": [
+            "Elektrische Grundgrößen und Messverfahren"
+          ],
           "leitfrage": "Wie viel elektrische Energie nimmt ein Gerät auf, wenn es scheinbar ausgeschaltet ist?",
           "ziele": [
             "Die Lernenden messen die Wirkleistung von Geräten im Betrieb und im Bereitschaftsbetrieb fachgerecht und sicher.",
@@ -191,8 +273,13 @@
           "beschreibung": "Die Klasse untersucht in Gruppen einen Arbeitsplatz der Schulwerkstatt auf Gefährdungen durch elektrischen Strom und andere Unfallgefahren. Sie ordnet die Gefährdungen den Sicherheitsregeln zu, legt Schutzmaßnahmen fest und hält das Ergebnis als Aushang für den Arbeitsplatz fest.",
           "dauer": "2 UE",
           "baut_auf": [],
-          "sdg": [3, 8],
-          "zu": ["Arbeitsschutz und Gefahren des elektrischen Stromes"],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Arbeitsschutz und Gefahren des elektrischen Stromes"
+          ],
           "leitfrage": "Welche Gefährdungen bestehen an einem Arbeitsplatz der Schulwerkstatt, und mit welchen Maßnahmen lassen sie sich vermeiden?",
           "ziele": [
             "Die Lernenden beschreiben die Wirkung des elektrischen Stromes auf den menschlichen Körper und nennen die Faktoren, die die Gefährdung bestimmen (Stromstärke, Einwirkdauer, Stromweg).",
@@ -237,7 +324,10 @@
           },
           "ergebnis": "Aushang je Arbeitsplatz mit Gefährdungen, Schutzmaßnahmen und Verantwortlichkeiten.",
           "material": {
-            "vorhanden": ["Arbeitsplätze der Schulwerkstatt", "Tabellenbuch"],
+            "vorhanden": [
+              "Arbeitsplätze der Schulwerkstatt",
+              "Tabellenbuch"
+            ],
             "vorbereiten": [
               "Foto eines Arbeitsplatzes mit Mängeln",
               "Informationsblatt zu Wirkung des Stromes, Sicherheitsregeln und TOP-Prinzip",
@@ -287,7 +377,9 @@
           "text": "Sie bemessen die Komponenten und wählen diese unter funktionalen, ökonomischen und ökologischen Aspekten aus.",
           "zitat": true,
           "fundstelle": "LPR 10 S. 9, Zielformulierung Absatz 2",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -295,7 +387,9 @@
           "text": "Energiebedarf einer Anlage oder eines Gerätes",
           "zitat": true,
           "fundstelle": "LPR 10 S. 9, Inhalte",
-          "sdg": [7]
+          "sdg": [
+            7
+          ]
         },
         {
           "stufe": "indirekt",
@@ -303,7 +397,10 @@
           "text": "Bei Kostenberechnung und Angebotserstellung lassen sich neben den Errichtungskosten auch die Energiekosten im Betrieb darstellen.",
           "zitat": false,
           "fundstelle": "LPR 10 S. 9, Inhalte",
-          "sdg": [8, 12]
+          "sdg": [
+            8,
+            12
+          ]
         }
       ],
       "ideen": [
@@ -311,9 +408,17 @@
           "titel": "Energiebedarf einer Anlage ermitteln",
           "beschreibung": "Für einen Installationsauftrag (zum Beispiel einen Werkstattraum) ermittelt die Klasse den Energiebedarf der Verbraucher aus den Betriebsmittelkenndaten und den Messwerten aus LF 1. Sie stellt den jährlichen Energiebedarf und die Energiekosten im Angebot für den Kunden dar.",
           "dauer": "4 UE",
-          "baut_auf": [1],
-          "sdg": [7, 12],
-          "zu": ["Energiebedarf", "Kostenberechnung und Angebot"],
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            7,
+            12
+          ],
+          "zu": [
+            "Energiebedarf",
+            "Kostenberechnung und Angebot"
+          ],
           "leitfrage": "Wie viel elektrische Energie benötigt ein Werkstattraum im Jahr, und was kostet das den Kunden?",
           "ziele": [
             "Die Lernenden ermitteln aus Bemessungsleistung, Gleichzeitigkeit und Nutzungsdauer den jährlichen Energiebedarf der Verbraucher eines Raums.",
@@ -364,7 +469,11 @@
           },
           "ergebnis": "Verbrauchertabelle, Diagramm der Anteile und ein Angebotsabschnitt zu Energiebedarf und Betriebskosten.",
           "material": {
-            "vorhanden": ["Tabellenbuch", "Taschenrechner oder Tabellenkalkulation", "Messprotokolle aus LF 1"],
+            "vorhanden": [
+              "Tabellenbuch",
+              "Taschenrechner oder Tabellenkalkulation",
+              "Messprotokolle aus LF 1"
+            ],
             "vorbereiten": [
               "Grundriss und Ausstattungsliste des Werkstattraums",
               "Kenndaten der Verbraucher",
@@ -400,8 +509,12 @@
           "beschreibung": "Für zwei technisch gleichwertige Betriebsmittel (zum Beispiel Leuchten) vergleicht die Klasse Kenndaten, Kosten, Energiebedarf, Lebensdauer und Entsorgung. Sie begründet die Auswahl nach den drei Aspekten des Lehrplans (funktional, ökonomisch, ökologisch) gegenüber dem Kunden.",
           "dauer": "3 UE",
           "baut_auf": [],
-          "sdg": [12],
-          "zu": ["Komponenten ökologisch auswählen"],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Komponenten ökologisch auswählen"
+          ],
           "leitfrage": "Welche Leuchte sollte der Kunde wählen, wenn neben Funktion und Preis auch die Umwelt zählt?",
           "ziele": [
             "Die Lernenden entnehmen Datenblättern die für die Auswahl wichtigen Kenndaten (Lichtstrom, Leistung, Lichtausbeute, Lebensdauer, Schutzart).",
@@ -446,7 +559,10 @@
           },
           "ergebnis": "Gewichtete Bewertungsmatrix und eine begründete Kundenempfehlung.",
           "material": {
-            "vorhanden": ["Tabellenbuch", "Taschenrechner"],
+            "vorhanden": [
+              "Tabellenbuch",
+              "Taschenrechner"
+            ],
             "vorbereiten": [
               "Zwei Datenblätter technisch vergleichbarer Leuchten mit Preis",
               "Vorlage Bewertungsmatrix",
@@ -495,7 +611,10 @@
           "text": "Mit Sensoren, Aktoren und der messtechnischen Erfassung von Betriebswerten lässt sich zeigen, wie eine Steuerung Verbraucher nur bei Bedarf einschaltet.",
           "zitat": false,
           "fundstelle": "LPR 10 S. 10, Zielformulierung Absatz 4, Inhalte",
-          "sdg": [7, 9]
+          "sdg": [
+            7,
+            9
+          ]
         }
       ],
       "ideen": [
@@ -503,9 +622,16 @@
           "titel": "Bedarfsgerechtes Schalten bei einer Steuerungsänderung",
           "beschreibung": "Bei der Anpassung einer Steuerung nach Vorgabe nimmt die Klasse eine bedarfsgerechte Abschaltung eines Aktors über einen Sensor auf. Sie erfasst die Betriebswerte vor und nach der Änderung mit den Messverfahren aus LF 1 und dokumentiert die Veränderung.",
           "dauer": "3 UE",
-          "baut_auf": [1],
-          "sdg": [7, 9],
-          "zu": ["Sensoren, Aktoren und Betriebswerte"],
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            7,
+            9
+          ],
+          "zu": [
+            "Sensoren, Aktoren und Betriebswerte"
+          ],
           "leitfrage": "Wie lässt sich eine bestehende Steuerung so ändern, dass ein Verbraucher nur dann läuft, wenn er gebraucht wird?",
           "ziele": [
             "Die Lernenden analysieren eine bestehende Steuerung und beschreiben, wann ein Aktor unnötig eingeschaltet bleibt.",
@@ -603,7 +729,9 @@
           "text": "Hard- und Softwarekomponenten werden unter Berücksichtigung von Funktion, Leistung, Einsatzgebiet, Kompatibilität, Ökonomie und Umweltverträglichkeit ausgewählt und beschafft.",
           "zitat": false,
           "fundstelle": "LPR 10 S. 11, Zielformulierung Absatz 2",
-          "sdg": [12]
+          "sdg": [
+            12
+          ]
         },
         {
           "stufe": "indirekt",
@@ -611,7 +739,10 @@
           "text": "Beschaffungsprozess sowie Installations- und Konfigurationsprozesse bieten einen Anknüpfungspunkt für Energieeinstellungen und die Lebensdauer von Geräten.",
           "zitat": false,
           "fundstelle": "LPR 10 S. 11, Inhalte",
-          "sdg": [7, 12]
+          "sdg": [
+            7,
+            12
+          ]
         },
         {
           "stufe": "direkt",
@@ -619,7 +750,10 @@
           "text": "Der Plan nennt als Inhalt die ergonomische Arbeitsplatzgestaltung.",
           "zitat": false,
           "fundstelle": "LPR 10 S. 11, Inhalte",
-          "sdg": [3, 8]
+          "sdg": [
+            3,
+            8
+          ]
         }
       ],
       "ideen": [
@@ -628,8 +762,13 @@
           "beschreibung": "Die Klasse wählt für ein Pflichtenheft Hard- und Softwarekomponenten aus und bewertet sie in einer Bewertungsmatrix nach den Kriterien des Lehrplans, darunter Umweltverträglichkeit. Dazu gehören Leistungsaufnahme, Reparierbarkeit und Rücknahme durch den Hersteller.",
           "dauer": "4 UE",
           "baut_auf": [],
-          "sdg": [12],
-          "zu": ["Umweltverträglichkeit bei der Auswahl", "Beschaffung und Konfiguration"],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Umweltverträglichkeit bei der Auswahl",
+            "Beschaffung und Konfiguration"
+          ],
           "leitfrage": "Welcher Arbeitsplatzrechner erfüllt das Pflichtenheft und ist zugleich umweltverträglich?",
           "ziele": [
             "Die Lernenden leiten aus einem Pflichtenheft funktionale Anforderungen an einen Arbeitsplatzrechner ab.",
@@ -680,7 +819,10 @@
           },
           "ergebnis": "Bewertungsmatrix mit drei Angeboten und eine begründete Beschaffungsempfehlung.",
           "material": {
-            "vorhanden": ["Tabellenkalkulation", "Pflichtenheft aus dem Unterricht"],
+            "vorhanden": [
+              "Tabellenkalkulation",
+              "Pflichtenheft aus dem Unterricht"
+            ],
             "vorbereiten": [
               "Drei Angebote mit Datenblättern (Leistungsaufnahme, Garantie, Ersatzteilversorgung, Umweltzeichen)",
               "Informationsblatt zu Merkmalen der Umweltverträglichkeit",
@@ -703,16 +845,27 @@
               "stufe": "ueberpruefbar",
               "lern": "Die Lernenden wägen Leistung, Kosten und Umweltverträglichkeit gegeneinander ab und machen die Gewichtung transparent. Überprüfbar über die Matrix."
             },
-            { "nr": 5, "stufe": "gefoerdert", "lern": "Die Gruppe einigt sich auf eine gemeinsame Gewichtung." }
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppe einigt sich auf eine gemeinsame Gewichtung."
+            }
           ]
         },
         {
           "titel": "Energieeinstellungen eines Arbeitsplatzrechners",
           "beschreibung": "Die Klasse konfiguriert die Energieoptionen eines Arbeitsplatzrechners und misst die Leistungsaufnahme in den Betriebszuständen mit den Messverfahren aus LF 1. Sie dokumentiert die empfohlenen Einstellungen für die Übergabe an den Kunden.",
           "dauer": "2 UE",
-          "baut_auf": [1],
-          "sdg": [7, 12],
-          "zu": ["Beschaffung und Konfiguration"],
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            7,
+            12
+          ],
+          "zu": [
+            "Beschaffung und Konfiguration"
+          ],
           "leitfrage": "Wie viel elektrische Energie lässt sich an einem Arbeitsplatzrechner allein durch die Einstellungen sparen?",
           "ziele": [
             "Die Lernenden konfigurieren die Energieoptionen eines Betriebssystems (Bildschirmabschaltung, Energiesparmodus, Ruhezustand).",
@@ -756,7 +909,10 @@
               "Zwischenstecker-Energiemessgeräte",
               "Messprotokoll aus LF 1"
             ],
-            "vorbereiten": ["Nutzungsprofil für die Jahresrechnung", "Vorlage Übergabeblatt"]
+            "vorbereiten": [
+              "Nutzungsprofil für die Jahresrechnung",
+              "Vorlage Übergabeblatt"
+            ]
           },
           "fehlvorstellungen": [
             {
@@ -780,9 +936,16 @@
           "titel": "Ergonomie eines Bildschirmarbeitsplatzes prüfen",
           "beschreibung": "Die Klasse prüft einen Bildschirmarbeitsplatz im Klassenraum oder im Betrieb mit einer Checkliste (Sitzhöhe, Bildschirmabstand, Beleuchtung, Blendung, Pausen) und schlägt Verbesserungen vor. Sie begründet, wie ergonomische Gestaltung die Gesundheit über das gesamte Berufsleben schützt.",
           "dauer": "2 UE",
-          "baut_auf": [1],
-          "sdg": [3, 8],
-          "zu": ["Ergonomische Arbeitsplatzgestaltung"],
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Ergonomische Arbeitsplatzgestaltung"
+          ],
           "leitfrage": "Wie muss ein Bildschirmarbeitsplatz gestaltet sein, damit er die Gesundheit über viele Berufsjahre schützt?",
           "ziele": [
             "Die Lernenden prüfen einen Bildschirmarbeitsplatz mit einer Checkliste auf Sitzhöhe, Tischhöhe, Bildschirmposition, Beleuchtung und Blendung.",
@@ -821,8 +984,14 @@
           },
           "ergebnis": "Ausgefüllte Checklisten und eine Mängelliste mit Zuständigkeiten.",
           "material": {
-            "vorhanden": ["Bildschirmarbeitsplätze im Klassen- oder Rechnerraum", "Zollstock oder Maßband"],
-            "vorbereiten": ["Checkliste Bildschirmarbeitsplatz", "Vorlage Mängelliste"]
+            "vorhanden": [
+              "Bildschirmarbeitsplätze im Klassen- oder Rechnerraum",
+              "Zollstock oder Maßband"
+            ],
+            "vorbereiten": [
+              "Checkliste Bildschirmarbeitsplatz",
+              "Vorlage Mängelliste"
+            ]
           },
           "fehlvorstellungen": [
             {

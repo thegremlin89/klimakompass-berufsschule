@@ -176,7 +176,85 @@
           "dauer": "4 UE",
           "baut_auf": [],
           "sdg": [7, 13],
-          "zu": ["Energieversorgung ökologisch bewerten", "Umweltverträglichkeit"]
+          "zu": ["Energieversorgung ökologisch bewerten", "Umweltverträglichkeit"],
+          "leitfrage": "Wie viel CO₂ verursacht der Betrieb einer Maschine im Ausbildungsbetrieb, und wovon hängt das ab?",
+          "ziele": [
+            "Die Lernenden vergleichen Arten der Elektroenergieerzeugung nach funktionalen (Verfügbarkeit, Regelbarkeit), ökonomischen (Kosten) und ökologischen (Emissionen, Flächen, Rohstoffe) Aspekten.",
+            "Die Lernenden erklären den Emissionsfaktor des Strommix als durchschnittliche CO₂-Emission je Kilowattstunde.",
+            "Die Lernenden berechnen die CO₂-Emissionen, die der Jahresenergiebedarf einer Maschine verursacht."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Erzeugungsarten nach den drei Aspekten des Lehrplans vergleichen.",
+            "Ich kann erklären, was der Emissionsfaktor angibt.",
+            "Ich kann aus dem Energiebedarf die CO₂-Emissionen berechnen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt die Erzeugung in Deutschland an einem Tag mit viel Wind und an einem windstillen Wintertag (Diagramme aus einer öffentlich zugänglichen Quelle, zum Beispiel Energy-Charts oder SMARD). Frage: Hat jede Kilowattstunde dieselbe Klimawirkung?"
+            },
+            {
+              "phase": "Erarbeitung 1",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Expertengruppen erarbeiten je eine Erzeugungsart (Kohle, Erdgas, Wind, Photovoltaik, Wasserkraft und Biomasse) mit einem Informationsblatt: Funktionsprinzip, Regelbarkeit, Kosten, Emissionen, weitere Umweltwirkungen. Im Gruppenpuzzle füllen die Lernenden eine gemeinsame Vergleichstabelle nach den drei Aspekten des Lehrplans."
+            },
+            {
+              "phase": "Erarbeitung 2",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Lehrkraft gibt den aktuellen Emissionsfaktor des Strommix aus einer Veröffentlichung des Umweltbundesamts vor. Die Paare berechnen für eine Maschine aus dem Ausbildungsbetrieb (Leistung und Laufzeit erfragt oder angenommen) den Jahresenergiebedarf und die CO₂-Emissionen und vergleichen mit einem anschaulichen Bezugswert."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 60,
+              "sozialform": "Plenum und Einzelarbeit",
+              "text": "Die Ergebnisse werden verglichen. Die Klasse diskutiert, wodurch sich die Emissionen einer Maschine senken lassen: weniger Energiebedarf (Effizienz) oder emissionsärmere Erzeugung (zum Beispiel eigene PV-Anlage). Jede Person hält den Emissionsfaktor und ihre Rechnung als Bezugsgröße für die folgenden Lernfelder fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung 2",
+            "text": "Drei Paare nennen ihr Ergebnis mit Einheit.",
+            "dann": "Werden g und kg oder kWh und MWh verwechselt, die Rechnung mit Einheiten an der Tafel Schritt für Schritt durchführen."
+          },
+          "ergebnis": "Vergleichstabelle der Erzeugungsarten und CO₂-Bilanz einer Maschine als Bezugsgröße.",
+          "material": {
+            "vorhanden": ["Taschenrechner", "Tabellenbuch"],
+            "vorbereiten": [
+              "Diagramme der Erzeugung an zwei unterschiedlichen Tagen",
+              "Informationsblätter je Erzeugungsart",
+              "Emissionsfaktor des Strommix aus einer aktuellen Veröffentlichung des Umweltbundesamts",
+              "Kenndaten einer Maschine aus einem Ausbildungsbetrieb"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Elektrische Energie aus der Steckdose ist emissionsfrei.",
+              "klaerung": "Am Ort der Nutzung entstehen keine Emissionen, wohl aber bei der Erzeugung. Wie hoch sie sind, hängt vom Erzeugungsmix ab. Der Emissionsfaktor beschreibt diesen Zusammenhang im Durchschnitt eines Jahres."
+            },
+            {
+              "vorstellung": "Wind- und Photovoltaikanlagen verursachen keinerlei Umweltwirkungen.",
+              "klaerung": "Im Betrieb verursachen sie praktisch keine CO₂-Emissionen. Herstellung, Flächenbedarf und Entsorgung haben aber Umweltwirkungen, die bei einer vollständigen Bewertung berücksichtigt werden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kompressor nimmt 7,5 kW auf und läuft an 250 Tagen jeweils 6 Stunden. Berechnen Sie den Jahresenergiebedarf und die CO₂-Emissionen mit einem Emissionsfaktor von 0,4 kg je kWh (Beispielwert). Nennen Sie zwei Wege, die Emissionen zu senken, und ordnen Sie sie den Aspekten des Lehrplans zu.",
+            "erwartung": "7,5 kW · 6 h · 250 = 11.250 kWh; 11.250 kWh · 0,4 kg/kWh = 4500 kg = 4,5 t CO₂ pro Jahr. Wege: Energiebedarf senken (Leckagen beheben, Druck absenken, Abschaltung im Leerlauf) oder emissionsärmere Energie nutzen (eigene PV-Anlage, Ökostromvertrag mit Nachweis). Zuordnung: ökologisch (Emissionen) und ökonomisch (Kosten), funktional (Druckluft muss weiter verfügbar sein)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden bauen Wissen über Erzeugungsarten und ihre Wirkungen auf und verknüpfen es mit der eigenen Berufspraxis. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Technik, Wirtschaft und Klimawirkung werden gemeinsam betrachtet."
+            }
+          ]
         },
         {
           "titel": "Spannungsebenen und Einspeisung erneuerbarer Energien",
@@ -184,7 +262,69 @@
           "dauer": "2 UE",
           "baut_auf": [],
           "sdg": [7],
-          "zu": ["Netze und Spannungsebenen"]
+          "zu": ["Netze und Spannungsebenen"],
+          "leitfrage": "Wie gelangt elektrische Energie aus Wind und Sonne zu den Verbrauchern, und was ändert sich dadurch im Netz?",
+          "ziele": [
+            "Die Lernenden beschreiben die Spannungsebenen (Höchst-, Hoch-, Mittel- und Niederspannung) mit typischen Spannungen und Aufgaben.",
+            "Die Lernenden ordnen Erzeuger (Großkraftwerk, Windpark, PV-Freiflächenanlage, PV-Dachanlage) der Spannungsebene ihrer Einspeisung zu.",
+            "Die Lernenden erläutern, dass Energie in heutigen Verteilnetzen auch von unten nach oben fließt, und nennen Folgen für den Netzbetrieb."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die vier Spannungsebenen mit typischen Spannungen nennen.",
+            "Ich kann begründen, warum für weite Übertragung hohe Spannungen genutzt werden.",
+            "Ich kann erklären, warum ein Ortsnetz an sonnigen Tagen Energie in die höhere Ebene zurückspeisen kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Bild einer PV-Dachanlage und einer Hochspannungsleitung. Frage: Fließt die Energie vom Dach immer nur zum Nachbarn, oder kann sie auch in die Hochspannungsleitung gelangen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ergänzen ein Schema der Spannungsebenen um typische Spannungen, Transformatoren und Verbraucher. Danach tragen sie Einspeisepunkte für Großkraftwerk, Windpark, PV-Freiflächenanlage und PV-Dachanlage ein und markieren die Energieflussrichtung für einen sonnigen Mittag und einen windstillen Abend. Mit P = U · I und P_V = I² · R begründen sie, warum große Leistungen mit hoher Spannung übertragen werden."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 35,
+              "sozialform": "Plenum",
+              "text": "Zwei Schemata werden verglichen. Die Klasse sammelt Folgen der Rückspeisung für das Netz (Spannungshaltung, Netzausbau, Steuerung von Erzeugern und Verbrauchern) und hält fest, wo Elektronikerinnen und Elektroniker für Betriebstechnik damit in Berührung kommen (Einspeiseanlagen im Betrieb, Lastmanagement in LF 9)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jedes Paar zeigt, auf welcher Ebene eine PV-Dachanlage einspeist.",
+            "dann": "Wird die Hochspannung genannt, am Schema den Weg über den Hausanschluss ins Niederspannungsnetz gemeinsam verfolgen."
+          },
+          "ergebnis": "Schema der Spannungsebenen mit Einspeisepunkten und Energieflussrichtungen für zwei Situationen.",
+          "material": {
+            "vorhanden": ["Tabellenbuch"],
+            "vorbereiten": [
+              "Arbeitsblatt mit leerem Schema der Spannungsebenen",
+              "Bilder von Erzeugungsanlagen",
+              "Kurze Situationsbeschreibungen (sonniger Mittag, windstiller Abend)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Elektrische Energie fließt im Netz immer vom Kraftwerk über die Hochspannung zum Haus.",
+              "klaerung": "Das traf auf zentral versorgte Netze zu. Heute speisen viele Anlagen in Mittel- und Niederspannung ein. Übersteigt die Einspeisung im Ortsnetz den Bedarf, fließt Energie über den Transformator in die höhere Ebene."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Leistung von 100 kW soll über eine Leitung mit 0,1 Ω Widerstand übertragen werden, einmal bei 400 V und einmal bei 20 kV. Berechnen Sie vereinfacht (Gleichstromrechnung) die Leitungsverluste in beiden Fällen und erklären Sie das Ergebnis.",
+            "erwartung": "400 V: I = 250 A, P_V = 250² · 0,1 Ω = 6250 W. 20 kV: I = 5 A, P_V = 5² · 0,1 Ω = 2,5 W. Die Verluste steigen mit dem Quadrat der Stromstärke, deshalb wird über weite Strecken mit hoher Spannung übertragen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verknüpfen Netztechnik mit dem Ausbau erneuerbarer Energien. Überprüfbar über Schema und Aufgabe."
+            }
+          ]
         },
         {
           "titel": "Schutzmaßnahmen in einer Werkstattinstallation prüfen",
@@ -334,7 +474,69 @@
           "dauer": "2 UE",
           "baut_auf": [],
           "sdg": [12],
-          "zu": ["Instandsetzung und Ressourcenschonung", "Umweltschutz bei Instandsetzung"]
+          "zu": ["Instandsetzung und Ressourcenschonung", "Umweltschutz bei Instandsetzung"],
+          "leitfrage": "Instandsetzen oder austauschen: Was ist für Betrieb und Umwelt die bessere Entscheidung?",
+          "ziele": [
+            "Die Lernenden vergleichen Instandsetzung und Austausch einer defekten Baugruppe nach Kosten, Ausfallzeit und Materialaufwand.",
+            "Die Lernenden benennen die Bauteile und Stoffe, die bei einem Austausch entsorgt würden, und die dabei geltenden Regeln.",
+            "Die Lernenden treffen eine begründete Entscheidung und nennen Bedingungen, unter denen die andere Lösung vorzuziehen ist."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Kosten und Ausfallzeit für beide Lösungen gegenüberstellen.",
+            "Ich kann angeben, was bei einem Austausch entsorgt wird und wie.",
+            "Ich kann meine Entscheidung begründen und eine Gegenbedingung nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Fallbeispiel: Ein Netzteil einer Maschinensteuerung ist ausgefallen, Ursache ist ein defekter Elektrolytkondensator. Der Hersteller bietet ein Austauschgerät an. Die Lernenden stimmen spontan ab: instandsetzen oder austauschen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen stellen für beide Lösungen Arbeitszeit, Material- und Gerätekosten, Ausfallzeit der Maschine, Gewährleistung und Materialaufwand gegenüber. Sie listen auf, was beim Austausch entsorgt wird (Leiterplatte, Gehäuse, Bauteile) und welche Entsorgungswege gelten (Elektro- und Elektronikaltgeräte, betriebliche Regelungen)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 35,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Entscheidung vor. Die Klasse sammelt Bedingungen, unter denen sich die Entscheidung umkehrt (Ausfallkosten der Maschine, Sicherheit, Verfügbarkeit von Ersatzteilen, Prüfaufwand). Abschluss: Welche Arbeits- und Umweltschutzbestimmungen gelten bei der Instandsetzung (zum Beispiel ESD-Schutz, Lötdämpfe, Entsorgung)?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt den bisher größten Kostenposten jeder Lösung.",
+            "dann": "Fehlen die Ausfallkosten der Maschine, gemeinsam überlegen, was eine Stunde Stillstand im Betrieb kostet, und als Annahme ergänzen."
+          },
+          "ergebnis": "Vergleichstabelle Instandsetzung und Austausch mit begründeter Entscheidung und Gegenbedingungen.",
+          "material": {
+            "vorhanden": ["Defekte Baugruppe oder Foto davon", "Tabellenbuch"],
+            "vorbereiten": [
+              "Fallbeschreibung mit Preisen, Stundensätzen und Lieferzeiten (Beispielwerte)",
+              "Vorlage Vergleichstabelle",
+              "Informationsblatt zur Entsorgung von Elektro- und Elektronikaltgeräten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Instandsetzen lohnt sich heute nicht mehr, weil Arbeitszeit teurer ist als ein neues Teil.",
+              "klaerung": "Das gilt nicht allgemein. Bei Stillstandskosten, langen Lieferzeiten oder teuren Baugruppen ist die Instandsetzung oft wirtschaftlicher. Zusätzlich spart sie Material und Herstellungsaufwand für ein neues Gerät."
+            }
+          ],
+          "aufgabe": {
+            "text": "Instandsetzung: 1,5 Stunden zu 65 €, Bauteil 4 €, Maschine 2 Stunden außer Betrieb. Austausch: Austauschgerät 380 €, Lieferzeit 2 Tage, Maschine 16 Betriebsstunden außer Betrieb. Eine Stillstandsstunde kostet 50 € (Beispielwerte). Vergleichen Sie die Kosten und nennen Sie einen ökologischen und einen sicherheitstechnischen Gesichtspunkt.",
+            "erwartung": "Instandsetzung: 97,50 € + 4 € + 100 € = 201,50 €. Austausch: 380 € + 800 € = 1180 € (ohne Einbauzeit). Instandsetzung ist deutlich günstiger. Ökologisch: Weiterverwendung der Baugruppe vermeidet Elektronikabfall und Herstellungsaufwand. Sicherheitstechnisch: Nach der Instandsetzung ist eine Prüfung erforderlich, gute Antworten nennen das."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Kosten, Ausfallzeit, Sicherheit und Ressourcenschonung ab. Überprüfbar über die Aufgabe."
+            }
+          ]
         },
         {
           "titel": "Prüfung ortsveränderlicher Geräte im Betrieb",
@@ -342,7 +544,84 @@
           "dauer": "4 UE",
           "baut_auf": [5],
           "sdg": [3, 8],
-          "zu": ["Arbeitsschutz und Gesundheitsschutz bei der Prüfung"]
+          "zu": ["Arbeitsschutz und Gesundheitsschutz bei der Prüfung"],
+          "leitfrage": "Wie schützt die wiederkehrende Prüfung ortsveränderlicher Geräte die Beschäftigten, und wie wird sie fachgerecht durchgeführt?",
+          "ziele": [
+            "Die Lernenden beschreiben Zweck und rechtliche Grundlage der wiederkehrenden Prüfung ortsveränderlicher elektrischer Geräte (Betriebssicherheitsverordnung, DGUV Vorschrift 3, DIN VDE 0701-0702).",
+            "Die Lernenden führen Sichtprüfung, Messung des Schutzleiterwiderstands, des Isolationswiderstands und des Schutzleiter- bzw. Berührungsstroms durch und bewerten die Messwerte anhand von Grenzwerten.",
+            "Die Lernenden erstellen ein vollständiges Prüfprotokoll und leiten Maßnahmen bei Mängeln ab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Prüfschritte in der richtigen Reihenfolge durchführen.",
+            "Ich kann Messwerte mit den Grenzwerten vergleichen und das Gerät als bestanden oder nicht bestanden einstufen.",
+            "Ich kann ein Prüfprotokoll vollständig ausfüllen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Gerät mit sichtbarem Mangel (zum Beispiel gequetschte Anschlussleitung, fehlende Zugentlastung). Frage: Wer ist verantwortlich, dass so ein Gerät im Betrieb nicht benutzt wird, und wie wird das sichergestellt?"
+            },
+            {
+              "phase": "Information",
+              "min": 30,
+              "sozialform": "Einzelarbeit",
+              "text": "Mit einem Informationsblatt erarbeiten die Lernenden Zweck, Grundlagen und Prüfschritte nach DIN VDE 0701-0702, die Schutzklassen und die Grenzwerte. Die Lehrkraft führt eine Prüfung mit dem Gerätetester vor."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 85,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare prüfen mehrere Geräte der Schule unterschiedlicher Schutzklassen (zum Beispiel Bohrmaschine, Verlängerungsleitung, Wasserkocher). Sie dokumentieren Sichtprüfung, Messwerte und Funktionsprüfung im Prüfprotokoll und kennzeichnen geprüfte Geräte. Mängelbehaftete Geräte werden der Lehrkraft übergeben."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 50,
+              "sozialform": "Plenum",
+              "text": "Die Paare stellen auffällige Ergebnisse vor. Die Klasse vergleicht das Vorgehen mit der Praxis in den Ausbildungsbetrieben (Prüffristen, wer prüft, Dokumentation) und hält fest, wie die Prüfung Beschäftigte vor Unfällen schützt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Nach dem ersten Gerät nennt jedes Paar den gemessenen Schutzleiterwiderstand und den Grenzwert.",
+            "dann": "Wird an einem Gerät der Schutzklasse II ein Schutzleiterwiderstand gemessen oder fehlt die Sichtprüfung, die Schutzklassen und die Reihenfolge der Prüfschritte an der Tafel wiederholen."
+          },
+          "ergebnis": "Ausgefüllte Prüfprotokolle für mehrere Geräte und eine Liste der Mängel mit Maßnahmen.",
+          "material": {
+            "vorhanden": [
+              "Gerätetester für ortsveränderliche Geräte",
+              "Geräte der Schule unterschiedlicher Schutzklassen",
+              "Prüfplaketten"
+            ],
+            "vorbereiten": [
+              "Informationsblatt zu Prüfschritten und Grenzwerten (Stand der Norm prüfen)",
+              "Vorlage Prüfprotokoll",
+              "Ein Gerät mit sichtbarem Mangel für den Einstieg"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wenn ein Gerät funktioniert, ist es auch sicher.",
+              "klaerung": "Ein Gerät kann einwandfrei funktionieren und trotzdem einen unterbrochenen Schutzleiter oder eine schadhafte Isolierung haben. Erst im Fehlerfall wird das gefährlich. Die Prüfung deckt solche Mängel auf, bevor ein Unfall passiert."
+            }
+          ],
+          "aufgabe": {
+            "text": "Bei einer Bohrmaschine der Schutzklasse I mit 5 m Anschlussleitung messen Sie einen Schutzleiterwiderstand von 0,6 Ω und einen Isolationswiderstand von 4 MΩ. Bewerten Sie beide Messwerte anhand der Grenzwerte aus dem Informationsblatt und entscheiden Sie, ob das Gerät weiter verwendet werden darf.",
+            "erwartung": "Schutzleiterwiderstand: Grenzwert 0,3 Ω bis 5 m Leitungslänge (Stand der Norm prüfen), 0,6 Ω liegt darüber, nicht bestanden. Isolationswiderstand: Grenzwert 1 MΩ für Schutzklasse I, 4 MΩ bestanden. Das Gerät darf nicht weiter verwendet werden, Ursache suchen (Anschlussleitung, Klemmstelle), instand setzen und erneut prüfen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen durch Mängel an Geräten und bewerten Messwerte. Überprüfbar über Prüfprotokoll und Aufgabe."
+            },
+            {
+              "nr": 11,
+              "stufe": "thematisiert",
+              "lern": "Verantwortung für die Sicherheit anderer Beschäftigter, die das Gerät nutzen."
+            }
+          ]
         }
       ]
     },
@@ -372,7 +651,87 @@
           "dauer": "4 UE",
           "baut_auf": [5],
           "sdg": [7, 12],
-          "zu": ["Energiesparfunktionen in Steuerungen"]
+          "zu": ["Energiesparfunktionen in Steuerungen"],
+          "leitfrage": "Wie lässt sich ein Förderband so programmieren, dass es im Leerlauf selbstständig abschaltet, und was bringt das?",
+          "ziele": [
+            "Die Lernenden formulieren eine zusätzliche Kundenanforderung als eindeutige Schaltbedingung mit Zeitfunktion.",
+            "Die Lernenden ergänzen ein bestehendes Steuerungsprogramm um eine Leerlaufabschaltung, testen und dokumentieren sie.",
+            "Die Lernenden schätzen die Einsparung an Energie und CO₂-Emissionen pro Jahr mit dem Emissionsfaktor aus LF 5 ab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Leerlaufabschaltung als Ablauf mit Sensor, Zeitglied und Aktor beschreiben.",
+            "Ich kann ein vorhandenes Programm erweitern und die Änderung testen.",
+            "Ich kann die Einsparung pro Jahr nachvollziehbar abschätzen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Kundenanforderung: Das Förderband soll abschalten, wenn 60 Sekunden lang kein Werkstück am Einlauf erkannt wurde, und beim nächsten Werkstück wieder anlaufen. Die Lernenden beschreiben, was dazu im Programm ergänzt werden muss."
+            },
+            {
+              "phase": "Planung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen einen Ablauf oder Funktionsplan der Erweiterung (Sensor, Einschaltverzögerung oder Ausschaltverzögerung, Rücksetzbedingungen) und legen Testfälle fest (Werkstück kommt, Pause kürzer und länger als 60 Sekunden, Not-Halt)."
+            },
+            {
+              "phase": "Umsetzung",
+              "min": 75,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare programmieren die Erweiterung an der Übungsanlage oder in der Simulation, testen alle Testfälle und beheben Fehler. Sie dokumentieren die Änderung im Programm (Kommentare) und im Änderungsprotokoll."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Mit angenommenen Werten (Antriebsleistung, Leerlaufanteil, Betriebstage) berechnen die Paare die Einsparung an Energie pro Jahr und mit dem Emissionsfaktor aus LF 5 die vermiedenen CO₂-Emissionen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Zwei Paare stellen Programm und Rechnung vor. Die Klasse diskutiert, welche Gesichtspunkte gegen eine Abschaltung sprechen können (Anlaufverschleiß, Taktzeit, Sicherheit beim Wiederanlauf)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Jedes Paar nennt die Rücksetzbedingung des Zeitglieds.",
+            "dann": "Fehlt die Rücksetzung beim Erkennen eines Werkstücks, gemeinsam ein Zeitdiagramm mit zwei Werkstücken und einer langen Pause zeichnen."
+          },
+          "ergebnis": "Getestete und dokumentierte Programmerweiterung mit Abschätzung der Einsparung.",
+          "material": {
+            "vorhanden": ["Übungsanlage Förderband oder Simulationssoftware", "Programmiersoftware der Schule"],
+            "vorbereiten": [
+              "Ausgangsprogramm",
+              "Vorlage Änderungsprotokoll",
+              "Annahmen zu Antriebsleistung, Leerlaufanteil und Betriebstagen",
+              "Emissionsfaktor aus LF 5"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Antrieb im Leerlauf nimmt kaum Leistung auf.",
+              "klaerung": "Auch ohne Last treten Reibungs-, Eisen- und Kupferverluste in Motor und Getriebe auf. Bei Förderanlagen mit langen Leerlaufzeiten macht dieser Anteil einen spürbaren Teil des Energiebedarfs aus."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Förderband nimmt im Leerlauf 0,8 kW auf. Es läuft an 230 Tagen 16 Stunden, davon 40 % ohne Werkstück. Durch die Leerlaufabschaltung entfallen drei Viertel dieser Leerlaufzeit. Berechnen Sie die Einsparung an Energie und CO₂ pro Jahr (Emissionsfaktor 0,4 kg je kWh, Beispielwert).",
+            "erwartung": "Leerlaufzeit: 16 h · 0,4 · 230 = 1472 h. Eingesparte Zeit: 0,75 · 1472 h = 1104 h. Energie: 0,8 kW · 1104 h ≈ 883 kWh. CO₂: 883 kWh · 0,4 kg/kWh ≈ 353 kg pro Jahr."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen, programmieren und testen eine Änderung selbstständig."
+            },
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen die Wirkung der Änderung über ein Jahr ab. Überprüfbar über die Aufgabe."
+            }
+          ]
         }
       ]
     },
@@ -511,7 +870,87 @@
           "dauer": "4 UE",
           "baut_auf": [],
           "sdg": [7, 9],
-          "zu": ["Drehzahlsteuerung"]
+          "zu": ["Drehzahlsteuerung"],
+          "leitfrage": "Warum spart eine Drehzahlsteuerung bei Lüftern und Pumpen deutlich mehr Energie als eine Drosselung?",
+          "ziele": [
+            "Die Lernenden beschreiben die Mengenregelung eines Lüfters oder einer Pumpe durch Drosselung und durch Drehzahländerung.",
+            "Die Lernenden messen die Leistungsaufnahme bei verschiedenen Volumenströmen für beide Verfahren und stellen die Ergebnisse grafisch dar.",
+            "Die Lernenden erklären den Unterschied mit den Proportionalitätsgesetzen (Leistung etwa proportional zur dritten Potenz der Drehzahl)."
+          ],
+          "erfolgskriterien": [
+            "Ich kann beide Verfahren der Mengenregelung beschreiben.",
+            "Ich kann Messwerte in ein Diagramm übertragen und vergleichen.",
+            "Ich kann mit den Proportionalitätsgesetzen die Leistung bei reduzierter Drehzahl abschätzen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Vergleich mit dem Auto: Man kann die Geschwindigkeit mit dem Gaspedal oder mit gleichzeitigem Gasgeben und Bremsen regeln. Welches Verfahren entspricht der Drosselung? Die Lernenden stellen eine Vermutung zum Energiebedarf auf."
+            },
+            {
+              "phase": "Information",
+              "min": 25,
+              "sozialform": "Einzelarbeit",
+              "text": "Mit einem Informationsblatt erarbeiten die Lernenden Drosselung, Bypass und Drehzahländerung mit Frequenzumrichter sowie die Proportionalitätsgesetze für Strömungsmaschinen."
+            },
+            {
+              "phase": "Messung",
+              "min": 70,
+              "sozialform": "Gruppenarbeit",
+              "text": "Am Versuchsstand (Lüfter mit Drosselklappe und Frequenzumrichter oder Pumpe mit Ventil) messen die Gruppen bei 100 %, 80 %, 60 % und 40 % Volumenstrom die Leistungsaufnahme, einmal mit Drosselung, einmal mit Drehzahländerung. Ohne Versuchsstand werten sie bereitgestellte Messreihen aus."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen stellen beide Messreihen in einem Diagramm dar, vergleichen sie mit der Rechnung nach den Proportionalitätsgesetzen und berechnen für ein Betriebsprofil die Einsparung pro Jahr. Die Messwerte werden für LF 11 aufbewahrt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Ergebnisse werden verglichen. Die Klasse hält fest, wann eine Drehzahlsteuerung sinnvoll ist (Teillastbetrieb) und welche Gesichtspunkte noch zu beachten sind (Umrichterverluste, Oberschwingungen, Kosten)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Auswertung",
+            "text": "Jede Gruppe nennt die Leistungsaufnahme bei 60 % Volumenstrom für beide Verfahren.",
+            "dann": "Weichen die Werte der Drehzahlsteuerung stark von der Rechnung ab, gemeinsam klären, dass die Proportionalitätsgesetze nur bei unveränderter Anlagenkennlinie gelten und Umrichter- und Motorverluste hinzukommen."
+          },
+          "ergebnis": "Diagramm mit beiden Messreihen und Abschätzung der Einsparung für ein Betriebsprofil.",
+          "material": {
+            "vorhanden": ["Versuchsstand mit Lüfter oder Pumpe, Drossel und Frequenzumrichter", "Leistungsmessgerät"],
+            "vorbereiten": [
+              "Informationsblatt zu Mengenregelung und Proportionalitätsgesetzen",
+              "Messprotokoll",
+              "Messreihen als Ersatz ohne Versuchsstand",
+              "Betriebsprofil für die Jahresrechnung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Bei halbem Volumenstrom halbiert sich auch die Leistungsaufnahme.",
+              "klaerung": "Bei Drehzahländerung sinkt die Leistung etwa mit der dritten Potenz der Drehzahl, bei halber Drehzahl also auf rund ein Achtel. Bei Drosselung bleibt die Drehzahl gleich und die Leistung sinkt nur wenig, weil die Energie an der Drossel in Wärme und Druckverlust umgesetzt wird."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Lüfter nimmt bei voller Drehzahl 4 kW auf. Er läuft 3000 Stunden im Jahr bei 70 % Volumenstrom. Berechnen Sie nach den Proportionalitätsgesetzen die Leistungsaufnahme bei Drehzahlsteuerung und vergleichen Sie mit einer Drosselung, bei der der Lüfter bei 70 % Volumenstrom 3,6 kW aufnimmt. Wie groß ist die Einsparung pro Jahr?",
+            "erwartung": "Drehzahlsteuerung: 4 kW · 0,7³ ≈ 1,37 kW (ohne Umrichterverluste). Drosselung: 3,6 kW. Differenz ≈ 2,23 kW · 3000 h ≈ 6690 kWh pro Jahr. Gute Antworten nennen, dass Umrichter- und Motorverluste die Einsparung etwas verringern."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Messung, Strömungstechnik und Energiebetrachtung. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppe plant und führt die Messung arbeitsteilig durch."
+            }
+          ]
         },
         {
           "titel": "Checkliste Umweltschutz für einen Antrieb",
@@ -519,7 +958,75 @@
           "dauer": "2 UE",
           "baut_auf": [6],
           "sdg": [12],
-          "zu": ["Umweltschutz bei Antrieben"]
+          "zu": ["Umweltschutz bei Antrieben"],
+          "leitfrage": "Welche Regeln zum Umweltschutz gelten bei Errichtung und Betrieb eines Antriebs, und wie lassen sie sich bei der Montage sicher einhalten?",
+          "ziele": [
+            "Die Lernenden entnehmen Herstellerunterlagen und betrieblichen Anweisungen Vorgaben zum Umweltschutz bei Errichtung und Betrieb eines Antriebs.",
+            "Die Lernenden ordnen die Vorgaben den Arbeitsschritten Anlieferung, Montage, Inbetriebnahme, Betrieb und Demontage zu.",
+            "Die Lernenden erstellen eine praxistaugliche Checkliste für die Montage."
+          ],
+          "erfolgskriterien": [
+            "Ich kann in Herstellerunterlagen Angaben zu Schmierstoffen, Verpackung und Entsorgung finden.",
+            "Ich kann Vorgaben den richtigen Arbeitsschritten zuordnen.",
+            "Ich kann eine Checkliste erstellen, die eine Kollegin oder ein Kollege ohne Erklärung nutzen kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Foto einer Baustelle nach der Montage eines Getriebemotors mit Verpackungsresten, Öltuch und altem Motor. Frage: Was ist hier zu tun, und wer ist zuständig?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen werten die Betriebsanleitung eines Getriebemotors (Abschnitte Transport, Montage, Wartung, Entsorgung) und eine betriebliche Anweisung zur Abfalltrennung aus. Sie sammeln Vorgaben zu Schmierstoffen, Verpackung, Reinigungsmitteln, Altteilen und Lärm und ordnen sie den Arbeitsschritten zu. Wo vorhanden, ergänzen sie Erfahrungen aus dem Ausbildungsbetrieb."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 35,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen führen ihre Ergebnisse zu einer gemeinsamen Checkliste zusammen (Arbeitsschritt, Vorgabe, erledigt). Die Klasse prüft die Checkliste am Einstiegsfoto auf Vollständigkeit und Verständlichkeit."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Jede Gruppe nennt einen Punkt für den Arbeitsschritt Demontage des alten Motors.",
+            "dann": "Fehlen Angaben zur Entsorgung von Altöl und zur Rückgabe des Motors als Elektroaltgerät oder Metallschrott, gemeinsam die Entsorgungswege mit dem Informationsblatt klären."
+          },
+          "ergebnis": "Checkliste Umweltschutz für die Montage eines Antriebs.",
+          "material": {
+            "vorhanden": ["Tabellenbuch"],
+            "vorbereiten": [
+              "Betriebsanleitung eines Getriebemotors (Auszug)",
+              "Betriebliche Anweisung zur Abfalltrennung (Beispiel)",
+              "Foto einer Montagestelle",
+              "Vorlage Checkliste"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Für Umweltschutz und Entsorgung ist im Betrieb eine andere Abteilung zuständig.",
+              "klaerung": "Die Verantwortung beginnt bei der Person, die die Arbeit ausführt. Sie muss Abfälle getrennt bereitstellen, Schmierstoffe sachgerecht handhaben und Altteile richtig kennzeichnen. Die Ausbildungsordnung nennt Umweltschutz als Kernqualifikation aller Elektroberufe."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beim Austausch eines Getriebemotors fallen an: der alte Motor mit Getriebe, etwa 1 Liter Getriebeöl, ölverschmierte Putztücher, Holzpalette und Kunststofffolie. Ordnen Sie jedem Abfall einen Entsorgungsweg zu und begründen Sie bei zwei Abfällen, warum eine getrennte Entsorgung wichtig ist.",
+            "erwartung": "Motor: Elektroaltgerät oder Metallschrott nach betrieblicher Regel, Öl vorher ablassen. Getriebeöl: Altöl, gefährlicher Abfall, getrennt sammeln. Putztücher: ölverschmierte Betriebsmittel, gefährlicher Abfall. Palette: Rückgabe oder Holzverwertung. Folie: Kunststoffverwertung. Begründung zum Beispiel: Altöl gefährdet Boden und Wasser; sortenreine Kunststoffe und Metalle lassen sich wiederverwerten."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse führt die Ergebnisse der Gruppen zu einer gemeinsamen Checkliste zusammen."
+            },
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden kennen Entsorgungswege und Umweltvorgaben bei der Montage. Überprüfbar über die Aufgabe."
+            }
+          ]
         }
       ]
     },
