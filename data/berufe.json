@@ -68,6 +68,15 @@
       "bericht": "berichte/kaufmann-aussenhandel.pdf",
       "status": "in-arbeit",
       "hinweis": "Jgst. 10 bis 12 erfasst. Gemeinsame LPR beider Fachrichtungen, Lernfeldnummern des Rahmenlehrplans."
+    },
+    {
+      "id": "kaufmann-gesundheitswesen",
+      "name": "Kaufmann/-frau im Gesundheitswesen",
+      "berufsfeld": "wirtschaft",
+      "datei": "berufe/kaufmann-gesundheitswesen.json",
+      "bericht": "berichte/kaufmann-gesundheitswesen.pdf",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 12 erfasst, LPR von 2001. Lernfeldnummern in der Reihenfolge der LPR."
     }
   ]
 }

@@ -1,0 +1,1595 @@
+{
+  "id": "kaufmann-gesundheitswesen",
+  "name": "Kaufmann/-frau im Gesundheitswesen",
+  "berufsfeld": "wirtschaft",
+  "dauer_monate": 36,
+  "stand": "2026-12-12",
+  "quellen": [
+    {
+      "art": "Lehrplanrichtlinien Bayern",
+      "titel": "Lehrplanrichtlinien für die Berufsschule, Fachklassen Kaufmann im Gesundheitswesen/Kauffrau im Gesundheitswesen, Jahrgangsstufen 10 bis 12",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2001-08",
+      "gueltig_ab": "Schuljahr 2001/02 (KMBek vom 06.08.2001)",
+      "url": "https://www.isb.bayern.de",
+      "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für den Ausbildungsberuf Kaufmann im Gesundheitswesen/Kauffrau im Gesundheitswesen",
+      "stand": "Beschluss vom 11.05.2001 (in der LPR genannt, nicht beigefügt)",
+      "url": "",
+      "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung zum Kaufmann im Gesundheitswesen/zur Kauffrau im Gesundheitswesen",
+      "stand": "vom 25.06.2001, BGBl. I S. 1262 (in der LPR genannt, nicht beigefügt)",
+      "url": "",
+      "kuerzel": "AO"
+    }
+  ],
+  "standardberufsbildposition_nachhaltigkeit": false,
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "ausbildungsjahr": "1. Ausbildungsjahr"
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "ausbildungsjahr": "2. Ausbildungsjahr"
+    },
+    {
+      "id": "12",
+      "name": "Jahrgangsstufe 12",
+      "ausbildungsjahr": "3. Ausbildungsjahr"
+    }
+  ],
+  "faecher": [
+    {
+      "id": "bpb",
+      "name": "Betriebsprozesse und Branchenstrukturen"
+    },
+    {
+      "id": "rw",
+      "name": "Rechnungswesen"
+    },
+    {
+      "id": "mk",
+      "name": "Marketing"
+    },
+    {
+      "id": "bw",
+      "name": "Beschaffungswirtschaft"
+    },
+    {
+      "id": "dl",
+      "name": "Dienstleistungsprozesse"
+    },
+    {
+      "id": "lda",
+      "name": "Leistungsdokumentation und Abrechnung"
+    },
+    {
+      "id": "ctr",
+      "name": "Controlling"
+    },
+    {
+      "id": "pw",
+      "name": "Personalwirtschaft"
+    },
+    {
+      "id": "if",
+      "name": "Investition und Finanzierung"
+    }
+  ],
+  "stundentafel": {
+    "fundstelle": "LPR S. 7",
+    "block": {
+      "beschreibung": "Blockunterricht, Wochenstunden (Jgst. 10 und 11: je 12 Blockwochen, Jgst. 12: 11 Blockwochen).",
+      "spalten": [
+        "10",
+        "11",
+        "12"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            4,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            4,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Sport",
+          "werte": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            2,
+            4,
+            3
+          ]
+        },
+        {
+          "fach": "Betriebsprozesse und Branchenstrukturen",
+          "werte": [
+            9,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "Rechnungswesen",
+          "werte": [
+            7,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "Marketing",
+          "werte": [
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "Beschaffungswirtschaft",
+          "werte": [
+            0,
+            7,
+            0
+          ]
+        },
+        {
+          "fach": "Dienstleistungsprozesse",
+          "werte": [
+            0,
+            7,
+            0
+          ]
+        },
+        {
+          "fach": "Leistungsdokumentation und Abrechnung",
+          "werte": [
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "fach": "Controlling",
+          "werte": [
+            0,
+            0,
+            9
+          ]
+        },
+        {
+          "fach": "Personalwirtschaft",
+          "werte": [
+            0,
+            0,
+            9
+          ]
+        },
+        {
+          "fach": "Investition und Finanzierung",
+          "werte": [
+            0,
+            0,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  "einleitung": "Kaufleute im Gesundheitswesen arbeiten in Krankenhäusern, Pflegeeinrichtungen, Praxen, Krankenkassen und anderen Einrichtungen des Gesundheits- und Sozialwesens. Sie beraten Patientinnen, Patienten und Angehörige, rechnen Leistungen ab, beschaffen medizinische Güter und wirken bei Personal, Controlling und Investitionen mit. Die Lehrplanrichtlinien nennen wirtschaftliche, soziale, humanitäre und ökologische Ziele (LF 1) und den Umweltschutz bei Lagerung und Entsorgung medizinischer Güter (LF 5) wörtlich. Soziale Themen ziehen sich durch alle Jahrgangsstufen: soziale Sicherung, Schutzbestimmungen, Fallpauschalen aus Sicht der Patienten, demografischer Wandel und Personalführung.",
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Umweltschutz und Hygiene in Beruf und Privatleben",
+      "text": "Bei der Berufsausübung und im Privatleben verfügen sie über Problembewusstsein für Aspekte des Umweltschutzes und der Hygiene.",
+      "zitat": true,
+      "fundstelle": "LPR S. 11, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        12
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Zuwendung, Einfühlungsvermögen und gesundheits- und sozialpolitische Fragen",
+      "text": "Die Schülerinnen und Schüler erledigen ihre Aufgaben dienstleistungsorientiert und entwickeln gegenüber Kunden und Patienten Zuwendungsfähigkeit und Einfühlungsvermögen. Sie entwickeln Verständnis für gesundheits-, wirtschafts- und sozialpolitische Fragen.",
+      "zitat": false,
+      "fundstelle": "LPR S. 11, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        10
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Sparsamkeit beim Ressourceneinsatz und Umweltschutz im Unterricht",
+      "text": "Sparsamkeit beim Ressourceneinsatz; die gewissenhafte Beachtung aller Maßnahmen, die der Unfallverhütung und dem Umweltschutz dienen",
+      "zitat": true,
+      "fundstelle": "LPR S. 8, Leitgedanken für den Unterricht",
+      "sdg": [
+        12
+      ]
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 1,
+      "titel": "Den Betrieb erkunden und darstellen",
+      "jgst": "10",
+      "fach": "bpb",
+      "stunden": 70,
+      "fpl": null,
+      "fundstelle": "LPR S. 12 und 13",
+      "kompetenz": "Aufbau und Leistungserstellung des Ausbildungsbetriebs erkunden, Einrichtungen und Träger des Gesundheitswesens beschreiben, den Betrieb in das System der sozialen Sicherung einordnen, Rechtsformen bestimmen und Ergebnisse präsentieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Wirtschaftliche, soziale, humanitäre und ökologische Ziele",
+          "text": "Die Schülerinnen und Schüler begreifen das Unternehmen als ein System, in dem, ausgehend von einem Unternehmensleitbild, wirtschaftliche, soziale, humanitäre und ökologische Ziele sinnvoll miteinander verknüpft werden.",
+          "zitat": true,
+          "fundstelle": "LPR S. 12, Zielformulierung Absatz 5",
+          "sdg": [
+            3,
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Einordnung in das System der sozialen Sicherung",
+          "text": "Die Schülerinnen und Schüler beschreiben Einrichtungen, Träger und Trägergruppen des Gesundheitswesens und ordnen ihren Ausbildungsbetrieb in das System der sozialen Sicherung ein. Behandlung, Pflege, Prävention, Früherkennung und Rehabilitation sind Grundleistungen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 12 und 13, Zielformulierung Absatz 2; Inhalte",
+          "sdg": [
+            1,
+            3
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Ziele einer Gesundheitseinrichtung zwischen Wirtschaftlichkeit, Qualität und Umweltschutz",
+          "beschreibung": "Die Lernenden stellen Leitbild und Ziele ihres Ausbildungsbetriebs dar und ordnen sie wirtschaftlichen, sozialen, humanitären und ökologischen Zielen zu. Die Klasse untersucht, wie diese Ziele im Alltag einer Gesundheitseinrichtung zusammenwirken und wo sie in Konflikt geraten.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            8,
+            12
+          ],
+          "zu": [
+            "Wirtschaftliche, soziale, humanitäre und ökologische Ziele"
+          ],
+          "leitfrage": "Wie verbindet der eigene Ausbildungsbetrieb wirtschaftliche, soziale, humanitäre und ökologische Ziele, und wo müssen Beschäftigte abwägen?",
+          "ziele": [
+            "Die Lernenden beschreiben Leitbild und Ziele ihres Ausbildungsbetriebs.",
+            "Die Lernenden ordnen Ziele den vier im Plan genannten Zielbereichen zu.",
+            "Die Lernenden erläutern Zielkonflikte an Beispielen aus dem Alltag einer Gesundheitseinrichtung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann aus dem Leitbild meines Betriebs je ein Ziel der vier Zielbereiche ableiten.",
+            "Ich kann einen Zielkonflikt beschreiben und Lösungen vorschlagen.",
+            "Ich kann meine Ergebnisse strukturiert präsentieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt eine Situation: Ein Krankenhaus erwägt, Einwegmaterial durch aufbereitbares Mehrwegmaterial zu ersetzen. Frage: Welche Ziele sind betroffen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden erstellen einen Steckbrief ihres Ausbildungsbetriebs: Art der Einrichtung, Träger, Leitbild, je ein wirtschaftliches, soziales, humanitäres und ökologisches Ziel mit einem Beispiel aus dem Arbeitsalltag. Was nicht bekannt ist, bleibt offen."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "In Gruppen mit unterschiedlichen Einrichtungen (Krankenhaus, Pflegeeinrichtung, Praxis, Krankenkasse, Rettungsdienst) vergleichen die Lernenden ihre Steckbriefe und beschreiben zwei Zielkonflikte (zum Beispiel Hygiene und Abfall, Wirtschaftlichkeit und Zeit für Patienten)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen präsentieren ihre Zielkonflikte und Lösungsvorschläge. Die Klasse hält fest, dass Qualität und Wirtschaftlichkeit nach dem Plan gleichwertige Ziele sind und ökologische Ziele dazugehören. Der Vergleich der Betriebe dient dem Verstehen, nicht der Bewertung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Jede Gruppe nennt einen Zielkonflikt.",
+            "dann": "Findet eine Gruppe keinen, gemeinsam das Einstiegsbeispiel nach den vier Zielbereichen durchgehen."
+          },
+          "ergebnis": "Steckbriefe der Ausbildungsbetriebe und eine Übersicht der Zielkonflikte mit Lösungsvorschlägen.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang",
+              "Präsentationssoftware"
+            ],
+            "vorbereiten": [
+              "Vorlage Steckbrief",
+              "Vorbereitete Fragen für das Gespräch im Betrieb"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Im Gesundheitswesen zählt nur die Versorgung der Patienten, Wirtschaftlichkeit ist zweitrangig.",
+              "klaerung": "Nach dem Plan sind Wirtschaftlichkeit und Qualität gleichwertige Ziele. Ohne wirtschaftliche Stabilität kann eine Einrichtung ihre Versorgung nicht dauerhaft sichern."
+            },
+            {
+              "vorstellung": "Umweltschutz und Hygiene schließen sich aus.",
+              "klaerung": "Hygiene hat Vorrang, doch viele Maßnahmen wie Abfalltrennung, Energiesparen oder aufbereitbare Medizinprodukte sind mit den Hygienevorschriften vereinbar."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ordnen Sie folgende Ziele einer Pflegeeinrichtung den Zielbereichen wirtschaftlich, sozial, humanitär und ökologisch zu: Auslastung von 95 Prozent, verlässliche Dienstpläne, würdevolle Begleitung Sterbender, Senkung des Energiebedarfs. Beschreiben Sie einen möglichen Zielkonflikt.",
+            "erwartung": "Auslastung: wirtschaftlich; Dienstpläne: sozial; Sterbebegleitung: humanitär; Energiebedarf: ökologisch (auch wirtschaftlich). Zielkonflikt zum Beispiel: hohe Auslastung bei knappem Personal belastet die Beschäftigten und die Zeit für Bewohnerinnen und Bewohner."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen und beschreiben Zielkonflikte. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren das Leitbild ihres Ausbildungsbetriebs."
+            }
+          ]
+        },
+        {
+          "titel": "Der Ausbildungsbetrieb im System der sozialen Sicherung",
+          "beschreibung": "Die Klasse erstellt eine Übersicht über Träger der sozialen Sicherung, Leistungserbringer und Grundleistungen und ordnet die Ausbildungsbetriebe ein. An einem Fallbeispiel verfolgt sie den Weg einer Patientin durch Behandlung, Rehabilitation und Pflege.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            1,
+            3
+          ],
+          "zu": [
+            "Einordnung in das System der sozialen Sicherung"
+          ],
+          "leitfrage": "Welche Aufgabe hat der eigene Ausbildungsbetrieb im System der sozialen Sicherung, und wie wirkt er mit anderen Einrichtungen zusammen?",
+          "ziele": [
+            "Die Lernenden beschreiben die Zweige der Sozialversicherung und ihre Leistungen im Gesundheitswesen.",
+            "Die Lernenden ordnen Einrichtungen nach ambulant, teilstationär und stationär.",
+            "Die Lernenden ordnen ihren Ausbildungsbetrieb in das System der sozialen Sicherung ein."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Zweige der Sozialversicherung nennen.",
+            "Ich kann ambulante, teilstationäre und stationäre Einrichtungen unterscheiden.",
+            "Ich kann zeigen, welche Leistungen mein Betrieb im System der sozialen Sicherung erbringt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Fallbeispiel: Eine 70-jährige Frau stürzt, wird im Krankenhaus operiert, erhält Rehabilitation und danach ambulante Pflege. Frage: Wer erbringt und wer bezahlt die Leistungen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten Kranken-, Pflege-, Renten- und Unfallversicherung (Träger, Finanzierung, Leistungen) und ordnen die Stationen des Fallbeispiels zu."
+            },
+            {
+              "phase": "Einordnung",
+              "min": 30,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden tragen ihre Ausbildungsbetriebe in eine gemeinsame Übersicht ein (Art der Einrichtung, Träger, Kostenträger, Grundleistung)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse bespricht, warum die soziale Sicherung den Zugang zu Gesundheitsleistungen unabhängig vom Einkommen ermöglichen soll."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Welcher Versicherungszweig bezahlt die Rehabilitation im Fallbeispiel?",
+            "dann": "Bei Unsicherheit gemeinsam klären, dass das vom Einzelfall abhängt (Renten- oder Krankenversicherung)."
+          },
+          "ergebnis": "Übersicht der Träger und Leistungen und eine Karte der Ausbildungsbetriebe der Klasse.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Informationsblätter zu den Zweigen der Sozialversicherung (aktuellen Stand prüfen)",
+              "Fallbeispiel",
+              "Vorlage Übersicht"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Die Krankenkasse bezahlt alle Leistungen im Gesundheitswesen.",
+              "klaerung": "Je nach Leistung sind Kranken-, Pflege-, Renten- oder Unfallversicherung zuständig, teilweise auch die Sozialhilfe oder die Versicherten selbst."
+            },
+            {
+              "vorstellung": "Pflegeversicherung und Krankenversicherung sind dasselbe.",
+              "klaerung": "Es sind getrennte Zweige der Sozialversicherung mit eigenen Leistungen und Beiträgen, auch wenn die Pflegekassen bei den Krankenkassen angesiedelt sind."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ordnen Sie folgende Leistungen dem zuständigen Versicherungszweig zu: Behandlung nach einem Arbeitsunfall, häusliche Pflege bei Pflegebedürftigkeit, Krankenhausbehandlung nach einer Grippe, medizinische Rehabilitation zur Wiederherstellung der Erwerbsfähigkeit.",
+            "erwartung": "Arbeitsunfall: Unfallversicherung; häusliche Pflege: Pflegeversicherung; Krankenhausbehandlung: Krankenversicherung; Rehabilitation zur Erwerbsfähigkeit: in der Regel Rentenversicherung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beschaffen und ordnen Wissen über das System der sozialen Sicherung. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 12,
+              "stufe": "thematisiert",
+              "lern": "Die Klasse bespricht den gleichen Zugang zu Gesundheitsleistungen."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 2,
+      "titel": "Die Berufsausbildung selbstverantwortlich mitgestalten",
+      "jgst": "10",
+      "fach": "bpb",
+      "stunden": 38,
+      "fpl": null,
+      "fundstelle": "LPR S. 14",
+      "kompetenz": "Die eigene Lern- und Lebenssituation reflektieren, das duale System und seine Rechtsgrundlagen erläutern, Schutzbestimmungen begründen, Mitwirkungs- und Mitbestimmungsrechte darlegen und das eigene Lernen organisieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Schutzbestimmungen, Mitbestimmung und Umweltschutzbestimmungen",
+          "text": "Jugendarbeitsschutz, Kündigungsschutz, Mutterschutz; Arbeits-, Gesundheits- und Umweltschutzbestimmungen; Betriebsverfassungs-, Mitbestimmungs- und Personalvertretungsgesetz",
+          "zitat": true,
+          "fundstelle": "LPR S. 14, Inhalte; Zielformulierung Absatz 3 und 4",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Schutzbestimmungen und Mitbestimmung im Gesundheitsbetrieb",
+          "beschreibung": "Die Klasse bearbeitet Fälle zu Jugendarbeitsschutz, Mutterschutz, Arbeits- und Gesundheitsschutz (zum Beispiel Infektionsschutz, Nachtarbeit) und Mitbestimmung, auch mit den Besonderheiten kirchlicher und anderer Tendenzbetriebe. Sie erstellt eine Übersicht, an wen sich Auszubildende wenden können.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Schutzbestimmungen, Mitbestimmung und Umweltschutzbestimmungen"
+          ],
+          "leitfrage": "Welche Schutzbestimmungen gelten für die Lernenden in ihrem Gesundheitsbetrieb, und wie können sie mitbestimmen?",
+          "ziele": [
+            "Die Lernenden begründen die Notwendigkeit von Schutzbestimmungen.",
+            "Die Lernenden wenden Regelungen zu Jugendarbeitsschutz, Mutterschutz sowie Arbeits- und Gesundheitsschutz auf Fälle an.",
+            "Die Lernenden beschreiben Mitbestimmung nach Betriebsverfassungs- und Personalvertretungsrecht und Besonderheiten in Tendenzbetrieben."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Schutzbestimmungen nennen und begründen.",
+            "Ich kann einen Fall nach dem Jugendarbeitsschutzgesetz beurteilen.",
+            "Ich kann erklären, welche Vertretung in meinem Betrieb zuständig ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden sammeln, welche Gefährdungen es in ihren Betrieben gibt (Infektionen, Schichtarbeit, Bildschirmarbeit, belastende Gespräche) und welche Regeln sie kennen."
+            },
+            {
+              "phase": "Fallarbeit",
+              "min": 55,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bearbeiten Fälle zu Jugendarbeitsschutz, Mutterschutz, Kündigungsschutz, Arbeits- und Gesundheitsschutz sowie Umweltschutzbestimmungen im Betrieb (Abfalltrennung, Umgang mit Gefahrstoffen). Sie begründen ihre Lösungen mit Gesetzesauszügen."
+            },
+            {
+              "phase": "Mitbestimmung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare klären, ob in ihrem Betrieb ein Betriebsrat, ein Personalrat oder eine Mitarbeitervertretung zuständig ist, und erarbeiten die Besonderheiten in Tendenzbetrieben."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Klasse erstellt eine Übersicht mit Schutzbestimmungen und Ansprechpartnern (Ausbildungsverantwortliche, Jugend- und Auszubildendenvertretung, Betriebs- oder Personalrat, Mitarbeitervertretung, Kammer)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Fallarbeit",
+            "text": "Jede Gruppe nennt die Rechtsgrundlage ihres Falls.",
+            "dann": "Fehlt sie, gemeinsam im Gesetzesauszug suchen."
+          },
+          "ergebnis": "Gelöste Fälle und eine Übersicht mit Schutzbestimmungen und Ansprechpartnern.",
+          "material": {
+            "vorhanden": [
+              "Gesetzesauszüge (Jugendarbeitsschutzgesetz, Mutterschutzgesetz, Betriebsverfassungsgesetz, Personalvertretungsgesetz)"
+            ],
+            "vorbereiten": [
+              "Fallkarten aus Krankenhaus, Pflegeeinrichtung und Krankenkasse",
+              "Informationsblatt Tendenzbetriebe und Mitarbeitervertretung (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Schutzbestimmungen gelten im Gesundheitswesen nicht, weil die Versorgung Vorrang hat.",
+              "klaerung": "Schutzbestimmungen gelten auch hier. Für Bereitschaftsdienste und Schichtarbeit gibt es besondere Regelungen, aber keine Aufhebung des Schutzes."
+            },
+            {
+              "vorstellung": "In kirchlichen Einrichtungen gibt es keine Mitbestimmung.",
+              "klaerung": "In kirchlichen Einrichtungen gilt das Betriebsverfassungsgesetz nicht, dort gibt es Mitarbeitervertretungen nach kirchlichem Recht."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine 17-jährige Auszubildende in einer Klinikverwaltung soll an einem Samstag im Empfang aushelfen und danach in der folgenden Woche an sechs Tagen arbeiten. Beurteilen Sie den Plan und nennen Sie die zuständige Vertretung, wenn die Klinik in kirchlicher Trägerschaft ist.",
+            "erwartung": "Nach dem Jugendarbeitsschutzgesetz gilt die Fünftagewoche, Samstagsarbeit ist in Krankenhäusern zulässig, muss aber durch Freistellung an einem anderen Tag derselben Woche ausgeglichen werden (Regelung prüfen). Sechs Arbeitstage sind unzulässig. Zuständig ist die Mitarbeitervertretung, bei Jugendlichen auch die Vertretung der Jugendlichen und Auszubildenden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen und Rechtsverstöße. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden lernen Wege kennen, an Entscheidungen im Betrieb mitzuwirken."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 3,
+      "titel": "Geschäftsprozesse erfassen und auswerten",
+      "jgst": "10",
+      "fach": "rw",
+      "stunden": 84,
+      "fpl": null,
+      "fundstelle": "LPR S. 15",
+      "kompetenz": "Geschäftsprozesse und Werteströme beschreiben, buchhalterisch erfassen, den Jahresabschluss durchführen, die Vermögens-, Finanz- und Ertragslage beurteilen und die Kostenstruktur eines Gesundheitsbetriebs analysieren.",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Kein Bezug zu nachhaltiger Entwicklung im Plantext gefunden. „Umweltbeziehungen“ meint hier die Beziehungen des Unternehmens zu seinem wirtschaftlichen Umfeld."
+    },
+    {
+      "nr": 4,
+      "titel": "Märkte analysieren und Marketinginstrumente anwenden",
+      "jgst": "10",
+      "fach": "mk",
+      "stunden": 96,
+      "fpl": null,
+      "fundstelle": "LPR S. 16",
+      "kompetenz": "Märkte und Preisbildung erklären, die Sonderstellung des Gesundheits- und Sozialwesens in der sozialen Marktwirtschaft begründen, Marktforschung betreiben und Marketinginstrumente unter Beachtung der rechtlichen Einschränkungen einsetzen.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Sonderstellung des Gesundheitswesens und Grenzen der Werbung",
+          "text": "Sie begründen die Sonderstellung des Gesundheits- und Sozialwesens im Rahmen einer sozialen Marktwirtschaft und bewerten den staatlichen Einfluss. Die Schülerinnen und Schüler erfassen Möglichkeiten und Grenzen der Marktbeeinflussung und berücksichtigen die rechtlichen Einschränkungen beim Vermarkten von Dienstleistungen im Gesundheitsbereich.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16, Zielformulierung Absatz 3 und 4; Inhalte: Administrierte Preise, Einschränkung der Werbung",
+          "sdg": [
+            3,
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Grenzen des Marketings im Gesundheitswesen",
+          "beschreibung": "Die Klasse vergleicht Marketing für eine Gesundheitsleistung mit Marketing für ein Konsumgut, untersucht die rechtlichen Einschränkungen der Werbung im Gesundheitsbereich und entwickelt eine Informationsmaßnahme für eine Einrichtung, die Patientinnen und Patienten sachlich informiert.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            10
+          ],
+          "zu": [
+            "Sonderstellung des Gesundheitswesens und Grenzen der Werbung"
+          ],
+          "leitfrage": "Wie informiert eine Gesundheitseinrichtung über ihre Leistungen, ohne Patientinnen und Patienten zu unnötigen Leistungen zu drängen?",
+          "ziele": [
+            "Die Lernenden begründen die Sonderstellung des Gesundheitswesens in der sozialen Marktwirtschaft.",
+            "Die Lernenden beschreiben rechtliche Einschränkungen der Werbung für Gesundheitsleistungen.",
+            "Die Lernenden entwickeln eine sachliche Informationsmaßnahme für eine Zielgruppe."
+          ],
+          "erfolgskriterien": [
+            "Ich kann zwei Gründe für die Sonderstellung des Gesundheitswesens nennen.",
+            "Ich kann eine Werbeaussage auf Zulässigkeit prüfen.",
+            "Ich kann eine Informationsmaßnahme zielgruppengerecht gestalten."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Anzeigen: eine für ein Smartphone, eine für eine Rückenschmerzbehandlung mit Heilversprechen. Frage: Was ist bei Gesundheitsleistungen anders?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten Besonderheiten des Gesundheitsmarkts (Informationsgefälle, Notlage, administrierte Preise, Finanzierung über Versicherungen) und rechtliche Einschränkungen der Werbung (Heilmittelwerberecht, Berufsrecht) mit Informationsblättern."
+            },
+            {
+              "phase": "Gestaltung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln eine Informationsmaßnahme für eine Einrichtung, etwa einen Informationsabend zur Vorsorge oder ein barrierearmes Faltblatt, und prüfen ihre Aussagen auf Zulässigkeit und Verständlichkeit."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Galeriegang mit Rückmeldung. Die Klasse diskutiert, wie viel Markt das Gesundheitswesen verträgt, und lässt unterschiedliche Positionen nebeneinander stehen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Gestaltung",
+            "text": "Welche Aussage hat jede Gruppe gestrichen oder geändert, und warum?",
+            "dann": "Hat keine Gruppe etwas geändert, gemeinsam die Aussagen auf Heilversprechen prüfen."
+          },
+          "ergebnis": "Übersicht zur Sonderstellung des Gesundheitsmarkts und eine geprüfte Informationsmaßnahme.",
+          "material": {
+            "vorhanden": [
+              "Präsentations- oder Gestaltungssoftware"
+            ],
+            "vorbereiten": [
+              "Zwei Anzeigen für den Einstieg",
+              "Informationsblatt Werbung im Gesundheitswesen (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Gesundheitseinrichtungen dürfen nicht werben.",
+              "klaerung": "Sachliche Information über Leistungen ist zulässig. Eingeschränkt sind vor allem irreführende Aussagen, Heilversprechen und bestimmte Formen der Werbung."
+            },
+            {
+              "vorstellung": "Im Gesundheitswesen gibt es keinen Wettbewerb.",
+              "klaerung": "Einrichtungen stehen im Wettbewerb um Patienten, Personal und Verträge. Der Staat setzt aber enge Rahmenbedingungen, etwa bei Preisen und Werbung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beurteilen Sie die Aussage einer Praxis „Garantiert schmerzfrei in drei Wochen“. Formulieren Sie eine sachliche Alternative.",
+            "erwartung": "Die Aussage ist ein Heilversprechen und damit unzulässig und irreführend. Alternative zum Beispiel: Wir bieten Physiotherapie bei Rückenschmerzen an. In einem ersten Gespräch klären wir gemeinsam, welche Behandlung für Sie in Frage kommt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren Maßstäbe für Marketing im Gesundheitswesen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nehmen die Perspektive von Patientinnen und Patienten ein."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 5,
+      "titel": "Dienstleistungen und Güter beschaffen und verwalten",
+      "jgst": "11",
+      "fach": "bw",
+      "stunden": 84,
+      "fpl": null,
+      "fundstelle": "LPR S. 17",
+      "kompetenz": "Bedarf an Dienstleistungen und Gütern ermitteln, Anbieter auswählen, Verträge vorbereiten, Vertragsstörungen bearbeiten, Beschaffungsvorgänge buchen und medizinische Güter sachgemäß lagern, verteilen und entsorgen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschutz und Hygiene bei Lagerung und Entsorgung",
+          "text": "Bei der sachgemäßen Lagerung, Überwachung, Verteilung und Entsorgung von medizinischen Gütern, Arzneimitteln, Heil- und Hilfsmitteln berücksichtigen sie die spezifischen Rechtsvorschriften und beachten die Erfordernisse des Umweltschutzes und der Hygiene.",
+          "zitat": true,
+          "fundstelle": "LPR S. 17, Zielformulierung Absatz 5; Inhalte: Entsorgungs- und Hygienevorschriften",
+          "sdg": [
+            3,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Abfallvermeidung und Entsorgung medizinischer Güter",
+          "beschreibung": "Die Klasse untersucht Abfallarten einer Gesundheitseinrichtung, ordnet sie den Entsorgungs- und Hygienevorschriften zu und entwickelt Vorschläge, wie Abfälle in Beschaffung und Lager vermieden werden können (Bestellmengen, Verfallsdaten, Mehrweg, Verpackung), ohne die Hygiene zu gefährden.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            12
+          ],
+          "zu": [
+            "Umweltschutz und Hygiene bei Lagerung und Entsorgung"
+          ],
+          "leitfrage": "Wie vermeidet die Klasse Abfälle bei Beschaffung und Lagerung medizinischer Güter, ohne Hygiene und Sicherheit zu gefährden?",
+          "ziele": [
+            "Die Lernenden unterscheiden Abfallarten einer Gesundheitseinrichtung und ordnen sie Entsorgungswegen zu.",
+            "Die Lernenden ermitteln Ursachen vermeidbarer Abfälle in Beschaffung und Lager.",
+            "Die Lernenden entwickeln Maßnahmen, die Hygiene, Wirtschaftlichkeit und Umweltschutz verbinden."
+          ],
+          "erfolgskriterien": [
+            "Ich kann vier Abfallarten einer Gesundheitseinrichtung und ihre Entsorgung nennen.",
+            "Ich kann erklären, wie Lagerkennziffern und Verfallsdaten Abfälle beeinflussen.",
+            "Ich kann eine Maßnahme zur Abfallvermeidung begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Foto eines Lagers mit abgelaufenen Sterilgütern und Arzneimitteln. Frage: Wie kommt es dazu, und was kostet es?"
+            },
+            {
+              "phase": "Abfallarten",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ordnen Abfälle (Siedlungsabfall, spitze und scharfe Gegenstände, infektiöse Abfälle, Arzneimittel, Verpackungen) mit einem Informationsblatt den Entsorgungswegen und Hygienevorschriften zu."
+            },
+            {
+              "phase": "Ursachen",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen analysieren Lagerdaten (Bestände, Verfallsdaten, Verbrauch) mit Beispielwerten und ermitteln Ursachen vermeidbarer Abfälle (zu große Bestellmengen, fehlende Rotation nach Verfallsdatum, Sonderanfertigungen, Übervorrat auf Stationen)."
+            },
+            {
+              "phase": "Maßnahmen",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln Maßnahmen (Bestellmengen, Rotation, zentrale Versorgung, Mehrweg wo hygienisch zulässig, Verpackung beim Lieferanten ansprechen) und prüfen sie mit Hygiene, Kosten und Umwelt als Kriterien."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält Maßnahmen fest, die sich in vielen Einrichtungen umsetzen lassen. Wer möchte, berichtet von Lösungen im eigenen Betrieb."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Ursachen",
+            "text": "Welche Ursache verursacht in den Beispieldaten die meisten Verluste?",
+            "dann": "Bei Unklarheiten gemeinsam die Verfallsdaten der größten Bestände ansehen."
+          },
+          "ergebnis": "Zuordnung der Abfallarten, Ursachenanalyse und bewertete Maßnahmen.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Informationsblatt Abfallarten und Entsorgung im Gesundheitswesen (aktuellen Stand prüfen)",
+              "Lagerdaten mit Beispielwerten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Im Gesundheitswesen lässt sich wegen der Hygiene kein Abfall vermeiden.",
+              "klaerung": "Ein großer Teil der Abfälle entsteht durch Verpackung, Überbestände und Verfall. Hier sind Einsparungen ohne Abstriche bei der Hygiene möglich."
+            },
+            {
+              "vorstellung": "Alle Abfälle aus Krankenhäusern sind gefährlich.",
+              "klaerung": "Der größte Teil ist mit Siedlungsabfall vergleichbar. Nur bestimmte Abfallarten, etwa infektiöse Abfälle oder spitze Gegenstände, unterliegen besonderen Vorschriften."
+            }
+          ],
+          "aufgabe": {
+            "text": "Auf einer Station liegen 40 Packungen eines Verbandsmaterials, der Monatsverbrauch beträgt 5 Packungen, die Haltbarkeit noch 6 Monate. Berechnen Sie, wie viele Packungen voraussichtlich verfallen, und nennen Sie zwei Maßnahmen.",
+            "erwartung": "Verbrauch in 6 Monaten 6 · 5 = 30 Packungen, 10 Packungen verfallen voraussichtlich. Maßnahmen: Bestellmengen am Verbrauch ausrichten, Überbestände an andere Stationen abgeben, Rotation nach Verfallsdatum, zentrale Bevorratung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schließen aus Lagerdaten auf künftige Verluste. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Hygiene, Versorgungssicherheit, Kosten und Umweltschutz ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 6,
+      "titel": "Dienstleistungen anbieten",
+      "jgst": "11",
+      "fach": "dl",
+      "stunden": 84,
+      "fpl": null,
+      "fundstelle": "LPR S. 18",
+      "kompetenz": "Das Leistungsprogramm analysieren, individuelle Dienstleistungsangebote gestalten, Kunden fachgerecht beraten, Konflikte lösen, Kundenbindungskonzepte entwickeln und Haftungsrecht unterscheiden.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Beratung, Konfliktlösung und Einfühlungsvermögen",
+          "text": "Sie beraten die Kunden fachgerecht, auch in einer fremden Sprache. In der Beratungssituation identifizieren sie mögliche Konflikte und tragen durch situationsadäquates Verhalten zu deren Lösung bei. Gegenüber Kunden und Patienten entwickeln sie Zuwendungsfähigkeit und Einfühlungsvermögen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 18, Zielformulierung Absatz 2; S. 11, Berufsbezogene Vorbemerkungen",
+          "sdg": [
+            3,
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Beschwerdemanagement mit Einfühlungsvermögen",
+          "beschreibung": "Die Klasse analysiert Beschwerden von Patientinnen, Patienten und Angehörigen (Wartezeit, Zuzahlung, Verständigung), übt Gesprächsführung mit Einfühlungsvermögen, auch mit sprachlichen Hilfen, und entwickelt einen Ablauf für das Beschwerdemanagement einer Einrichtung.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            4
+          ],
+          "sdg": [
+            3,
+            10
+          ],
+          "zu": [
+            "Beratung, Konfliktlösung und Einfühlungsvermögen"
+          ],
+          "leitfrage": "Wie nimmt die Klasse Beschwerden von Patientinnen, Patienten und Angehörigen so auf, dass sie sich ernst genommen fühlen und die Einrichtung daraus lernt?",
+          "ziele": [
+            "Die Lernenden wenden Techniken der Gesprächsführung in Beschwerdesituationen an.",
+            "Die Lernenden berücksichtigen besondere Lagen von Patienten (Angst, Schmerz, Sprache).",
+            "Die Lernenden entwickeln einen Ablauf für das Beschwerdemanagement."
+          ],
+          "erfolgskriterien": [
+            "Ich kann aktiv zuhören und Verständnis ausdrücken, ohne Schuld zuzuweisen.",
+            "Ich kann einfache Hilfen bei Verständigungsproblemen nutzen.",
+            "Ich kann die Schritte eines Beschwerdemanagements nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Ein Angehöriger beschwert sich am Empfang lautstark, weil seine Mutter seit drei Stunden auf eine Untersuchung wartet. Frage: Was braucht er in diesem Moment?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten Regeln für Beschwerdegespräche (zuhören, Verständnis zeigen, informieren, Lösung oder nächsten Schritt anbieten, dokumentieren) und Hilfen bei Verständigungsproblemen."
+            },
+            {
+              "phase": "Rollenspiel",
+              "min": 35,
+              "sozialform": "Rollenspiel",
+              "text": "In Dreiergruppen spielen die Lernenden Beschwerdesituationen mit Rollenkarten und Beobachtungsbogen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse entwickelt einen Ablauf vom Eingang der Beschwerde bis zur Auswertung und bespricht, wie Beschäftigte mit eigener Belastung umgehen können."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Rollenspiel",
+            "text": "Welche Reaktion hat die Situation am stärksten beruhigt?",
+            "dann": "Eskaliert eine Szene, gemeinsam den Moment suchen, an dem eine andere Reaktion möglich gewesen wäre."
+          },
+          "ergebnis": "Regeln für Beschwerdegespräche, Beobachtungsbögen und ein Ablauf für das Beschwerdemanagement.",
+          "material": {
+            "vorhanden": [
+              "Smartphone mit Übersetzungsprogramm"
+            ],
+            "vorbereiten": [
+              "Rollenkarten",
+              "Beobachtungsbogen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine Beschwerde ist ein Angriff auf die eigene Person.",
+              "klaerung": "Beschwerden richten sich meist an die Einrichtung und entstehen oft aus Sorge oder Angst. Sie sind eine Chance, Abläufe zu verbessern."
+            },
+            {
+              "vorstellung": "Wer Verständnis zeigt, gibt dem Beschwerdeführer recht.",
+              "klaerung": "Verständnis für die Lage bedeutet nicht, einen Fehler einzugestehen. Es schafft die Grundlage für ein sachliches Gespräch."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie Ihre ersten drei Sätze gegenüber dem Angehörigen aus dem Einstieg und beschreiben Sie, was mit der Beschwerde danach geschieht.",
+            "erwartung": "Zum Beispiel: Ich verstehe, dass Sie sich Sorgen machen und das Warten belastend ist. Ich frage sofort auf der Station nach, wann Ihre Mutter an der Reihe ist. Ich komme in zehn Minuten wieder zu Ihnen. Danach: Beschwerde dokumentieren, an die zuständige Stelle weitergeben, Ursachen auswerten, Rückmeldung an den Angehörigen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in die Lage von Patienten und Angehörigen."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden entwickeln einen Ablauf für das Beschwerdemanagement."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 7,
+      "titel": "Dienstleistungen dokumentieren",
+      "jgst": "11",
+      "fach": "lda",
+      "stunden": 60,
+      "fpl": null,
+      "fundstelle": "LPR S. 19",
+      "kompetenz": "Personen- und Behandlungsdaten vollständig erfassen und archivieren, Dokumentationssysteme beurteilen, Fallpauschalsysteme aus verschiedenen Sichten bewerten, Datenschutz und Sozialrecht beachten.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Fallpauschalen aus Sicht der Beteiligten und Datenschutz",
+          "text": "Sie erläutern die Grundstruktur und die Ziele von Fallpauschalsystemen und beurteilen die Vor- und Nachteile aus der Sicht der Patienten, der Leistungserbringer und der Kostenträger. Die Schülerinnen und Schüler berücksichtigen die Bestimmungen des Datenschutzes und des Sozialrechtes.",
+          "zitat": false,
+          "fundstelle": "LPR S. 19, Zielformulierung Absatz 1 und 2",
+          "sdg": [
+            3,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Fallpauschalen aus Sicht von Patienten, Leistungserbringern und Kostenträgern",
+          "beschreibung": "Die Klasse untersucht an einem Behandlungsfall die Grundstruktur eines Fallpauschalsystems und beurteilt Vor- und Nachteile aus drei Perspektiven. Sie bespricht, welche Daten dafür nötig sind und wie sie geschützt werden.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            3,
+            16
+          ],
+          "zu": [
+            "Fallpauschalen aus Sicht der Beteiligten und Datenschutz"
+          ],
+          "leitfrage": "Welche Folgen haben Fallpauschalen für Patienten, Krankenhäuser und Kostenträger, und wie geht die Klasse verantwortungsvoll mit den nötigen Daten um?",
+          "ziele": [
+            "Die Lernenden erläutern Grundstruktur und Ziele eines Fallpauschalsystems.",
+            "Die Lernenden beurteilen Vor- und Nachteile aus Sicht von Patienten, Leistungserbringern und Kostenträgern.",
+            "Die Lernenden beachten Datenschutz und Datensicherheit bei Behandlungsdaten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, wie eine Fallpauschale ermittelt wird.",
+            "Ich kann je einen Vor- und Nachteil aus drei Perspektiven nennen.",
+            "Ich kann zwei Maßnahmen zum Schutz von Behandlungsdaten nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Patienten mit gleicher Diagnose bleiben unterschiedlich lange im Krankenhaus, das Krankenhaus erhält für beide den gleichen Betrag. Frage: Wer gewinnt, wer verliert?"
+            },
+            {
+              "phase": "Grundstruktur",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ordnen an einem vereinfachten Fall Diagnose, Prozedur und Verweildauer einer Fallgruppe zu und berechnen den Erlös mit Beispielwerten (Relativgewicht mal Basisfallwert)."
+            },
+            {
+              "phase": "Perspektiven",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen beurteilen das System aus je einer Perspektive (Patient, Krankenhaus, Krankenkasse) und tauschen sich in neu gemischten Gruppen aus. Sie berücksichtigen Wirtschaftlichkeit, Qualität, Verweildauer und Zeit für Patienten."
+            },
+            {
+              "phase": "Datenschutz",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt, welche Daten für die Abrechnung nötig sind und wie sie geschützt werden (Zugriffsrechte, Schweigepflicht, Datensparsamkeit)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden formulieren eine eigene, begründete Einschätzung. Unterschiedliche Bewertungen sind möglich (Beutelsbacher Konsens)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Grundstruktur",
+            "text": "Wie hoch ist der Erlös im Beispielfall?",
+            "dann": "Bei Abweichungen gemeinsam Relativgewicht und Basisfallwert prüfen."
+          },
+          "ergebnis": "Berechneter Beispielfall, Perspektivenvergleich und eine eigene Einschätzung.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Vereinfachter Behandlungsfall mit Beispielwerten (aktuelles System und Werte prüfen)",
+              "Rollenkarten für die Perspektiven"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Fallpauschalen bedeuten, dass Patienten zu früh entlassen werden.",
+              "klaerung": "Fallpauschalen setzen Anreize zu kürzeren Verweildauern. Ob Patienten zu früh entlassen werden, hängt von Regeln, Qualitätssicherung und Entscheidungen im Einzelfall ab. Die Bewertung ist umstritten."
+            },
+            {
+              "vorstellung": "Abrechnungsdaten sind keine Gesundheitsdaten.",
+              "klaerung": "Abrechnungsdaten enthalten Diagnosen und Behandlungen und sind besonders schützenswerte Gesundheitsdaten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Fall hat ein Relativgewicht von 1,2, der Basisfallwert beträgt 4000 € (Beispielwerte). Berechnen Sie den Erlös. Nennen Sie je einen möglichen Vor- und Nachteil von Fallpauschalen aus Sicht der Patienten und der Krankenhäuser.",
+            "erwartung": "Erlös 1,2 · 4000 € = 4800 €. Patienten: kürzere Verweildauer und vergleichbare Leistungen (Vorteil), Gefahr von Zeitdruck (Nachteil). Krankenhäuser: Anreiz zu effizienten Abläufen (Vorteil), wirtschaftlicher Druck bei aufwendigen Fällen (Nachteil)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nehmen die Perspektiven verschiedener Beteiligter ein."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Wirtschaftlichkeit, Qualität und Patienteninteressen ab. Überprüfbar über die Aufgabe."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Nach den Vorbemerkungen der LPR werden die Lernfelder 7 und 8 zusammen unterrichtet."
+    },
+    {
+      "nr": 8,
+      "titel": "Dienstleistungen abrechnen",
+      "jgst": "11",
+      "fach": "lda",
+      "stunden": 60,
+      "fpl": null,
+      "fundstelle": "LPR S. 20",
+      "kompetenz": "Abrechnungssysteme ambulanter, stationärer und teilstationärer Einrichtungen unterscheiden, Abrechnungen durchführen und buchen, Finanzierungsleistungen der Kostenträger beschreiben und Reformen der sozialen Sicherung beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Demografischer Wandel und Reformen der sozialen Sicherung",
+          "text": "Die Schülerinnen und Schüler erörtern den Einfluss der sich verändernden soziodemografischen Rahmenbedingungen auf die Finanzierung und das Leistungsangebot der sozialen Sicherungssysteme. Sie beurteilen Umgestaltungen und Reformen unter gesellschaftlichen und persönlichen Aspekten.",
+          "zitat": true,
+          "fundstelle": "LPR S. 20, Zielformulierung Absatz 3; Inhalte: Altersstruktur der Bevölkerung, Sozialpolitische Maßnahmen",
+          "sdg": [
+            1,
+            3,
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Demografischer Wandel und Finanzierung der sozialen Sicherung",
+          "beschreibung": "Die Klasse untersucht mit Daten zur Altersstruktur, wie sich das Verhältnis von Beitragszahlenden zu Leistungsempfangenden verändert, vergleicht Reformvorschläge und beurteilt sie aus gesellschaftlicher und persönlicher Sicht. Ein europäischer Vergleich ergänzt die Betrachtung.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1,
+            7
+          ],
+          "sdg": [
+            1,
+            3,
+            10
+          ],
+          "zu": [
+            "Demografischer Wandel und Reformen der sozialen Sicherung"
+          ],
+          "leitfrage": "Wie lässt sich die Finanzierung von Gesundheit und Pflege bei einer älter werdenden Bevölkerung gerecht gestalten?",
+          "ziele": [
+            "Die Lernenden beschreiben die Entwicklung der Altersstruktur und ihre Folgen für die soziale Sicherung.",
+            "Die Lernenden vergleichen Reformvorschläge zur Finanzierung von Kranken- und Pflegeversicherung.",
+            "Die Lernenden beurteilen Reformen unter gesellschaftlichen und persönlichen Aspekten und begründen eine eigene Position."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Grafik zur Altersstruktur beschreiben und deuten.",
+            "Ich kann zwei Reformvorschläge mit Vor- und Nachteilen erläutern.",
+            "Ich kann eine eigene Position begründen und andere Positionen respektieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Bevölkerungspyramiden (heute und Vorausberechnung). Frage: Was bedeutet das für Krankenkassen, Pflegeeinrichtungen und den eigenen Beitrag?"
+            },
+            {
+              "phase": "Analyse",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen mit Beispielwerten den Altenquotienten und beschreiben Folgen für Einnahmen und Ausgaben der Kranken- und Pflegeversicherung."
+            },
+            {
+              "phase": "Reformvorschläge",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten je einen Reformansatz (höhere Beiträge, Steuerzuschüsse, mehr Eigenleistung, Prävention, Bürgerversicherung oder Ausbau privater Vorsorge) und ein Beispiel aus einem anderen europäischen Land. Sie stellen Vor- und Nachteile für verschiedene Gruppen dar."
+            },
+            {
+              "phase": "Debatte",
+              "min": 35,
+              "sozialform": "Plenum",
+              "text": "Die Klasse führt eine strukturierte Debatte. Jede Gruppe vertritt ihren Ansatz, anschließend positionieren sich die Lernenden auf einer Linie und begründen ihre Wahl. Die Lehrkraft achtet auf Kontroversität."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden notieren ihre Position und ein Argument der Gegenseite, das sie nachvollziehen können."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Wie verändert sich der Altenquotient in den Beispieldaten?",
+            "dann": "Bei Unklarheiten gemeinsam die Definition (Ältere je 100 Personen im Erwerbsalter) klären."
+          },
+          "ergebnis": "Berechnung des Altenquotienten, Übersicht der Reformansätze und begründete Positionen.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Bevölkerungspyramiden und Beispieldaten (aktuelle Vorausberechnung prüfen)",
+              "Kurzinformationen zu Reformansätzen und zu einem europäischen Vergleichsland"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Die soziale Sicherung bricht wegen des demografischen Wandels zwangsläufig zusammen.",
+              "klaerung": "Der Wandel erhöht den Finanzierungsbedarf. Wie er bewältigt wird, hängt von politischen Entscheidungen, Erwerbsbeteiligung, Produktivität und Zuwanderung ab."
+            },
+            {
+              "vorstellung": "Ältere Menschen verursachen die Kosten, Jüngere zahlen nur.",
+              "klaerung": "Die Systeme beruhen auf einem Ausgleich zwischen Generationen, Gesunden und Kranken. Alle Generationen zahlen ein und erhalten im Lauf des Lebens Leistungen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Im Jahr A kommen auf 100 Personen im Erwerbsalter 35 Personen ab 67 Jahren, im Jahr B werden es 48 sein (Beispielwerte). Beschreiben Sie die Folge für die Pflegeversicherung und beurteilen Sie einen Reformansatz aus gesellschaftlicher und persönlicher Sicht.",
+            "erwartung": "Mehr Leistungsempfangende je Beitragszahlenden, steigender Finanzierungsbedarf. Zum Beispiel Steuerzuschuss: verteilt Lasten breiter auf alle Steuerzahlenden (gesellschaftlich), entlastet die eigenen Beiträge, aber höhere Steuern möglich (persönlich). Gute Antworten nennen auch Nachteile."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Gerechtigkeit zwischen Generationen und Gruppen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden schätzen künftige Entwicklungen ab und ziehen Schlüsse."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Nach den Vorbemerkungen der LPR werden die Lernfelder 7 und 8 zusammen unterrichtet."
+    },
+    {
+      "nr": 9,
+      "titel": "Geschäftsprozesse erfolgsorientiert steuern",
+      "jgst": "12",
+      "fach": "ctr",
+      "stunden": 99,
+      "fpl": null,
+      "fundstelle": "LPR S. 21",
+      "kompetenz": "Kostenstellen- und Kostenträgerrechnung durchführen, die Deckungsbeitragsrechnung anwenden, Controlling und Budgetierung zur Steuerung nutzen, Qualität, Humanität und Wirtschaftlichkeit als gleichwertige Ziele erläutern und Qualitätssicherung beschreiben.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Qualität, Humanität und Wirtschaftlichkeit als gleichwertige Ziele",
+          "text": "Die Schülerinnen und Schüler erläutern Qualität, Humanität und Wirtschaftlichkeit als gleichwertige Ziele einer Gesundheits- bzw. Sozialeinrichtung. Sie erörtern die gesetzliche Pflicht zur Qualitätssicherung und beschreiben Maßnahmen in ihrem Ausbildungsbetrieb.",
+          "zitat": true,
+          "fundstelle": "LPR S. 21, Zielformulierung Absatz 4; Inhalte: Qualitätsmanagement, Benchmarking",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Kennzahlen für Qualität, Humanität und Wirtschaftlichkeit",
+          "beschreibung": "Die Klasse entwickelt für eine Station oder einen Bereich einer Gesundheitseinrichtung ein kleines Kennzahlensystem, das neben wirtschaftlichen Kennzahlen auch Qualität, Zufriedenheit von Patienten und Beschäftigten sowie Energie- und Materialverbrauch abbildet, und vergleicht es mit dem Regelkreis des Controllings.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1,
+            5
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Qualität, Humanität und Wirtschaftlichkeit als gleichwertige Ziele"
+          ],
+          "leitfrage": "Mit welchen Kennzahlen steuert die Klasse einen Bereich so, dass Qualität, Humanität und Wirtschaftlichkeit gleichwertig berücksichtigt werden?",
+          "ziele": [
+            "Die Lernenden erläutern den Regelkreis des Controllings.",
+            "Die Lernenden entwickeln Kennzahlen für Qualität, Humanität, Wirtschaftlichkeit und Ressourcenverbrauch.",
+            "Die Lernenden beurteilen Grenzen von Kennzahlen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Regelkreis des Controllings beschreiben.",
+            "Ich kann zu jedem der drei Ziele eine Kennzahl mit Datenquelle nennen.",
+            "Ich kann erklären, welche Folgen eine einseitige Steuerung nach Kosten haben kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Eine Station erreicht ihr Budget, aber die Zahl der Beschwerden und Krankmeldungen steigt. Frage: Ist die Station erfolgreich?"
+            },
+            {
+              "phase": "Regelkreis",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare beschreiben den Regelkreis des Controllings (Planung, Steuerung, Kontrolle, Analyse) am Beispiel des Stationsbudgets."
+            },
+            {
+              "phase": "Kennzahlen",
+              "min": 55,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln je drei Kennzahlen für Wirtschaftlichkeit (Kosten je Fall, Budgeteinhaltung), Qualität (Wiederaufnahmen, Wartezeiten), Humanität (Zufriedenheit von Patienten und Beschäftigten) und Ressourcenverbrauch (Energie, Material, Abfall). Sie nennen Datenquelle, Zielwert und Erhebungsrhythmus."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Kennzahlen vor. Die Klasse diskutiert, wie Kennzahlen Verhalten beeinflussen und welche Folgen eine einseitige Steuerung hat."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden notieren, welche Maßnahmen der Qualitätssicherung es in ihrem Ausbildungsbetrieb gibt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Kennzahlen",
+            "text": "Hat jede Gruppe für jedes Ziel eine messbare Kennzahl?",
+            "dann": "Fehlt eine, gemeinsam überlegen, woran man den Erfolg im Alltag erkennt."
+          },
+          "ergebnis": "Kennzahlensystem für einen Bereich mit Datenquellen und Zielwerten.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Beispieldaten einer Station",
+              "Vorlage Kennzahlensystem"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Was sich nicht in Euro messen lässt, gehört nicht ins Controlling.",
+              "klaerung": "Controlling kann auch Qualität, Zufriedenheit und Ressourcenverbrauch abbilden. Nach dem Plan sind Qualität, Humanität und Wirtschaftlichkeit gleichwertige Ziele."
+            },
+            {
+              "vorstellung": "Mehr Kennzahlen führen zu besserer Steuerung.",
+              "klaerung": "Zu viele Kennzahlen verursachen Aufwand und lenken ab. Wenige, gut gewählte Kennzahlen sind meist wirksamer."
+            }
+          ],
+          "aufgabe": {
+            "text": "Schlagen Sie für die Station aus dem Einstieg je eine Kennzahl für Wirtschaftlichkeit, Qualität und Humanität vor und erläutern Sie, warum die Steuerung allein nach dem Budget problematisch ist.",
+            "erwartung": "Zum Beispiel: Kosten je Behandlungsfall; Anzahl der Beschwerden je 100 Patienten; Krankenquote der Beschäftigten. Allein nach dem Budget zu steuern kann Qualität und Gesundheit der Beschäftigten verschlechtern, was langfristig auch die Wirtschaftlichkeit gefährdet."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen gleichwertige Ziele ab und erkennen Folgen einseitiger Steuerung. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden betriebswirtschaftliche, medizinische und soziale Sichtweisen."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 10,
+      "titel": "Personalwirtschaftliche Aufgaben wahrnehmen",
+      "jgst": "12",
+      "fach": "pw",
+      "stunden": 99,
+      "fpl": null,
+      "fundstelle": "LPR S. 22",
+      "kompetenz": "Die Bedeutung der Arbeit im Gesundheitsbetrieb beschreiben, Führungsstile beurteilen, Personalbedarf ermitteln, bei Personalmaßnahmen mitwirken, Entgelte berechnen und buchen sowie Fort- und Weiterbildung als Personalentwicklung beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Interessen der Beschäftigten, Führung und Betriebsklima",
+          "text": "Die Schülerinnen und Schüler schätzen die unterschiedlichen Interessen der Beschäftigten ein. Sie erkennen, dass die Qualität der Arbeitsleistung nicht nur durch die fachliche Qualifikation, sondern auch durch soziales Engagement und die Fähigkeit zu Empathie bestimmt wird. Sie unterscheiden verschiedene Führungsstile und beurteilen deren Auswirkungen auf Arbeitsmotivation und Betriebsklima.",
+          "zitat": false,
+          "fundstelle": "LPR S. 22, Zielformulierung Absatz 1; Inhalte: Personalbedarfs- und Personaleinsatzplanung",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Personaleinsatz und Belastung im Gesundheitsbetrieb",
+          "beschreibung": "Die Klasse plant den Personaleinsatz für einen Bereich mit Schichtdienst und berücksichtigt rechtliche Regelungen, Qualifikationen und die Interessen der Beschäftigten. Sie untersucht, wie Führungsstil und Dienstplanung Motivation, Gesundheit und Betriebsklima beeinflussen.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            2,
+            9
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Interessen der Beschäftigten, Führung und Betriebsklima"
+          ],
+          "leitfrage": "Wie plant die Klasse den Personaleinsatz so, dass die Versorgung gesichert ist und die Beschäftigten gesund und motiviert bleiben?",
+          "ziele": [
+            "Die Lernenden ermitteln den Personalbedarf eines Bereichs.",
+            "Die Lernenden erstellen einen Dienstplan unter Beachtung von Arbeitszeitgesetz, Tarifvertrag und Interessen der Beschäftigten.",
+            "Die Lernenden beurteilen Auswirkungen von Führungsstilen auf Motivation und Betriebsklima."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Personalbedarf aus Arbeitszeit und Besetzung berechnen.",
+            "Ich kann einen Dienstplan auf Ruhezeiten und Wünsche prüfen.",
+            "Ich kann zwei Führungsstile und ihre Wirkung beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Aussagen von Beschäftigten: „Ich erfahre meinen Dienstplan erst eine Woche vorher.“ „Unsere Leitung fragt uns, bevor sie plant.“ Frage: Was bewirken diese Unterschiede?"
+            },
+            {
+              "phase": "Personalbedarf",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen mit Beispielwerten den Personalbedarf eines Bereichs (Besetzung je Schicht, Öffnungszeiten, Ausfallquote, Jahresarbeitszeit)."
+            },
+            {
+              "phase": "Dienstplan",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen einen Wochendienstplan mit Rollenkarten (Teilzeit, Eltern, Auszubildende, Nachtdienstwunsch) und prüfen Ruhezeiten, Höchstarbeitszeit und Wochenenden. Sie dokumentieren, welche Wünsche erfüllt wurden."
+            },
+            {
+              "phase": "Führung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht autoritären, kooperativen und situativen Führungsstil und ordnet die Aussagen vom Einstieg zu. Sie bespricht Möglichkeiten der Beteiligung bei der Dienstplanung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden notieren drei Grundsätze für eine gesundheitsförderliche Dienstplanung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Dienstplan",
+            "text": "Verletzt ein Plan die Ruhezeit von elf Stunden?",
+            "dann": "Gemeinsam Schichtwechsel von Spät- auf Frühdienst prüfen."
+          },
+          "ergebnis": "Berechneter Personalbedarf, geprüfter Dienstplan und Grundsätze für eine gesundheitsförderliche Dienstplanung.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation",
+              "Arbeitszeitgesetz (Auszug)"
+            ],
+            "vorbereiten": [
+              "Beispielwerte für Besetzung und Ausfallquote",
+              "Rollenkarten für Beschäftigte",
+              "Informationsblatt Führungsstile"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mehr Personal löst alle Probleme der Belastung.",
+              "klaerung": "Ausreichendes Personal ist wichtig. Verlässliche Planung, Beteiligung und Führung beeinflussen Belastung und Zufriedenheit ebenfalls stark."
+            },
+            {
+              "vorstellung": "Ein kooperativer Führungsstil ist in Notfällen ungeeignet und deshalb im Gesundheitswesen fehl am Platz.",
+              "klaerung": "In Notfällen sind klare Anweisungen nötig. Im Alltag, etwa bei der Dienstplanung, fördert Beteiligung Motivation und Betriebsklima. Situatives Führen verbindet beides."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Bereich benötigt rund um die Uhr zwei Beschäftigte. Eine Vollzeitkraft arbeitet netto 1600 Stunden im Jahr (Beispielwert). Berechnen Sie den Personalbedarf in Vollzeitkräften und nennen Sie zwei Grundsätze für eine gesundheitsförderliche Dienstplanung.",
+            "erwartung": "Bedarf 2 · 24 · 365 = 17.520 Stunden; 17.520 / 1600 ≈ 11 Vollzeitkräfte. Grundsätze: Dienstpläne frühzeitig und verlässlich, Ruhezeiten einhalten, vorwärts rotierende Schichtfolge, Beteiligung der Beschäftigten, Wünsche fair ausgleichen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden berücksichtigen die Interessen und Lebenslagen der Beschäftigten."
+            },
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen gesundheitliche Risiken der Dienstplanung. Überprüfbar über die Aufgabe."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 11,
+      "titel": "Investitionen finanzieren",
+      "jgst": "12",
+      "fach": "if",
+      "stunden": 77,
+      "fpl": null,
+      "fundstelle": "LPR S. 23",
+      "kompetenz": "Investitionen für die Zukunft des Unternehmens bewerten, Kapitalbedarf und Finanzierungsquellen ermitteln, Kredite vergleichen, Besonderheiten der Finanzierung im Gesundheitswesen erläutern und den Einfluss der Wirtschafts- und Geldpolitik beschreiben.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Zukunftsorientierte Investitionen und qualitatives Wachstum",
+          "text": "Die Schülerinnen und Schüler erfassen die Bedeutung von Investitionen für die Erhaltung der Wettbewerbsfähigkeit und für eine zukunftsorientierte Entwicklung des Unternehmens und erläutern die Ziele der Wirtschaftspolitik. Als Inhalt nennt der Plan qualitatives Wachstum.",
+          "zitat": false,
+          "fundstelle": "LPR S. 23, Zielformulierung Absatz 1 und 3; Inhalte: Qualitatives Wachstum, Förderungsgrundsätze nach KHG/SGB XI",
+          "sdg": [
+            8,
+            9,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Investition in Energieeffizienz einer Gesundheitseinrichtung",
+          "beschreibung": "Die Klasse bewertet eine Investition in die Energieeffizienz einer Pflegeeinrichtung oder Klinik (Beleuchtung, Lüftung mit Wärmerückgewinnung oder Photovoltaik) mit Kapitalbedarf, Finanzierungsvarianten und Kreditkostenvergleich und ordnet sie in die Diskussion um qualitatives Wachstum ein.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            9
+          ],
+          "sdg": [
+            8,
+            9,
+            12
+          ],
+          "zu": [
+            "Zukunftsorientierte Investitionen und qualitatives Wachstum"
+          ],
+          "leitfrage": "Wie finanziert die Klasse eine Investition, die Energiekosten senkt und die Einrichtung zukunftsfähig macht?",
+          "ziele": [
+            "Die Lernenden ermitteln Kapitalbedarf und Einsparung einer Investition.",
+            "Die Lernenden vergleichen Finanzierungsvarianten (Eigenmittel, Kredit, Leasing, Fördermittel) nach Kosten und Fristigkeit.",
+            "Die Lernenden erläutern qualitatives Wachstum und ordnen die Investition ein."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Amortisationszeit einer Investition berechnen.",
+            "Ich kann zwei Kreditangebote nach Kosten vergleichen.",
+            "Ich kann den Unterschied zwischen quantitativem und qualitativem Wachstum erklären."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Energiekosten einer Pflegeeinrichtung sind stark gestiegen. Die Leitung überlegt, die Beleuchtung umzurüsten und eine Photovoltaikanlage zu bauen. Frage: Welche Informationen braucht sie?"
+            },
+            {
+              "phase": "Investitionsrechnung",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen mit Beispielwerten Kapitalbedarf, jährliche Einsparung und Amortisationszeit."
+            },
+            {
+              "phase": "Finanzierung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen Finanzierung aus Eigenmitteln, mit Annuitätendarlehen, mit Leasing und mit Fördermitteln (Kreditkostenvergleich, Liquidität, Besonderheiten gemeinnütziger Träger und der Förderung nach Krankenhaus- und Pflegerecht)."
+            },
+            {
+              "phase": "Einordnung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse klärt den Begriff qualitatives Wachstum und diskutiert, ob und warum die Investition dazu beiträgt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden formulieren eine kurze Empfehlung an die Leitung der Einrichtung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Investitionsrechnung",
+            "text": "Jedes Paar nennt die Amortisationszeit.",
+            "dann": "Bei Abweichungen gemeinsam prüfen, ob die Einsparung in Euro eingesetzt wurde."
+          },
+          "ergebnis": "Investitionsrechnung, Vergleich der Finanzierungsvarianten und eine Empfehlung an die Leitung.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Beispielwerte für Investition, Energiepreise, Kreditkonditionen und Fördermittel (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Gemeinnützige Einrichtungen müssen nicht wirtschaftlich investieren.",
+              "klaerung": "Auch gemeinnützige Einrichtungen müssen ihre Mittel wirtschaftlich einsetzen. Gemeinnützigkeit regelt vor allem die Verwendung von Überschüssen."
+            },
+            {
+              "vorstellung": "Wachstum bedeutet immer mehr Produktion und mehr Verbrauch.",
+              "klaerung": "Qualitatives Wachstum zielt auf mehr Lebensqualität, etwa durch bessere Versorgung, bei geringerem Verbrauch von Ressourcen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Photovoltaikanlage kostet 90.000 € und spart jährlich 12.000 € Energiekosten (Beispielwerte). Berechnen Sie die Amortisationszeit. Vergleichen Sie einen Kredit über 90.000 € mit 4 % Zinsen und einen Förderkredit mit 1,5 % Zinsen: Wie hoch sind die Zinskosten im ersten Jahr? Erläutern Sie, warum die Investition zu qualitativem Wachstum beitragen kann.",
+            "erwartung": "Amortisationszeit 90.000 € / 12.000 € = 7,5 Jahre. Zinsen im ersten Jahr: 3600 € gegenüber 1350 €. Qualitatives Wachstum: geringere Kosten und Emissionen, frei werdende Mittel für die Versorgung, weniger Abhängigkeit von Energiepreisen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden bewerten eine Investition über mehrere Jahre. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Kosten, Finanzierung und Umweltwirkung ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    }
+  ]
+}

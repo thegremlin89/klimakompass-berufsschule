@@ -108,10 +108,11 @@ function stundentafelGrundstufe(gs) {
 function stundentafel(t, gs) {
   if (!t) return '';
   const g = stundentafelGrundstufe(gs);
+  const nur = t.teilzeit && t.block ? null : t.teilzeit ? 'teilzeit' : 'block';
   const tab = (form) => {
     const d = t[form];
     if (!d) return '';
-    return `<div class="st-form" data-form="${form}"${stundentafelForm.wert === form ? '' : ' hidden'}>
+    return `<div class="st-form" data-form="${form}"${nur || stundentafelForm.wert === form ? '' : ' hidden'}>
       <p class="klein">${esc(d.beschreibung || '')}</p>
       <div class="tabwrap"><table class="stafel">
         <caption class="sr">Stundentafel ${form === 'teilzeit' ? 'Teilzeitunterricht' : 'Blockunterricht'}</caption>
@@ -121,13 +122,13 @@ function stundentafel(t, gs) {
     </div>`;
   };
   return `<details class="kasten" id="stundentafel">
-    <summary><span class="sum-t">Stundentafel</span><span class="sum-s">Wochenstunden je Fach, Teilzeit oder Block</span></summary>
+    <summary><span class="sum-t">Stundentafel</span><span class="sum-s">Wochenstunden je Fach${nur ? '' : ', Teilzeit oder Block'}</span></summary>
     ${g}
     ${g ? `<h3 class="st-titel">Jahrgangsstufen ${esc(t.teilzeit?.spalten?.[0] || t.block?.spalten?.[0] || '')} bis ${esc((t.teilzeit || t.block).spalten.at(-1))}</h3>` : ''}
-    <div class="umschalter" role="group" aria-label="Unterrichtsform">
+    ${nur ? `<p class="klein">Nur ${nur === 'block' ? 'Blockunterricht' : 'Teilzeitunterricht'} vorgesehen.</p>` : `<div class="umschalter" role="group" aria-label="Unterrichtsform">
       <button type="button" data-form="teilzeit" aria-pressed="${stundentafelForm.wert === 'teilzeit'}">Teilzeit</button>
       <button type="button" data-form="block" aria-pressed="${stundentafelForm.wert === 'block'}">Block</button>
-    </div>
+    </div>`}
     ${tab('teilzeit')}${tab('block')}
     ${t.fundstelle ? `<p class="fund">Fundstelle: ${esc(t.fundstelle)}</p>` : ''}
   </details>`;
