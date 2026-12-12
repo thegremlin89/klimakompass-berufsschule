@@ -4,6 +4,7 @@ import { fach } from './daten.js';
 import { filterPanel, filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
 import { musterprompt, promptBox } from './prompt.js';
+import { ausarbeitung, ausgearbeitet, leitfrage } from './impuls.js';
 import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute } from './hilfen.js';
 
 const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
@@ -96,17 +97,6 @@ export async function fachAnsicht(main, r) {
   filterVerbinden(main);
 }
 
-// Optionale Ausarbeitung einer Idee (ziele, ablauf, material).
-function ausarbeitung(i) {
-  let h = '';
-  if (i.ziele?.length) h += `<h4>Ziele</h4><ul class="punkte">${i.ziele.map((z) => `<li>${esc(z)}</li>`).join('')}</ul>`;
-  if (i.ablauf?.length)
-    h += `<h4>Ablauf</h4><ol class="ablauf">${i.ablauf
-      .map((a) => `<li><span class="ab-k"><b>${esc(a.phase || '')}</b>${a.dauer ? ` <span>${esc(a.dauer)}</span>` : ''}</span><span>${esc(a.text || '')}</span></li>`)
-      .join('')}</ol>`;
-  if (i.material?.length) h += `<h4>Material</h4><ul class="punkte">${i.material.map((z) => `<li>${esc(z)}</li>`).join('')}</ul>`;
-  return h;
-}
 
 // Musterprompt einer Idee aus den Daten des Moduls. Den Ausbildungsberuf ergänzt die Lehrkraft.
 function ideePrompt(f, m, i) {
@@ -128,10 +118,11 @@ function ideePrompt(f, m, i) {
 function ideeHtml(f, m, i, n) {
   const bauen = i.baut_auf || [];
   return `<details class="idee" id="${esc(ideeId(m, n))}">
-    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span><span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span><span class="idee-fuss">${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
+    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span>${ausgearbeitet(i) ? '<span class="idee-tag2">mit Stundenablauf</span>' : ''}<span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span><span class="idee-fuss">${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
     <div class="idee-body">
+      ${leitfrage(i)}
       <p>${esc(i.beschreibung)}</p>
-      ${ausarbeitung(i)}
+      ${ausarbeitung(i, { stunden: m.stunden })}
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `<a href="${modulLink(f, x)}">Modul ${esc(x)}</a> <span class="klein">${esc(modulTitel(f, x))}</span>`).join('<br>')}</p>` : ''}
       ${sdgListe(i.sdg)}
       ${promptBox(ideePrompt(f, m, i))}
@@ -146,7 +137,7 @@ export function ideeBlatt(f, m, i) {
   const bz = zugeordnet.length ? zugeordnet : m.bezuege;
   const vorher = (i.baut_auf || []).map((nr) => `<li><b>Modul ${esc(nr)}</b> ${esc(modulTitel(f, nr))}</li>`);
   const meta = [`Jahrgangsstufe ${m.jgst}`, ART[m.art], `Zeitrichtwert ${m.stunden} Std.`, i.dauer ? `Umfang der Idee: ${i.dauer}` : ''].filter(Boolean);
-  return `<article class="blatt">
+  return `<article class="blatt${ausgearbeitet(i) ? ' lang' : ''}">
     <header class="bl-kopf">
       <p class="bl-marke">Nachhaltig unterrichten · Unterrichtsidee</p>
       <p class="bl-beruf">${esc(f.name)}</p>
@@ -154,7 +145,8 @@ export function ideeBlatt(f, m, i) {
       <p class="bl-meta">${meta.map(esc).join(' · ')}</p>
     </header>
     <h1>${esc(i.titel)}</h1>
-    <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i)}</section>
+    ${leitfrage(i)}
+    <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i, { stunden: m.stunden, druck: true })}</section>
     ${bz.length ? `<section><h2>Bezug zum Lehrplan</h2><ul class="bl-bezuege">${bz
       .map((x) => `<li><span class="bl-st">${esc(STUFE_INFO[x.stufe].name)}</span><span><b>${esc(x.thema)}:</b> ${x.zitat ? `„${esc(x.text)}“` : esc(x.text)} <span class="klein">(${esc(x.fundstelle || '')})</span></span></li>`)
       .join('')}</ul></section>` : ''}

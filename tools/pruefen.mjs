@@ -90,6 +90,62 @@ function bezug(b, ort) {
   else if (!Array.isArray(b.sdg) || !b.sdg.length || b.sdg.some((s) => !Number.isInteger(s) || s < 1 || s > 17)) F(ort, '"sdg" muss eine Liste von Zahlen 1 bis 17 sein.');
 }
 
+// Ausarbeitung einer Idee (Stundenablauf), alle Felder optional. Siehe docs/DATENMODELL.md.
+const GK_STUFEN = ['thematisiert', 'gefoerdert', 'ueberpruefbar'];
+// Teilkompetenzen, die sich nach der BNE-Box höchstens fördern, aber nicht überprüfen lassen.
+const GK_NICHT_PRUEFBAR = [5, 6, 7, 10, 11];
+function textListe(i, f, ort) {
+  liste(i, f, ort, false).forEach((z, k) => { if (!istText(z)) F(`${ort}.${f}[${k}]`, 'muss Text sein.'); });
+}
+function ausarbeitung(i, ort) {
+  text(i, 'leitfrage', ort, false);
+  text(i, 'ergebnis', ort, false);
+  textListe(i, 'ziele', ort);
+  textListe(i, 'erfolgskriterien', ort);
+  const phasen = liste(i, 'ablauf', ort, false);
+  phasen.forEach((a, k) => {
+    const o = `${ort}.ablauf[${k}]`;
+    text(a, 'phase', o);
+    text(a, 'text', o);
+    text(a, 'sozialform', o, false);
+    if (a.min !== undefined && (!Number.isInteger(a.min) || a.min < 1)) F(o, '"min" muss eine ganze Zahl in Minuten sein.');
+  });
+  const summe = phasen.reduce((s, a) => s + (Number.isInteger(a.min) ? a.min : 0), 0);
+  if (summe && i.dauer) {
+    const ue = Number((i.dauer.match(/(\d+)\s*UE/) || [])[1]);
+    if (ue && summe !== ue * 45) W(ort, `Ablauf ergibt ${summe} Minuten, "dauer" nennt ${ue} UE (${ue * 45} Minuten).`);
+  }
+  if (i.zwischencheck !== undefined) {
+    const o = `${ort}.zwischencheck`;
+    text(i.zwischencheck, 'phase', o);
+    text(i.zwischencheck, 'text', o);
+    text(i.zwischencheck, 'dann', o, false);
+    if (!phasen.some((a) => a.phase === i.zwischencheck.phase)) F(o, `"phase" ${JSON.stringify(i.zwischencheck.phase)} kommt im Ablauf nicht vor.`);
+  }
+  if (Array.isArray(i.material) || i.material === undefined) textListe(i, 'material', ort);
+  else if (typeof i.material === 'object') {
+    textListe(i.material, 'vorhanden', `${ort}.material`);
+    textListe(i.material, 'vorbereiten', `${ort}.material`);
+  } else F(ort, '"material" muss eine Liste oder {vorhanden, vorbereiten} sein.');
+  liste(i, 'fehlvorstellungen', ort, false).forEach((f, k) => {
+    text(f, 'vorstellung', `${ort}.fehlvorstellungen[${k}]`);
+    text(f, 'klaerung', `${ort}.fehlvorstellungen[${k}]`);
+  });
+  if (i.aufgabe !== undefined) {
+    text(i.aufgabe, 'text', `${ort}.aufgabe`);
+    text(i.aufgabe, 'erwartung', `${ort}.aufgabe`, false);
+  }
+  const gk = liste(i, 'gestaltungskompetenz', ort, false);
+  if (gk.length > 2) W(ort, 'mehr als zwei Teilkompetenzen der Gestaltungskompetenz. Lieber wenige, die wirklich gefördert werden.');
+  gk.forEach((g, k) => {
+    const o = `${ort}.gestaltungskompetenz[${k}]`;
+    if (!Number.isInteger(g.nr) || g.nr < 1 || g.nr > 12) F(o, '"nr" muss 1 bis 12 sein.');
+    if (!GK_STUFEN.includes(g.stufe)) F(o, `"stufe" muss ${GK_STUFEN.join(', ')} sein.`);
+    if (g.stufe === 'ueberpruefbar' && GK_NICHT_PRUEFBAR.includes(g.nr)) W(o, `Teilkompetenz ${g.nr} lässt sich kaum überprüfen, höchstens "gefoerdert".`);
+    text(g, 'lern', o, false);
+  });
+}
+
 function idee(i, ort, nrs, reihenfolge, eigenePos) {
   if (!i || typeof i !== 'object') return F(ort, 'muss ein Objekt {...} sein.');
   text(i, 'titel', ort);
@@ -100,8 +156,7 @@ function idee(i, ort, nrs, reihenfolge, eigenePos) {
     else if (reihenfolge && reihenfolge.get(n) > eigenePos)
       W(`${ort}.baut_auf[${k}]`, `verweist auf LF ${n}, das im Verlauf erst später beginnt. Unterrichtsideen sollen auf frühere Lernfelder aufbauen.`);
   }
-  for (const f of ['ziele', 'material']) liste(i, f, ort, false).forEach((z, k) => { if (!istText(z)) F(`${ort}.${f}[${k}]`, 'muss Text sein.'); });
-  liste(i, 'ablauf', ort, false).forEach((a, k) => { text(a, 'phase', `${ort}.ablauf[${k}]`); text(a, 'text', `${ort}.ablauf[${k}]`); });
+  ausarbeitung(i, ort);
   for (const [k, s] of liste(i, 'sdg', ort, false).entries()) if (!Number.isInteger(s) || s < 1 || s > 17) F(`${ort}.sdg[${k}]`, `SDG muss eine Zahl von 1 bis 17 sein (ist ${JSON.stringify(s)}).`);
 }
 

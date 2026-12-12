@@ -1,6 +1,6 @@
 # Nächste Ausbaustufe: ausgearbeitete Unterrichtsimpulse
 
-Festgehalten am 2026-12-12 nach dem Vergleich mit dem Klimakompass Gymnasium Bayern (Artefakt, Stand 12/2026, gleicher Stand wie `referenz/gymnasium/`). Der Plan wird erst erstellt, wenn Simon die offenen Fragen unten beantwortet hat.
+Festgehalten am 2026-12-12 nach dem Vergleich mit dem Klimakompass Gymnasium Bayern (Artefakt, Stand 12/2026, gleicher Stand wie `referenz/gymnasium/`). Simon hat die Fragen am 2026-12-12 beantwortet, der Pilot ist umgesetzt (siehe unten).
 
 ## Ziel
 
@@ -47,12 +47,20 @@ Nur nach Freigabe durch Simon, weil Quellen außerhalb der Lehrpläne nötig sin
 
 Eher später: fächerverbindende Jahrgangsmodule, schulweite Projekttage, Inventar aller Fundstellen (der PDF-Bericht deckt das teilweise ab), Einbettung in andere Websites.
 
-## Offene Fragen an Simon (vor dem Plan)
+## Antworten von Simon (12.12.2026)
 
-1. **Fachwissen:** Darf allgemeines Lehrbuchwissen des Berufs (Formeln, Grundbegriffe) in Ablauf und Erwartungshorizont stehen, als Vorschlag gekennzeichnet? Konkrete Zahlen wie Preise oder CO₂-Faktoren weiterhin nicht.
-2. **Umfang:** Alle Ideen voll ausarbeiten oder nur Kernideen, die übrigen bleiben kurz?
-3. **Pilot:** Zuerst drei Ideen der Elektronikerinnen und Elektroniker für Betriebstechnik ausarbeiten (zum Beispiel aus LF 1, LF 5 und LF 9), dann entscheiden.
+1. **Fachwissen:** erlaubt. Die Ausarbeitungen dürfen über den Lehrplan hinausgehen, „es soll ja ein Benefit sein“. Zahlen wie Preise oder Emissionsfaktoren bleiben Beispielwerte, die die Lehrkraft prüft (oder sie gibt sie aus einer aktuellen Quelle vor).
+2. **Umfang:** etwa wie beim Gymnasium, ein Stundenablauf, nicht vollumfänglich (keine fertigen Arbeitsblätter).
+3. **Pilot:** genau drei Ideen.
+4. Zusätzlich freigegeben: Gestaltungskompetenz nach de Haan, Grundlagenseite (Beutelsbacher Konsens, Unterrichtsqualität, Sprechen ohne Angst), Fehlvorstellungen.
 
-## Grober Ablauf nach der Freigabe
+## Umgesetzt (Pilot)
 
-Datenmodell erweitern, Pilot mit drei Ideen, Ansicht der Idee, Druckblatt, Musterprompt mit Ablauf, FAQ und Änderungsprotokoll, danach Ausrollen auf alle Ideen.
+- Datenmodell: optionale Felder `leitfrage`, `erfolgskriterien`, `ablauf` mit `min` und `sozialform`, `zwischencheck`, `ergebnis`, `material` als `{vorhanden, vorbereiten}`, `fehlvorstellungen`, `aufgabe`, `gestaltungskompetenz` (siehe `docs/DATENMODELL.md`), geprüft in `tools/pruefen.mjs`.
+- Darstellung gemeinsam für Lernfelder und Module in `assets/js/impuls.js`, Etikett „mit Stundenablauf“, Druckblatt bis zu zwei Seiten, Musterprompt mit Ablauf.
+- Drei Ideen: Jgst. 10 LF 1 „Leistungsaufnahme von Geräten messen“ (ökologisch), LF 5 „Schutzmaßnahmen in einer Werkstattinstallation prüfen“ (sozial), LF 8 „Lebenszykluskosten eines Motors“ (ökonomisch und ökologisch).
+- Seite `#/grundlagen` (`assets/js/ansicht-grundlagen.js`).
+
+## Nächste Schritte
+
+Rückmeldung von Simon zu den drei Pilotideen, danach weitere Ideen ausarbeiten (Reihenfolge mit Simon abstimmen). Ausblick aus dem Vergleich oben: Übersicht der Gestaltungskompetenz je Beruf, Begriffe kurz erklärt.

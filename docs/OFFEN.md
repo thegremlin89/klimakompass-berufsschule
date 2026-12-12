@@ -4,8 +4,8 @@ Fragen und Unsicherheiten, die Simon klären muss. Erledigtes mit Datum abhaken.
 
 ## Website
 
-- [x] **Name (2026-12-12):** „Nachhaltig unterrichten“ mit Untertitel „BNE in den Lernfeldern der Berufsschule“, Erdkugel in den Klimastreifen als SVG statt Emoji. Geprüft per Websuche: „BNE-Kompass“, „Klimakompass“ und „Zukunftsatlas“ sind belegt, „for Future“ ist politisch besetzt. Vor dem eigenen Hosting noch DPMAregister und Domain prüfen. Repository-Name bleibt vorerst `klimakompass-berufsschule`.
-- [ ] **Ausgearbeitete Unterrichtsimpulse:** Vergleich mit dem Gymnasium und drei offene Fragen (Fachwissen, Umfang, Pilot) in `docs/AUSBAU.md`. Danach entsteht der Plan.
+- [x] **Name (2026-12-12):** „Nachhaltig unterrichten“ mit Untertitel „BNE in den Lernfeldern der Berufsschule“, Erdkugel als SVG statt Emoji (seit 12.12. grün mit Europa und Afrika, wie von Hand gezeichnet, eigener Entwurf aus Natural-Earth-Küstenlinien mit `tools/erde.py`, angelehnt an, aber nicht kopiert von Teachers for Future). Geprüft per Websuche: „BNE-Kompass“, „Klimakompass“ und „Zukunftsatlas“ sind belegt, „for Future“ ist politisch besetzt. Vor dem eigenen Hosting noch DPMAregister und Domain prüfen. Repository-Name bleibt vorerst `klimakompass-berufsschule`.
+- [ ] **Ausgearbeitete Unterrichtsimpulse:** Fragen beantwortet, Pilot mit drei Ideen umgesetzt (`docs/AUSBAU.md`). Offen: Rückmeldung von Simon zu den Pilotideen, danach weitere Ideen ausarbeiten.
 
 - [ ] **E-Mail-Adresse für Rückmeldungen:** bleibt vorerst Platzhalter. Sobald die Seite auf einer eigenen Homepage liegt, trägt Simon eine Adresse ein (Rückmeldelink und Impressum).
 - [x] **Musterprompt (2026-12-12):** Simon hat ihn an LF 5 mit ChatGPT getestet („funktioniert wirklich super“). Jetzt bei allen Ideen, auch in Politik und Gesellschaft (dort ergänzt die Lehrkraft den Ausbildungsberuf).

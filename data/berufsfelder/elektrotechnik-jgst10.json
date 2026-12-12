@@ -97,7 +97,94 @@
           "dauer": "3 UE",
           "baut_auf": [],
           "sdg": [7, 12],
-          "zu": ["Elektrische Grundgrößen und Messverfahren"]
+          "zu": ["Elektrische Grundgrößen und Messverfahren"],
+          "leitfrage": "Wie viel elektrische Energie nimmt ein Gerät auf, wenn es scheinbar ausgeschaltet ist?",
+          "ziele": [
+            "Die Lernenden messen die Wirkleistung von Geräten im Betrieb und im Bereitschaftsbetrieb fachgerecht und sicher.",
+            "Die Lernenden unterscheiden Leistung (W) und elektrische Arbeit (Wh, kWh) und berechnen den Energiebedarf mit W = P · t.",
+            "Die Lernenden schätzen ab, welchen Anteil der Bereitschaftsbetrieb am Energiebedarf eines Geräts über ein Jahr hat."
+          ],
+          "erfolgskriterien": [
+            "Ich kann ein Zwischenstecker-Energiemessgerät richtig einsetzen und den Messwert ablesen.",
+            "Ich kann erklären, warum Watt und Kilowattstunde nicht dasselbe sind.",
+            "Ich kann aus einer gemessenen Leistung und einer Nutzungsdauer den Energiebedarf pro Jahr berechnen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Ladegerät in der Steckdose ohne angeschlossenes Gerät und einen Monitor im Bereitschaftsbetrieb. Die Lernenden schätzen, ob und wie viel Leistung die Geräte aufnehmen, und notieren ihre Schätzung. Daraus ergibt sich die Leitfrage."
+            },
+            {
+              "phase": "Wiederholung und Sicherheit",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Kurze Wiederholung von P = U · I und der Einheit Watt. Die Lehrkraft erklärt das Zwischenstecker-Energiemessgerät (Anzeige der Wirkleistung, Messbereich, Genauigkeit bei kleinen Leistungen). Sicherheitsregel: Netzbetriebene Geräte werden nur über das Zwischenstecker-Messgerät gemessen, keine Messung an Netzspannung mit dem Multimeter und kein Öffnen von Geräten."
+            },
+            {
+              "phase": "Messung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe misst drei bis vier Geräte (zum Beispiel Ladegerät, Monitor, Drucker, Kaffeemaschine, Lötstation) in den Zuständen Betrieb, Bereitschaft und ausgeschaltet am Gerätetaster. Die Werte kommen in ein Messprotokoll mit Gerät, Zustand und Leistung. Die Gruppen vergleichen Messwerte mit ihrer Schätzung aus dem Einstieg."
+            },
+            {
+              "phase": "Berechnung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Lernenden legen für ein Gerät eine realistische Nutzung fest (Stunden im Betrieb, Stunden in Bereitschaft pro Tag) und berechnen den Energiebedarf pro Jahr getrennt nach Betrieb und Bereitschaft. Mit einem Arbeitspreis, den die Lehrkraft als Beispielwert vorgibt, berechnen sie die Kosten. Schnelle Paare rechnen auf alle gleichartigen Geräte der Schule oder des Ausbildungsbetriebs hoch."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihr auffälligstes Ergebnis vor. Gemeinsam werden Maßnahmen gesammelt (schaltbare Steckdosenleiste, Abschaltung nach Arbeitsende, Beachtung der Bereitschaftsleistung beim Kauf) und eingeordnet, welche davon im Ausbildungsbetrieb umsetzbar sind. Ausblick: In LF 2 dienen die Messwerte als Grundlage für die Ermittlung des Energiebedarfs."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Berechnung",
+            "text": "Vor dem Rechnen beantwortet jedes Paar kurz: Ein Gerät nimmt 2 W auf. Wie viel Energie benötigt es in 10 Stunden?",
+            "dann": "Wenn 2 W oder 2 kWh genannt werden, die Unterscheidung von Leistung und Arbeit an der Tafel mit W = P · t und den Einheiten wiederholen, bevor die Jahresrechnung beginnt."
+          },
+          "ergebnis": "Messprotokoll je Gruppe und eine Jahresrechnung für ein Gerät, getrennt nach Betrieb und Bereitschaft.",
+          "material": {
+            "vorhanden": [
+              "Zwischenstecker-Energiemessgeräte (eines je Gruppe)",
+              "Geräte aus Werkstatt und Klassenzimmer",
+              "Tabellenbuch, Taschenrechner"
+            ],
+            "vorbereiten": [
+              "Messprotokoll mit Spalten Gerät, Zustand, Leistung in W",
+              "Arbeitspreis für elektrische Energie als Beispielwert (aktuellen Wert prüfen)",
+              "Ladegerät und Monitor für den Einstieg"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wenn das Gerät aus ist, nimmt es keine Leistung auf.",
+              "klaerung": "Viele Geräte bleiben nach dem Ausschalten mit Fernbedienung oder Taster im Bereitschaftsbetrieb und nehmen weiter Leistung auf. Erst die Trennung vom Netz (Netzschalter, schaltbare Steckdosenleiste) beendet die Aufnahme. Die Messung zeigt den Unterschied direkt."
+            },
+            {
+              "vorstellung": "Leistung und Energie sind dasselbe.",
+              "klaerung": "Die Leistung (W) beschreibt, wie viel Energie pro Zeit umgesetzt wird. Die elektrische Arbeit (Wh, kWh) ergibt sich erst aus Leistung mal Zeit. Eine kleine Leistung über viele Stunden kann deshalb mehr Energie benötigen als eine große Leistung über kurze Zeit."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Monitor im Klassenzimmer nimmt im Bereitschaftsbetrieb 0,5 W auf. Er bleibt an 190 Schultagen nach dem Unterricht 16 Stunden und an den übrigen 175 Tagen des Jahres 24 Stunden in Bereitschaft. Berechnen Sie den Energiebedarf im Bereitschaftsbetrieb pro Jahr für einen Monitor und für die 15 Monitore eines Stockwerks. Nennen Sie eine Maßnahme, die diesen Bedarf vermeidet.",
+            "erwartung": "Bereitschaftsstunden: 190 · 16 h + 175 · 24 h = 3040 h + 4200 h = 7240 h. Ein Monitor: 0,5 W · 7240 h = 3620 Wh ≈ 3,6 kWh pro Jahr. 15 Monitore: ≈ 54 kWh pro Jahr. Maßnahme zum Beispiel schaltbare Steckdosenleiste oder zentrale Abschaltung nach Unterrichtsende. Gute Antworten ordnen ein, dass der Wert je Gerät klein ist, sich aber über viele Geräte summiert."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden rechnen einen Messwert auf ein Jahr hoch und beurteilen, welche Bedeutung der Bereitschaftsbetrieb für den Energiebedarf hat. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 10,
+              "stufe": "thematisiert",
+              "lern": "Die Lernenden leiten aus ihren Messwerten eine Maßnahme für den eigenen Arbeitsplatz oder Ausbildungsbetrieb ab."
+            }
+          ]
         },
         {
           "titel": "Gefährdungen an einem Arbeitsplatz der Schulwerkstatt",
@@ -106,7 +193,10 @@
           "baut_auf": [],
           "sdg": [3, 8],
           "zu": ["Arbeitsschutz und Gefahren des elektrischen Stromes"],
-          "ziele": ["Gefahren des elektrischen Stromes benennen", "Sicherheitsregeln auf einen konkreten Arbeitsplatz anwenden"]
+          "ziele": [
+            "Gefahren des elektrischen Stromes benennen",
+            "Sicherheitsregeln auf einen konkreten Arbeitsplatz anwenden"
+          ]
         }
       ],
       "hinweis": "Der Plan nummeriert die Lernfelder der Jgst. 10 nicht. Die Nummern 1 bis 4 folgen der Reihenfolge in der Übersicht (LPR 10 S. 5) und schließen an die Nummerierung der Jgst. 11 bis 13 an."

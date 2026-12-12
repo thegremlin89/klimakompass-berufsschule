@@ -1,6 +1,7 @@
 // Musterprompt: Unterrichtsidee mit einem KI-Sprachmodell weiterentwickeln (Ablauf, Arbeitsblatt, Differenzierung).
 // Der Prompt wird aus den Daten der Idee zusammengesetzt. Angaben in eckigen Klammern ergänzt die Lehrkraft.
 import { esc, SDG, STUFE_INFO } from './hilfen.js';
+import { ausarbeitungText } from './impuls.js';
 
 
 // k: { beruf, jgst, fach, einheit (Lernfeld oder Modul mit Titel), stunden, kompetenz, bezuege, idee, vorher }
@@ -24,6 +25,12 @@ export function musterprompt(k) {
   z.push('UNTERRICHTSIDEE (Impuls, nicht Teil des Lehrplans)');
   z.push(`${i.titel}${i.dauer ? ` (Umfang etwa ${i.dauer})` : ''}`);
   z.push(i.beschreibung);
+  const aus = ausarbeitungText(i);
+  if (aus.length) {
+    z.push('');
+    z.push('AUSGEARBEITETER VORSCHLAG (aus „Nachhaltig unterrichten“)');
+    aus.forEach((x) => z.push(x));
+  }
   z.push('');
   z.push('MEINE KLASSE (bitte ergänzen)');
   z.push('- Verfügbare Zeit: [zum Beispiel 4 Unterrichtseinheiten zu je 45 Minuten]');
@@ -34,7 +41,8 @@ export function musterprompt(k) {
   z.push('');
   z.push('AUFGABE');
   z.push('Fehlen wichtige Angaben, stelle zuerst höchstens drei kurze Rückfragen. Erstelle danach:');
-  z.push(k.lernfeld
+  if (i.ablauf?.length) z.push('1. Eine Anpassung des ausgearbeiteten Ablaufs an meine Klasse und die verfügbare Zeit: Phasen, Zeiten, Methoden und Sozialformen. Begründe kurz, was du änderst.');
+  else z.push(k.lernfeld
     ? '1. Einen Ablaufvorschlag mit Phasen, Zeiten, Methoden und Sozialformen, handlungsorientiert nach dem Lernfeldkonzept (Informieren, Planen, Entscheiden, Durchführen, Kontrollieren, Bewerten), ausgehend von einer realistischen Situation aus dem Ausbildungsbetrieb.'
     : '1. Einen Ablaufvorschlag mit Phasen, Zeiten, Methoden und Sozialformen, handlungsorientiert und mit Bezug zur Lebens- und Arbeitswelt der Auszubildenden.');
   z.push('2. Ein Arbeitsblatt für die Auszubildenden als druckfertigen Text: Situationsbeschreibung, Aufgaben, Platz für Antworten. Dazu einen Lösungsvorschlag für die Lehrkraft.');

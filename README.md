@@ -13,6 +13,8 @@ Für Lehrkräfte an bayerischen Berufsschulen. Ein Projekt von Simon Dümig.
 - **Berufsauswahl** mit Suche und Filter nach Berufsfeld.
 - **Verlauf** pro Beruf: Jahrgangsstufen nebeneinander, darin die Lernfelder nach Unterrichtsfach. Farbe und Wort zeigen den stärksten BNE-Bezug (explizit, direkt, indirekt, kein Bezug, ausstehend). Dazu Einleitung, übergreifende Bezüge, Stundentafel (Teilzeit und Block) und die Bezüge, die für alle Berufe gelten.
 - **Lernfeld**: Kompetenz, alle Bezüge mit Fundstelle, Unterrichtsideen mit Verweisen auf frühere Lernfelder, SDGs.
+- **Stundenabläufe**: einzelne Unterrichtsideen ausgearbeitet mit Leitfrage, Zielen, Erfolgskriterien, Ablauf, Zwischencheck, Fehlvorstellung, Aufgabenidee und Gestaltungskompetenz nach de Haan (`assets/js/impuls.js`).
+- **Grundlagen** (`#/grundlagen`): Gestaltungskompetenz, guter Unterricht, Beutelsbacher Konsens, Sprechen ohne Angst, Fehlvorstellungen, Quellen.
 - **BNE im Lehrplan als PDF** pro Beruf (`berichte/`, erzeugt mit `node tools/bericht.cjs`).
 - **Musterprompt** zum Weiterentwickeln einer Unterrichtsidee mit einem KI-Sprachmodell, bei jeder Idee.
 - **Änderungen** (`data/aenderungen.json`) mit Version im Fuß der Seite.

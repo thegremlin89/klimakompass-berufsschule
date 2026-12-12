@@ -37,11 +37,7 @@
       "ausbildungsjahr": "1. Ausbildungsjahr",
       "hinweis": "Lernfelder 1 bis 4 im gemeinsamen Lehrplan für das Berufsfeld Elektrotechnik."
     },
-    {
-      "id": "11",
-      "name": "Jahrgangsstufe 11",
-      "ausbildungsjahr": "2. Ausbildungsjahr"
-    },
+    { "id": "11", "name": "Jahrgangsstufe 11", "ausbildungsjahr": "2. Ausbildungsjahr" },
     {
       "id": "12/13",
       "name": "Jahrgangsstufe 12/13",
@@ -197,7 +193,102 @@
           "baut_auf": [1],
           "sdg": [3, 8],
           "zu": ["Schutz gegen elektrischen Schlag, Arbeitsschutz und Unfallverhütung"],
-          "ziele": ["Schutzmaßnahmen prüfen und protokollieren", "Bedeutung der Prüfung für den Arbeitsschutz begründen"]
+          "leitfrage": "Woran lässt sich erkennen, dass eine elektrische Anlage sicher übergeben werden kann?",
+          "ziele": [
+            "Die Lernenden beschreiben den Ablauf der Prüfung nach DIN VDE 0100-600 (Besichtigen, Erproben, Messen) und begründen die Reihenfolge.",
+            "Die Lernenden prüfen die Schutzmaßnahmen einer Modell- oder Werkstattinstallation unter Aufsicht und dokumentieren die Ergebnisse in einem Prüfprotokoll.",
+            "Die Lernenden bewerten Messergebnisse mit Grenzwerten aus dem Tabellenbuch und entscheiden, ob die Anlage übergeben werden darf.",
+            "Die Lernenden begründen, welche Folgen eine unterlassene Prüfung für Beschäftigte und Betrieb haben kann."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Prüfschritte in der richtigen Reihenfolge nennen und begründen.",
+            "Ich kann ein Prüfprotokoll vollständig ausfüllen.",
+            "Ich kann einen Messwert mit dem Grenzwert vergleichen und daraus eine Entscheidung ableiten.",
+            "Ich kann erklären, warum eine Anlage mit unterbrochenem Schutzleiter nicht übergeben werden darf."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Fallbeispiel der Lehrkraft: Nach dem Umbau einer Werkstatt wird eine Steckdosenleiste an der Werkbank ohne Prüfung wieder in Betrieb genommen. Eine Mitarbeiterin erhält beim Berühren eines Gerätegehäuses einen elektrischen Schlag. Die Lernenden sammeln Vermutungen zur Ursache und zu Fragen, die eine Prüfung hätte beantworten müssen."
+            },
+            {
+              "phase": "Information",
+              "min": 25,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden erarbeiten mit Tabellenbuch und Informationsblatt die Prüfschritte nach DIN VDE 0100-600: Besichtigen, Erproben und Messen (Durchgängigkeit des Schutzleiters, Isolationswiderstand, Schleifenimpedanz beziehungsweise Abschaltbedingung, Fehlerstrom-Schutzeinrichtung mit Auslösestrom und Auslösezeit). Sie notieren zu jeder Messung den Grenzwert aus dem Tabellenbuch."
+            },
+            {
+              "phase": "Planung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen einen Prüfplan für die Modellinstallation: Reihenfolge der Messungen, Messgerät, Messpunkte, Grenzwert. Die Lehrkraft gibt den Prüfplan erst nach Kontrolle für die Durchführung frei."
+            },
+            {
+              "phase": "Durchführung",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen die Modellinstallation unter Aufsicht der Lehrkraft mit dem Installationsprüfgerät und tragen die Messwerte in das Prüfprotokoll ein. An einem Stromkreis hat die Lehrkraft vorab einen Fehler eingebaut (zum Beispiel unterbrochener Schutzleiter an einer Steckdose). Messungen an Netzspannung nur am Modell und nur nach Freigabe."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen ihre Messwerte mit den Grenzwerten, finden den eingebauten Fehler und formulieren eine Entscheidung: Übergabe ja oder nein, Mangel, Maßnahme, erneute Prüfung. Zwei Gruppen stellen ihr Protokoll vor."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Rückkehr zum Fallbeispiel: Die Lernenden ordnen zu, welcher Prüfschritt den Fehler entdeckt hätte. Sie erörtern Folgen für die verletzte Person, für die verantwortliche Elektrofachkraft und für den Betrieb (Ausfall, Haftung, Vertrauen). Abschluss mit der Frage, warum regelmäßige Prüfungen auch nach der Erstprüfung nötig sind (Hinweis auf DGUV Vorschrift 3 und DIN VDE 0105-100)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Die Lehrkraft kontrolliert jeden Prüfplan auf zwei Punkte: Stehen die Messungen am spannungsfreien Stromkreis (Durchgängigkeit des Schutzleiters, Isolationswiderstand) vor den Messungen unter Spannung? Ist jeder Messung ein Grenzwert zugeordnet?",
+            "dann": "Ist die Reihenfolge falsch, begründet das Paar mit dem Informationsblatt, warum ein unterbrochener Schutzleiter vor dem Zuschalten der Spannung erkannt werden muss, und überarbeitet den Plan."
+          },
+          "ergebnis": "Vollständiges Prüfprotokoll der Modellinstallation mit Entscheidung über die Übergabe.",
+          "material": {
+            "vorhanden": [
+              "Modell- oder Werkstattinstallation mit mehreren Stromkreisen und Fehlerstrom-Schutzeinrichtung",
+              "Installationsprüfgeräte nach DIN EN 61557",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Eingebauter Fehler an einem Stromkreis der Modellinstallation",
+              "Informationsblatt zu den Prüfschritten nach DIN VDE 0100-600",
+              "Prüfprotokoll als Vordruck",
+              "Fallbeispiel als kurzer Text"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wenn die Prüftaste des Fehlerstrom-Schutzschalters funktioniert, ist die Anlage sicher.",
+              "klaerung": "Die Prüftaste prüft nur die Mechanik der Schutzeinrichtung. Sie zeigt weder einen unterbrochenen Schutzleiter noch die Auslösezeit bei Fehlerstrom. Ohne Schutzleiter fließt bei einem Körperschluss zunächst kein Fehlerstrom, die Schutzeinrichtung löst erst aus, wenn der Strom über eine Person fließt."
+            },
+            {
+              "vorstellung": "Eine neu errichtete Anlage ist in Ordnung, weil alles neu ist.",
+              "klaerung": "Gerade bei der Errichtung entstehen Fehler wie vertauschte oder nicht angeschlossene Leiter und lose Klemmen. Deshalb schreibt die Norm die Erstprüfung vor der Inbetriebnahme vor."
+            }
+          ],
+          "aufgabe": {
+            "text": "Im Prüfprotokoll einer Werkstattinstallation ist für Steckdose 3 bei der Messung der Durchgängigkeit des Schutzleiters „Messbereich überschritten“ eingetragen. Alle anderen Werte liegen innerhalb der Grenzwerte, die Fehlerstrom-Schutzeinrichtung löst bei der Prüfung ordnungsgemäß aus. Entscheiden Sie, ob die Anlage übergeben werden darf, und begründen Sie Ihre Entscheidung. Nennen Sie die nötigen Maßnahmen.",
+            "erwartung": "Keine Übergabe. Der Schutzleiter an Steckdose 3 ist unterbrochen, ein Körperschluss eines dort angeschlossenen Geräts würde nicht abgeschaltet, das Gehäuse könnte Netzspannung führen. Dass die Fehlerstrom-Schutzeinrichtung auslöst, ersetzt den Schutzleiter nicht. Maßnahmen: Stromkreis freischalten und gegen Wiedereinschalten sichern, Fehler suchen und beheben, Messung wiederholen und protokollieren, erst dann übergeben."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen am Messwert eine Gefahr für Personen und entscheiden begründet über die Übergabe. Überprüfbar über Prüfprotokoll und Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen teilen Messen, Protokollieren und Kontrollieren auf und tragen die Entscheidung gemeinsam."
+            }
+          ]
         }
       ]
     },
@@ -327,7 +418,92 @@
           "dauer": "3 UE",
           "baut_auf": [5],
           "sdg": [7, 9, 13],
-          "zu": ["Antriebe ökologisch auswählen"]
+          "zu": ["Antriebe ökologisch auswählen"],
+          "leitfrage": "Welcher Motor ist über die Nutzungsdauer wirtschaftlicher und klimafreundlicher, der günstigere oder der effizientere?",
+          "ziele": [
+            "Die Lernenden ordnen Motoren nach den Effizienzklassen IE1 bis IE4 (IEC 60034-30-1) ein und kennen die Mindestanforderungen der EU-Ökodesign-Verordnung für Elektromotoren in Grundzügen.",
+            "Die Lernenden berechnen aus Wirkungsgrad, Bemessungsleistung und Betriebsstunden die aufgenommene Leistung, den Energiebedarf und die Energiekosten pro Jahr.",
+            "Die Lernenden vergleichen Anschaffungs- und Energiekosten über die Nutzungsdauer und berechnen die Amortisationszeit.",
+            "Die Lernenden formulieren eine begründete Empfehlung für einen Kunden, die Kosten und CO₂-Emissionen berücksichtigt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum ein Motor mit höherem Wirkungsgrad bei gleicher Abgabeleistung weniger Leistung aufnimmt.",
+            "Ich kann Energiekosten pro Jahr und die Amortisationszeit berechnen.",
+            "Ich kann begründen, ab welcher Betriebsdauer sich der effizientere Motor lohnt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Kundenanfrage als Lernsituation: Ein Betrieb ersetzt den Antrieb einer Pumpe (11 kW) und erhält zwei Angebote, einen günstigeren Motor und einen teureren mit höherem Wirkungsgrad. Die Lernenden geben eine spontane Empfehlung ab, die an der Tafel festgehalten wird."
+            },
+            {
+              "phase": "Information",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Mit Datenblättern und Informationsblatt erarbeiten die Lernenden die Effizienzklassen IE1 bis IE4, die Bedeutung des Wirkungsgrads und die Mindestanforderungen der EU-Ökodesign-Verordnung (Stand von der Lehrkraft zu prüfen)."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen für beide Motoren bei 4000 Betriebsstunden pro Jahr die aufgenommene Leistung P_auf = P_ab / η, den Energiebedarf, die Energiekosten pro Jahr und die Amortisationszeit des Mehrpreises. Dazu stellen sie die Gesamtkosten über zehn Jahre in einer Tabelle oder einem Diagramm dar."
+            },
+            {
+              "phase": "Vertiefung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen variieren die Betriebsstunden (500, 2000 und 6000 Stunden pro Jahr) und ermitteln, wie sich die Amortisationszeit ändert. Mit einem Emissionsfaktor für den Strommix, den die Lehrkraft aus einer aktuellen Veröffentlichung des Umweltbundesamts vorgibt, berechnen sie die vermiedenen CO₂-Emissionen über zehn Jahre. Vertiefung für schnelle Gruppen: Wann bringt eine Drehzahlregelung mit Frequenzumrichter mehr als ein effizienterer Motor?"
+            },
+            {
+              "phase": "Sicherung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare verfassen eine kurze Kundenempfehlung (Entscheidung, Kosten, Amortisation, CO₂, Bedingungen). Zwei Empfehlungen werden vorgestellt und mit der spontanen Empfehlung aus dem Einstieg verglichen. Abschluss: Unter welchen Bedingungen ist der günstigere Motor vertretbar, und welche Zielkonflikte bestehen zwischen Anschaffungsbudget und Betriebskosten?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Nach der ersten Rechnung kurze Abfrage: Welche Leistung ist größer, die aufgenommene oder die abgegebene? Um wie viel kW unterscheiden sich die beiden Motoren bei der aufgenommenen Leistung?",
+            "dann": "Wird mit der Bemessungsleistung als aufgenommener Leistung gerechnet, an der Tafel das Leistungsflussbild mit Verlusten skizzieren und P_auf = P_ab / η gemeinsam herleiten."
+          },
+          "ergebnis": "Kostenvergleich über zehn Jahre und eine schriftliche Kundenempfehlung.",
+          "material": {
+            "vorhanden": ["Tabellenbuch", "Taschenrechner oder Tabellenkalkulation"],
+            "vorbereiten": [
+              "Zwei Datenblätter oder Angebote mit Bemessungsleistung, Wirkungsgrad und Preis",
+              "Informationsblatt zu IE-Klassen und Ökodesign-Anforderungen (Stand prüfen)",
+              "Arbeitspreis für elektrische Energie als Beispielwert",
+              "Emissionsfaktor des Strommix aus einer aktuellen Veröffentlichung des Umweltbundesamts"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der günstigere Motor ist die wirtschaftlichere Wahl.",
+              "klaerung": "Bei langen Laufzeiten übersteigen die Energiekosten eines Jahres oft den Anschaffungspreis des Motors. Über die Nutzungsdauer entscheidet dann der Wirkungsgrad, nicht der Kaufpreis. Bei sehr kurzen Laufzeiten kann der günstigere Motor dagegen vertretbar sein."
+            },
+            {
+              "vorstellung": "Ein Motor mit höherem Wirkungsgrad gibt mehr Leistung ab.",
+              "klaerung": "Beide Motoren haben dieselbe Bemessungsleistung an der Welle. Der effizientere Motor wandelt weniger Energie in Wärme um und nimmt deshalb bei gleicher Abgabeleistung weniger Leistung aus dem Netz auf."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für eine Pumpe stehen zwei Motoren mit 11 kW Bemessungsleistung zur Auswahl: Motor A mit Wirkungsgrad 0,90 für 1.200 € und Motor B mit Wirkungsgrad 0,93 für 1.900 €. Die Pumpe läuft 4000 Stunden pro Jahr bei Bemessungsleistung, der Arbeitspreis beträgt 0,25 € je kWh (Beispielwert). Berechnen Sie für beide Motoren Energiebedarf und Energiekosten pro Jahr, die Amortisationszeit des Mehrpreises und den Vorteil von Motor B über zehn Jahre. Formulieren Sie eine Empfehlung.",
+            "erwartung": "A: P_auf = 11 kW / 0,90 ≈ 12,22 kW, ≈ 48.900 kWh, ≈ 12.220 € pro Jahr. B: P_auf = 11 kW / 0,93 ≈ 11,83 kW, ≈ 47.310 kWh, ≈ 11.830 € pro Jahr. Einsparung ≈ 1.580 kWh und ≈ 390 € pro Jahr. Amortisation: 700 € / 390 € pro Jahr ≈ 1,8 Jahre. Über zehn Jahre ≈ 3.900 € Einsparung, abzüglich Mehrpreis ≈ 3.200 €, dazu ≈ 15.800 kWh weniger Energiebedarf. Empfehlung: Motor B. Gute Antworten nennen die Annahmen (Volllast, gleichbleibender Preis) und die Betriebsdauer als entscheidende Bedingung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden berechnen die Kostenentwicklung über die Nutzungsdauer und beurteilen, wie Betriebsstunden und Wirkungsgrad die Entscheidung verändern. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Anschaffungsbudget, Betriebskosten und CO₂-Emissionen gegeneinander ab und benennen Bedingungen, unter denen eine andere Entscheidung vertretbar ist."
+            }
+          ]
         },
         {
           "titel": "Drosselung und Drehzahlsteuerung im Vergleich",
@@ -422,7 +598,10 @@
           "dauer": "2 UE",
           "baut_auf": [2],
           "sdg": [12],
-          "zu": ["Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit", "Umweltschutzbestimmungen"]
+          "zu": [
+            "Ökonomische, ökologische und sicherheitstechnische Bewertung der Arbeit",
+            "Umweltschutzbestimmungen"
+          ]
         }
       ],
       "hinweis": "Kurzer Einstieg (12 Std.) in Jgst. 11, Schwerpunkt in Jgst. 12/13. Weitere Unterrichtsideen stehen bei Teil 2."

@@ -6,6 +6,7 @@ import { berufAnsicht } from './ansicht-beruf.js';
 import { lernfeldAnsicht } from './ansicht-lernfeld.js';
 import { planungAnsicht } from './ansicht-planung.js';
 import { faqAnsicht } from './ansicht-faq.js';
+import { grundlagenAnsicht } from './ansicht-grundlagen.js';
 import { fachAnsicht, modulAnsicht } from './ansicht-fach.js';
 import { merklisteAnsicht } from './ansicht-merkliste.js';
 import { aenderungenAnsicht, versionText } from './ansicht-aenderungen.js';
@@ -30,6 +31,7 @@ function route() {
     return { ansicht: 'beruf', id: t[1] };
   }
   if (t[0] === 'faq') return { ansicht: 'faq' };
+  if (t[0] === 'grundlagen') return { ansicht: 'grundlagen', abschnitt: t[1] || null };
   if (t[0] === 'merkliste') return { ansicht: 'merkliste' };
   if (t[0] === 'aenderungen') return { ansicht: 'aenderungen' };
   if (t[0] === 'fach' && t[1]) return t[2] === 'modul' && t[3] ? { ansicht: 'modul', fach: t[1], modul: t[3] } : { ansicht: 'fach', fach: t[1] };
@@ -42,6 +44,7 @@ function nav(r) {
   const n = merkLesen().length;
   el.innerHTML = liste([
     ['#/', 'Alle Berufe', r.ansicht === 'start'],
+    ['#/grundlagen', 'Grundlagen', r.ansicht === 'grundlagen'],
     ['#/faq', 'FAQ', r.ansicht === 'faq'],
     ['#/merkliste', `<span aria-hidden="true">★</span> Merkliste${n ? ` <span class="merk-zahl">${n}</span>` : ''}`, r.ansicht === 'merkliste']
   ]);
@@ -87,6 +90,7 @@ async function render() {
     else if (r.ansicht === 'lf') await lernfeldAnsicht(main, r);
     else if (r.ansicht === 'planung') await planungAnsicht(main, r);
     else if (r.ansicht === 'faq') faqAnsicht(main);
+    else if (r.ansicht === 'grundlagen') grundlagenAnsicht(main);
     else if (r.ansicht === 'fach') await fachAnsicht(main, r);
     else if (r.ansicht === 'modul') await modulAnsicht(main, r);
     else if (r.ansicht === 'merkliste') await merklisteAnsicht(main);
@@ -115,10 +119,12 @@ async function render() {
   // Sprung zu einem Abschnitt der Startseite, zum Beispiel #/?abschnitt=alle-berufe.
   const abschnitt = r.ansicht === 'start' && r.q.get('abschnitt');
   if (abschnitt) main.querySelector(`#${CSS.escape(abschnitt)}`)?.scrollIntoView({ block: 'start' });
+  // Abschnitt der Grundlagen, zum Beispiel #/grundlagen/gestaltungskompetenz.
+  if (r.ansicht === 'grundlagen' && r.abschnitt) main.querySelector(`#gl-${CSS.escape(r.abschnitt)}`)?.scrollIntoView({ block: 'start' });
   const h1 = main.querySelector('h1');
-  const teil = { beruf: 'Verlauf', planung: 'Jahresplanung', faq: 'FAQ' }[r.ansicht];
+  const teil = { beruf: 'Verlauf', planung: 'Jahresplanung', faq: 'FAQ', grundlagen: 'Grundlagen' }[r.ansicht];
   const fachName = r.fach && main.querySelector('.druck-beruf')?.textContent;
-  document.title = h1 && r.ansicht !== 'start' ? [teil, r.ansicht === 'faq' ? '' : h1.textContent.trim(), fachName, 'Nachhaltig unterrichten'].filter(Boolean).join(' | ') : 'Nachhaltig unterrichten | BNE in den Lernfeldern der Berufsschule';
+  document.title = h1 && r.ansicht !== 'start' ? [teil, ['faq', 'grundlagen'].includes(r.ansicht) ? '' : h1.textContent.trim(), fachName, 'Nachhaltig unterrichten'].filter(Boolean).join(' | ') : 'Nachhaltig unterrichten | BNE in den Lernfeldern der Berufsschule';
 }
 
 window.addEventListener('hashchange', render);

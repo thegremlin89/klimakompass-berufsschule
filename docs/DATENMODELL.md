@@ -86,18 +86,31 @@ Optional:
 }
 ```
 
-Optional kann eine Idee ausgearbeitet werden. Die Felder erscheinen in der Ansicht und auf dem Druckblatt der Idee:
+Optional kann eine Idee als Stundenablauf ausgearbeitet werden (Vorbild: Unterrichtsimpulse im Klimakompass Gymnasium). Alle Felder sind optional. Sie erscheinen in der Ansicht, auf dem Druckblatt der Idee (dann bis zu zwei Seiten) und im Musterprompt. Darstellung und Bezeichnungen der Gestaltungskompetenz stehen in `assets/js/impuls.js`.
 
 ```json
 {
-  "ziele": ["Die Lernenden vergleichen ...", "..."],
+  "leitfrage": "Wie viel elektrische Energie nimmt ein Gerät auf, wenn es scheinbar ausgeschaltet ist?",
+  "ziele": ["Die Lernenden messen ...", "..."],
+  "erfolgskriterien": ["Ich kann ...", "..."],
   "ablauf": [
-    { "phase": "Einstieg", "dauer": "15 min", "text": "..." },
-    { "phase": "Erarbeitung", "dauer": "60 min", "text": "..." }
+    { "phase": "Einstieg", "min": 15, "sozialform": "Plenum", "text": "..." },
+    { "phase": "Messung", "min": 50, "sozialform": "Gruppenarbeit", "text": "..." }
   ],
-  "material": ["Arbeitsblatt Lastgang", "Messgerät ..."]
+  "zwischencheck": { "phase": "Messung", "text": "Frage an die Klasse ...", "dann": "Wenn unklar: ..." },
+  "ergebnis": "Messprotokoll und Hochrechnung je Gerät",
+  "material": { "vorhanden": ["..."], "vorbereiten": ["..."] },
+  "fehlvorstellungen": [{ "vorstellung": "Ausgeschaltet heißt ...", "klaerung": "..." }],
+  "aufgabe": { "text": "Aufgabe für Übung oder Leistungsnachweis", "erwartung": "Erwartungshorizont" },
+  "gestaltungskompetenz": [{ "nr": 2, "stufe": "ueberpruefbar", "lern": "Woran es sich in der Stunde zeigt" }]
 }
 ```
+
+- `ablauf[].min` in Minuten. Die ältere Form `"dauer": "15 min"` funktioniert weiter. Die Summe der Minuten soll zu `dauer` der Idee passen (1 UE = 45 Minuten, `pruefen.mjs` gibt sonst einen Hinweis). Die Idee ersetzt Unterricht im Rahmen des Zeitrichtwerts und kommt nicht hinzu.
+- `zwischencheck.phase` muss eine Phase aus `ablauf` sein. Der Check erscheint dort.
+- `material` darf auch eine einfache Liste sein.
+- `gestaltungskompetenz`: höchstens zwei Teilkompetenzen nach de Haan (`nr` 1 bis 12). `stufe` ist `thematisiert`, `gefoerdert` oder `ueberpruefbar` (angezeigt als „gefördert und überprüfbar“). Teilkompetenzen 5, 6, 7, 10 und 11 lassen sich kaum überprüfen, dafür höchstens `gefoerdert`.
+- Fachwissen über den Lehrplan hinaus ist in Ausarbeitungen erlaubt (Simon, 12.12.2026). Zahlen wie Preise oder Emissionsfaktoren nur als Beispielwerte, die die Lehrkraft aktuell prüft.
 
 Regeln:
 
