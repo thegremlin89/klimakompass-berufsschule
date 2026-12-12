@@ -86,7 +86,7 @@ Optional:
 }
 ```
 
-Optional kann eine Idee als Stundenablauf ausgearbeitet werden (Vorbild: Unterrichtsimpulse im Klimakompass Gymnasium). Alle Felder sind optional. Sie erscheinen in der Ansicht, auf dem Druckblatt der Idee (dann bis zu zwei Seiten) und im Musterprompt. Darstellung und Bezeichnungen der Gestaltungskompetenz stehen in `assets/js/impuls.js`.
+Optional kann eine Idee als Stundenablauf ausgearbeitet werden (Vorbild: Unterrichtsimpulse im Klimakompass Gymnasium). Alle Felder sind optional. Sie erscheinen in der Ansicht, auf dem Druckblatt der Idee (dann zwei bis drei Seiten) und im Musterprompt. Darstellung und Bezeichnungen der Gestaltungskompetenz stehen in `assets/js/impuls.js`.
 
 ```json
 {

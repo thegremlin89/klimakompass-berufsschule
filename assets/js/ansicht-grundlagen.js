@@ -44,24 +44,30 @@ const pdf = (i) => `<a class="klein" href="${esc(ideeDatei(i.titel))}" download>
 
 // Liste aller ausgearbeiteten Ideen (Berufe und allgemeinbildende Fächer) mit Link zur Fundstelle.
 async function ideenListe() {
-  const zeilen = [];
+  const gruppen = [];
   const gesehen = new Set();
   const vz = await verzeichnis();
   for (const e of vz.berufe.filter((x) => x.datei)) {
     const d = await beruf(e.id);
+    const zeilen = [];
     for (const lf of d?.beruf.lernfelder || [])
       for (const i of lf.ideen || [])
         // Ideen der gemeinsamen Jgst. 10 nur einmal (beim ersten Beruf des Berufsfelds).
-        if (ausgearbeitet(i) && !gesehen.has(i.titel) && gesehen.add(i.titel)) zeilen.push(`<li><a href="#/beruf/${esc(e.id)}/lf/${lf.nr}">${esc(i.titel)}</a> <span class="klein">${esc(d.beruf.name)}, Jgst. ${esc(lf.jgst)}, LF ${lf.nr}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span> ${pdf(i)}</li>`);
+        if (ausgearbeitet(i) && !gesehen.has(i.titel) && gesehen.add(i.titel)) zeilen.push(`<li><a href="#/beruf/${esc(e.id)}/lf/${lf.nr}">${esc(i.titel)}</a> <span class="klein">Jgst. ${esc(lf.jgst)}, LF ${lf.nr}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span> ${pdf(i)}</li>`);
+    if (zeilen.length) gruppen.push([d.beruf.name, zeilen]);
   }
   const g = await gemeinsam();
   for (const a of (g.allgemeinbildung || []).filter((x) => x.id && x.datei)) {
     const f = await fach(a.id);
+    const zeilen = [];
     for (const m of f?.module || [])
       for (const i of m.ideen || [])
-        if (ausgearbeitet(i)) zeilen.push(`<li><a href="#/fach/${esc(a.id)}/modul/${esc(m.nr)}">${esc(i.titel)}</a> <span class="klein">${esc(f.name)}, Modul ${esc(m.nr)}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span> ${pdf(i)}</li>`);
+        if (ausgearbeitet(i)) zeilen.push(`<li><a href="#/fach/${esc(a.id)}/modul/${esc(m.nr)}">${esc(i.titel)}</a> <span class="klein">Modul ${esc(m.nr)}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span> ${pdf(i)}</li>`);
+    if (zeilen.length) gruppen.push([f.name, zeilen]);
   }
-  return zeilen.length ? `<ul class="gl-ideen">${zeilen.join('')}</ul>` : '<p>Noch keine.</p>';
+  return gruppen.length
+    ? gruppen.map(([name, zeilen]) => `<h4>${esc(name)} <span class="klein">(${zeilen.length})</span></h4><ul class="gl-ideen">${zeilen.join('')}</ul>`).join('')
+    : '<p>Noch keine.</p>';
 }
 
 export async function grundlagenAnsicht(main) {
@@ -77,7 +83,7 @@ export async function grundlagenAnsicht(main) {
     <details class="kasten" id="gl-ideen">
       <summary><span class="sum-t">Ausgearbeitete Unterrichtsideen</span></summary>
       <div class="faq-a">
-      <p>Zu jedem Bezug im Lehrplan gibt es mindestens eine Unterrichtsidee. Einzelne Ideen sind zusätzlich als Stundenablauf ausgearbeitet und tragen das Etikett „mit Stundenablauf“. Sie enthalten Leitfrage, Lernziele, Erfolgskriterien in „Ich kann“-Form, einen Ablauf mit Zeiten und Sozialformen, einen Zwischencheck, Material, eine typische Fehlvorstellung, eine Aufgabenidee mit Erwartungshorizont und die geförderte Gestaltungskompetenz.</p>
+      <p>Zu jedem Bezug im Lehrplan gibt es mindestens eine Unterrichtsidee. Die Ideen sind als Stundenablauf ausgearbeitet und tragen das Etikett „mit Stundenablauf“. Sie enthalten Leitfrage, Lernziele, Erfolgskriterien in „Ich kann“-Form, einen Ablauf mit Zeiten und Sozialformen, einen Zwischencheck, Material, eine typische Fehlvorstellung, eine Aufgabenidee mit Erwartungshorizont und die geförderte Gestaltungskompetenz.</p>
       <p>Die Ausarbeitungen gehen über den Lehrplan hinaus und bringen Fachwissen ein. Sie sind Vorschläge, die an die eigene Klasse angepasst werden. Zahlen wie Preise oder Emissionsfaktoren sind Beispielwerte und vor dem Einsatz zu prüfen. Die Zeit ist Teil des Zeitrichtwerts des Lernfelds und kommt nicht hinzu.</p>
       <h3>Bisher ausgearbeitet</h3>
       <div id="gl-ideen-liste"><p class="klein">Wird geladen.</p></div>

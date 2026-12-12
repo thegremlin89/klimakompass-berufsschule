@@ -1,6 +1,6 @@
 # Nächste Ausbaustufe: ausgearbeitete Unterrichtsimpulse
 
-Festgehalten am 2026-12-12 nach dem Vergleich mit dem Klimakompass Gymnasium Bayern (Artefakt, Stand 12/2026, gleicher Stand wie `referenz/gymnasium/`). Simon hat die Fragen am 2026-12-12 beantwortet, der Pilot ist umgesetzt (siehe unten).
+Festgehalten am 2026-12-12 nach dem Vergleich mit dem Klimakompass Gymnasium Bayern (Artefakt, Stand 12/2026, gleicher Stand wie `referenz/gymnasium/`). Simon hat die Fragen am 2026-12-12 beantwortet, der Pilot ist umgesetzt, und seit dem 12.12.2026 sind alle Ideen ausgearbeitet (siehe unten).
 
 ## Ziel
 
@@ -57,10 +57,10 @@ Eher später: fächerverbindende Jahrgangsmodule, schulweite Projekttage, Invent
 ## Umgesetzt (Pilot)
 
 - Datenmodell: optionale Felder `leitfrage`, `erfolgskriterien`, `ablauf` mit `min` und `sozialform`, `zwischencheck`, `ergebnis`, `material` als `{vorhanden, vorbereiten}`, `fehlvorstellungen`, `aufgabe`, `gestaltungskompetenz` (siehe `docs/DATENMODELL.md`), geprüft in `tools/pruefen.mjs`.
-- Darstellung gemeinsam für Lernfelder und Module in `assets/js/impuls.js`, Etikett „mit Stundenablauf“, Druckblatt bis zu zwei Seiten, Musterprompt mit Ablauf.
+- Darstellung gemeinsam für Lernfelder und Module in `assets/js/impuls.js`, Etikett „mit Stundenablauf“, Druckblatt zwei bis drei Seiten, Musterprompt mit Ablauf.
 - Drei Ideen: Jgst. 10 LF 1 „Leistungsaufnahme von Geräten messen“ (ökologisch), LF 5 „Schutzmaßnahmen in einer Werkstattinstallation prüfen“ (sozial), LF 8 „Lebenszykluskosten eines Motors“ (ökonomisch und ökologisch).
 - Seite `#/grundlagen` (`assets/js/ansicht-grundlagen.js`).
 
 ## Nächste Schritte
 
-Rückmeldung von Simon zu den drei Pilotideen, danach weitere Ideen ausarbeiten (Reihenfolge mit Simon abstimmen). Ausblick aus dem Vergleich oben: Übersicht der Gestaltungskompetenz je Beruf, Begriffe kurz erklärt.
+Alle 57 Ideen (22 Elektroniker/-in für Betriebstechnik einschließlich Jgst. 10, 27 Politik und Gesellschaft, dazu die drei Pilotideen) sind ausgearbeitet, je mit PDF. Offen: Rückmeldung von Simon und Erprobung im Unterricht. Ausblick aus dem Vergleich oben: Übersicht der Gestaltungskompetenz je Beruf, Begriffe kurz erklärt.
