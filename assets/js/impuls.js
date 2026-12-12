@@ -176,3 +176,10 @@ export function sprungVerbinden(main) {
     })
   );
 }
+
+/* Zeitansatz einer Idee mit Umrechnung in Minuten ("3 UE (135 Minuten)"). */
+export function zeitansatz(dauer) {
+  if (!dauer) return '';
+  const m = String(dauer).match(/^(\d+)\s*(UE|Unterrichtsstunden?)\b/);
+  return m ? `${dauer} (${Number(m[1]) * 45} Minuten)` : dauer;
+}

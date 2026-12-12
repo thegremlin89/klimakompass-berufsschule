@@ -4,7 +4,7 @@ import { fach } from './daten.js';
 import { filterPanel, filterLeiste, filterVerbinden } from './filter.js';
 import { merkKnopf, merkSchluessel } from './merkliste.js';
 import { musterprompt, promptBox } from './prompt.js';
-import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden, pdfKnopf } from './impuls.js';
+import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezugKurz, ideeLehrplan, bezuegeListe, sprungVerbinden, pdfKnopf, zeitansatz } from './impuls.js';
 import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute, druckKopf } from './hilfen.js';
 
 const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
@@ -122,7 +122,7 @@ function ideeHtml(f, m, i, n) {
   const bzs = ideeBezuege(m, i);
   const akt = `<p class="idee-akt noprint">${merkKnopf(merkSchluessel('fach', f.id, m.nr, 0, i.titel))}<button type="button" class="knopf klein-k" data-druck="${n}">Diese Idee drucken</button>${pdfKnopf(i)}</p>`;
   return `<details class="idee${ideeAttr(i, bzs)} id="${esc(ideeId(m, n))}">
-    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span>${ausgearbeitet(i) ? '<span class="idee-tag2">mit Stundenablauf</span>' : ''}<span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span>${ideeBezugKurz(bzs)}<span class="idee-fuss">${i.dauer ? `<span class="idee-d">${esc(i.dauer)}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
+    <summary><span class="idee-kopf"><span class="idee-tag">Unterrichtsidee</span>${ausgearbeitet(i) ? '<span class="idee-tag2">mit Stundenablauf</span>' : ''}<span class="idee-hinw">Vorschlag, nicht Teil des Lehrplans</span></span><span class="idee-t">${esc(i.titel)}</span>${ideeBezugKurz(bzs)}<span class="idee-fuss">${i.dauer ? `<span class="idee-d">Zeitansatz: ${esc(zeitansatz(i.dauer))}</span>` : ''}<span class="idee-auf" aria-hidden="true"></span></span></summary>
     <div class="idee-body">
       ${ausgearbeitet(i) ? akt.replace('class="idee-akt', 'class="idee-akt idee-akt-oben') : ''}
       ${leitfrage(i)}
@@ -142,7 +142,7 @@ export function ideeBlatt(f, m, i) {
   const zugeordnet = m.bezuege.filter((x) => (i.zu || []).includes(x.thema));
   const bz = zugeordnet.length ? zugeordnet : m.bezuege;
   const vorher = (i.baut_auf || []).map((nr) => `<li><b>Modul ${esc(nr)}</b> ${esc(modulTitel(f, nr))}</li>`);
-  const meta = [`Jahrgangsstufe ${m.jgst}`, ART[m.art], `Zeitrichtwert ${m.stunden} Std.`, i.dauer ? `Umfang der Idee: ${i.dauer}` : ''].filter(Boolean);
+  const meta = [`Jahrgangsstufe ${m.jgst}`, ART[m.art], `Zeitrichtwert ${m.stunden} Std.`, i.dauer ? `Zeitansatz: ${zeitansatz(i.dauer)}` : ''].filter(Boolean);
   return `<article class="blatt${ausgearbeitet(i) ? ' lang' : ''}">
     ${druckKopf('Unterrichtsidee')}
     <header class="bl-kopf">
