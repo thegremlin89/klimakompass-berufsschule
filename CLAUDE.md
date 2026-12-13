@@ -1,6 +1,6 @@
 # Nachhaltig unterrichten (BNE in den Lernfeldern der Berufsschule)
 
-Arbeitsanweisungen für Claude Code in diesem Repository. Das Gesamtziel steht in `docs/ZIEL.md`, das Datenformat in `docs/DATENMODELL.md`.
+Arbeitsanweisungen für Claude Code in diesem Repository. Das Gesamtziel steht in `docs/ZIEL.md`, das Datenformat in `docs/DATENMODELL.md`. Der mögliche Auftrag des ISB (Klimabildung in den Lehrplänen aller Schularten, Zielsetzung vom 09.12.2026) und der Abgleich mit dem Portal stehen in `docs/AUFTRAG.md`.
 
 ## Worum es geht
 
