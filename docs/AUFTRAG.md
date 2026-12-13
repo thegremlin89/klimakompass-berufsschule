@@ -33,6 +33,8 @@ Unterschied im Zuschnitt: Die Zielsetzung spricht von **Klimabildung**, das Port
 
 ## Mögliche nächste Schritte (nicht beauftragt, nur Vorschläge)
 
+Punkte 2 und 3 sowie die fächerübergreifenden Verweise stehen als To-do in `docs/AUSBAU.md`. Der Prüfstatus kommt erst, wenn tatsächlich geprüft wird.
+
 1. Simon meldet sich bis 18.12.2026 beim ISB, gegebenenfalls als Hauptkoordinator für die Berufsschule, und stellt das Portal als Vorschlag für die Website vor.
 2. Prüfstatus im Datenmodell ergänzen (zum Beispiel `geprueft` mit Name und Datum), damit die Prüfung durch Lehrkräfte nachvollziehbar wird.
 3. Generationengerechtigkeit und Klimagerechtigkeit als Querschnittsperspektive prüfen (Feld oder Filter), nur nach Rücksprache mit Simon.

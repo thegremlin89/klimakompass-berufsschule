@@ -68,3 +68,12 @@ Alle 57 Ideen (22 Elektroniker/-in für Betriebstechnik einschließlich Jgst. 10
 ## Handabdruck (12.12.2026)
 
 Simon wünscht, dass die Lernenden Selbstwirksamkeit erfahren (Handabdruck statt nur Fußabdruck), ohne dass die Schule mit erhobenem Zeigefinger gegenüber den Betrieben auftritt. Umgesetzt: Abschnitt „Nachhaltigkeit, BNE und Handabdruck“ auf der Grundlagenseite, optionales Feld `wirkung` (Darstellung in `assets/js/impuls.js`, Prüfung in `tools/pruefen.mjs`), positiv formulierte Leitfragen und ein Schritt „Wirkung“ bei den Ideen, wo er Sinn ergibt.
+
+## To-do aus dem möglichen ISB-Auftrag (13.12.2026)
+
+Hintergrund in `docs/AUFTRAG.md`. Vorgemerkt, noch nicht begonnen:
+
+- [ ] **Generationengerechtigkeit und Klimagerechtigkeit** als Querschnittsperspektive ergänzen (die Zielsetzung nennt beide ausdrücklich). Form klären (eigenes Feld, Filter oder Hinweis in den Ideen), vorher mit Simon abstimmen.
+- [ ] **Fächerübergreifende Verweise** zwischen den allgemeinbildenden Fächern (zunächst Politik und Gesellschaft) und den Lernfeldern der Berufe ausbauen.
+
+Später, sobald Lehrkräfte die Inhalte tatsächlich prüfen: **Prüfstatus** je Bezug und Idee (wer, wann) im Datenmodell ergänzen und anzeigen.
