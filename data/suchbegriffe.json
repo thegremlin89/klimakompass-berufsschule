@@ -2,6 +2,30 @@
   "hinweis": "Verwandte Begriffe für die Suche auf der Startseite. Tippt jemand ein Wort aus \"wenn\" (bei Wörtern ab fünf Buchstaben auch ein Wort, das damit beginnt), sucht die Seite zusätzlich nach allen Begriffen aus \"auch\". Ein Begriff findet auch längere Wörter, die ihn enthalten. Ein * am Ende kennzeichnet einen Wortanfang (\"entsorg*\" findet Entsorgung und entsorgen) und wird bei der Anzeige als … dargestellt.",
   "gruppen": [
     {
+      "wenn": ["lebensmittelverschwendung", "foodwaste", "food waste", "essensreste", "speisereste", "reste"],
+      "auch": ["speisereste", "tellerrücklauf", "putzverlust", "warenverderb", "abschnitte", "verwert*", "büffetreste", "vom vortag"]
+    },
+    {
+      "wenn": ["vegetarisch", "vegan", "pflanzlich", "fleischlos"],
+      "auch": ["vegetarisch", "vegan", "pflanzlich*", "hülsenfrüchte", "proteinquelle*"]
+    },
+    {
+      "wenn": ["tierwohl", "massentierhaltung", "haltung", "fleisch"],
+      "auch": ["haltungsform", "tierwohl", "fleisch", "ganztierverwertung", "wild"]
+    },
+    {
+      "wenn": ["regional", "saisonal", "saison", "region"],
+      "auch": ["regional*", "saison*", "saisonkalender", "teichwirtschaft"]
+    },
+    {
+      "wenn": ["fisch", "meer", "überfischung"],
+      "auch": ["fisch", "meeresfrüchte", "fangmethode", "aquakultur", "bestand"]
+    },
+    {
+      "wenn": ["allergie", "allergen", "unverträglichkeit"],
+      "auch": ["allergen*", "allergie*", "unverträglichkeit*", "zöliakie", "ernährungsform*"]
+    },
+    {
       "wenn": ["computer", "pc", "rechner", "laptop", "edv", "it", "informatik"],
       "auch": ["computer", "software", "digital", "informationstechn*", "kommunikationstechn*", "datenverarbeitung", "it-system", "tabellenkalkulation", "internet", "tablet"]
     },

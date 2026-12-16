@@ -362,7 +362,7 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .abschnitt > h2, .abschnitt > h3 { margin-top: 0; }
 .meta { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px 18px; margin: 14px 0 10px; padding: 14px 16px; background: var(--soft); border-radius: 10px; }
 .meta dt { font-size: 13px; color: var(--mute); }
-.meta dd { margin: 0; color: var(--ink); }
+.meta dd { margin: 0; color: var(--ink); hyphens: auto; overflow-wrap: break-word; }
 .hinweis-aus { background: var(--au); padding: 10px 14px; border-radius: 10px; }
 .kompetenz { font-size: 18px; }
 .ideen { display: grid; gap: 24px; }

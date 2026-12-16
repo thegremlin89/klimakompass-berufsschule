@@ -15,5 +15,6 @@ Dateiname: `<beruf-id>_<art>-<land>-<jahr>.pdf`, für gemeinsame Pläne eines Be
 | `einzelhandel_lpr-bayern-2017` | Gemeinsame Lehrplanrichtlinien Kaufmann/Kauffrau im Einzelhandel und Verkäufer/-in, Jgst. 10 bis 12, Juli 2017. Ab PDF-Seite 31 der Text der Ausbildungsordnung (im Textauszug enthalten). | ISB / StMUK |
 | `kaufmann-gross-aussenhandelsmanagement_lpr-bayern-2020` | Lehrplanrichtlinien Kaufmann/Kauffrau für Groß- und Außenhandelsmanagement, Jgst. 10 bis 12, Mai 2020. | ISB / StMUK |
 | `kaufmann-gesundheitswesen_lpr-bayern-2001` | Lehrplanrichtlinien Kaufmann/Kauffrau im Gesundheitswesen, Jgst. 10 bis 12, August 2001. | ISB / StMUK |
+| `kueche_lpr-bayern-2022` | Gemeinsame Lehrplanrichtlinien Fachkraft Küche, Koch und Köchin, Jgst. 10 bis 12, August 2022 (verbindlich ab Schuljahr 2022/23). Die Ausbildungsordnung vom 14.03.2022 ist nur genannt, nicht beigefügt. Seitenangaben in den Daten sind die gedruckten Seitenzahlen (PDF-Seite minus 3). | ISB / StMUK |
 
 Es handelt sich um amtliche, frei veröffentlichte Lehrpläne. Neue Pläne einfach hier ablegen und Claude Code bitten, sie einzuarbeiten.

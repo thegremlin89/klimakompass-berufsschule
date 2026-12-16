@@ -1,0 +1,2806 @@
+{
+  "id": "fachkraft-kueche",
+  "name": "Fachkraft Küche",
+  "berufsfeld": "gastgewerbe",
+  "dauer_monate": 24,
+  "stand": "2026-12-16",
+  "quellen": [
+    {
+      "art": "Lehrplanrichtlinien Bayern",
+      "titel": "Lehrplanrichtlinien für die Berufsschule, Fachklassen Fachkraft Küche, Koch und Köchin, Jahrgangsstufen 10 bis 12",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2022-08",
+      "gueltig_ab": "Schuljahr 2022/23 (Verfügung vom 29.08.2022)",
+      "url": "https://www.isb.bayern.de",
+      "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für die Ausbildungsberufe Fachkraft Küche sowie Koch und Köchin",
+      "stand": "Beschluss vom 17.12.2021 (in der LPR genannt, nicht beigefügt)",
+      "url": "",
+      "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung zur Fachkraft Küche sowie zum Koch und zur Köchin",
+      "stand": "vom 14.03.2022, BGBl. I 2022 S. 398 (in der LPR genannt, nicht beigefügt)",
+      "url": "",
+      "kuerzel": "AO"
+    }
+  ],
+  "standardberufsbildposition_nachhaltigkeit": true,
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "ausbildungsjahr": "1. Ausbildungsjahr",
+      "hinweis": "LF 1 bis 5 werden berufsübergreifend mit weiteren Berufen des Gastgewerbes gemeinsam beschult (LPR S. 11)."
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "ausbildungsjahr": "2. Ausbildungsjahr",
+      "hinweis": "Abschluss nach zwei Jahren. Die Ausbildung kann um ein Jahr ergänzt und als Koch oder Köchin abgeschlossen werden (LPR S. 11)."
+    }
+  ],
+  "faecher": [
+    {
+      "id": "bo",
+      "name": "Betriebsorganisation"
+    },
+    {
+      "id": "ke",
+      "name": "Küche und Ernährung"
+    },
+    {
+      "id": "rs",
+      "name": "Restaurant und Service"
+    },
+    {
+      "id": "ve",
+      "name": "Vegetarische Ernährung"
+    },
+    {
+      "id": "pa",
+      "name": "Patisserie"
+    },
+    {
+      "id": "vo",
+      "name": "Veranstaltungsorganisation"
+    }
+  ],
+  "stundentafel": {
+    "fundstelle": "LPR S. 4 und 5",
+    "teilzeit": {
+      "beschreibung": "Einzeltagesunterricht, Wochenstunden (Jgst. 10: 1,5 Tage, Jgst. 11: 1 Tag). Englisch nach dem Lehrplan „Englisch für Berufe des Gastgewerbes“.",
+      "spalten": [
+        "10",
+        "11"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Betriebsorganisation",
+          "werte": [
+            2,
+            0
+          ]
+        },
+        {
+          "fach": "Küche und Ernährung",
+          "werte": [
+            3.5,
+            3
+          ]
+        },
+        {
+          "fach": "Restaurant und Service",
+          "werte": [
+            3.5,
+            0
+          ]
+        },
+        {
+          "fach": "Vegetarische Ernährung",
+          "werte": [
+            0,
+            1
+          ]
+        },
+        {
+          "fach": "Patisserie",
+          "werte": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "block": {
+      "beschreibung": "Blockunterricht, Wochenstunden (Jgst. 10: 13 Blockwochen, Jgst. 11: 10 Blockwochen). Englisch nach dem Lehrplan „Englisch für Berufe des Gastgewerbes“.",
+      "spalten": [
+        "10",
+        "11"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Sport",
+          "werte": [
+            2,
+            2
+          ]
+        },
+        {
+          "fach": "Englisch",
+          "werte": [
+            3,
+            2
+          ]
+        },
+        {
+          "fach": "Betriebsorganisation",
+          "werte": [
+            7,
+            0
+          ]
+        },
+        {
+          "fach": "Küche und Ernährung",
+          "werte": [
+            9,
+            12
+          ]
+        },
+        {
+          "fach": "Restaurant und Service",
+          "werte": [
+            9,
+            0
+          ]
+        },
+        {
+          "fach": "Vegetarische Ernährung",
+          "werte": [
+            0,
+            8
+          ]
+        },
+        {
+          "fach": "Patisserie",
+          "werte": [
+            0,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  "einleitung": "Fachkräfte Küche bereiten einfache Speisen und Gerichte zu, wählen Lebensmittel aus, beschaffen und lagern Waren und arbeiten im Service mit. Sie entscheiden täglich über Herkunft und Menge von Lebensmitteln, über Abfälle und über den Einsatz von Energie und Wasser. Die Lehrplanrichtlinien nennen Nachhaltigkeit als übergeordnete Kompetenz in allen Arbeitsprozessen und wörtlich in fast jedem Lernfeld, etwa bei der Lebensmittelauswahl (LF 3), beim nachhaltigen Wirtschaften in der Beschaffung (LF 2) und bei Fleisch, Fisch und pflanzlichen Rohstoffen (LF 7 bis 9). Soziale Themen sind die persönliche Gesundheit (LF 1) und die Gästeinformation zu Allergien (LF 5). Nach der Ausbildung ist eine Fortsetzung als Koch oder Köchin möglich.",
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Nachhaltigkeit im Berufsbild",
+      "text": "Bei ihren Tätigkeiten berücksichtigen sie Nachhaltigkeit, kulturelle Vielfalt, Hygienestandards, das Lebensmittelrecht sowie den Arbeits- und Gesundheitsschutz.",
+      "zitat": true,
+      "fundstelle": "LPR S. 10, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Nachhaltigkeit in allen Arbeitsprozessen",
+      "text": "Folgende übergeordnete Kompetenzen sind integrativ in den Lernfeldern unter Beachtung der einschlägigen Bestimmungen zu fördern: Nachhaltigkeit in allen Arbeitsprozessen berücksichtigen",
+      "zitat": true,
+      "fundstelle": "LPR S. 11, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Arbeitssicherheit, Gesundheits- und Umweltschutz in allen Lernfeldern",
+      "text": "Die Förderung und Anwendung von Kompetenzen in den Bereichen Arbeitssicherheit, Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder.",
+      "zitat": true,
+      "fundstelle": "LPR S. 11, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        8,
+        12
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Hygiene, Unfall- und Gesundheitsschutz und Ergonomie",
+      "text": "Übergeordnete Kompetenzen in allen Lernfeldern sind unter anderem: Maßnahmen der Hygiene sowie des Unfall- und Gesundheitsschutzes umsetzen, ergonomische Überlegungen berücksichtigen, im Team arbeiten sowie wertschätzend kommunizieren und reflektieren.",
+      "zitat": false,
+      "fundstelle": "LPR S. 11, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        8
+      ]
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 1,
+      "titel": "Die eigene Rolle im Betrieb mitgestalten sowie Beruf und Betrieb repräsentieren",
+      "jgst": "10",
+      "fach": "bo",
+      "stunden": 46,
+      "fpl": null,
+      "fundstelle": "LPR S. 12",
+      "kompetenz": "Berufsbilder, Leitbild und Organisation des Ausbildungsbetriebs analysieren, die Rolle als Gastgeberin oder Gastgeber und im Team erfassen, Wege der Weiterentwicklung und berufliche Herausforderungen ermitteln, Qualitätsmanagement und Nachhaltigkeitsmaßnahmen überblicken und den Betrieb präsentieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Betriebliche Nachhaltigkeitsmaßnahmen",
+          "text": "Die Schülerinnen und Schüler verschaffen sich einen Überblick über das betriebliche Qualitätsmanagement (Arbeitssicherheit, Personal-, Betriebs- und Produkthygiene) und betriebliche Nachhaltigkeitsmaßnahmen (sozial, ökologisch, ökonomisch).",
+          "zitat": true,
+          "fundstelle": "LPR S. 12, Zielformulierung",
+          "sdg": [
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Persönliche Gesundheit und berufliche Weiterentwicklung",
+          "text": "Die Schülerinnen und Schüler ermitteln Möglichkeiten und Chancen der persönlichen und beruflichen Weiterentwicklung (Aufstiegschancen, Fort- und Weiterbildung) sowie die beruflichen Herausforderungen (persönliche Gesundheit).",
+          "zitat": false,
+          "fundstelle": "LPR S. 12, Zielformulierung",
+          "sdg": [
+            3,
+            4,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Betriebliche Nachhaltigkeitsmaßnahmen in der Betriebspräsentation",
+          "beschreibung": "Die Lernenden erkunden die sozialen, ökologischen und ökonomischen Nachhaltigkeitsmaßnahmen ihres Ausbildungsbetriebs und nehmen sie als eigenen Teil in die Präsentation des Betriebs auf. Die Klasse vergleicht Betriebe unterschiedlicher Art (Hotelrestaurant, Gemeinschaftsverpflegung, Systemgastronomie, Ausflugsgaststätte) und sammelt Maßnahmen, die sich übertragen lassen.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Betriebliche Nachhaltigkeitsmaßnahmen"
+          ],
+          "leitfrage": "Welche Nachhaltigkeitsmaßnahmen gibt es in den Ausbildungsbetrieben der Klasse, und welche davon könnten auch andere Betriebe übernehmen?",
+          "ziele": [
+            "Die Lernenden ordnen betriebliche Maßnahmen den drei Dimensionen der Nachhaltigkeit zu.",
+            "Die Lernenden beschaffen Informationen über ihren Betrieb und prüfen deren Quellen.",
+            "Die Lernenden präsentieren Maßnahmen sachlich und vergleichen Betriebe ohne Wertung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann je eine soziale, ökologische und ökonomische Maßnahme meines Betriebs nennen.",
+            "Ich kann sagen, woher meine Informationen stammen.",
+            "Ich kann eine Maßnahme aus einem anderen Betrieb nennen, die auch bei uns denkbar wäre."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt drei kurze Beispiele aus der Gastronomie: eine Küche, die Gemüseabschnitte für Fonds nutzt, einen Betrieb mit festen Dienstplänen zwei Wochen im Voraus, ein Restaurant, das Speisereste wiegt. Frage: Welche Dimension der Nachhaltigkeit steckt jeweils dahinter?"
+            },
+            {
+              "phase": "Erkundung",
+              "min": 40,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden erstellen mit einem Leitfaden eine Übersicht der Maßnahmen ihres Betriebs: Einkauf (regional, saisonal, Mehrweg), Energie und Wasser, Abfall, Arbeitszeit und Weiterbildung, Wirtschaftlichkeit. Grundlage sind Internetauftritt, Aushänge und vorbereitete Fragen an Ausbildende. Was unbekannt ist, bleibt offen und wird als Frage notiert."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "In Gruppen mit Betrieben unterschiedlicher Art stellen die Lernenden ihre Übersicht vor und ordnen alle Maßnahmen in eine Tabelle nach Dimensionen. Sie markieren Maßnahmen, die sich auf andere Betriebsarten übertragen lassen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 35,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen je zwei übertragbare Maßnahmen vor. Die Klasse vereinbart, dass jede Betriebspräsentation in LF 1 einen kurzen Teil zur Nachhaltigkeit enthält. Hinweis der Lehrkraft: Betriebe haben unterschiedliche Möglichkeiten, der Vergleich dient dem Lernen, nicht der Bewertung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Jede Gruppe nennt eine soziale Maßnahme aus ihrer Tabelle.",
+            "dann": "Fehlen soziale Maßnahmen, gemeinsam an Dienstplanung, Einarbeitung, Verpflegung der Beschäftigten oder Weiterbildung denken."
+          },
+          "ergebnis": "Übersicht der Maßnahmen je Betrieb, Tabelle nach Dimensionen und ein Abschnitt zur Nachhaltigkeit für die Betriebspräsentation.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang",
+              "Präsentationssoftware"
+            ],
+            "vorbereiten": [
+              "Leitfaden zur Erkundung",
+              "Fragen für das Gespräch im Betrieb",
+              "Drei Beispiele für den Einstieg"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Nachhaltigkeit in der Küche heißt nur Bio-Lebensmittel.",
+              "klaerung": "Dazu gehören auch der Umgang mit Lebensmittelresten, Energie und Wasser, faire Arbeitsbedingungen, Gesundheitsschutz und ein dauerhaft wirtschaftlicher Betrieb."
+            },
+            {
+              "vorstellung": "Nachhaltigkeit ist für einen Betrieb nur ein Kostenfaktor.",
+              "klaerung": "Viele Maßnahmen senken Kosten, etwa weniger Abfall, sparsamer Einsatz von Energie und geringere Fluktuation durch gute Arbeitsbedingungen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie für einen Gastronomiebetrieb je eine Nachhaltigkeitsmaßnahme in der sozialen, ökologischen und ökonomischen Dimension und begründen Sie, wem sie nützt.",
+            "erwartung": "Zum Beispiel sozial: verlässliche Dienstpläne, die zwei Wochen im Voraus feststehen (Beschäftigte können planen, weniger Krankheitstage). Ökologisch: Gemüseabschnitte für Fonds verwenden (weniger Abfall). Ökonomisch: Bestellmengen nach Reservierungen planen (weniger Warenverlust, geringere Kosten). Gute Antworten nennen auch, wie die Maßnahmen zusammenhängen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beschaffen Informationen über ihren Betrieb und ordnen sie den Dimensionen zu. Überprüfbar über Übersicht und Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen tragen Maßnahmen zusammen und suchen gemeinsam nach übertragbaren Lösungen."
+            }
+          ]
+        },
+        {
+          "titel": "Belastungen und Gesundheitsschutz im Gastgewerbe",
+          "beschreibung": "Die Klasse sammelt typische Belastungen im Gastgewerbe (lange Stehzeiten, Hitze, Zeitdruck, Arbeitszeiten am Abend und am Wochenende, Heben und Tragen) und ordnet ihnen Schutzmaßnahmen und Ansprechpersonen zu. Sie verbindet das mit Wegen der Fort- und Weiterbildung und erstellt eine persönliche Übersicht für die Ausbildungszeit.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            4,
+            8
+          ],
+          "zu": [
+            "Persönliche Gesundheit und berufliche Weiterentwicklung"
+          ],
+          "leitfrage": "Wie gestalten die Lernenden ihren Arbeitsalltag in der Küche so, dass sie gesund bleiben und sich beruflich weiterentwickeln können?",
+          "ziele": [
+            "Die Lernenden beschreiben Belastungen im Gastgewerbe und ihre Folgen für die Gesundheit.",
+            "Die Lernenden ordnen Belastungen Schutzmaßnahmen und Regelungen zu (Arbeitszeit, Pausen, Jugendarbeitsschutz).",
+            "Die Lernenden nennen Wege der Fort- und Weiterbildung nach der Ausbildung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Belastungen in der Küche und passende Schutzmaßnahmen nennen.",
+            "Ich kann sagen, an wen ich mich bei gesundheitlichen Problemen im Betrieb wenden kann.",
+            "Ich kann zwei Wege der Weiterbildung im Gastgewerbe beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden markieren auf einem Körperumriss, wo sie nach einem langen Arbeitstag Beschwerden spüren. Die Klasse betrachtet das Gesamtbild."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten mit Informationsblättern je einen Bereich: Stehen und Heben (Schuhe, Matten, Hebetechnik), Hitze und Flüssigkeit, Zeitdruck und Stress, Arbeitszeit, Pausen und Jugendarbeitsschutz, Weiterbildung (Küchenmeisterin, Fachrichtungen, Wechsel ins Ausland). Sie notieren je drei Schutzmaßnahmen oder Möglichkeiten."
+            },
+            {
+              "phase": "Austausch",
+              "min": 30,
+              "sozialform": "Gruppenpuzzle",
+              "text": "In gemischten Gruppen stellen die Lernenden ihre Ergebnisse vor. Jede Person erstellt daraus eine persönliche Übersicht: Was tue ich selbst, was regelt der Betrieb, wen spreche ich an?"
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält fest, welche Ansprechpersonen es gibt (Ausbildende, Betriebsrat oder Jugend- und Auszubildendenvertretung, Betriebsärztin, Kammer, Berufsschule). Hinweis: Persönliche Erfahrungen werden nur freiwillig geteilt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Austausch",
+            "text": "Welche Schutzmaßnahme kann jede Person ab morgen selbst umsetzen?",
+            "dann": "Werden nur Maßnahmen des Betriebs genannt, gemeinsam nach eigenen Möglichkeiten suchen, etwa Trinken, Schuhe, Pausen einfordern."
+          },
+          "ergebnis": "Persönliche Übersicht zu Gesundheitsschutz und Weiterbildung.",
+          "material": {
+            "vorhanden": [
+              "Jugendarbeitsschutzgesetz und Arbeitszeitgesetz (Auszüge)"
+            ],
+            "vorbereiten": [
+              "Körperumriss als Plakat",
+              "Informationsblätter zu den fünf Bereichen",
+              "Übersicht der Fort- und Weiterbildungen im Gastgewerbe"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Belastungen gehören in der Küche einfach dazu.",
+              "klaerung": "Viele Belastungen lassen sich durch Arbeitsorganisation, Hilfsmittel und Pausen verringern. Arbeitszeit- und Jugendarbeitsschutzgesetz setzen verbindliche Grenzen."
+            },
+            {
+              "vorstellung": "Wer nach der Ausbildung nicht aufsteigt, hat keine Perspektive.",
+              "klaerung": "Das Gastgewerbe bietet viele Wege, auch Spezialisierungen, Wechsel in Gemeinschaftsverpflegung oder Ausland, Weiterbildung und Selbstständigkeit."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine 17-jährige Auszubildende arbeitet am Samstag von 10 bis 22 Uhr mit einer Pause von 30 Minuten. Beurteilen Sie den Plan nach dem Jugendarbeitsschutzgesetz und nennen Sie zwei Maßnahmen, die die körperliche Belastung in der Schicht verringern.",
+            "erwartung": "Jugendliche dürfen höchstens acht Stunden täglich arbeiten, bei mehr als sechs Stunden stehen ihnen 60 Minuten Pause zu, im Gastgewerbe ist Arbeit bis 22 Uhr zulässig. Die Schicht ist zu lang und die Pause zu kurz (Regelungen im aktuellen Gesetz prüfen). Maßnahmen: geeignete Schuhe und Bodenmatten, regelmäßig trinken, Hebehilfen und Rollwagen nutzen, Tätigkeiten wechseln."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen gesundheitliche Risiken und ordnen Schutzmaßnahmen zu. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen ihre berufliche Entwicklung über die Ausbildung hinaus."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 2,
+      "titel": "Waren bestellen, annehmen, lagern und pflegen",
+      "jgst": "10",
+      "fach": "bo",
+      "stunden": 45,
+      "fpl": null,
+      "fundstelle": "LPR S. 13",
+      "kompetenz": "Betriebliche Abläufe bei Bestellung, Annahme, Lagerung und Pflege von Waren analysieren, Bezugsquellen und Lagerarten erkunden, Warenbedarf und Bestellmengen ermitteln, Waren kontrollieren und einlagern, Leergut dokumentieren, Schädlingsbefall erkennen und den Prozess nach sozialen, ökonomischen und ökologischen Aspekten optimieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Warenbedarf und nachhaltiges Wirtschaften",
+          "text": "Dafür ermitteln sie den Warenbedarf und beachten Aspekte des nachhaltigen Wirtschaftens.",
+          "zitat": true,
+          "fundstelle": "LPR S. 13, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Warenverderb und Lagerhygiene",
+          "text": "Die Schülerinnen und Schüler erfassen den Zusammenhang zwischen Wareneigenschaften und Hygiene bei der Lagerung von Waren sowie Warenverderb und Beschaffungszeitpunkt. Sie erkennen Schädlingsbefall und leiten Maßnahmen ein.",
+          "zitat": false,
+          "fundstelle": "LPR S. 13, Zielformulierung",
+          "sdg": [
+            3,
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Optimierung nach sozialen, ökonomischen und ökologischen Aspekten",
+          "text": "Die Schülerinnen und Schüler reflektieren den Prozess und zeigen Möglichkeiten der Optimierung in Hinblick auf soziale, ökonomische und ökologische Aspekte sowie Zielkonflikte auf.",
+          "zitat": true,
+          "fundstelle": "LPR S. 13, Zielformulierung",
+          "sdg": [
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Leergut und Transportgut",
+          "text": "Sie dokumentieren Leergut- und Transportgutannahme sowie -rückgabe.",
+          "zitat": true,
+          "fundstelle": "LPR S. 13, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Bestellmenge und Lagerung zur Vermeidung von Warenverderb",
+          "beschreibung": "Die Klasse ermittelt für eine Woche mit Beispielreservierungen den Warenbedarf einer Küche, legt Melde-, Mindest- und Höchstbestand für leicht verderbliche Waren fest und plant die Lagerung nach Temperaturzonen und dem Prinzip „first in, first out“. Sie berechnet, was eine zu große Bestellung an Warenverlust und Kosten verursacht.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            12
+          ],
+          "zu": [
+            "Warenbedarf und nachhaltiges Wirtschaften",
+            "Warenverderb und Lagerhygiene"
+          ],
+          "leitfrage": "Wie plant die Klasse Bestellung und Lagerung so, dass keine Ware verdirbt und trotzdem alles da ist, was die Gäste bestellen?",
+          "ziele": [
+            "Die Lernenden ermitteln den Warenbedarf aus Gästezahlen und Rezepturen.",
+            "Die Lernenden berechnen Melde-, Mindest- und Höchstbestand.",
+            "Die Lernenden ordnen Waren Lagerarten und Temperaturen zu und begründen das Prinzip „first in, first out“."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Meldebestand berechnen.",
+            "Ich kann für fünf Waren die richtige Lagerung angeben.",
+            "Ich kann erklären, wie Bestellmenge und Warenverderb zusammenhängen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Foto aus einem Kühlhaus: Eine Kiste Salat ist welk, daneben steht eine frische Lieferung. Frage: Wie konnte das passieren, und was hat es gekostet?"
+            },
+            {
+              "phase": "Bedarf",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ermitteln aus einer Reservierungsliste und drei Rezepturen den Wochenbedarf an fünf leicht verderblichen Waren und berechnen mit Tagesverbrauch und Lieferzeit Melde-, Mindest- und Höchstbestand."
+            },
+            {
+              "phase": "Lagerplan",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen einen Lagerplan: Lagerart und Temperatur, Kennzeichnung mit Datum, Einräumen nach „first in, first out“, Kontrolle auf Schädlingsbefall. Sie berechnen außerdem, wie viel Ware bei einer doppelt so großen Bestellung verdirbt und welchen Wareneinsatz das kostet (Beispielwerte)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 40,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Pläne vor. Die Klasse sammelt Ursachen von Warenverderb (Bestellmenge, Lagerung, fehlende Kontrolle) und Maßnahmen. Wer möchte, berichtet von Regeln im eigenen Betrieb, etwa Etiketten mit Anbruchdatum."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Bedarf",
+            "text": "Wie hoch ist der Meldebestand für Salat bei jedem Paar?",
+            "dann": "Bei Abweichungen gemeinsam die Formel Tagesverbrauch mal Lieferzeit plus Mindestbestand wiederholen."
+          },
+          "ergebnis": "Bedarfsrechnung, Bestandsgrößen und Lagerplan für fünf Waren.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Reservierungsliste und drei Rezepturen",
+              "Beispielwerte für Preise und Haltbarkeit",
+              "Informationsblatt Lagertemperaturen (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Lieber zu viel bestellen, dann geht nichts aus.",
+              "klaerung": "Zu große Bestellungen binden Kapital, belegen Lagerraum und führen bei frischer Ware zu Verderb. Eine gute Bestellung richtet sich nach Bedarf, Lieferzeit und Haltbarkeit."
+            },
+            {
+              "vorstellung": "Im Kühlhaus hält sich alles lange.",
+              "klaerung": "Die Haltbarkeit hängt von Ware, Temperatur, Verpackung und Lagerort ab. Manche Waren wie Tomaten oder Bananen leiden bei zu tiefen Temperaturen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Küche verbraucht täglich 6 kg Karotten. Die Lieferzeit beträgt zwei Tage, der Mindestbestand 4 kg, der Höchstbestand 20 kg. Berechnen Sie den Meldebestand und die Bestellmenge, wenn beim Meldebestand bestellt wird. Nennen Sie zwei Lagerregeln für Karotten.",
+            "erwartung": "Meldebestand 6 kg · 2 + 4 kg = 16 kg. Bestellmenge bis zum Höchstbestand unter Berücksichtigung des Verbrauchs während der Lieferzeit: 20 kg − 4 kg = 16 kg. Lagerregeln: kühl und dunkel lagern, getrennt von Äpfeln (Ethylen), nach „first in, first out“ entnehmen, mit Lieferdatum kennzeichnen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schließen vom geplanten Bedarf auf Bestellmengen und mögliche Verluste. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erkennen hygienische Risiken bei der Lagerung."
+            }
+          ]
+        },
+        {
+          "titel": "Beschaffungsprozess nach sozialen, ökonomischen und ökologischen Kriterien optimieren",
+          "beschreibung": "Die Klasse vergleicht für eine Warengruppe (zum Beispiel Eier, Kartoffeln oder Getränke) zwei Bezugsquellen, einen Großhandel und einen regionalen Erzeuger, mit einer Bewertungstabelle. Dabei beziehen die Lernenden Preis, Lieferhäufigkeit, Transportwege, Verpackung, Mehrweg und Leergut sowie Arbeitsbedingungen ein und benennen Zielkonflikte.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Optimierung nach sozialen, ökonomischen und ökologischen Aspekten",
+            "Leergut und Transportgut"
+          ],
+          "leitfrage": "Bei welcher Bezugsquelle bestellt die Klasse, wenn neben dem Preis auch Umwelt und Menschen zählen?",
+          "ziele": [
+            "Die Lernenden vergleichen Bezugsquellen nach sozialen, ökonomischen und ökologischen Kriterien.",
+            "Die Lernenden beschreiben Mehrwegsysteme für Leergut und Transportgut und ihre Dokumentation.",
+            "Die Lernenden benennen Zielkonflikte und begründen eine Entscheidung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann zwei Bezugsquellen mit mindestens fünf Kriterien vergleichen.",
+            "Ich kann erklären, warum Leergut und Transportkisten dokumentiert werden.",
+            "Ich kann einen Zielkonflikt beim Einkauf beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Lieferscheine liegen vor: Eier aus dem Großhandel in Einwegkartons und Eier vom Hof in Mehrwegpaletten, teurer, aber zweimal pro Woche geliefert. Frage: Welche Fragen stellt die Küchenleitung, bevor sie entscheidet?"
+            },
+            {
+              "phase": "Kriterien",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln eine Bewertungstabelle mit Gewichtung: Preis je Einheit, Qualität und Frische, Lieferhäufigkeit, Transportweg, Verpackung und Mehrweg, Arbeitsbedingungen und Tierhaltung, Zuverlässigkeit."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Mit Beispielangeboten bewerten die Gruppen die beiden Bezugsquellen. Sie klären, wie Leergut und Transportgut (Getränkekisten, Mehrwegpaletten, Pfand) angenommen, dokumentiert und zurückgegeben werden und welche Kosten bei Verlust entstehen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 45,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Entscheidung vor und nennen den wichtigsten Zielkonflikt (zum Beispiel Preis und Regionalität, Lieferhäufigkeit und Arbeitsaufwand). Die Klasse hält fest, dass die Gewichtung die Entscheidung bestimmt und aus den Zielen des Betriebs folgt (Verbindung zu LF 1)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Welche Bezugsquelle liegt bei jeder Gruppe vorn, und welches Kriterium hat den Ausschlag gegeben?",
+            "dann": "Unterscheiden sich die Ergebnisse, gemeinsam die Gewichtungen vergleichen."
+          },
+          "ergebnis": "Bewertungstabelle mit Gewichtung, Entscheidung mit Begründung und Ablauf für die Leergutdokumentation.",
+          "material": {
+            "vorhanden": [
+              "Tabellenkalkulation"
+            ],
+            "vorbereiten": [
+              "Zwei Beispielangebote mit Lieferbedingungen",
+              "Muster eines Lieferscheins mit Leergut und Pfand"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Regional ist immer teurer.",
+              "klaerung": "Bei saisonaler Ware und kurzen Lieferwegen kann regionale Ware gleich teuer oder günstiger sein. Der Vergleich muss alle Kosten einbeziehen, auch Verluste und Lieferkosten."
+            },
+            {
+              "vorstellung": "Leergut ist Nebensache.",
+              "klaerung": "Pfand und Mehrwegbehälter sind Geld. Fehlende Dokumentation führt zu Verlusten und Streit mit Lieferanten. Mehrweg spart Verpackungsabfall."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Küche bezieht Kartoffeln im Großhandel für 0,80 € je kg in Einwegsäcken oder vom regionalen Erzeuger für 0,95 € je kg in Mehrwegkisten (Beispielwerte). Der Verbrauch beträgt 50 kg pro Woche. Berechnen Sie die Mehrkosten im Jahr bei 48 Betriebswochen und nennen Sie drei Gründe, die für den regionalen Erzeuger sprechen können.",
+            "erwartung": "Mehrkosten 0,15 € · 50 kg · 48 = 360 € im Jahr. Gründe: kürzere Transportwege, Mehrweg statt Einwegsäcke, Frische und Qualität, Werbewirkung auf der Speisekarte, Unterstützung der regionalen Landwirtschaft, persönliche Absprache bei Lieferproblemen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Preis, Umwelt und soziale Kriterien ab und benennen Zielkonflikte. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 12,
+              "stufe": "thematisiert",
+              "lern": "Die Klasse bespricht faire Preise für Erzeuger als Kriterium."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 3,
+      "titel": "In der Küche arbeiten",
+      "jgst": "10",
+      "fach": "ke",
+      "stunden": 117,
+      "fpl": null,
+      "fundstelle": "LPR S. 14",
+      "kompetenz": "Den Arbeitsplatz in der Küche einrichten, Hygienevorschriften und Reinigungsarbeiten kennen, Eier und pflanzliche Rohstoffe vor- und zubereiten, Lebensmittel nach Qualität, Regionalität, Saisonalität und Nachhaltigkeit auswählen, Waren- und Materialeinsatz berechnen, einfache Speisen herstellen und präsentieren, reinigen und Abfälle entsorgen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Lebensmittelauswahl nach Regionalität, Saisonalität und Nachhaltigkeit",
+          "text": "Die Schülerinnen und Schüler entscheiden sich für Rezepturen, wählen Lebensmittel (Qualität, Regionalität, Saisonalität, Nachhaltigkeit) sowie Arbeitsmittel aus.",
+          "zitat": true,
+          "fundstelle": "LPR S. 14, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Ressourcenschonender Umgang mit Lebensmitteln",
+          "text": "Sie wenden Schnitt- und Mischtechniken an und beachten den ressourcenschonenden Umgang mit Lebensmitteln sowie Hygienevorschriften.",
+          "zitat": true,
+          "fundstelle": "LPR S. 14, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Reinigung, Desinfektion und Abfallentsorgung",
+          "text": "Die Schülerinnen und Schüler reinigen Arbeitsplatz sowie Arbeitsgeräte und entsorgen Abfälle unter Berücksichtigung des Arbeits- und Gesundheitsschutzes. Sie beachten Hygiene und Nachhaltigkeit.",
+          "zitat": true,
+          "fundstelle": "LPR S. 14, Zielformulierung (auch Lagerung, Anwendung und Entsorgung von Reinigungs- und Desinfektionsmitteln)",
+          "sdg": [
+            3,
+            6,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Arbeitsplatzergonomie und Arbeitssicherheit",
+          "text": "Die Schülerinnen und Schüler erkundigen sich über die Verarbeitung von Lebensmitteln (Schneidetechniken, Schnittformen, Arbeitssicherheit) und richten ihren Arbeitsplatz ein (Arbeitsplatzergonomie).",
+          "zitat": false,
+          "fundstelle": "LPR S. 14, Zielformulierung",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Saisonale und regionale Lebensmittel in der Rezepturauswahl",
+          "beschreibung": "Die Klasse plant eine einfache Speise (Salat, Gemüsegericht oder Gemüsebeilage) für den aktuellen Monat. Mit einem Saisonkalender wählen die Lernenden Gemüse aus, vergleichen Herkunft, Anbau (Freiland, beheiztes Gewächshaus, Lagerware, Import) und Preis und begründen ihre Auswahl. Die Speise wird hergestellt und sensorisch bewertet.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            12,
+            13
+          ],
+          "zu": [
+            "Lebensmittelauswahl nach Regionalität, Saisonalität und Nachhaltigkeit"
+          ],
+          "leitfrage": "Wie stellt die Klasse eine Speise zusammen, die in diesem Monat aus der Region kommt und gut schmeckt?",
+          "ziele": [
+            "Die Lernenden lesen einen Saisonkalender und unterscheiden Freiland-, Gewächshaus- und Lagerware.",
+            "Die Lernenden vergleichen Lebensmittel nach Qualität, Herkunft, Saison und Preis.",
+            "Die Lernenden begründen eine Rezepturauswahl und bewerten das Ergebnis sensorisch."
+          ],
+          "erfolgskriterien": [
+            "Ich kann fünf Gemüse nennen, die gerade Saison haben.",
+            "Ich kann erklären, warum Tomaten im Winter oft mehr Energie benötigen als Kohl.",
+            "Ich kann meine Lebensmittelauswahl mit zwei Gründen erklären."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Auf dem Tisch liegen eine Tomate aus dem Winterhandel und ein Stück Wirsing. Die Lernenden vermuten, woher die Tomate kommt und wie sie angebaut wurde, und probieren beide roh."
+            },
+            {
+              "phase": "Recherche",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ermitteln mit einem Saisonkalender und Herkunftsangaben aus Prospekten oder Lieferlisten, welche Gemüse im aktuellen Monat aus Freiland, Lager oder beheiztem Gewächshaus kommen. Sie notieren Preise und Herkunft."
+            },
+            {
+              "phase": "Planung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen wählen eine Rezeptur, passen sie an die Saison an, berechnen den Wareneinsatz für vier Portionen und erstellen eine Warenanforderung."
+            },
+            {
+              "phase": "Zubereitung",
+              "min": 70,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bereiten die Speise zu, richten an und präsentieren sie mit einem Satz zur Herkunft der Zutaten."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Klasse bewertet die Speisen sensorisch (Aussehen, Geschmack, Konsistenz) und bespricht, wo Regionalität an Grenzen stößt (Gewürze, Zitrusfrüchte, Öle). Die Lehrkraft ordnet ein: Saison ist für die Klimabilanz oft wichtiger als die Entfernung allein."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Welches Gemüse hat jede Gruppe ausgetauscht, und warum?",
+            "dann": "Hat keine Gruppe etwas ausgetauscht, gemeinsam eine Zutat der Rezeptur im Saisonkalender nachschlagen."
+          },
+          "ergebnis": "Saisonliste des Monats, angepasste Rezeptur mit Wareneinsatz und hergestellte Speise.",
+          "material": {
+            "vorhanden": [
+              "Lehrküche",
+              "Lebensmittel nach Warenanforderung"
+            ],
+            "vorbereiten": [
+              "Saisonkalender",
+              "Prospekte oder Lieferlisten mit Herkunftsangaben",
+              "Bewertungsbogen Sensorik"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Regional ist immer klimafreundlicher.",
+              "klaerung": "Bei Gemüse aus beheizten Gewächshäusern kann der Energiebedarf höher sein als der eines Transports per Schiff. Entscheidend sind Saison, Anbau und Transportmittel. Flugware hat sehr hohe Emissionen."
+            },
+            {
+              "vorstellung": "Saisonale Küche ist im Winter langweilig.",
+              "klaerung": "Kohl, Wurzelgemüse, Kürbis, Lauch und Lagerware bieten viele Möglichkeiten in Farbe, Geschmack und Zubereitung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Planen Sie einen Salat für Januar mit vier saisonalen Zutaten aus der Region. Begründen Sie, warum Sie auf Tomaten und Gurken verzichten, und nennen Sie eine Zutat, die nicht regional ist, aber trotzdem verwendet werden kann.",
+            "erwartung": "Zum Beispiel Rotkohl, Karotten, Feldsalat, Äpfel (Lagerware), dazu Walnüsse. Tomaten und Gurken kommen im Januar aus beheizten Gewächshäusern oder aus dem Süden und schmecken oft weniger. Nicht regional, aber vertretbar: Zitronensaft für das Dressing (geringe Menge, Schiffstransport) oder Gewürze."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beschaffen Informationen zu Herkunft und Anbau und nutzen sie für die Auswahl. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Küchenpraxis, Warenkunde und Klimawirkung."
+            }
+          ]
+        },
+        {
+          "titel": "Schnittformen mit geringem Putzverlust und Verwertung von Abschnitten",
+          "beschreibung": "Die Klasse ermittelt beim Putzen und Schneiden von Gemüse den Putzverlust nach Gewicht, vergleicht Techniken und Werkzeuge und plant Verwendungen für essbare Abschnitte (Fond, Suppe, Pesto aus Grün). Sie berechnet, was ein geringerer Putzverlust im Jahr an Ware und Wareneinsatz spart.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Ressourcenschonender Umgang mit Lebensmitteln"
+          ],
+          "leitfrage": "Wie viel von einem Gemüse kommt auf den Teller, und wie verwertet die Klasse den Rest?",
+          "ziele": [
+            "Die Lernenden bestimmen Putzverlust und Ausbeute durch Wiegen.",
+            "Die Lernenden wenden Schnitttechniken sicher und materialsparend an.",
+            "Die Lernenden planen Verwendungen für essbare Abschnitte unter Beachtung der Hygiene."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Putzverlust in Prozent berechnen.",
+            "Ich kann drei Verwendungen für Gemüseabschnitte nennen.",
+            "Ich kann erklären, welche Abschnitte nicht verwendet werden dürfen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt den Inhalt eines Abfalleimers nach dem Gemüseputzen in einer Schulküche. Die Lernenden schätzen, welcher Anteil noch essbar wäre."
+            },
+            {
+              "phase": "Versuch",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe putzt und schneidet je 1 kg Karotten, Lauch und Sellerie, die Hälfte mit Sparschäler, die Hälfte mit Messer. Sie wiegen Rohware, geputzte Ware und Abschnitte und berechnen Putzverlust und Ausbeute. Die Abschnitte werden in essbar und nicht essbar getrennt."
+            },
+            {
+              "phase": "Verwertung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen verarbeiten essbare Abschnitte zu einem Gemüsefond oder einer kleinen Suppe und notieren Hygieneregeln (sauber, gekühlt, am selben Tag verwenden)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen vergleichen ihre Werte. Die Klasse berechnet mit Beispielwerten, was ein um fünf Prozentpunkte geringerer Putzverlust bei einem Jahresverbrauch von 2000 kg Gemüse spart, und hält Regeln für den Arbeitsplatz fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Versuch",
+            "text": "Wie unterscheiden sich die Putzverluste von Sparschäler und Messer?",
+            "dann": "Bei großen Unterschieden innerhalb einer Technik gemeinsam prüfen, ob gleich gewogen und gleich geputzt wurde."
+          },
+          "ergebnis": "Messprotokoll zu Putzverlust und Ausbeute, ein Fond aus Abschnitten und Regeln für den Arbeitsplatz.",
+          "material": {
+            "vorhanden": [
+              "Lehrküche",
+              "Waagen",
+              "Sparschäler und Messer"
+            ],
+            "vorbereiten": [
+              "Je 1 kg Karotten, Lauch und Sellerie pro Gruppe",
+              "Protokollbogen",
+              "Beispielwerte für Wareneinsatz"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Schälen mit dem Messer ist professioneller.",
+              "klaerung": "Für viele Gemüse ist der Sparschäler schneller und erzeugt weniger Abfall. Professionell ist die Technik, die zum Produkt und zur Verwendung passt."
+            },
+            {
+              "vorstellung": "Abschnitte sind Abfall.",
+              "klaerung": "Viele Abschnitte sind essbar und geschmacklich wertvoll, etwa für Fonds, Suppen oder Pürees. Nicht verwendet werden verdorbene, verschmutzte oder ungenießbare Teile."
+            }
+          ],
+          "aufgabe": {
+            "text": "Aus 10 kg Karotten erhalten Sie 8,2 kg geputzte Ware. Berechnen Sie Putzverlust und Ausbeute in Prozent. Wie viel Rohware benötigen Sie für 12 kg geputzte Karotten? Nennen Sie zwei Verwendungen für die Abschnitte.",
+            "erwartung": "Putzverlust 1,8 kg, das sind 18 %; Ausbeute 82 %. Rohware 12 kg / 0,82 ≈ 14,6 kg. Verwendungen: Gemüsefond, Suppe, Püree, Brühe für das Personalessen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden rechnen von Messwerten auf den Jahresverbrauch hoch. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden entwickeln eigene Verwendungen für Abschnitte."
+            }
+          ]
+        },
+        {
+          "titel": "Reinigungsplan mit richtiger Dosierung und Abfalltrennung",
+          "beschreibung": "Die Klasse erstellt für die Lehrküche einen Reinigungs- und Desinfektionsplan mit Mitteln, Dosierung, Einwirkzeit und Schutzausrüstung und prüft die Sicherheitsdatenblätter. Sie richtet eine Abfalltrennung ein, die Speisereste, Verpackungen und Fett getrennt erfasst, und schätzt den Verbrauch an Reinigungsmitteln bei falscher Dosierung ab.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            6,
+            12
+          ],
+          "zu": [
+            "Reinigung, Desinfektion und Abfallentsorgung"
+          ],
+          "leitfrage": "Wie reinigt die Klasse die Küche hygienisch einwandfrei, sicher für die eigene Gesundheit und mit möglichst wenig Belastung für Wasser und Umwelt?",
+          "ziele": [
+            "Die Lernenden unterscheiden Reinigung und Desinfektion und wenden Mittel nach Herstellerangaben an.",
+            "Die Lernenden entnehmen Sicherheitsdatenblättern Gefahren und Schutzmaßnahmen.",
+            "Die Lernenden trennen Küchenabfälle nach den geltenden Regeln."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Dosierung eines Reinigungsmittels berechnen.",
+            "Ich kann zwei Gefahrensymbole erklären und die passende Schutzausrüstung nennen.",
+            "Ich kann sagen, wohin Speisereste, Fett und Verpackungen gehören."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Eimer mit Reinigungslösung stehen bereit, einer nach Anleitung dosiert, einer mit einem kräftigen Schuss aus der Flasche. Frage: Welcher Eimer reinigt besser?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare werten Etiketten und Sicherheitsdatenblätter von drei Mitteln aus (Reiniger, Desinfektionsmittel, Entkalker): Gefahren, Dosierung, Einwirkzeit, Schutzausrüstung, Lagerung, Entsorgung. Sie klären den Unterschied zwischen Reinigen und Desinfizieren."
+            },
+            {
+              "phase": "Reinigungsplan",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen einen Reinigungsplan für einen Bereich der Lehrküche (Was, Womit, Wie, Wann, Wer) und berechnen, wie viel Mittel bei richtiger und bei doppelter Dosierung im Monat verbraucht wird (Beispielwerte)."
+            },
+            {
+              "phase": "Abfalltrennung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ordnen typische Küchenabfälle zu (Speisereste, Frittierfett, Verpackungen, Glas, Restmüll) und klären mit einem Informationsblatt die Regeln für Speiseabfälle und Altfett."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse beschließt den Reinigungsplan und die Beschriftung der Abfallbehälter für die Lehrküche und setzt beides in den nächsten Praxisstunden um."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Reinigungsplan",
+            "text": "Wie viel Milliliter Reiniger gehören bei 0,5 % Dosierung in 8 Liter Wasser?",
+            "dann": "Bei Abweichungen gemeinsam die Umrechnung von Prozent in Milliliter wiederholen (8000 ml · 0,005 = 40 ml)."
+          },
+          "ergebnis": "Reinigungs- und Desinfektionsplan, Verbrauchsrechnung und beschriftete Abfalltrennung für die Lehrküche.",
+          "wirkung": {
+            "an": "Die eigene Klasse und andere Klassen in der Lehrküche",
+            "text": "Die Klasse setzt Reinigungsplan und Abfalltrennung in der Lehrküche um und überprüft nach einigen Wochen, ob sie funktionieren."
+          },
+          "material": {
+            "vorhanden": [
+              "Lehrküche",
+              "Reinigungsmittel mit Sicherheitsdatenblättern",
+              "Dosierhilfen"
+            ],
+            "vorbereiten": [
+              "Vorlage Reinigungsplan",
+              "Informationsblatt Speiseabfälle und Altfett (aktuell prüfen)",
+              "Beschriftungen für Abfallbehälter"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Viel hilft viel.",
+              "klaerung": "Überdosierte Mittel reinigen nicht besser, sie hinterlassen Rückstände, belasten Haut und Abwasser und kosten mehr. Die Herstellerangabe ist auf die Wirkung abgestimmt."
+            },
+            {
+              "vorstellung": "Desinfizieren ersetzt das Reinigen.",
+              "klaerung": "Desinfektionsmittel wirken nur auf sauberen Flächen zuverlässig. Erst wird gereinigt, dann bei Bedarf desinfiziert."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Reiniger wird mit 1 % dosiert. Wie viel Reiniger gehört in einen Eimer mit 10 Litern Wasser? Begründen Sie zwei Nachteile einer Überdosierung und ordnen Sie Kartoffelschalen, Frittierfett und einen Joghurtbecher der richtigen Entsorgung zu.",
+            "erwartung": "100 ml Reiniger. Nachteile: Rückstände auf Flächen und Geschirr, Belastung von Haut und Abwasser, höhere Kosten. Entsorgung: Kartoffelschalen in Bioabfall oder Speiseabfall, Frittierfett in den Altfettbehälter (nie in den Ausguss), Joghurtbecher in die Wertstoffsammlung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefahren von Reinigungsmitteln und leiten Schutzmaßnahmen ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse vereinbart gemeinsam Regeln für die Lehrküche und setzt sie um."
+            }
+          ]
+        },
+        {
+          "titel": "Ergonomischer und sicherer Arbeitsplatz in der Küche",
+          "beschreibung": "Die Klasse richtet Arbeitsplätze für das Schneiden ein und prüft Arbeitshöhe, Standfläche, Schneidbrett, Messerhaltung und Wege. Sie übt sichere Schneidetechniken, ermittelt typische Unfallursachen und erstellt eine Checkliste für den Arbeitsbeginn.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Arbeitsplatzergonomie und Arbeitssicherheit"
+          ],
+          "leitfrage": "Wie richten die Lernenden ihren Arbeitsplatz ein, damit sie schnell, sicher und ohne Rückenschmerzen schneiden können?",
+          "ziele": [
+            "Die Lernenden richten einen Arbeitsplatz nach ergonomischen Gesichtspunkten ein.",
+            "Die Lernenden wenden sichere Schneidetechniken an.",
+            "Die Lernenden nennen Unfallursachen in der Küche und Maßnahmen zur Vermeidung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann meine Arbeitshöhe anpassen und begründen.",
+            "Ich kann mit Krallengriff sicher schneiden.",
+            "Ich kann drei Unfallgefahren am Schneidearbeitsplatz nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Zwei Fotos: Eine Person schneidet tief gebeugt auf einem rutschenden Brett, eine andere aufrecht auf einem fixierten Brett. Frage: Was unterscheidet die beiden Arbeitsplätze?"
+            },
+            {
+              "phase": "Einrichtung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare richten ihren Arbeitsplatz ein (Arbeitshöhe etwa eine Handbreite unter dem Ellenbogen, feuchtes Tuch unter dem Brett, Ablage für Rohware, geputzte Ware und Abfall in Arbeitsrichtung) und prüfen sich gegenseitig mit einer Checkliste."
+            },
+            {
+              "phase": "Übung",
+              "min": 40,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden üben Krallengriff und Wiegeschnitt an Zwiebeln und Karotten, legen das Messer sicher ab und tragen es richtig. Die Lehrkraft beobachtet und gibt Rückmeldung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt typische Unfallursachen (stumpfe Messer, Messer im Spülbecken, rutschende Bretter, Hektik, nasser Boden) und erstellt eine Checkliste für den Arbeitsbeginn."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Einrichtung",
+            "text": "Welche Arbeitshöhe passt für die Partnerin oder den Partner, und wie wurde sie angepasst?",
+            "dann": "Fehlen höhenverstellbare Tische, gemeinsam Lösungen wie Unterlagen oder Wechsel des Arbeitsplatzes suchen."
+          },
+          "ergebnis": "Eingerichteter Arbeitsplatz, geübte Schneidetechnik und Checkliste für den Arbeitsbeginn.",
+          "material": {
+            "vorhanden": [
+              "Lehrküche",
+              "Messer und Schneidbretter",
+              "Zwiebeln und Karotten"
+            ],
+            "vorbereiten": [
+              "Checkliste Arbeitsplatz",
+              "Fotos für den Einstieg"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein scharfes Messer ist gefährlicher als ein stumpfes.",
+              "klaerung": "Ein stumpfes Messer erfordert mehr Kraft und rutscht leichter ab. Scharfe Messer schneiden kontrollierter."
+            },
+            {
+              "vorstellung": "Ergonomie ist nur etwas für ältere Beschäftigte.",
+              "klaerung": "Belastungen summieren sich über Jahre. Wer von Beginn an ergonomisch arbeitet, beugt Rücken-, Schulter- und Handgelenksbeschwerden vor."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie, wie Sie einen Arbeitsplatz zum Schneiden von Gemüse einrichten. Nennen Sie drei Maßnahmen und begründen Sie je eine mit Ergonomie und eine mit Arbeitssicherheit.",
+            "erwartung": "Arbeitshöhe anpassen (aufrechte Haltung, Ergonomie), feuchtes Tuch unter das Brett (Brett rutscht nicht, Sicherheit), Ablagen in Arbeitsrichtung (kurze Wege, Ergonomie), scharfes Messer und Krallengriff (kontrolliertes Schneiden, Sicherheit), Messer nie ins Spülbecken (Sicherheit)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen am Arbeitsplatz und vermeiden sie. Überprüfbar über Beobachtung und Aufgabe."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden richten ihren Arbeitsplatz selbstständig ein."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 4,
+      "titel": "Das Restaurant vorbereiten und pflegen",
+      "jgst": "10",
+      "fach": "rs",
+      "stunden": 39,
+      "fpl": null,
+      "fundstelle": "LPR S. 15",
+      "kompetenz": "Die Bedeutung von Gasträumen für das Wohlbefinden der Gäste analysieren, Einrichtung und Ausstattung erkunden, Gast- und Wirtschaftsräume anlassbezogen vorbereiten, Tische eindecken, reinigen, desinfizieren und pflegen und den Bedarf an Reparatur und Ersatz ermitteln.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Reinigung von Gasträumen und Textilien mit Umweltschutz",
+          "text": "Sie recherchieren Vorgaben zur Reinigung und Desinfektion von Gasträumen, Textilien und Gegenständen unter Beachtung von Umweltschutzregelungen, Nachhaltigkeit sowie Arbeits- und Gesundheitsschutz.",
+          "zitat": true,
+          "fundstelle": "LPR S. 15, Zielformulierung",
+          "sdg": [
+            3,
+            6,
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Gestaltung nach ökonomischen und ökologischen Voraussetzungen",
+          "text": "Sie berücksichtigen Einrichtungs-, Ausstattungs- und Gestaltungsmöglichkeiten unter der Beachtung individueller, ästhetischer, ökonomischer, ökologischer und funktionaler Voraussetzungen und Standards.",
+          "zitat": true,
+          "fundstelle": "LPR S. 15, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Reparatur und Ersatz",
+          "text": "Die Schülerinnen und Schüler ermitteln den Bedarf an Reparaturen und Ersatz und ergreifen betriebsübliche Maßnahmen. Daran lässt sich die längere Nutzung von Geschirr, Textilien und Mobiliar anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 15, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Gasträume für das Wohlbefinden aller Gäste",
+          "text": "Die Schülerinnen und Schüler analysieren die Bedeutung von Gasträumen für das Wohlbefinden der Gäste und erfassen Gästebedarfe und -wünsche. Daran lässt sich die barrierearme Gestaltung für Gäste mit Einschränkungen anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 15, Zielformulierung",
+          "sdg": [
+            10,
+            11
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Eindecken und Tischgestaltung nach ökologischen und ökonomischen Kriterien",
+          "beschreibung": "Die Klasse deckt für denselben Anlass zwei Tafeln ein, eine mit Einwegartikeln und Papierdekoration, eine mit Stoffservietten, Mehrweggeschirr und saisonaler Dekoration. Sie vergleicht Wirkung, Arbeitsaufwand, Kosten und Abfall und entwickelt einen Standard für einen Anlass ihrer Wahl.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Gestaltung nach ökonomischen und ökologischen Voraussetzungen"
+          ],
+          "leitfrage": "Wie gestaltet die Klasse eine festliche Tafel, die Gäste begeistert und wenig Abfall erzeugt?",
+          "ziele": [
+            "Die Lernenden decken Tische anlassbezogen nach Standards ein.",
+            "Die Lernenden vergleichen Gestaltungsvarianten nach ästhetischen, ökonomischen und ökologischen Kriterien.",
+            "Die Lernenden entwickeln einen begründeten Standard für einen Anlass."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Tafel für ein Menü korrekt eindecken.",
+            "Ich kann Einweg und Mehrweg nach Kosten und Abfall vergleichen.",
+            "Ich kann eine saisonale Tischdekoration vorschlagen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Fotos von zwei festlichen Tafeln. Die Lernenden wählen, an welcher sie lieber sitzen würden, und begründen."
+            },
+            {
+              "phase": "Eindecken",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Zwei Gruppen decken je eine Tafel für ein Drei-Gänge-Menü mit sechs Gedecken ein, eine mit Einwegservietten, Papiertischläufer und gekaufter Dekoration, eine mit Stoffservietten, Mehrweggeschirr und Dekoration aus saisonalen Zweigen oder Früchten. Die übrigen Gruppen beobachten Aufwand und Zeit."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen beide Tafeln mit einer Tabelle: Wirkung, Arbeitszeit, Kosten je Gedeck (Beispielwerte einschließlich Wäsche), Abfall, Wiederverwendbarkeit."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse entwickelt einen Standard für einen Anlass ihrer Wahl (Hochzeit, Geschäftsessen, Kindergeburtstag) und hält Zielkonflikte fest, etwa Wäschekosten gegenüber Abfall."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Welche Tafel ist je Gedeck günstiger, wenn die Wäsche mitgerechnet wird?",
+            "dann": "Fällt die Rechnung schwer, gemeinsam die Kosten je Serviette (Einkauf geteilt durch Zahl der Einsätze plus Wäsche) aufstellen."
+          },
+          "ergebnis": "Zwei eingedeckte Tafeln, Vergleichstabelle und ein Standard für einen Anlass.",
+          "material": {
+            "vorhanden": [
+              "Gastraum oder Übungsrestaurant",
+              "Geschirr, Besteck, Gläser, Tischwäsche"
+            ],
+            "vorbereiten": [
+              "Einwegartikel und Dekoration",
+              "Saisonale Zweige oder Früchte",
+              "Beispielwerte für Einkauf und Wäsche"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Stoffservietten sind immer umweltfreundlicher.",
+              "klaerung": "Stoffservietten vermeiden Abfall, benötigen aber Wasser, Energie und Waschmittel. Bei häufiger Verwendung und effizienter Wäsche schneiden sie in der Regel besser ab."
+            },
+            {
+              "vorstellung": "Nachhaltige Dekoration wirkt weniger festlich.",
+              "klaerung": "Saisonale Zweige, Blüten, Früchte und wiederverwendbare Elemente können sehr festlich wirken und sind oft günstiger."
+            }
+          ],
+          "aufgabe": {
+            "text": "Vergleichen Sie für eine Feier mit 50 Gästen Papierservietten (0,15 € je Stück) und Stoffservietten (Wäsche 0,30 € je Stück, Einkauf 3 € je Stück bei 100 Einsätzen) (Beispielwerte). Berechnen Sie die Kosten je Gast und nennen Sie zwei weitere Kriterien für die Entscheidung.",
+            "erwartung": "Papier: 0,15 € je Gast, 7,50 € für 50 Gäste. Stoff: 0,30 € + 3 € / 100 = 0,33 € je Gast, 16,50 €. Weitere Kriterien: Abfall, Wirkung auf die Gäste, Anlass, Arbeitsaufwand beim Falten, Waschaufwand."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Ästhetik, Kosten und Umwelt ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen entwickeln gemeinsam einen Standard."
+            }
+          ]
+        },
+        {
+          "titel": "Reinigung, Pflege und Reparatur im Gastraum",
+          "beschreibung": "Die Klasse erstellt einen Pflegeplan für Gastraum, Tischwäsche und Gebrauchsgegenstände mit Mitteln, Dosierung, Häufigkeit und Arbeitsschutz. Sie prüft den Bestand des Übungsrestaurants auf Schäden und entscheidet je Gegenstand über Reparatur, Ersatz oder andere Verwendung.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            3
+          ],
+          "sdg": [
+            3,
+            12
+          ],
+          "zu": [
+            "Reinigung von Gasträumen und Textilien mit Umweltschutz",
+            "Reparatur und Ersatz"
+          ],
+          "leitfrage": "Wie pflegt die Klasse Gastraum und Ausstattung so, dass alles hygienisch ist und lange hält?",
+          "ziele": [
+            "Die Lernenden planen Reinigung und Pflege von Gasträumen, Textilien und Gegenständen unter Beachtung von Umwelt- und Arbeitsschutz.",
+            "Die Lernenden prüfen Gebrauchsgegenstände auf Schäden.",
+            "Die Lernenden entscheiden begründet zwischen Reparatur, Ersatz und anderer Verwendung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann einen Pflegeplan für einen Gastraum erstellen.",
+            "Ich kann sagen, wann beschädigtes Geschirr nicht mehr verwendet werden darf.",
+            "Ich kann eine Entscheidung für Reparatur oder Ersatz begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Auf einem Tisch liegen ein angeschlagener Teller, eine Tischdecke mit Fleck, ein wackeliger Stuhl (Foto) und ein angelaufenes Besteck. Frage: Was davon kommt zurück in den Service, was nicht?"
+            },
+            {
+              "phase": "Pflegeplan",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen einen Pflegeplan für einen Bereich (Böden und Tische, Tischwäsche, Gläser und Besteck, Polster) mit Mitteln, Dosierung, Häufigkeit und Schutzausrüstung. Sie berücksichtigen umweltschonende Mittel und Waschtemperaturen nach Verschmutzung."
+            },
+            {
+              "phase": "Bestandsprüfung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen den Bestand des Übungsrestaurants oder Fotos mit einer Checkliste und entscheiden je Gegenstand: weiter verwenden, reparieren (Stuhl verleimen, Besteck polieren, Fleck behandeln), anders verwenden (Tischdecke als Putztuch), ersetzen (angeschlagenes Geschirr aus Hygienegründen)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält Regeln fest und meldet Reparaturbedarf an die zuständige Stelle der Schule."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Bestandsprüfung",
+            "text": "Welche Gegenstände hat jede Gruppe aussortiert, und warum?",
+            "dann": "Wird angeschlagenes Geschirr behalten, gemeinsam die Hygiene- und Verletzungsgefahr klären."
+          },
+          "ergebnis": "Pflegeplan, ausgefüllte Checkliste und Meldung des Reparaturbedarfs.",
+          "wirkung": {
+            "an": "Hausmeister oder Fachbetreuung der Lehrküche",
+            "text": "Die Klasse meldet den ermittelten Reparatur- und Ersatzbedarf an die zuständige Stelle der Schule."
+          },
+          "material": {
+            "vorhanden": [
+              "Übungsrestaurant mit Ausstattung",
+              "Reinigungs- und Pflegemittel mit Sicherheitsdatenblättern"
+            ],
+            "vorbereiten": [
+              "Checkliste Bestandsprüfung",
+              "Vorlage Pflegeplan"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Angeschlagenes Geschirr ist nur ein Schönheitsfehler.",
+              "klaerung": "In Abplatzungen sammeln sich Keime, scharfe Kanten verletzen. Angeschlagenes Geschirr wird aus dem Service genommen."
+            },
+            {
+              "vorstellung": "Heiß waschen ist immer besser.",
+              "klaerung": "Die Waschtemperatur richtet sich nach Verschmutzung, Material und Hygieneanforderung. Unnötig hohe Temperaturen kosten Energie und schaden manchen Textilien."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie für vier Gegenstände aus dem Restaurant (Teller mit Abplatzung, Stuhl mit lockerem Bein, Tischdecke mit Rotweinfleck, angelaufenes Silberbesteck) je eine Maßnahme und begründen Sie sie.",
+            "erwartung": "Teller ersetzen (Hygiene, Verletzungsgefahr). Stuhl reparieren lassen und bis dahin aus dem Gastraum nehmen (Sicherheit, längere Nutzung). Tischdecke sofort vorbehandeln, waschen, bei bleibendem Fleck anders verwenden. Besteck polieren (längere Nutzung, Wirkung beim Gast)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Hygiene, Kosten und längere Nutzung ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erkennen Gefahren durch beschädigte Gegenstände."
+            }
+          ]
+        },
+        {
+          "titel": "Barrierearmer Gastraum",
+          "beschreibung": "Die Klasse prüft den Gastraum des Übungsrestaurants oder eines Ausbildungsbetriebs (Fotos freiwillig eingebracht) aus der Sicht von Gästen mit Rollstuhl, Rollator, Kinderwagen, Seh- oder Hörbeeinträchtigung und plant eine Tischordnung und Ausstattung, die allen Gästen den Besuch erleichtert.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            10,
+            11
+          ],
+          "zu": [
+            "Gasträume für das Wohlbefinden aller Gäste"
+          ],
+          "leitfrage": "Wie bereitet die Klasse einen Gastraum vor, in dem sich alle Gäste wohlfühlen, auch Gäste mit Einschränkungen?",
+          "ziele": [
+            "Die Lernenden erfassen Bedürfnisse verschiedener Gästegruppen an Gastraum und Ausstattung.",
+            "Die Lernenden prüfen einen Gastraum mit einer Checkliste.",
+            "Die Lernenden planen Tischordnung und Ausstattung barrierearm."
+          ],
+          "erfolgskriterien": [
+            "Ich kann vier Anforderungen von Gästen mit Einschränkungen an einen Gastraum nennen.",
+            "Ich kann einen Tisch für einen Gast im Rollstuhl passend vorbereiten.",
+            "Ich kann eine Speisekarte auf Lesbarkeit prüfen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Eine Lernende oder ein Lernender bewegt sich mit einem ausgeliehenen Rollstuhl oder Rollator durch das Übungsrestaurant (freiwillig), die Klasse beobachtet. Alternativ zeigt die Lehrkraft ein kurzes Video."
+            },
+            {
+              "phase": "Prüfung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen den Gastraum mit einer Checkliste aus der Sicht einer Gästegruppe: Gangbreite, Tischhöhe und Unterfahrbarkeit, Stühle mit Armlehnen, Beleuchtung, Lautstärke, Lesbarkeit der Karte, Weg zur Toilette."
+            },
+            {
+              "phase": "Planung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen planen für eine Reservierung mit zwei Gästen mit Einschränkungen Tischordnung und Ausstattung und skizzieren sie."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Pläne vor. Die Klasse hält fest, was sich ohne Kosten sofort umsetzen lässt und was bauliche Maßnahmen erfordert, und bespricht den Grundsatz: Gäste selbst fragen, was sie brauchen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Prüfung",
+            "text": "Welchen Mangel hat jede Gruppe gefunden, der sich ohne Kosten beheben lässt?",
+            "dann": "Werden nur bauliche Mängel genannt, gemeinsam auf Tischordnung, Gänge und Karte achten."
+          },
+          "ergebnis": "Ausgefüllte Checkliste, Skizze der Tischordnung und Liste sofort umsetzbarer Maßnahmen.",
+          "material": {
+            "vorhanden": [
+              "Übungsrestaurant",
+              "Maßband"
+            ],
+            "vorbereiten": [
+              "Checkliste Barrierefreiheit",
+              "Rollstuhl oder Rollator (ausgeliehen) oder Video",
+              "Speisekarte zur Prüfung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Barrierefreiheit betrifft nur Rollstuhlfahrende.",
+              "klaerung": "Viele Gäste profitieren, etwa ältere Menschen, Gäste mit Seh- oder Hörbeeinträchtigung, Eltern mit Kinderwagen oder Gäste mit vorübergehender Verletzung."
+            },
+            {
+              "vorstellung": "Barrierefreiheit ist teuer.",
+              "klaerung": "Viele Maßnahmen kosten wenig, etwa freie Gänge, passende Tische, gut lesbare Karten, ruhige Plätze und ein freundliches Nachfragen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Gast mit Rollator und eine Begleitperson reservieren für Samstagabend. Beschreiben Sie vier Maßnahmen bei der Vorbereitung des Gastraums und begründen Sie sie.",
+            "erwartung": "Tisch nahe am Eingang und an der Toilette (kurze Wege), Gang frei halten und Platz für den Rollator vorsehen (Sicherheit), Stuhl mit Armlehnen (leichteres Aufstehen), ruhiger, gut beleuchteter Platz (Orientierung, Gespräch), beim Eintreffen fragen, ob Unterstützung gewünscht ist (Selbstbestimmung)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in die Lage von Gästen mit Einschränkungen."
+            },
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erfassen die Bedürfnisse verschiedener Gästegruppen und setzen sie in eine Planung um. Überprüfbar über die Aufgabe."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 5,
+      "titel": "Gastbezogenen Service im Restaurant durchführen",
+      "jgst": "10",
+      "fach": "rs",
+      "stunden": 78,
+      "fpl": null,
+      "fundstelle": "LPR S. 16",
+      "kompetenz": "Gästebedürfnisse und betriebliche Voraussetzungen analysieren, Büffet- und Serviceregeln, Getränke, Kassensysteme und Reservierungen kennen, gastbezogenen Service nachhaltig und wirtschaftlich planen und durchführen, Gäste zu Ernährungsformen, Allergien und Zusatzstoffen informieren und den Service bewerten.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltiges und wirtschaftliches Vorgehen im Service",
+          "text": "Die Schülerinnen und Schüler planen gastbezogenen Service unter Berücksichtigung betriebsspezifischer Gegebenheiten. Dabei berücksichtigen sie ein nachhaltiges, wirtschaftliches Vorgehen und hygienische Grundsätze. Sie berechnen die Bedarfe entsprechend den Gästezahlen.",
+          "zitat": true,
+          "fundstelle": "LPR S. 16, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Gästeinformation zu Ernährungsformen, Allergien und Zusatzstoffen",
+          "text": "Zur Information von Gästen zu Ernährungsformen, Allergien, Zubereitungen sowie Inhalts- und Zusatzstoffen von einfachen Speisen und Getränken nutzen sie betriebliche Unterlagen.",
+          "zitat": true,
+          "fundstelle": "LPR S. 16, Zielformulierung",
+          "sdg": [
+            3
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Getränkeangebot und verkaufsfördernde Maßnahmen",
+          "text": "Die Schülerinnen und Schüler informieren sich über alkoholfreie Kalt- und Heißgetränke, Bier und Wein und setzen verkaufsfördernde Maßnahmen um. Daran lassen sich Herkunft und Handel von Kaffee und Tee und regionale Getränke im Gästegespräch anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 16, Zielformulierung",
+          "sdg": [
+            8,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Tellerrücklauf im Service erfassen und auswerten",
+          "beschreibung": "Beim Ausheben im Übungsrestaurant oder bei einer Schulveranstaltung erfasst die Klasse die Speisereste je Gericht nach Komponenten und Gewicht. Sie wertet die Daten zusammen mit Gästerückmeldungen aus und leitet Vorschläge für Portionsgrößen, Beilagen und Serviceformen ab, etwa Nachservice oder Beilagen auf Wunsch.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            3
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Nachhaltiges und wirtschaftliches Vorgehen im Service"
+          ],
+          "leitfrage": "Was lassen die Gäste auf dem Teller zurück, und wie gestaltet die Klasse den Service so, dass weniger übrig bleibt?",
+          "ziele": [
+            "Die Lernenden erfassen Tellerreste systematisch nach Komponenten.",
+            "Die Lernenden werten Daten und Gästerückmeldungen aus.",
+            "Die Lernenden entwickeln Vorschläge für Portionsgrößen und Serviceformen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Tellerreste nach Komponenten wiegen und notieren.",
+            "Ich kann aus den Daten die Komponente mit dem höchsten Rücklauf bestimmen.",
+            "Ich kann zwei Maßnahmen im Service begründen, die Tellerreste verringern."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Foto eines Geschirrwagens nach einem Bankett. Die Lernenden schätzen, welche Komponenten am häufigsten übrig bleiben und warum."
+            },
+            {
+              "phase": "Planung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Klasse legt fest, wie beim nächsten Service ausgehoben und erfasst wird: Komponenten trennen (Fleisch oder Hauptkomponente, Beilage, Gemüse, Sauce, Garnitur), wiegen, Gericht und Tisch notieren, Hygieneregeln beachten. Ein kurzer Fragebogen für Gäste wird vorbereitet."
+            },
+            {
+              "phase": "Erfassung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Beim Service im Übungsrestaurant oder bei einer Schulveranstaltung erfassen die Gruppen die Reste und sammeln Gästerückmeldungen. Ist kein Service möglich, arbeitet die Klasse mit vorbereiteten Beispieldaten."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen Rücklaufquoten je Komponente und vergleichen sie mit den Rückmeldungen der Gäste."
+            },
+            {
+              "phase": "Wirkung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse formuliert höchstens drei Vorschläge (Portionsgröße der Beilage, Nachservice, Auswahl beim Bestellen) und entscheidet, ob sie sie der Küche des Übungsrestaurants oder dem Betreiber der Schulverpflegung übergibt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Auswertung",
+            "text": "Welche Komponente hat den höchsten Rücklauf, und was sagen die Gäste dazu?",
+            "dann": "Passen Daten und Rückmeldungen nicht zusammen, gemeinsam nach weiteren Ursachen suchen, etwa Temperatur oder Würzung."
+          },
+          "ergebnis": "Erfassungsbogen, Auswertung der Rücklaufquoten und höchstens drei Vorschläge.",
+          "wirkung": {
+            "an": "Küche des Übungsrestaurants oder Betreiber der Schulverpflegung",
+            "text": "Die Klasse übergibt ihre Auswertung und Vorschläge, wenn sie das möchte. Die Entscheidung über Änderungen bleibt bei der Küche."
+          },
+          "material": {
+            "vorhanden": [
+              "Übungsrestaurant oder Schulveranstaltung",
+              "Waagen",
+              "Behälter für die Komponenten"
+            ],
+            "vorbereiten": [
+              "Erfassungsbogen",
+              "Kurzer Gästefragebogen",
+              "Beispieldaten für den Fall, dass kein Service stattfindet"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Was auf dem Teller bleibt, haben die Gäste bezahlt, also ist es egal.",
+              "klaerung": "Tellerreste sind Wareneinsatz, Arbeit und Energie ohne Nutzen. Kleinere Portionen mit Nachservice können Kosten senken und die Zufriedenheit erhöhen."
+            },
+            {
+              "vorstellung": "Große Portionen machen Gäste immer zufriedener.",
+              "klaerung": "Zufriedenheit hängt von Qualität, Temperatur, Anrichteweise und Service ab. Viele Gäste schätzen die Wahl der Portionsgröße."
+            }
+          ],
+          "aufgabe": {
+            "text": "Bei einem Bankett mit 80 Gästen wurden je Gast 180 g Kartoffelgratin ausgegeben. Zurück kamen insgesamt 3,6 kg. Berechnen Sie die Rücklaufquote und die Menge, die bei gleicher Nachfrage je Gast ausreichen würde. Nennen Sie zwei Maßnahmen im Service.",
+            "erwartung": "Ausgabe 80 · 180 g = 14,4 kg. Rücklauf 3,6 kg / 14,4 kg = 25 %. Verzehr je Gast 10,8 kg / 80 = 135 g. Maßnahmen: kleinere Portion mit Nachservice anbieten, Beilage auf Wunsch servieren, Gäste beim Bestellen nach Portionsgröße fragen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden werten Daten aus und schließen auf künftige Mengen. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse plant und führt eine eigene Erhebung durch und gibt die Ergebnisse weiter."
+            }
+          ]
+        },
+        {
+          "titel": "Gästeinformation zu Allergenen und Ernährungsformen",
+          "beschreibung": "Die Klasse übt mit betrieblichen Unterlagen (Allergenkennzeichnung, Rezepturen, Produktdatenblätter) die Beratung von Gästen mit Allergien, Unverträglichkeiten und verschiedenen Ernährungsformen. Im Rollenspiel beantworten die Lernenden Fragen sicher und wissen, wann sie in der Küche nachfragen müssen.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            3
+          ],
+          "sdg": [
+            3
+          ],
+          "zu": [
+            "Gästeinformation zu Ernährungsformen, Allergien und Zusatzstoffen"
+          ],
+          "leitfrage": "Wie informiert die Klasse Gäste mit Allergien oder besonderen Ernährungsformen so, dass sie sicher und unbeschwert essen können?",
+          "ziele": [
+            "Die Lernenden nennen die 14 kennzeichnungspflichtigen Hauptallergene.",
+            "Die Lernenden entnehmen betrieblichen Unterlagen Angaben zu Allergenen und Zusatzstoffen.",
+            "Die Lernenden beraten Gäste im Rollenspiel sicher und ehrlich."
+          ],
+          "erfolgskriterien": [
+            "Ich kann aus einer Rezeptur die enthaltenen Allergene bestimmen.",
+            "Ich kann den Unterschied zwischen vegetarisch und vegan erklären.",
+            "Ich kann sagen, wann ich in der Küche nachfragen muss."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Kurzszene: Eine Servicekraft antwortet auf die Frage nach Nüssen im Dessert „Ich glaube nicht“. Frage: Was kann passieren, und wie wäre eine bessere Antwort?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten mit einem Informationsblatt die 14 Hauptallergene, typische Ernährungsformen (vegetarisch, vegan, laktosefrei, glutenfrei, religiös begründete Speiseregeln) und die Bedeutung von Zusatzstoffangaben."
+            },
+            {
+              "phase": "Anwendung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen werten Rezepturen und Produktdatenblätter von drei Gerichten aus und erstellen eine Allergenübersicht. Sie markieren versteckte Allergene (Sellerie in Fond, Senf in Dressing, Gluten in Sauce)."
+            },
+            {
+              "phase": "Rollenspiel",
+              "min": 30,
+              "sozialform": "Rollenspiel",
+              "text": "In Dreiergruppen spielen die Lernenden Gästegespräche mit Rollenkarten (Nussallergie, vegane Ernährung, Zöliakie, Laktoseintoleranz). Beobachtende achten auf Sicherheit, Ehrlichkeit und Freundlichkeit."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält Regeln fest: nicht raten, Unterlagen nutzen, in der Küche nachfragen, Kreuzkontamination ansprechen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Anwendung",
+            "text": "Welches versteckte Allergen hat jede Gruppe gefunden?",
+            "dann": "Fehlen versteckte Allergene, gemeinsam die Zutaten von Fond und Dressing nachlesen."
+          },
+          "ergebnis": "Allergenübersicht zu drei Gerichten und Regeln für das Gästegespräch.",
+          "material": {
+            "vorhanden": [
+              "Übungsrestaurant"
+            ],
+            "vorbereiten": [
+              "Informationsblatt Allergene und Ernährungsformen (aktuell prüfen)",
+              "Rezepturen und Produktdatenblätter",
+              "Rollenkarten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine Allergie ist dasselbe wie eine Abneigung.",
+              "klaerung": "Eine Allergie kann schon bei kleinsten Mengen lebensbedrohliche Reaktionen auslösen. Angaben von Gästen sind immer ernst zu nehmen."
+            },
+            {
+              "vorstellung": "Vegetarisch und vegan ist dasselbe.",
+              "klaerung": "Vegetarisch verzichtet auf Fleisch und Fisch, vegan zusätzlich auf alle tierischen Produkte wie Milch, Eier und Honig."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Gast mit Zöliakie fragt nach dem Tagesgericht „Schweinebraten mit Dunkelbiersauce und Semmelknödel“. Bestimmen Sie die kritischen Zutaten und formulieren Sie eine Antwort an den Gast.",
+            "erwartung": "Kritisch: Semmelknödel (Weizenbrötchen), Dunkelbier (Gerstenmalz), gegebenenfalls Mehl in der Sauce. Antwort: Das Gericht enthält in dieser Form Gluten. Ich frage gern in der Küche nach, ob eine Variante ohne Knödel und mit glutenfreier Sauce möglich ist."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen gesundheitliche Risiken für Gäste und handeln danach. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nehmen die Situation von Gästen mit Allergien ernst."
+            }
+          ]
+        },
+        {
+          "titel": "Herkunft von Kaffee und Tee im Gästegespräch",
+          "beschreibung": "Die Klasse verfolgt den Weg von Kaffee oder Tee vom Anbau bis zur Tasse, vergleicht konventionelle und fair gehandelte Ware nach Preis je Tasse und Bedingungen für Erzeugerinnen und Erzeuger und formuliert Sätze, mit denen sie Gäste ohne Belehrung über das Angebot informiert.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Getränkeangebot und verkaufsfördernde Maßnahmen"
+          ],
+          "leitfrage": "Wie informiert die Klasse Gäste über Herkunft und Handel von Kaffee und Tee so, dass es verkaufsfördernd wirkt und ehrlich bleibt?",
+          "ziele": [
+            "Die Lernenden beschreiben die Lieferkette von Kaffee oder Tee.",
+            "Die Lernenden berechnen den Preisunterschied je Tasse zwischen konventioneller und fair gehandelter Ware.",
+            "Die Lernenden formulieren verkaufsfördernde, sachliche Aussagen für das Gästegespräch."
+          ],
+          "erfolgskriterien": [
+            "Ich kann vier Stationen der Lieferkette von Kaffee nennen.",
+            "Ich kann den Wareneinsatz je Tasse berechnen.",
+            "Ich kann einem Gast in einem Satz erklären, was ein Siegel bedeutet."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden schätzen, welcher Anteil des Preises einer Tasse Kaffee im Restaurant bei den Erzeugerinnen und Erzeugern ankommt."
+            },
+            {
+              "phase": "Lieferkette",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten mit Informationsmaterial die Lieferkette (Anbau, Ernte, Aufbereitung, Export, Rösterei, Großhandel, Gastronomie) und die Kriterien verbreiteter Siegel für fairen Handel."
+            },
+            {
+              "phase": "Rechnung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen mit Beispielwerten den Wareneinsatz je Tasse für konventionellen und fair gehandelten Kaffee und den Unterschied im Verhältnis zum Verkaufspreis."
+            },
+            {
+              "phase": "Gästegespräch",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare formulieren zwei kurze Sätze für Speisekarte oder Gespräch und üben sie. Sie achten darauf, nur belegbare Aussagen zu verwenden und den Gast nicht zu belehren."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Rechnung",
+            "text": "Um wie viel Cent unterscheidet sich der Wareneinsatz je Tasse?",
+            "dann": "Bei Abweichungen gemeinsam die Kaffeemenge je Tasse (etwa 8 g) und den Kilopreis prüfen."
+          },
+          "ergebnis": "Skizze der Lieferkette, Rechnung je Tasse und Sätze für das Gästegespräch.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Informationsmaterial zu Lieferkette und Siegeln",
+              "Beispielwerte für Kilopreise und Verkaufspreise (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Fair gehandelter Kaffee macht die Tasse viel teurer.",
+              "klaerung": "Bei etwa 8 g Kaffee je Tasse beträgt der Unterschied im Wareneinsatz meist nur wenige Cent, gemessen am Verkaufspreis im Restaurant ist er gering."
+            },
+            {
+              "vorstellung": "Ein Siegel garantiert, dass alles fair ist.",
+              "klaerung": "Siegel haben unterschiedliche Kriterien und Kontrollen. Sie verbessern Bedingungen in bestimmten Bereichen, lösen aber nicht alle Probleme der Lieferkette."
+            }
+          ],
+          "aufgabe": {
+            "text": "Konventioneller Kaffee kostet 14 € je kg, fair gehandelter 19 € je kg (Beispielwerte). Je Tasse werden 8 g verwendet, der Verkaufspreis beträgt 3,20 €. Berechnen Sie den Wareneinsatz je Tasse für beide Sorten und den Anteil des Unterschieds am Verkaufspreis. Formulieren Sie einen Satz für die Getränkekarte.",
+            "erwartung": "Konventionell 0,112 € ≈ 11 Cent, fair 0,152 € ≈ 15 Cent je Tasse. Unterschied 4 Cent, das sind etwa 1,3 % des Verkaufspreises. Satz zum Beispiel: Unser Kaffee stammt aus fairem Handel und wird von einer Rösterei aus der Region geröstet."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden setzen sich mit Bedingungen für Erzeugerinnen und Erzeuger auseinander."
+            },
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Warenkunde, Kalkulation und Gästekommunikation. Überprüfbar über die Aufgabe."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 6,
+      "titel": "Suppen und Saucen herstellen und präsentieren",
+      "jgst": "11",
+      "fach": "ke",
+      "stunden": 35,
+      "fpl": null,
+      "fundstelle": "LPR S. 17",
+      "kompetenz": "Arten von Suppen und Saucen und ihre Herstellung (auch Convenience) kennen, die Herstellung nachhaltig, hygienisch, regional und saisonal planen, Einlagen und Saucen auswählen, Material- und Wareneinsatz berechnen, herstellen, anrichten und sensorisch bewerten.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltiges Vorgehen, Regionalität und Saisonalität bei Suppen und Saucen",
+          "text": "Die Schülerinnen und Schüler planen die Herstellung von Suppen und Saucen. Dabei berücksichtigen sie ein nachhaltiges Vorgehen und hygienische Anforderungen. Sie beachten Regionalität und Saisonalität sowie ernährungsphysiologische und betriebswirtschaftliche Aspekte.",
+          "zitat": true,
+          "fundstelle": "LPR S. 17, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Convenience und Eigenherstellung",
+          "text": "Die Schülerinnen und Schüler informieren sich über die Arten von Suppen und Saucen sowie deren Herstellung (Convenience). Daran lässt sich ein Vergleich von Convenience-Produkten und Eigenherstellung nach Kosten, Zeit, Energie, Verpackung und Zusatzstoffen anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 17, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Fond und Suppe aus Gemüse- und Knochenabschnitten",
+          "beschreibung": "Die Klasse stellt aus Abschnitten der Vorbereitung (Gemüseschalen, Kräuterstiele, Geflügelkarkassen) einen Fond her, verarbeitet ihn zu einer saisonalen Suppe und berechnet den Wareneinsatz im Vergleich zu einem Fond aus frisch gekauften Zutaten. Sie legt Regeln für Sammlung, Kühlung und Verwendung fest.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            3
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Nachhaltiges Vorgehen, Regionalität und Saisonalität bei Suppen und Saucen"
+          ],
+          "leitfrage": "Wie bereitet die Klasse aus dem, was bei der Vorbereitung übrig bleibt, einen hochwertigen Fond und eine saisonale Suppe zu?",
+          "ziele": [
+            "Die Lernenden stellen einen Fond aus Abschnitten hygienisch einwandfrei her.",
+            "Die Lernenden verarbeiten den Fond zu einer saisonalen Suppe.",
+            "Die Lernenden vergleichen den Wareneinsatz mit einem Fond aus frischen Zutaten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, welche Abschnitte sich für einen Fond eignen und welche nicht.",
+            "Ich kann einen Fond ansetzen und klären.",
+            "Ich kann den Wareneinsatz je Liter berechnen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt gesammelte, gekühlte Abschnitte aus der letzten Praxisstunde. Frage: Was davon gehört in den Fond, was nicht?"
+            },
+            {
+              "phase": "Herstellung",
+              "min": 70,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen setzen einen hellen Gemüse- oder Geflügelfond aus Abschnitten an, lassen ihn ziehen, passieren ihn und stellen daraus eine saisonale Suppe her (zum Beispiel Kürbis im Herbst, Bärlauch im Frühjahr). Sie dokumentieren Zutaten, Mengen und Hygieneschritte."
+            },
+            {
+              "phase": "Rechnung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen mit Beispielwerten den Wareneinsatz je Liter für den Fond aus Abschnitten und für einen Fond aus frisch gekauftem Gemüse und Geflügelteilen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Klasse bewertet die Suppen sensorisch, vergleicht die Rechnungen und legt Regeln für die Lehrküche fest: welche Abschnitte gesammelt werden, wie sie gekühlt und wie lange sie verwendet werden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Herstellung",
+            "text": "Welche Abschnitte hat jede Gruppe aussortiert, und warum?",
+            "dann": "Werden ungeeignete Teile verwendet (Kohlstrünke in großer Menge, verdorbene Teile), gemeinsam Geschmack und Hygiene besprechen."
+          },
+          "ergebnis": "Fond, saisonale Suppe, Rechnung zum Wareneinsatz und Regeln für das Sammeln von Abschnitten.",
+          "wirkung": {
+            "an": "Die eigene Klasse und andere Klassen in der Lehrküche",
+            "text": "Die Klasse führt die Regeln für das Sammeln und Verwenden von Abschnitten in der Lehrküche ein."
+          },
+          "material": {
+            "vorhanden": [
+              "Lehrküche",
+              "Gesammelte und gekühlte Abschnitte"
+            ],
+            "vorbereiten": [
+              "Saisonale Zutaten für die Suppe",
+              "Beispielwerte für den Wareneinsatz",
+              "Bewertungsbogen Sensorik"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Fond aus Resten schmeckt schlechter.",
+              "klaerung": "Geeignete Abschnitte wie Gemüseschalen, Kräuterstiele und Karkassen geben viel Geschmack ab. Entscheidend sind frische, saubere Abschnitte und eine sorgfältige Zubereitung."
+            },
+            {
+              "vorstellung": "Alle Gemüsereste eignen sich für einen Fond.",
+              "klaerung": "Manche Reste machen den Fond bitter oder trüb, etwa große Mengen Kohl oder Kartoffelschalen. Verdorbene oder verschmutzte Teile gehören nicht hinein."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für 5 Liter Gemüsefond werden frisch gekauft 1,5 kg Gemüse zu 1,80 € je kg benötigt. Aus Abschnitten entsteht der Fond mit 0,3 kg zugekauftem Gemüse (Beispielwerte). Berechnen Sie den Wareneinsatz je Liter in beiden Fällen und nennen Sie zwei Hygieneregeln für das Sammeln von Abschnitten.",
+            "erwartung": "Frisch: 1,5 kg · 1,80 € = 2,70 €, je Liter 0,54 €. Aus Abschnitten: 0,3 kg · 1,80 € = 0,54 €, je Liter 0,108 € ≈ 0,11 €. Hygieneregeln: Abschnitte nur von sauberer, frischer Ware, sofort gekühlt in geschlossenen, beschrifteten Behältern, am selben oder nächsten Tag verwenden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse entwickelt und vereinbart Regeln für die Lehrküche."
+            },
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden rechnen Einsparungen hoch und bewerten sie. Überprüfbar über die Aufgabe."
+            }
+          ]
+        },
+        {
+          "titel": "Convenience-Produkte und Eigenherstellung im Vergleich",
+          "beschreibung": "Die Klasse stellt eine Grundsauce selbst her und bereitet dieselbe Sauce aus einem Convenience-Produkt zu. Sie vergleicht Geschmack, Zutatenliste, Zeit, Wareneinsatz, Energie und Verpackung und entscheidet, wann welches Produkt in einer Küche sinnvoll ist.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            3
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Convenience und Eigenherstellung"
+          ],
+          "leitfrage": "Wann setzt die Klasse ein Convenience-Produkt ein, und wann stellt sie selbst her?",
+          "ziele": [
+            "Die Lernenden unterscheiden Convenience-Stufen.",
+            "Die Lernenden vergleichen Eigenherstellung und Convenience nach mehreren Kriterien.",
+            "Die Lernenden begründen eine Entscheidung für einen Betriebstyp."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Convenience-Stufen an Beispielen erklären.",
+            "Ich kann eine Zutatenliste lesen und Zusatzstoffe erkennen.",
+            "Ich kann begründen, wann Convenience sinnvoll ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Blindverkostung von zwei hellen Saucen. Die Lernenden raten, welche selbst hergestellt ist."
+            },
+            {
+              "phase": "Herstellung",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Hälfte der Gruppen stellt eine Sauce velouté aus Fond her, die andere Hälfte bereitet dieselbe Menge aus einem Convenience-Produkt zu. Alle erfassen Arbeitszeit, Garzeit und benutzte Geräte."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen mit einer Tabelle: Geschmack und Konsistenz, Zutatenliste und Allergene, Arbeitszeit, Wareneinsatz (Beispielwerte), Energie für das Garen, Verpackungsabfall."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Klasse diskutiert, welche Lösung für welchen Betrieb passt (Gemeinschaftsverpflegung mit wenig Personal, À-la-carte-Restaurant, Ausflugsgaststätte mit Spitzen am Wochenende) und hält Zielkonflikte fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Welche Sauce ist günstiger, wenn die Arbeitszeit mitgerechnet wird?",
+            "dann": "Wird nur der Wareneinsatz verglichen, gemeinsam eine Arbeitsstunde mit einem Beispielwert ansetzen."
+          },
+          "ergebnis": "Vergleichstabelle und begründete Empfehlung für zwei Betriebstypen.",
+          "material": {
+            "vorhanden": [
+              "Lehrküche",
+              "Fond"
+            ],
+            "vorbereiten": [
+              "Convenience-Produkt für eine helle Sauce",
+              "Beispielwerte für Wareneinsatz und Arbeitskosten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Convenience ist immer schlechter.",
+              "klaerung": "Convenience-Produkte sichern gleichbleibende Qualität, sparen Zeit und können Abfall verringern, wenn nur die benötigte Menge zubereitet wird. Nachteile sind oft Verpackung, Zusatzstoffe und Geschmack."
+            },
+            {
+              "vorstellung": "Selbst gemacht ist immer günstiger.",
+              "klaerung": "Ohne Arbeitszeit ist Eigenherstellung oft günstiger. Mit Arbeitszeit und Energie kann sich das Verhältnis umkehren."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie je zwei Vor- und Nachteile von Convenience-Produkten für eine Kantine und eine Empfehlung, in welchem Fall die Küche die Sauce selbst herstellen sollte.",
+            "erwartung": "Vorteile: Zeitersparnis, gleichbleibende Qualität, einfache Lagerung, genaue Portionierung. Nachteile: Verpackungsabfall, Zusatzstoffe und Allergene, oft höherer Wareneinsatz, Geschmack. Selbst herstellen, wenn Fond aus Abschnitten vorhanden ist, genug Zeit zur Verfügung steht oder die Sauce ein Kennzeichen des Hauses ist."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Qualität, Kosten, Zeit und Umwelt ab. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden beschaffen Informationen aus Zutatenlisten und eigenen Messungen."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Die Inhalte von LF 6 bis 8 sind Grundlage für Teil 1 der gestreckten Abschlussprüfung und werden zu Beginn der Jgst. 11 unterrichtet (LPR S. 11)."
+    },
+    {
+      "nr": 7,
+      "titel": "Gerichte aus Fleischteilen herstellen und präsentieren",
+      "jgst": "11",
+      "fach": "ke",
+      "stunden": 50,
+      "fpl": null,
+      "fundstelle": "LPR S. 18",
+      "kompetenz": "Gerichte aus Fleischteilen von Schwein, Rind und Hausgeflügel herstellen, Fleischarten, Fleischteile und Innereien unterscheiden, sich über Herkunft und Haltungsform informieren, die Herstellung nachhaltig und hygienisch planen, Material- und Wareneinsatz berechnen, anrichten und bewerten.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Herkunft und Haltungsform tierischer Produkte",
+          "text": "Sie informieren sich über Herkunft und Haltungsform der tierischen Produkte.",
+          "zitat": true,
+          "fundstelle": "LPR S. 18, Zielformulierung",
+          "sdg": [
+            2,
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltiges Vorgehen bei Gerichten aus Fleischteilen",
+          "text": "Die Schülerinnen und Schüler planen die Herstellung von Gerichten aus Fleischteilen in Absprache mit anderen Arbeitsbereichen. Dabei berücksichtigen sie ein nachhaltiges Vorgehen und hygienische Anforderungen. Sie beachten regionale, kulturelle und ernährungsphysiologische Aspekte.",
+          "zitat": true,
+          "fundstelle": "LPR S. 18, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Herkunft und Haltungsform von Fleisch für ein Tagesgericht bewerten",
+          "beschreibung": "Die Klasse untersucht für ein Tagesgericht aus Schweine- oder Geflügelfleisch die Kennzeichnung von Herkunft und Haltungsform, vergleicht Angebote aus unterschiedlichen Haltungsformen nach Preis je Portion und Kriterien des Tierwohls und erstellt eine Angabe für die Speisekarte.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            2,
+            12
+          ],
+          "zu": [
+            "Herkunft und Haltungsform tierischer Produkte"
+          ],
+          "leitfrage": "Welches Fleisch wählt die Klasse für das Tagesgericht, und wie informiert sie die Gäste darüber?",
+          "ziele": [
+            "Die Lernenden lesen Kennzeichnungen zu Herkunft und Haltungsform.",
+            "Die Lernenden berechnen den Wareneinsatz je Portion für Fleisch aus unterschiedlichen Haltungsformen.",
+            "Die Lernenden formulieren eine sachliche Herkunftsangabe für die Speisekarte."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Stufen der Haltungsformkennzeichnung erklären.",
+            "Ich kann den Mehrpreis je Portion berechnen.",
+            "Ich kann eine Herkunftsangabe für die Speisekarte formulieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Drei Etiketten von Hähnchenbrust mit unterschiedlicher Haltungsform und Preisangabe. Die Lernenden ordnen sie nach Preis und vermuten Unterschiede in der Haltung."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten mit Informationsblättern die Kennzeichnung von Herkunft und Haltungsform (Stufen, Platz, Auslauf, Beschäftigung, ökologische Haltung) und die Pflichtangaben auf dem Etikett."
+            },
+            {
+              "phase": "Rechnung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen mit Beispielwerten den Wareneinsatz je Portion (150 g Rohware) für drei Haltungsformen und den Anteil am Verkaufspreis des Tagesgerichts."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Klasse diskutiert, welche Haltungsform zu welchem Betrieb und Preis passt, und formuliert Herkunftsangaben für die Speisekarte. Wertungen werden als Wertungen gekennzeichnet, unterschiedliche Positionen sind erlaubt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Rechnung",
+            "text": "Um wie viel erhöht sich der Wareneinsatz je Portion zwischen der niedrigsten und der höchsten Haltungsform?",
+            "dann": "Bei Abweichungen gemeinsam die Umrechnung von Kilopreis auf 150 g prüfen."
+          },
+          "ergebnis": "Übersicht der Haltungsformen, Rechnung je Portion und Herkunftsangaben für die Speisekarte.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Etiketten oder Fotos von Fleischverpackungen",
+              "Informationsblatt Haltungsformen (aktuellen Stand prüfen)",
+              "Beispielwerte für Kilopreise"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Regionales Fleisch stammt immer aus besserer Haltung.",
+              "klaerung": "Regionalität und Haltungsform sind zwei verschiedene Merkmale. Auch regionales Fleisch kann aus konventioneller Stallhaltung stammen."
+            },
+            {
+              "vorstellung": "Höhere Haltungsformen machen ein Gericht unbezahlbar.",
+              "klaerung": "Der Mehrpreis je Portion ist oft geringer als vermutet. Kleinere Fleischportionen mit mehr Gemüse können den Mehrpreis ausgleichen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Hähnchenbrust kostet in Haltungsform 1 8 € je kg, in Haltungsform 3 12 € je kg (Beispielwerte). Berechnen Sie den Wareneinsatz je Portion von 150 g und den Unterschied. Schlagen Sie eine Möglichkeit vor, den Mehrpreis auszugleichen, und formulieren Sie eine Angabe für die Speisekarte.",
+            "erwartung": "Haltungsform 1: 1,20 €, Haltungsform 3: 1,80 € je Portion, Unterschied 0,60 €. Ausgleich: Portion auf 120 g verringern und mehr saisonales Gemüse servieren, oder Preis um einen kleinen Betrag anheben. Angabe zum Beispiel: Hähnchen aus Haltungsform 3 von einem Betrieb aus Niederbayern."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren eigene Maßstäbe beim Umgang mit Tieren als Lebensmittel."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Kosten, Tierwohl und Gästeerwartung ab. Überprüfbar über die Aufgabe."
+            }
+          ]
+        },
+        {
+          "titel": "Fleischteile vollständig verwerten und Portionsgrößen planen",
+          "beschreibung": "Die Klasse pariert und portioniert ein Fleischteil (zum Beispiel Schweinerücken oder eine ganze Hähnchenkeule), wiegt Portionen, Parüren und Knochen, berechnet die Ausbeute und plant Verwendungen für alle Teile. Sie vergleicht Portionsgrößen mit Empfehlungen für eine ausgewogene Ernährung.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            3,
+            6
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Nachhaltiges Vorgehen bei Gerichten aus Fleischteilen"
+          ],
+          "leitfrage": "Wie verwertet die Klasse ein Fleischteil so, dass möglichst wenig übrig bleibt und jede Portion stimmt?",
+          "ziele": [
+            "Die Lernenden parieren und portionieren Fleischteile fachgerecht.",
+            "Die Lernenden berechnen Ausbeute und Wareneinsatz je Portion.",
+            "Die Lernenden planen Verwendungen für Parüren und Knochen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Ausbeute eines Fleischteils berechnen.",
+            "Ich kann für Parüren und Knochen je eine Verwendung nennen.",
+            "Ich kann eine Portionsgröße begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein ganzes Fleischteil und fragt: Wie viele Portionen werden daraus, und was passiert mit dem Rest?"
+            },
+            {
+              "phase": "Bearbeitung",
+              "min": 55,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen parieren und portionieren das Fleischteil, wiegen Rohgewicht, Portionen, verwertbare Parüren, Knochen und nicht verwertbare Teile und dokumentieren die Hygieneschritte."
+            },
+            {
+              "phase": "Rechnung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen Ausbeute in Prozent und Wareneinsatz je Portion. Sie vergleichen die Portionsgröße mit Beispielwerten aus Empfehlungen für eine ausgewogene Ernährung."
+            },
+            {
+              "phase": "Verwertung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen planen für Parüren und Knochen Verwendungen (Fond aus LF 6, Ragout, Füllung, Personalessen) und legen fest, wie sie gekennzeichnet und gelagert werden. Die Klasse vergleicht die Planungen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Rechnung",
+            "text": "Welche Ausbeute hat jede Gruppe erreicht?",
+            "dann": "Bei großen Unterschieden gemeinsam prüfen, wie die Parüren eingeordnet wurden."
+          },
+          "ergebnis": "Wiegeprotokoll, Ausbeuterechnung, Wareneinsatz je Portion und Verwertungsplan.",
+          "material": {
+            "vorhanden": [
+              "Lehrküche",
+              "Waagen",
+              "Fleischteile nach Warenanforderung"
+            ],
+            "vorbereiten": [
+              "Wiegeprotokoll",
+              "Beispielwerte für Kilopreise und Ernährungsempfehlungen (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Parüren sind Abfall.",
+              "klaerung": "Viele Parüren sind hochwertiges Fleisch, das sich für Ragout, Hackfleisch, Füllungen oder Fonds eignet. Nur Sehnen, Knorpel und starkes Fett sind schwer verwertbar."
+            },
+            {
+              "vorstellung": "Eine große Fleischportion ist ein Qualitätsmerkmal.",
+              "klaerung": "Qualität zeigt sich in Herkunft, Zubereitung und Anrichteweise. Empfehlungen für eine ausgewogene Ernährung sehen kleinere Fleischmengen vor als viele übliche Portionen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Schweinerücken wiegt 4,2 kg und kostet 9,50 € je kg. Nach dem Parieren erhalten Sie 3,4 kg Portionsfleisch, 0,5 kg verwertbare Parüren und 0,3 kg Abfall. Berechnen Sie die Ausbeute für Portionsfleisch, die Zahl der Portionen zu 160 g und den Wareneinsatz je Portion, wenn die Parüren nicht verwertet werden.",
+            "erwartung": "Ausbeute 3,4 kg / 4,2 kg ≈ 81 %. Portionen 3400 g / 160 g = 21 Portionen (Rest 40 g). Wareneinsatz 4,2 kg · 9,50 € = 39,90 €; je Portion 39,90 € / 21 ≈ 1,90 €. Werden die Parüren verwertet, sinkt der Anteil, der dem Rückensteak zugerechnet werden muss."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden rechnen aus Messwerten auf Portionen und Kosten. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Fleischbearbeitung, Kalkulation und Ernährungsempfehlungen."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Grundlage für Teil 1 der gestreckten Abschlussprüfung (LPR S. 11)."
+    },
+    {
+      "nr": 8,
+      "titel": "Gerichte aus Fisch herstellen und präsentieren",
+      "jgst": "11",
+      "fach": "ke",
+      "stunden": 35,
+      "fpl": null,
+      "fundstelle": "LPR S. 19",
+      "kompetenz": "Gerichte aus ganzen Fischen und Fischteilen herstellen, Fischarten und Frischemerkmale unterscheiden, Angebotsformen kennen, die Herstellung hygienisch und nachhaltig planen, Fisch vorbereiten, filetieren und portionieren und als vollständiges Gericht anrichten.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltiges Vorgehen bei Gerichten aus Fisch",
+          "text": "Die Schülerinnen und Schüler planen die Herstellung von Gerichten aus Fisch im Team. Dabei berücksichtigen sie hygienische Anforderungen und ein nachhaltiges Vorgehen. Sie beachten regionale, kulturelle und ernährungsphysiologische Aspekte.",
+          "zitat": true,
+          "fundstelle": "LPR S. 19, Zielformulierung",
+          "sdg": [
+            12,
+            14
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Fischauswahl nach Bestand, Fangmethode und Herkunft",
+          "beschreibung": "Die Klasse wählt für ein Fischgericht eine Fischart aus. Mit Einkaufsratgebern und Kennzeichnung (Fanggebiet, Fangmethode, Aquakultur, Siegel) vergleicht sie Meeresfisch und regionalen Süßwasserfisch aus Teichwirtschaft. Sie filetiert einen ganzen Fisch, berechnet die Ausbeute und plant die Verwertung der Karkassen.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            3,
+            6
+          ],
+          "sdg": [
+            12,
+            14
+          ],
+          "zu": [
+            "Nachhaltiges Vorgehen bei Gerichten aus Fisch"
+          ],
+          "leitfrage": "Welchen Fisch bringt die Klasse auf den Teller, damit Bestände geschont werden und das Gericht trotzdem überzeugt?",
+          "ziele": [
+            "Die Lernenden lesen die Kennzeichnung von Fisch (Fanggebiet, Fangmethode, Aquakultur).",
+            "Die Lernenden bewerten Fischarten mit einem Einkaufsratgeber.",
+            "Die Lernenden filetieren einen Fisch und berechnen die Ausbeute."
+          ],
+          "erfolgskriterien": [
+            "Ich kann ein Fischetikett lesen und erklären.",
+            "Ich kann zwei regionale Fischarten als Alternative nennen.",
+            "Ich kann die Ausbeute beim Filetieren berechnen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden nennen Fischgerichte aus ihren Betrieben. Die Lehrkraft zeigt zu drei davon die Kennzeichnung auf der Verpackung. Frage: Was verrät das Etikett?"
+            },
+            {
+              "phase": "Recherche",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare bewerten mit einem Einkaufsratgeber und Informationsblättern fünf Fischarten (zum Beispiel Lachs aus Aquakultur, Kabeljau, Thunfisch, Forelle, Karpfen) nach Bestand, Fangmethode oder Haltung und Herkunft."
+            },
+            {
+              "phase": "Filetieren",
+              "min": 55,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen Frischemerkmale, schuppen, nehmen aus und filetieren eine Forelle oder einen Saibling. Sie wiegen Fisch, Filets und Karkassen und berechnen die Ausbeute. Die Karkassen werden für einen Fischfond gekühlt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 40,
+              "sozialform": "Plenum",
+              "text": "Die Klasse stellt eine Empfehlungsliste für die Lehrküche zusammen (empfehlenswert, mit Einschränkung, möglichst meiden) und bespricht, wie regionale Fischarten auf der Speisekarte beschrieben werden können. Hinweis: Ratgeber werden regelmäßig aktualisiert."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Recherche",
+            "text": "Welche Fischart hat jedes Paar als empfehlenswert eingestuft, und mit welcher Begründung?",
+            "dann": "Unterscheiden sich die Einstufungen, gemeinsam prüfen, ob dasselbe Fanggebiet und dieselbe Fangmethode betrachtet wurden."
+          },
+          "ergebnis": "Bewertung von fünf Fischarten, filetierter Fisch mit Ausbeuterechnung und Empfehlungsliste.",
+          "material": {
+            "vorhanden": [
+              "Lehrküche",
+              "Filetiermesser",
+              "Waagen"
+            ],
+            "vorbereiten": [
+              "Forellen oder Saiblinge",
+              "Aktueller Einkaufsratgeber für Fisch",
+              "Etiketten oder Fotos von Fischverpackungen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Fisch aus Aquakultur ist immer die nachhaltige Wahl.",
+              "klaerung": "Das hängt von der Haltung, dem Futter und den Auswirkungen auf die Umgebung ab. Manche Aquakulturen benötigen viel Fischmehl aus Wildfang. Teichwirtschaft mit Karpfen kommt mit wenig Zufutter aus."
+            },
+            {
+              "vorstellung": "Eine Fischart ist entweder nachhaltig oder nicht.",
+              "klaerung": "Die Bewertung hängt vom Fanggebiet, vom Bestand und von der Fangmethode ab. Dieselbe Art kann aus einem Gebiet empfehlenswert und aus einem anderen bedenklich sein."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Forelle wiegt 380 g, die beiden Filets wiegen zusammen 190 g. Berechnen Sie die Ausbeute. Wie viele Forellen benötigen Sie für 12 Portionen zu 140 g Filet? Nennen Sie zwei Angaben, die auf einem Etikett für Seefisch stehen müssen.",
+            "erwartung": "Ausbeute 190 g / 380 g = 50 %. Bedarf 12 · 140 g = 1680 g Filet; 1680 g / 190 g ≈ 8,8, also 9 Forellen. Pflichtangaben: Handelsbezeichnung und wissenschaftlicher Name, Produktionsmethode (gefangen oder aus Aquakultur), Fanggebiet, Fanggerätekategorie (Stand der Vorschriften prüfen)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beschaffen und bewerten Informationen zu Beständen und Herkunft. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden schätzen Folgen der Fischauswahl für künftige Bestände ein."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Grundlage für Teil 1 der gestreckten Abschlussprüfung (LPR S. 11)."
+    },
+    {
+      "nr": 9,
+      "titel": "Pflanzliche Rohstoffe und Pilze verarbeiten",
+      "jgst": "11",
+      "fach": "ve",
+      "stunden": 80,
+      "fpl": null,
+      "fundstelle": "LPR S. 20",
+      "kompetenz": "Beilagen und Gerichte aus pflanzlichen Rohstoffen, vorgefertigten Teigen und Pilzen herstellen, Pilze, Hülsenfrüchte, Getreide, Kräuter und Gewürze kennen, pflanzliche Rohstoffe als Alternativen zu tierischen Produkten einordnen, die Herstellung nachhaltig, saisonal und regional planen, anrichten und bewerten.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Pflanzliche Rohstoffe als Alternativen zu tierischen Produkten",
+          "text": "Sie ordnen pflanzliche Rohstoffe als Alternativen zu tierischen Produkten ein.",
+          "zitat": true,
+          "fundstelle": "LPR S. 20, Zielformulierung",
+          "sdg": [
+            2,
+            12,
+            13
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltiges Vorgehen bei Gerichten aus pflanzlichen Rohstoffen",
+          "text": "Dabei berücksichtigen sie hygienische Anforderungen und ein nachhaltiges Vorgehen. Sie beachten saisonale, regionale, kulturelle und ernährungsphysiologische Aspekte.",
+          "zitat": true,
+          "fundstelle": "LPR S. 20, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Pflanzliche Proteinquellen als Alternative im Hauptgericht",
+          "beschreibung": "Die Klasse entwickelt zu einem bekannten Fleischgericht (zum Beispiel Bolognese, Gulasch oder Frikadellen) eine Variante mit Hülsenfrüchten, Getreide oder Pilzen. Sie vergleicht Proteingehalt, Wareneinsatz und Treibhausgasemissionen je Portion mit Beispielwerten und lässt die Gerichte sensorisch bewerten.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            7
+          ],
+          "sdg": [
+            2,
+            12,
+            13
+          ],
+          "zu": [
+            "Pflanzliche Rohstoffe als Alternativen zu tierischen Produkten"
+          ],
+          "leitfrage": "Wie entwickelt die Klasse eine pflanzliche Variante eines bekannten Gerichts, die satt macht, schmeckt und das Klima weniger belastet?",
+          "ziele": [
+            "Die Lernenden ordnen pflanzliche Proteinquellen nach Nährwert und küchentechnischen Eigenschaften ein.",
+            "Die Lernenden entwickeln und stellen eine pflanzliche Variante eines Fleischgerichts her.",
+            "Die Lernenden vergleichen Wareneinsatz und Emissionen je Portion mit Beispielwerten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei pflanzliche Proteinquellen und ihre Verwendung nennen.",
+            "Ich kann die Emissionen je Portion mit Beispielwerten berechnen.",
+            "Ich kann eine pflanzliche Variante so beschreiben, dass Gäste neugierig werden."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden schätzen, welche Zutat eines Teller Spaghetti Bolognese den größten Anteil an den Treibhausgasemissionen hat. Die Lehrkraft zeigt die Auflösung mit Beispielwerten."
+            },
+            {
+              "phase": "Warenkunde",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten Eigenschaften von Linsen, Kichererbsen, Bohnen, Getreide (Grünkern, Dinkel) und Pilzen: Proteingehalt, Quell- und Garzeit, Bindung, Geschmack, Einsatz in Gerichten."
+            },
+            {
+              "phase": "Entwicklung und Zubereitung",
+              "min": 90,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln eine pflanzliche Variante eines Fleischgerichts, berechnen den Wareneinsatz und stellen sie her. Eine Gruppe bereitet das Originalgericht zum Vergleich zu."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 45,
+              "sozialform": "Plenum",
+              "text": "Die Klasse bewertet alle Gerichte sensorisch und vergleicht Wareneinsatz, Proteingehalt und Emissionen je Portion. Sie formuliert für die beste Variante eine ansprechende Beschreibung für die Speisekarte, ohne das Fleischgericht abzuwerten."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Warenkunde",
+            "text": "Welche pflanzliche Zutat eignet sich für welches Gericht, und warum?",
+            "dann": "Werden nur Fleischersatzprodukte genannt, gemeinsam auf Hülsenfrüchte, Getreide und Pilze als eigenständige Zutaten schauen."
+          },
+          "ergebnis": "Pflanzliche Gerichte mit Rezeptur, Vergleich je Portion und Beschreibung für die Speisekarte.",
+          "material": {
+            "vorhanden": [
+              "Lehrküche"
+            ],
+            "vorbereiten": [
+              "Hülsenfrüchte, Getreide, Pilze und Zutaten nach Warenanforderung",
+              "Beispielwerte für Nährwerte, Preise und Emissionen je kg (aktuell prüfen)",
+              "Bewertungsbogen Sensorik"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ohne Fleisch fehlt dem Körper Eiweiß.",
+              "klaerung": "Hülsenfrüchte, Getreide, Nüsse und Pilze liefern Eiweiß. Kombinationen wie Linsen mit Getreide ergänzen sich in ihrer biologischen Wertigkeit."
+            },
+            {
+              "vorstellung": "Vegetarisch heißt Fleischersatz.",
+              "klaerung": "Viele Gerichte aus pflanzlichen Rohstoffen sind eigenständige Gerichte mit langer Tradition und kommen ohne Ersatzprodukte aus."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Portion Bolognese enthält 120 g Rinderhackfleisch, eine Linsenvariante 60 g rote Linsen (trocken). Berechnen Sie mit den Beispielwerten 13 kg CO₂e je kg Rindfleisch und 1,2 kg CO₂e je kg Linsen die Emissionen beider Hauptzutaten je Portion. Nennen Sie zwei Maßnahmen, mit denen die Linsenvariante bei Gästen gut ankommt.",
+            "erwartung": "Rind 0,12 kg · 13 = 1,56 kg CO₂e; Linsen 0,06 kg · 1,2 = 0,072 kg CO₂e, also etwa ein Zwanzigstel. Maßnahmen: kräftig würzen und Umami betonen (Tomatenmark, Pilze, Sojasauce), ansprechende Beschreibung auf der Karte, als gleichwertiges Gericht anbieten, nicht als Ersatz."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Warenkunde, Ernährung, Kalkulation und Klimawirkung. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden gestalten ein Angebot, das Gäste zum Ausprobieren einlädt."
+            }
+          ]
+        },
+        {
+          "titel": "Saisonales vegetarisches Gericht für die Schulverpflegung",
+          "beschreibung": "Die Klasse entwickelt ein saisonales, regionales vegetarisches Gericht aus Getreide, Pilzen oder vorgefertigten Teigen für die Schulverpflegung oder ein Personalessen. Sie plant Rezeptur, Mengen und Kosten für eine größere Zahl von Gästen, stellt eine Probe her und stellt das Gericht dem Betreiber der Schulverpflegung vor.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            3,
+            6
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Nachhaltiges Vorgehen bei Gerichten aus pflanzlichen Rohstoffen"
+          ],
+          "leitfrage": "Welches saisonale vegetarische Gericht entwickelt die Klasse für die Schulverpflegung, damit es vielen schmeckt und sich rechnet?",
+          "ziele": [
+            "Die Lernenden planen ein Gericht nach saisonalen, regionalen, kulturellen und ernährungsphysiologischen Aspekten.",
+            "Die Lernenden rechnen eine Rezeptur auf eine größere Gästezahl um und kalkulieren den Wareneinsatz.",
+            "Die Lernenden präsentieren das Gericht einem echten Adressaten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Rezeptur von 4 auf 80 Portionen umrechnen.",
+            "Ich kann begründen, warum das Gericht in die Saison passt.",
+            "Ich kann ein Gericht kurz und überzeugend vorstellen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse betrachtet den aktuellen Speiseplan der Schulverpflegung oder eines Betriebsrestaurants und zählt vegetarische Gerichte und saisonale Zutaten."
+            },
+            {
+              "phase": "Planung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln ein Gericht (zum Beispiel Pilzrisotto mit Dinkel, Kürbis-Linsen-Curry, Krautkrapfen mit Gemüse) und prüfen es mit einer Checkliste: Saison und Region, Sättigung, Allergene, kulturelle Speiseregeln, Wareneinsatz je Portion, Eignung für die Ausgabe."
+            },
+            {
+              "phase": "Umrechnung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare rechnen die Rezeptur auf 80 Portionen um und kalkulieren den Wareneinsatz mit Beispielwerten."
+            },
+            {
+              "phase": "Probe",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen stellen eine Probemenge her, richten an und lassen andere Gruppen verkosten."
+            },
+            {
+              "phase": "Wirkung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Klasse wählt ein oder zwei Gerichte aus, erstellt ein Rezeptblatt mit Kosten und stellt es dem Betreiber der Schulverpflegung vor, wenn sie das möchte. Ob das Gericht auf den Speiseplan kommt, entscheidet der Betreiber."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Umrechnung",
+            "text": "Wie hoch ist der Wareneinsatz je Portion bei 80 Portionen?",
+            "dann": "Bei Abweichungen gemeinsam den Umrechnungsfaktor (80 / 4 = 20) und gerundete Mengen prüfen."
+          },
+          "ergebnis": "Rezeptblatt für 80 Portionen mit Wareneinsatz und Probegericht.",
+          "wirkung": {
+            "an": "Betreiber der Schulverpflegung oder Küche eines Betriebsrestaurants",
+            "text": "Die Klasse stellt das Rezeptblatt vor und bietet eine Verkostung an. Die Entscheidung über den Speiseplan bleibt beim Betreiber."
+          },
+          "material": {
+            "vorhanden": [
+              "Lehrküche"
+            ],
+            "vorbereiten": [
+              "Saisonkalender",
+              "Zutaten nach Warenanforderung",
+              "Checkliste für das Gericht",
+              "Absprache mit dem Betreiber der Schulverpflegung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Vegetarische Gerichte sind in der Gemeinschaftsverpflegung unbeliebt.",
+              "klaerung": "Die Beliebtheit hängt von Geschmack, Sättigung, Namen und Präsentation ab. Viele vegetarische Gerichte gehören in Kantinen zu den meistgewählten."
+            },
+            {
+              "vorstellung": "Eine Rezeptur lässt sich einfach mit der Portionszahl multiplizieren.",
+              "klaerung": "Bei großen Mengen ändern sich Garzeiten, Gewürzmengen und Flüssigkeitsbedarf. Eine Probe und Abschmecken bleiben nötig."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Rezeptur für 4 Portionen enthält 240 g Dinkelreis zu 3,20 € je kg, 400 g Champignons zu 6 € je kg und 0,8 l Gemüsefond zu 0,15 € je Liter (Beispielwerte). Rechnen Sie auf 80 Portionen um und berechnen Sie den Wareneinsatz dieser Zutaten je Portion. Nennen Sie einen Grund, warum Würzmengen nicht einfach multipliziert werden.",
+            "erwartung": "Faktor 20: 4,8 kg Dinkelreis (15,36 €), 8 kg Champignons (48,00 €), 16 l Fond (2,40 €). Summe 65,76 €, je Portion etwa 0,82 €. Würzmengen wirken bei großen Mengen anders, Verdunstung und Garzeiten ändern sich, deshalb schrittweise würzen und abschmecken."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen entwickeln ein Gericht selbstständig und stellen es einem echten Adressaten vor."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse wählt gemeinsam aus und plant die Vorstellung."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 10,
+      "titel": "Süßspeisen herstellen und präsentieren",
+      "jgst": "11",
+      "fach": "pa",
+      "stunden": 60,
+      "fpl": null,
+      "fundstelle": "LPR S. 21",
+      "kompetenz": "Süßspeisen herstellen, Obst verarbeiten, Süßspeisen und vorgefertigtes Eis anrichten, Milch, Milchprodukte und Käse kennen, die Herstellung nachhaltig, saisonal und regional planen, Material- und Wareneinsatz berechnen und anlassbezogen präsentieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltiges Vorgehen bei Süßspeisen",
+          "text": "Die Schülerinnen und Schüler planen die Herstellung von Süßspeisen und begleitenden Komponenten gemeinsam im Küchenteam. Dabei berücksichtigen sie hygienische Anforderungen und ein nachhaltiges Vorgehen. Sie beachten saisonale, regionale, kulturelle und ernährungsphysiologische Aspekte.",
+          "zitat": true,
+          "fundstelle": "LPR S. 21, Zielformulierung",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Obstauswahl für Süßspeisen nach Saison und Herkunft",
+          "beschreibung": "Die Klasse plant zu einer Cremespeise eine Obstbegleitung für zwei Jahreszeiten, einmal mit Importobst außerhalb der Saison (zum Beispiel Erdbeeren im Winter), einmal mit saisonalem oder haltbar gemachtem regionalem Obst (Apfelkompott, eingemachte Zwetschgen, Beeren aus dem Tiefkühler). Sie vergleicht Preis, Geschmack und Transportweg und stellt beide Varianten her.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            3
+          ],
+          "sdg": [
+            12,
+            13
+          ],
+          "zu": [
+            "Nachhaltiges Vorgehen bei Süßspeisen"
+          ],
+          "leitfrage": "Welche Obstbegleitung wählt die Klasse für ein Dessert im Winter, wenn Geschmack, Preis und Umwelt zählen?",
+          "ziele": [
+            "Die Lernenden ermitteln Saisonzeiten und Herkunft von Obst.",
+            "Die Lernenden vergleichen frisches Importobst mit haltbar gemachtem regionalem Obst.",
+            "Die Lernenden stellen eine Süßspeise mit begleitenden Komponenten her und präsentieren sie."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für jede Jahreszeit drei regionale Obstsorten nennen.",
+            "Ich kann zwei Verfahren nennen, Obst haltbar zu machen.",
+            "Ich kann meine Obstauswahl gegenüber Gästen begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Zwei Schälchen mit Erdbeeren, eines aus dem Winterhandel, eines aus dem Tiefkühler (im Sommer regional geerntet). Die Lernenden probieren und raten die Herkunft."
+            },
+            {
+              "phase": "Recherche",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ermitteln mit einem Saisonkalender und Herkunftsangaben, welches Obst im Winter frisch aus der Region verfügbar ist und welches Obst als Lagerware, eingemacht oder tiefgekühlt zur Verfügung steht. Sie notieren Preise und Transportwege."
+            },
+            {
+              "phase": "Zubereitung",
+              "min": 70,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen stellen eine Cremespeise (zum Beispiel Vanillecreme oder Quarkcreme) her und bereiten zwei Obstbegleitungen zu, eine mit Importobst, eine mit saisonalem oder haltbar gemachtem regionalem Obst. Sie richten anlassbezogen an."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Klasse bewertet die Varianten sensorisch und vergleicht Wareneinsatz und Herkunft. Sie hält fest, wie regionale Obstvorräte im Sommer für den Winter angelegt werden können."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Recherche",
+            "text": "Welche Obstsorte hat jedes Paar für den Winter gefunden?",
+            "dann": "Werden nur Äpfel genannt, gemeinsam an Birnen, Quitten, eingemachte Früchte und Tiefkühlbeeren denken."
+          },
+          "ergebnis": "Saisonübersicht für Obst, zwei angerichtete Varianten und Bewertung.",
+          "material": {
+            "vorhanden": [
+              "Lehrküche"
+            ],
+            "vorbereiten": [
+              "Saisonkalender für Obst",
+              "Importobst und regionales haltbar gemachtes Obst",
+              "Zutaten für die Cremespeise",
+              "Bewertungsbogen Sensorik"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Tiefkühlobst ist minderwertig.",
+              "klaerung": "Tiefgekühltes Obst wird oft reif geerntet und rasch verarbeitet. Für Saucen, Kompotte und Füllungen eignet es sich sehr gut."
+            },
+            {
+              "vorstellung": "Importobst schadet dem Klima immer stark.",
+              "klaerung": "Das hängt vom Transport ab. Obst, das per Schiff kommt, belastet das Klima deutlich weniger als Flugware. Leicht verderbliches Obst außerhalb der Saison wird häufig eingeflogen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Planen Sie für ein Dessert im Februar eine Obstbegleitung ohne frisches Importobst. Nennen Sie zwei Komponenten und das Verfahren, mit dem das Obst haltbar gemacht wurde, und formulieren Sie einen Satz für die Dessertkarte.",
+            "erwartung": "Zum Beispiel Apfel-Quitten-Kompott (Lagerobst, gekocht), Zwetschgenröster (im Herbst eingemacht), Holunderbeersauce (tiefgekühlt). Satz: Vanillecreme mit Zwetschgenröster aus Früchten der Region, im Herbst von uns eingemacht."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beschaffen Informationen zu Saison und Herkunft und nutzen sie für die Planung. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Gästeerwartung, Geschmack und Umwelt ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    }
+  ]
+}
