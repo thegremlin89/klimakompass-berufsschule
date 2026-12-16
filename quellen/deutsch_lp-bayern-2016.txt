@@ -1,0 +1,3010 @@
+BAYERISCHES STAATSMINISTERIUM FÜR BILDUNG UND KULTUS,
+WISSENSCHAFT UND KUNST
+
+
+
+
+Lehrplan für die Berufsschule und Berufsfachschule
+
+
+
+Unterrichtsfach:        Deutsch
+
+
+
+Jahrgangsstufen 10 bis 12/13
+
+
+
+
+Juli 2016 (Aktualisierung im Juni 2020)
+Der Lehrplan wurde mit Verfügung vom 22.07.2016 (VI.4-BS9414.D3-1/1/8) genehmigt und gilt mit
+Beginn des Schuljahres 2017/2018. Der Basislehrplan gilt für Klassen der Berufsvorbereitung mit Be-
+ginn des Schuljahres 2016/2017. Der Lehrplan wurde auf Grundlage des kultusministeriellen Schrei-
+bens vom 26.03.2020 (VI.1-BS9414.D3-1/5/1) aktualisiert.
+
+Herausgeber:
+Staatsinstitut für Schulqualität und Bildungsforschung, Schellingstr. 155, 80797 München,
+Telefon 089 2170-2211, Telefax 089 2170-2215
+Internet: www.isb.bayern.de
+Deutsch                                                                                               Inhaltsverzeichnis
+
+Inhaltsverzeichnis
+
+Einführung .................................................................................................................. 5
+
+   1     Bildungs- und Erziehungsauftrag ..................................................................... 5
+   2     Konzeption des Lehrplans................................................................................ 6
+   3     Leitgedanken für den Unterricht ..................................................................... 10
+   4     Verbindlichkeit des Lehrplans ........................................................................ 12
+
+Lehrplan.................................................................................................................... 13
+
+   1     Alphabetisierungslehrplan .............................................................................. 13
+   2     Basislehrplan ................................................................................................. 19
+         Berufsintegrationsvorklasse und Deutschklasse ............................................ 22
+         Klassen des Berufsvorbereitungsjahres (inkl. Berufsintegrationsklasse) ....... 30
+   3     Regellehrplan ................................................................................................. 39
+         Sprechen und Zuhören .................................................................................. 41
+         Lesen – mit Texten und Medien umgehen ..................................................... 50
+         Schreiben ....................................................................................................... 59
+   4     Wahlpflichtlehrplan ......................................................................................... 67
+         Umgang mit literarischen Texten (Epik, Lyrik, Dramatik) ............................... 69
+         Analyse, Nutzung, Produktion und Präsentation von Filmen ......................... 70
+         Kreatives Schreiben und Nutzung sprachlicher Gestaltungsmittel ................. 71
+         Teilhabe am kulturellen Leben (Bildende Kunst, Musik und Theater) ............ 72
+         Umgang und Kommunikation mit digitalen Medien ........................................ 73
+         Interkulturelle Kommunikation und kulturelle Bildung ..................................... 75
+
+ANHANG .................................................................................................................. 76
+Deutsch                                                                       Einführung
+
+EINFÜHRUNG
+
+1 Bildungs- und Erziehungsauftrag
+Die Berufsschule hat gemäß Art. 11 BayEUG die Aufgabe, den Schülerinnen und
+Schülern berufliche und allgemeinbildende Lerninhalte unter besonderer Berücksich-
+tigung der Anforderungen der Berufsausbildung zu vermitteln. Die Berufsfachschule
+ist gemäß Art. 13 BayEUG eine Schule, die der Vorbereitung auf eine Berufstätigkeit
+oder der Berufsausbildung dient und die Allgemeinbildung fördert.
+
+Zentrales Ziel der Berufs- und Berufsfachschule ist es, die Entwicklung umfassender
+berufsbezogener und berufsübergreifender Handlungskompetenz zu fördern. Damit
+werden die Schülerinnen und Schüler zur Erfüllung der spezifischen Aufgaben im
+Beruf sowie zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, öko-
+nomischer und ökologischer Verantwortung, insbesondere vor dem Hintergrund sich
+wandelnder Anforderungen, qualifiziert. Auf der persönlichen Ebene sollen die Schü-
+lerinnen und Schüler dazu befähigt werden, selbstbewusst, selbstständig, selbstkri-
+tisch, eigenverantwortlich und situationsangemessen zu handeln.
+
+Um ihren Bildungsauftrag zu erfüllen, müssen die Berufs- und Berufsfachschulen ein
+differenziertes Bildungsangebot gewährleisten. Der Entwicklung der Sprach- und
+Kommunikationskompetenz kommt dabei eine besondere Bedeutung zu.
+
+Die Schülerinnen und Schüler
+
+− lernen Techniken und Strategien für eine sach-, situations- und adressatengerech-
+  te Interaktion und Kommunikation.
+
+− entwickeln Verständnis für inhaltliche und sprachliche Zusammenhänge.
+
+− erwerben die Kompetenz für einen zielgerichteten und reflektierten Umgang mit
+  der angebotenen Informationsvielfalt, insbesondere mit digitalen Medien.
+
+− werden befähigt, sich in beruflichen, gesellschaftlichen wie privaten Situationen
+  sachgerecht durchdacht sowie individuell, sozial und im Umgang mit Differenz
+  verantwortlich zu verhalten.
+
+− erwerben Reflexionsfähigkeit, vernetztes Denken, Kooperations- und Konfliktfä-
+  higkeit.
+
+− erkennen den Zusammenhang zwischen sprachlichem Handeln, sozialem Verhal-
+  ten und beruflichem Erfolg.
+
+− erwerben zentrale Schlüsselkompetenzen wie Urteilsfähigkeit und Konfliktlöse-
+  fähigkeit für ihr Handeln als mündige Bürger und zur Identifikation mit der freiheitli-
+  chen demokratischen Grundordnung.
+
+
+
+
+                                                                                  Seite 5
+Einführung                                                                                   Deutsch
+
+Die Schülerinnen und Schüler erwerben die Sprach- und Kommunikationskompe-
+tenz, die sie nicht nur handlungsfähig macht, sondern auch zu ihrer Persönlichkeits-
+bildung beiträgt. Sie werden befähigt, sich in unserer Lebenswelt zu verständigen
+und mit kulturellen, gesellschaftlichen, fachlichen und persönlichen Differenzen um-
+zugehen. Dies sichert ihre Teilhabe am beruflichen, gesellschaftlichen, politischen,
+kulturellen und religiösen Leben.
+
+
+
+2 Konzeption des Lehrplans
+Der vorliegende Lehrplan stellt die Grundlage für die Ausbildung sprachlich-
+kommunikativer Kompetenzen im Deutschunterricht, im sprachsensiblen Fachunter-
+richt1 an Berufsschulen und Berufsfachschulen sowie im integrierten Lernfeldunter-
+richt an Berufsschulen2 dar.
+
+Der Lehrplan ist folgendermaßen aufgebaut:
+
+
+
+
+_______________
+1 Sprachsensibler Fachunterricht: Fachliches und sprachliches Lernen sind in der Regel untrennbar
+
+  miteinander verbunden; Sprache ist daher notwendig, um fachliches Lernen zu ermöglichen. So
+  müssen im fachlichen Unterricht auch sprachlich-kommunikative Kompetenzen eingefordert werden.
+  Die Lehrkraft ermöglicht und unterstützt dabei den sprachlichen Lernprozess gezielt durch Metho-
+  den, Strategien und Arbeitstechniken.
+2 Als integrierter Lernfeldunterricht wird an der Berufsschule der lernfeldstrukturierte Fachunterricht
+
+  verstanden, der sich an beruflichen Handlungsfeldern orientiert und damit fächerübergreifend orga-
+  nisiert ist. Im Kontext dieses Lehrplans wird darunter die Integration des Faches Deutsch in den
+  fachlichen Unterricht der Berufsrichtung verstanden.
+
+
+Seite 6
+Deutsch                                                                               Einführung
+
+− Alphabetisierungslehrplan. Der Alphabetisierungslehrplan ist in fünf Lerngebiete
+  gegliedert: zwei umfassen das Leseverständnis und drei die schriftliche Kommuni-
+  kationsfähigkeit. Die inhaltlichen Grundlagen der einzelnen Bereiche bilden die
+  wissenschaftlich erprobten Alphalevels der Lea-Studie3. Bei den Schülerinnen und
+  Schülern, die noch nicht alphabetisiert sind, liegt der Unterrichtsschwerpunkt zu-
+  nächst auf der Alphabetisierung, idealerweise in eigenen Deutschklassen.
+
+− Basislehrplan. Dieser enthält die grundlegenden Kompetenzen für die zielgerich-
+  tete Sprachbildung, gegliedert in die zwei Differenzierungsstufen4 „Berufsintegrati-
+  onsvorklasse und Deutschklassen“ sowie „Klassen des Berufsvorbereitungsjah-
+  res“. Anwendung findet der Basislehrplan in allen Klassen der Berufsvorbereitung
+  und in Fachklassen mit erhöhtem Sprachförderbedarf, insbesondere zu Beginn
+  der 10. Jahrgangsstufe, zur Umsetzung des Unterrichtsprinzips Berufssprache
+  Deutsch, im sprachsensiblen Fachunterricht und im integrierten Lernfeldunterricht
+  der Berufsschule.
+
+− Regellehrplan. Dieser baut auf dem Basislehrplan auf, erweitert die Anforderun-
+  gen und definiert in den einzelnen Kompetenzbereichen5 die Sprach- und Kom-
+  munikationskompetenzen näher. Anwendung findet der Lehrplan im Deutschunter-
+  richt, im sprachsensiblen Fachunterricht, im integrierten Lernfeldunterricht der Be-
+  rufsschule und zur Erlangung des Mittleren Schulabschlusses.
+
+− Wahlpflichtlehrplan. Dieser gibt eine Auswahl von sechs Modulen an, die jeweils
+  einen literarischen, medialen oder (inter-)kulturellen Schwerpunkt setzen. Je
+  Schuljahr ist mindestens ein Modul verpflichtend auszuwählen. Dem Wahlpflicht-
+  lehrplan kommt eine besondere Bedeutung zur Erlangung des Mittleren Schulab-
+  schlusses und bei der Weiterentwicklung der Persönlichkeit der Schülerinnen und
+  Schüler zu.
+
+
+
+
+_______________
+3 Vgl. https://www.ew.uni-hamburg.de/einrichtungen/ew3/erwachsenenbildung-und-lebenslanges-
+  lernen/projekte/abgeschlossene-projekte/lea-arbeitskraefte.html (08.07.2020)
+4 Die Bezeichnungen der Stufen zeigen den Grad der Differenzierung an und dienen der Orientierung
+
+   für die Anwendung im Unterricht.
+5 Vgl. Bildungsstandards im Fach Deutsch für den Mittleren Schulabschluss, Beschluss der Kultusmi-
+
+   nisterkonferenz vom 04.12.2003.
+
+
+                                                                                          Seite 7
+Einführung                                                                                 Deutsch
+
+Der Lehrplan basiert auf folgenden pädagogisch-didaktischen Prinzipien:
+
+− Unterrichtsprinzip Berufssprache Deutsch. Das Unterrichtsprinzip Berufsspra-
+  che Deutsch besagt, dass die Schülerinnen und Schüler in der Entwicklung ihrer
+  berufssprachlich-kommunikativen Kompetenzen zielorientiert im fachlichen sowie
+  allgemeinbildenden Unterricht gefördert werden, damit die Integration in das Be-
+  rufsleben erfolgreich gelingt.
+
+− Bildungsstandards. Der Regel- und Wahlpflichtlehrplan orientieren sich am
+  Standardprogramm der „Bildungsstandards im Fach Deutsch für den Mittleren
+  Schulabschluss“ vom Dezember 20036. Sie weisen verbindliche Kompetenzerwar-
+  tungen auf dem Zielniveau aus. Die Standards sind in folgende vier Kompetenzbe-
+  reiche gegliedert: „Sprechen und Zuhören“, „Lesen – mit Texten und Medien um-
+  gehen“, „Schreiben“ sowie „Sprache und Sprachgebrauch untersuchen“.
+
+− Integrierter Grammatikunterricht. Die Kompetenzen des Bereichs „Sprache und
+  Sprachgebrauch untersuchen“ sind in die Kompetenzbereiche „Sprechen und Zu-
+  hören“, „Lesen – mit Texten und Medien umgehen“ und „Schreiben“ integriert.
+  Diese Einteilung unterstützt den Ansatz des sprachlichen Handelns. Die gramma-
+  tischen Strukturen werden nicht im Sinne eines isolierten Begriffswissens, sondern
+  stets im funktionalen Zusammenhang angewandt.7
+
+− Kompetenzorientierung. Der Lehrplan ist kompetenzorientiert formuliert. „Kom-
+  petent ist eine Person, wenn sie bereit ist, neue Aufgaben- oder Problemstellun-
+  gen zu lösen, und dieses auch kann. Hierbei muss sie Wissen bzw. Fähigkeiten
+  erfolgreich abrufen, vor dem Hintergrund von Werthaltungen reflektieren sowie
+  verantwortlich einsetzen“.8 Kompetenzorientierter Unterricht stellt demnach die
+  Verbindung von Wissen und Können in einer Vielfalt variabler Anwendungssituati-
+  onen her. Die dadurch erworbenen Kompetenzen, die die Schülerinnen und Schü-
+  ler am Ende des Bildungsabschnittes haben, sind auf andere Lern- und Lebensbe-
+  reiche übertragbar.
+
+− Handlungsorientierung in der Sprachbildung. Der Lehrplan ist durchgängig
+  handlungsorientiert und damit ganzheitlich konzipiert. Die Untergliederung der
+  Lehrplanbereiche basiert auf dem Modell der vollständigen Handlung aus der Be-
+  rufspädagogik und folgt den Handlungsphasen orientieren, informieren, planen,
+  durchführen, präsentieren, dokumentieren, bewerten und reflektieren. Die Anwen-
+  dung des Konzepts der Handlungsorientierung auf die Sprachbildung erfordert,
+  dass je Unterrichtssequenz mindestens ein sprachliches Handlungsprodukt als
+  Zielpunkt definiert wird. Die Lernumgebung wird für die Schülerinnen und Schüler
+  entsprechend dieses Ziels als kommunikative Aufgabe ausgestaltet. Konkrete Bei-
+  spiele sprachlicher Handlungsprodukte werden zur Orientierung angeboten, so
+  werden berufsbezogene (z. B. Bedienungsanleitung) und/oder explizit sprachliche
+  Inhalte (z. B. Inhaltsangabe) genannt.
+_______________
+6 Ebd.
+7 Ebd.
+8   Definition des Begriffs „Kompetenz“ nach: Staatsinstitut für Schulqualität und Bildungsforschung
+    (Hrsg.): Handreichung LehrplanPLUS-konkret, München 2015. S. 11.
+
+
+Seite 8
+Deutsch                                                                            Einführung
+
+
+Dem Lehrplan liegt das folgende Kompetenzstrukturmodell9 zugrunde:
+
+
+
+
+Das Strukturmodell zeigt zusammenfassend den zentralen Ansatz der Konzeption
+des Deutschlehrplans: Sprachliche Anforderungen in relevanten authentischen
+Handlungssituationen sind in der Regel nicht nur auf einen Kompetenz- und Fertig-
+keitsbereich zu begrenzen, sondern – wie im richtigen Leben – ineinander verwoben.
+
+Dieser ganzheitliche Ansatz setzt sich aus drei Komponenten zusammen:
+
+− Sprachliches Wissen und kommunikatives Handeln. Hier sind die vier Kompe-
+  tenzbereiche „Sprechen und Zuhören“, „Lesen – mit Texten und Medien umge-
+  hen“, „Schreiben“ und „Sprache und Sprachgebrauch untersuchen“ enthalten. Sie
+  sind immer aufeinander bezogen und bilden die Grundlage für die Ausbildung
+  sprachlicher Bewusstheit (z. B. Bildungssprache, Register, sprachliche Variation,
+  Sprachnormen) sowie kontextgebundener Anwendung von Sprache.
+
+− Allgemeinwissen, Fach- und Berufswissen. Anhand beruflicher und allgemein-
+  bildender Inhalte sowie kommunikativer Aufgaben wird sprachliches Handeln konk-
+  ret. Dies ermöglicht Ordnung, Gestaltung und Bewältigung von Lebenssituationen
+  durch Sprache.
+
+
+
+_______________
+9 Ein Kompetenzstrukturmodell verdeutlicht, welche Kompetenzbereiche im Unterricht für das Fach
+
+ relevant sind, damit das Ziel eines umfassenden, auf das Fach bezogenen Kompetenzerwerbs er-
+ reicht werden kann.
+
+
+                                                                                       Seite 9
+Einführung                                                                      Deutsch
+
+− Methoden, Strategien und Arbeitstechniken. Diese sind ein zentraler Motor für
+  die Ausbildung der Kompetenzen und werden mit den Inhalten der Kompetenzbe-
+  reiche verwoben. Jede Handlungsphase enthält exemplarische Hinweise zu Me-
+  thoden, Strategien und Arbeitstechniken. Diese sind als offene Listen 10 konzipiert
+  und dienen der Orientierung und Anregung. Sie sind von der Lehrkraft an den Un-
+  terricht bzw. an den Ausbildungsberuf anzupassen. Die Schlagwörter sind so ge-
+  wählt, dass eine eigene Recherche möglich ist.
+
+Die Konzeption des Lehrplans bietet durch seinen integrativen Ansatz eine enge
+sprachlich-fachliche Verzahnung und lebensweltliche Anbindung.
+
+
+
+3 Leitgedanken für den Unterricht
+Die für die Berufs- und Berufsfachschule typische, weiter zunehmende Heterogenität
+der Schülerschaft in Bezug auf sprachliche, schulische und fachliche Vorbildung, Al-
+tersstruktur sowie die Beschulungssysteme in der Berufsvorbereitung erfordern ein
+Angebot an differenzierter Sprachbildung. Auch vor dem Hintergrund der inklusiven
+beruflichen Bildung steigt die Anzahl der Schülerinnen und Schüler mit besonderem
+Förderbedarf.
+
+Der vorliegende Lehrplan unterstützt eine durchgängige und differenzierte Sprachbil-
+dung von der Berufsvorbereitung bis zum erfolgreichen Berufsabschluss mit einem
+handlungsorientierten Konzept und einem gestuften Angebot an sprachlich-
+kommunikativen Zielkompetenzen – umgesetzt in der Dreiteilung des Lehrplans in
+die Lehrplanbereiche Basislehrplan, Regellehrplan und Wahlpflichtlehrplan.
+
+Im Sinne der differenzierten Sprachbildung wählt die Lehrkraft die Lerninhalte aus
+dem Lehrplan ziel- und adressatenorientiert aus.
+
+Jede Lehrkraft hat dafür Sorge zu tragen, dass die Bandbreite der im Lehrplan aus-
+gewiesenen Kompetenzen und Inhalte gemäß des zeitlichen Umfangs der berufli-
+chen Ausbildung in angemessener Weise berücksichtigt werden. Besonders die Mo-
+dule des Wahlpflichtlehrplans eignen sich zur Vertiefung. Es ist zu beachten, dass
+der Standard zur Erlangung des Mittleren Schulabschlusses erreicht wird; dies wird
+durch Anwendung des Regellehrplans in Verbindung mit dem Wahlpflichtlehrplan
+gewährleistet.
+Konkrete Vorgaben und Empfehlungen zur Anwendung finden sich im jeweiligen
+Lehrplanabschnitt.
+
+
+
+
+_______________
+10 Offene Liste: Empfehlungen und Hinweise ohne Anspruch auf Vollständigkeit.
+
+
+
+
+Seite 10
+Deutsch                                                                    Einführung
+
+Folgende Leitgedanken werden für die Ausgestaltung der Lernumgebung emp-
+fohlen:
+
+− Planung. Der Lernprozess ist ganzheitlich anzulegen, d. h. es werden sowohl
+  sprachliche und fachliche Kompetenzen, als auch überfachliche Kompetenzen wie
+  Methoden-, Sozial- und Selbstkompetenz gefördert. Der Unterricht ist konsequent
+  vom Lernergebnis („sprachliches Handlungsprodukt“) der Schülerinnen und Schü-
+  ler aus zu konzipieren. Die Schülerinnen und Schüler sollen gezielt dabei unter-
+  stützt werden, an bereits erworbene Kenntnisse und Fähigkeiten anzuknüpfen, in-
+  dem sie ihr Vorwissen aktivieren.
+
+− Selbsttätigkeit. Insbesondere die selbstgesteuerte Erarbeitung fachlicher Inhalte
+  durch die Schülerinnen und Schüler einerseits und die explizite Förderung ihrer
+  sprachlichen Ausdrucksfähigkeit durch die Präsentation und Überarbeitung sprach-
+  licher Produkte andererseits unterstützt die Kommunikations- und Problemlösefä-
+  higkeit. Sprachbildung ist dann möglich, wenn der Lernende nach Einsicht in Ge-
+  setzmäßigkeiten und Strukturen der Sprache sowie kommunikative Abläufe
+  sprachlich handeln und dies reflektieren kann.
+
+− Differenzierung. Jede Unterrichtsphase wird hinsichtlich der sprachlichen Anfor-
+  derung methodisch und didaktisch an die Lernergruppe angepasst. Hilfestellungen
+  und Rückmeldungen werden kontinuierlich, bedarfsgerecht und niveauspezifisch
+  angeboten (vgl. Methoden, Strategien und Arbeitstechniken). Besonders die Prin-
+  zipien der inneren Differenzierung, z. B. hinsichtlich Thematik, Aufgabenstellung,
+  Art des Lernprodukts oder des Lerntempos, und der Ansatz des kooperativen Ler-
+  nens in Lernszenarien, ermöglichen eine gezielte Förderung der Schülerinnen und
+  Schüler. So werden Heterogenität und Differenz als Potenzial für Wissens- und
+  Kompetenzerwerb genutzt.
+
+− Medienbildung. Bei der Umsetzung des Lehrplans dienen digitale Werkzeuge
+  zum einen der Ausgestaltung eines individualisierten, orts- und zeitunabhängigen
+  Lernprozesses. Die Schülerinnen und Schüler werden somit sowohl zum eigen-
+  ständigen als auch zum gemeinsamen Lernen motiviert. Zum anderen stellen der
+  bewusste, reflektierte und werteorientierte Umgang mit digitalen Medien und die
+  Kommunikation in sozialen Netzwerken auch Querschnittsaufgaben dar und sind
+  somit permanenter Gegenstand des Unterrichts. Zur Förderung der Medienkompe-
+  tenz werden dazu gezielt digitale Methoden, Strategien, Arbeitstechniken einge-
+  setzt, um den Lernprozess zeitgemäß zu gestalten und die Schülerinnen und
+  Schüler auf eine digitalisierte Welt vorzubereiten.
+
+− Authentizität. Die sprachlichen Unterrichtsangebote sollen für Jugendliche in der
+  Ausbildung im Hinblick auf das Berufsfeld inhaltlich und methodisch sinnvoll entwi-
+  ckelt werden. Dementsprechend gilt es, realitätsnahe Lernarrangements zu konzi-
+  pieren. Für eine berufsspezifische Anpassung der sprachlichen Kompetenzerwar-
+  tungen wird folgendes Vorgehen empfohlen: Ausgehend von einer Analyse der
+  Lehrplanrichtlinien bezüglich der geforderten Sprachkompetenzen werden beruflich
+  relevante sprachliche Handlungsprodukte und kommunikative Handlungssituatio-
+  nen als Ausgangspunkt für eine Unterrichtssequenz bestimmt. Diese werden an-
+
+
+
+                                                                             Seite 11
+Einführung                                                                  Deutsch
+
+  hand authentischer Sprecher- und Adressatenrollen sowie einer zielorientierten
+  Aufgabenstellung konkretisiert.
+
+− Sprachsensibilität. Die Lehrkraft unterstützt den Kompetenzerwerb durch sprach-
+  sensibel formulierte Aufgaben, Handlungsaufträge und Rückmeldungen. Wesentli-
+  ches Prinzip eines sprachsensiblen Verhaltens der Lehrkraft ist die Anwendung ei-
+  ner lösungsorientierten Rückmeldung, durch das Stärken ausgezeichnet und krite-
+  rienbezogen Optimierungsvorschläge formuliert werden.
+
+− Pädagogische Diagnostik. Der Beurteilung des Sprachstands kommt eine ent-
+  scheidende Bedeutung zu, um die sprachlichen Förderschwerpunkte zu ermitteln.
+  Diese werden gezielt und fächerübergreifend im Unterricht verfolgt. Die Lehrkraft
+  analysiert dazu die sprachlichen Anforderungen (z. B. curriculare Analyse) und er-
+  mittelt die tatsächlichen sprachlich-kommunikativen Lernvoraussetzungen der
+  Lernergruppe (z. B. Test- und/oder Einschätzverfahren).
+
+
+
+4 Verbindlichkeit des Lehrplans
+Die Ziele und Inhalte dieses Lehrplans bilden zusammen mit den Prinzipien des
+Grundgesetzes für die Bundesrepublik Deutschland, der Verfassung des Freistaates
+Bayern und des Bayerischen Gesetzes über das Erziehungs- und Unterrichtswesen
+die verbindliche Grundlage für den Unterricht und die Erziehungsarbeit. Im Rahmen
+dieser Bindung trifft die Lehrkraft ihre Entscheidungen in pädagogischer Verantwor-
+tung.
+
+Der vorliegende Lehrplan Deutsch gilt für alle Ausbildungsrichtungen der Berufsschu-
+le und für die Berufsfachschulen mit Ausnahme der Berufsfachschule für Fremdspra-
+chenberufe, der Berufsfachschule für Assistenten für Hotel- und Tourismusmanage-
+ment, der Berufsfachschulen des Gesundheitswesens und der Berufsfachschule für
+Kinderpflege.
+
+Dem Lehrplan liegen die Stundentafeln zugrunde, die in den Lehrplanrichtli-
+nien/Lehrplänen der Berufs- und Berufsfachschulen in der jeweils gültigen Fassung
+festgelegt sind.
+
+
+
+
+Seite 12
+Lehrplan                                                      Alphabetisierungslehrplan
+
+LEHRPLAN
+1 Alphabetisierungslehrplan
+Eine Alphabetisierung im lateinischen Schriftsystem ist zusammen mit grundlegen-
+den Deutschkenntnissen eine zentrale Voraussetzung für den Zugang zu Bildung
+und für die gesellschaftliche Teilhabe in Deutschland. Daneben bildet Alphabetisie-
+rung die Grundlage für lebenslanges Lernen und den eigenverantwortlichen Umgang
+mit Informationssystemen und Medien.
+
+Verschiedene Typen von Analphabeten
+
+Man unterscheidet bei zu alphabetisierenden Schülerinnen und Schülern drei Typen:
+
+− Primäre Analphabetinnen oder Analphabeten haben keine Stifterfahrung. Sie
+  müssen grundlegende motorische Fähigkeiten, z. B. wie halte ich einen Stift, erst
+  lernen. Zudem besteht nicht die Möglichkeit, auf vorhandenes Sprachlernwissen
+  zurückzugreifen. Eine grundlegende Alphabetisierung ist unabdingbar.
+
+− Funktionale Analphabetinnen oder Analphabeten verfügen über schulische
+  Erfahrungen. Ihre individuellen Sprachkenntnisse sind niedriger als es in der Ziel-
+  gesellschaft als erforderlich bzw. selbstverständlich vorausgesetzt wird. Grundle-
+  gende motorische Fähigkeiten sind demzufolge bereits vorhanden.
+
+− Zweitschriftlerner sind funktionale Analphabetinnen oder Analphabeten, die über
+  keinerlei oder sehr geringe Erfahrungen mit dem lateinischen Schriftsystem verfü-
+  gen. Diese Schülerinnen und Schüler sind in einer nicht lateinischen Schrift funkti-
+  onal alphabetisiert und besitzen in der Regel sowohl mediale Lese- als auch
+  Schreibkompetenz. Es ist keine grundlegende Alphabetisierung notwendig.
+
+Aufbau des Alphabetisierungslehrplans
+
+   •   Mediale Lesekompetenz
+   •   Sinnerfassendes Lesen
+   •   Mediale Schreibkompetenz
+   •   Rechtschreibung
+   •   Schriftliche Textkompetenz
+
+Bei den Schülerinnen und Schülern, die noch nicht alphabetisiert sind, liegt der Un-
+terrichtsschwerpunkt zunächst bei der Alphabetisierung, idealerweise in eigenen
+Deutschklassen. Die Basis des Unterrichts stellt der Alphabetisierungslehrplan dar.
+
+
+
+
+                                                                               Seite 13
+Alphabetisierungslehrplan
+
+
+
+
+ Mediale11 Lesekompetenz
+
+
+ Beschreibung
+
+ Lesekompetenz erfordert die Automatisierung von Wahrnehmungs- und Dekodie-
+ rungsprozessen in unterschiedlichen Medien, sozialen Bereichen, Funktionen,
+ Komplexitätsniveaus und Geschwindigkeiten.
+
+
+ Kompetenzerwartungen
+
+ Die Schülerinnen und Schüler
+
+ − erkennen vertraute Wörter und als Symbole benutzte Buchstaben (z. B. U für U-
+   Bahn) und sind grundsätzlich in der Lage mündliche Lautmuster schriftlichen
+   Präsentationsformen zuzuordnen.
+ − benennen die Grafeme12 des deutschen Schriftsystems zutreffend.
+ − zerlegen und entschlüsseln Konsonant-Vokal-Konsonant-Wörter13 (z. B. Mutter)
+   mit bis zu 5 Grafemen schrittweise phonologisch und fügen sie zusammen.
+ − entschlüsseln Wörter mit ansteigender Komplexität (Konsonantenhäufung) und
+   fügen sie zusammen.
+ − erlesen orthografisch komplexere Wörter (z. B. Lehrer, Schulleitung, Freizeitbe-
+   schäftigung).
+ − lesen Sätze mit ansteigender Länge sowie komplexere Sätze sinnerfassend.
+
+
+
+
+_______________
+11 Das mediale Lesen und Schreiben beziehen sich auf Prozesse der Wahrnehmung, Feinmotorik und
+
+ Artikulation, die beim Lesen und Schreiben stattfinden.
+12 Das Grafem ist die kleinste bedeutungsunterscheidende Einheit in einem Schriftsystem. Es dient
+
+  der Darstellung von Lauten. Manchmal entsprechen Grafeme einzelnen Buchstaben (wie /s/ in
+  Sohn) oder Buchstabenkombinationen (wie /sch/ in schon).
+13 Einfacher zu lesen sind Konsonant-Vokal-Wörter wie Ba-na-ne.
+
+
+
+Seite 14
+Lehrplan                                                    Alphabetisierungslehrplan
+
+
+
+
+ Sinnerfassendes Lesen
+
+
+ Beschreibung
+
+ Das sinnerfassende Lesen setzt die Bildung mentaler Repräsentationen zu Inhalt
+ und Zweck eines Textes voraus. Dem Welt- und Sprachwissen sowie Wissen
+ über einzelne Textsorten und ihren Anwendungskontexten kommt dabei eine
+ zentrale Rolle zu.
+
+
+ Kompetenzerwartungen
+
+ Die Schülerinnen und Schüler
+
+ − erlesen einzelne Wörter im Satzkontext.
+ − lesen Zeitpläne (z. B. Stundenpläne) sinnentnehmend.
+ − folgen einfachen Anleitungen, insbesondere wenn sie Bilder enthalten.
+ − lesen Programme (z. B. Veranstaltungsprogramme) einschließlich Zeitangaben.
+ − erkennen Strukturen einfacher Formulare.
+ − verstehen Aufgabenstellungen, die vertraute Operatoren enthalten und sprach-
+   sensibel formuliert sind.
+ − entnehmen kurzen und einfachen Texten (mit erläuternden Bildern und Illustrati-
+   onen) direkt und indirekt enthaltene Informationen.
+
+
+
+
+                                                                             Seite 15
+Alphabetisierungslehrplan
+
+
+
+
+ Mediale Schreibkompetenz
+
+
+ Beschreibung
+
+ Das Schreiben setzt voraus, dass Laute korrekt unterschieden (phonologisches
+ Bewusstsein) und Buchstaben oder Buchstabenkombinationen zugeordnet wer-
+ den können. Ihre Verschriftlichung setzt visuelle und feinmotorische Fähigkeiten
+ voraus (Hand-Auge-Koordination), die synchronisiert und automatisiert werden
+ müssen.
+
+
+ Kompetenzerwartungen
+
+ Die Schülerinnen und Schüler
+
+ − verschriftlichen buchstabierte und lautierte einzelne Laute.
+ − unterscheiden Groß- und Kleinbuchstaben in Druckschrift.
+ − schreiben Sätze mit bis zu sieben Wörtern ab.
+ − schreiben Zahlen bis zwanzig als Zahl.
+ − schreiben ein Datum.
+ − schreiben persönliche Angaben orthografisch richtig (z. B. Name, Wohnort etc.)
+ − schreiben kurze und geläufige Wörter auf.
+ − schreiben Sätze lautgetreu auf.
+ − verschriftlichen Sätze aus vertrauten kurzen Wörtern korrekt.
+
+
+
+
+Seite 16
+Lehrplan                                                      Alphabetisierungslehrplan
+
+
+
+
+ Rechtschreibung
+
+
+ Beschreibung
+
+ Die deutsche Rechtschreibung bedient sich unterschiedlicher Prinzipien zur Ver-
+ schriftlichung von Lauten (Lautprinzip, Stammprinzip, Bedeutungsprinzip, gram-
+ matisch-syntaktisches Prinzip), die für die Vielfalt der orthografischen Regeln ver-
+ antwortlich sind. Aufgrund ihrer Lautwahrnehmung und Lernvorerfahrungen set-
+ zen Lerner im Alphabetisierungsprozess unterschiedliche Strategien zur Ver-
+ schriftlichung von Lauten ein, die nicht immer den Normen entsprechen.
+
+
+ Kompetenzerwartungen
+
+ Die Schülerinnen und Schüler
+
+ − schreiben Eigennamen, Substantive (v. a. Konkreta) und Komposita groß.
+ − achten bei Anrede auf Großschreibung der Sie-Form.
+ − unterscheiden und verschriftlichen Umlaute (Ä, Ö, Ü) und Diphthonge (EU, EI,
+   ÄU, AU) lautlich.
+ − unterscheiden beim Hören und Verschriftlichen zwischen weichen (B, G, D) und
+   harten (P, K, T) Stoppkonsonanten.
+ − beachten die Auslautverhärtung.
+ − schreiben Wörter mit Dauerkonsonanten (z. B. schm, schr, schl, schn).
+ − unterscheiden beim Hören und Verschriftlichen zwischen V, F und W und er-
+   kennen Ausnahmen (z. B. Ventil).
+ − verwenden Längenzeichen I (Dehnungs-h + ie).
+ − benutzen s-Laute richtig (ß, ss).
+ − verwenden Konsonantendoppelung als Kürzungszeichen (auch ck, tz).
+
+
+
+
+                                                                               Seite 17
+Alphabetisierungslehrplan
+
+
+
+
+ Schriftliche Textkompetenz
+
+
+ Beschreibung
+
+ Das Verfassen von Texten jeder Art und Länge verlangt die Anwendung von
+ Textsortenwissen, die Berücksichtigung des Adressaten sowie des Kommunika-
+ tionszweckes und die Anwendung von weiterem Sprachwissen, um einen Zu-
+ sammenhang zwischen aufeinanderfolgenden Sätzen oder Sprechakte herzustel-
+ len (Kohärenz).
+
+
+ Kompetenzerwartungen
+
+ Die Schülerinnen und Schüler
+
+ − gliedern Sätze durch Interpunktion und Großschreibung.
+ − reihen Sätze aneinander und verbinden Funktionswörter (z. B. und, oder, aber,
+   dann, weil, als, wenn).
+ − realisieren Kohärenz durch den Gebrauch unbestimmter und bestimmter Artikel
+   sowie Personalpronomen.
+ − geben vertraute Textmuster wieder (z. B. Datum und Überschrift von Text bei
+   Hefteinträgen absetzen, oder Datum, Anrede, Betreffzeile bei Brief, usw.).
+ − entwickeln kleine Texte aus kohärenten Wörtern und Sätzen.
+ − reflektieren ihren Sprachgebrauch vor dem Hintergrund der deutschen Sprache,
+   z. B. in Bezug auf konzeptuelle und mediale Schriftlichkeit.
+
+
+
+
+Seite 18
+Deutsch                                                                            Basislehrplan
+
+
+2 Basislehrplan
+Der Basislehrplan legt den Schwerpunkt auf eine grundlegende Sprachbildung sowie
+auf das Unterrichtsprinzip Berufssprache Deutsch. Ziel ist eine fachlich orientierte
+bzw. berufsspezifische Sprach- und Kommunikationsausbildung: Die Schülerinnen
+und Schüler erwerben die Kompetenz, die deutsche Sprache im beruflichen Kontext
+mündlich und schriftlich situationsangemessen und korrekt anzuwenden. Die Sprach-
+und Kommunikationskompetenz ist die Grundlage für eine erfolgreiche persönliche
+Weiterentwicklung sowie für eine gelingende gesellschaftliche Integration.
+
+Der Basislehrplan gliedert sich in zwei Differenzierungsstufen:
+
+− Berufsintegrationsvorklasse und Deutschklassen:
+   Der Unterricht in Berufsintegrationsvorklassen bereitet i. d. R. auf den erfolgrei-
+   chen Übergang in die Berufsintegrationsklasse (2. Jahr) vor. In dieser Differenzie-
+   rungsstufe kann eine Deutschklasse vorgeschaltet werden. Grundlage des Unter-
+   richts in den Deutschklassen ist, den Alphabetisierungsgrad der Schülerinnen und
+   Schüler individuell zu berücksichtigen.
+
+− Klassen des Berufsvorbereitungsjahres:
+
+   Der Unterricht in den Klassen des Berufsvorbereitungsjahres zielt auf das Er-
+   reichen des Sprachniveaus B1 des Gemeinsamen Europäischen Referenz-
+   rahmens (GER14) ab. Als Grundlage der Kompetenzbestimmung gelten die Bil-
+   dungsstandards im Fach Deutsch für den Hauptschulabschluss15.
+
+   Diese Differenzierungsstufe des Basislehrplans gilt
+
+   • für Klassen des Berufsvorbereitungsjahres (inkl. Berufsintegrationsklasse).
+
+   • in Fachklassen der Berufs- und Berufsfachschule
+
+      o    zu Beginn der 10. Jahrgangsstufe, wenn besonderer Sprachförderbedarf
+           besteht. Ein zügiger Wechsel in den Regellehrplan in Verbindung mit dem
+           Wahlpflichtlehrplan ist anzustreben.
+
+      o    zur Umsetzung des Unterrichtsprinzips Berufssprache Deutsch sowie für
+           den sprachsensiblen Fachunterricht und den integrierten Lernfeldunterricht.
+
+
+
+
+_______________
+14 GER: Gemeinsamer Europäischer Referenzrahmen für Sprachen, setzt einen gemeinsamen Maß-
+
+   stab für den Erwerb von Sprachkenntnissen (6 Stufen, A 1 bis C 2).
+15 Vgl. Bildungsstandards im Fach Deutsch für den Hauptschulabschluss, Beschluss der Kultusminis-
+
+   terkonferenz vom 15.10.2004.
+
+
+                                                                                         Seite 19
+Basislehrplan                                                                        Deutsch
+
+
+
+
+Dem Prinzip der integrierten Sprachbildung in einem handlungsorientierten Unterricht
+folgend sind die Kompetenzen im Basislehrplan so ausgewiesen, dass eine direkte
+Einbindung in den fachlichen Unterricht und die Integration heterogener Lernergrup-
+pen erfolgen können.
+
+− Der Basislehrplan ist nach den Phasen der vollständigen Handlung gegliedert und
+  in jeder Phase sind zentrale sprachliche Kompetenzen ausgewiesen.
+
+− Die Auswahl der Kompetenzen basiert auf der Analyse einschlägiger Lehrplan-
+  richtlinien der Ausbildungsberufe, der Berücksichtigung des GER und der KMK-
+  Bildungsstandards, der Berücksichtigung von DaZ16-Lerninhalten und allgemein-
+  bildenden Lerninhalten.
+
+− In jedem Lehrplanabschnitt sind Sprachhandlungsverben zur Bezeichnung kom-
+  munikativer Handlungen angegeben, die die Verknüpfung zu den Lehrplanrichtli-
+  nien im Sinne des integrierten Lernfeldunterrichts aufzeigen.
+
+− In jeder Handlungsphase werden unter „Methoden, Strategien und Arbeitstechni-
+  ken“ Vorschläge für die unterrichtliche Umsetzung gegeben. Insbesondere in der
+  Differenzierungsstufe „Berufsintegrationsvorklasse/Deutschklasse“ ist darauf zu
+  achten, dass diese nicht vorausgesetzt, sondern geübt werden.
+
+
+_______________
+16   DaZ/Deutsch als Zweitsprache: Von Deutsch als Zweitsprache spricht man, wenn die deutsche
+     Sprache in einem deutschsprachigen Land erworben wird.
+
+
+Seite 20
+Deutsch                                                                Basislehrplan
+
+− Inhaltliche Schwerpunkte sind orientiert an der Differenzierungsstufe und nach
+  beruflicher Relevanz im Rahmen der Berufsvorbereitung zu setzen. Besonders im
+  Bereich der mündlichen Interaktionsfähigkeit ergeben sich berufsspezifische Un-
+  terschiede, z. B. für Fachgespräche oder im Verstehen und Nutzen von Texten mit
+  Ausbildung des entsprechenden Fachvokabulars. Zudem erfordert oft der schrift-
+  sprachliche Bereich, z. B. die fachgerechte Dokumentation von Tätigkeiten oder
+  Funktionsbeschreibungen, eine entsprechende Anpassung.
+
+− Die angebotene Auswahl an Indikatoren für die Leistungsmessung (offene Liste)
+  stellt eine Empfehlung dar. Die Indikatoren können z. B. für die Bewertung kombi-
+  nierter Leistungsnachweise (fachlich und sprachlich) herangezogen werden. Sie
+  sind damit im Lernprozess der Handlungsphase „bewerten“ zuzuordnen, im Lehr-
+  plan ist der Abschnitt am Ende des Basislehrplans angeordnet.
+
+
+
+Jede Handlungsphase des Basislehrplans ist wie folgt aufgebaut:
+
+
+
+
+ Basislehrplan                                              Differenzierungsstufe
+
+
+
+ Handlungsphase                                             Phase im Lernprozess
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ Bezug zu Lehrplanrichtlinien durch exemplarische Nennung sprachlicher Hand-
+ lungsverben bzw. Operatoren
+
+
+ Kompetenzerwartungen
+ Formulierung der sprachlichen Anforderung auf Zielniveau
+
+
+ Methoden, Strategien und Arbeitstechniken
+ Vorschläge zur unterrichtlichen Umsetzung (offene Liste)
+
+
+
+
+                                                                            Seite 21
+Basislehrplan                                                                  Deutsch
+
+Berufsintegrationsvorklasse und Deutschklasse
+
+ Basislehrplan                       Berufsintegrationsvorklasse/Deutschklasse
+
+
+ Handlungsphase                                           orientieren und informieren
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. abgrenzen, aufnehmen, auswählen, beschaffen, eingrenzen, erfassen, er-
+ kennen, erkunden, erschließen, Kenntnisse erwerben, klären, lesen, konkretisie-
+ ren, sammeln, sich mit Informationsmaterial auseinandersetzen, sich befassen
+ mit, sich einen Überblick verschaffen, sich informieren, sich vertraut machen
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − erkennen vertraute Aufgabenstellungen.
+ − erfassen die gestellten Anforderungen und klären diese im kooperativen Lernen
+   unter Einhaltung der Gesprächsregeln.
+ − entschlüsseln den Inhalt bei einfacherem Informationsmaterial und kurzen einfa-
+   chen Beschreibungen unter Rückgriff auf Visualisierungen.
+ − erschließen die Bedeutung verschiedener Operatoren.
+ − identifizieren vorentlastete Schlüsselbegriffe aus der Aufgabenstellung.
+ − verwenden sprachsensibel gestaltetes Informationsmaterial, um es mit Vorwis-
+   sen zu verknüpfen.
+ − formulieren einfache Erwartungen an Sprechakte, Texte und Medien.
+ − entnehmen kurzen einfachen Sprechakten, Texten und Medien 2 bis 3 wesentli-
+   che Aussagen zur Aufgabenlösung.
+ − halten erarbeitete Informationen unter Anleitung schriftlich fest.
+ − verwenden einfache berufliche Fachbegriffe.
+ − entschlüsseln die Fachsprache auf Wortebene mit Hilfe von Visualisierungen.
+ − fassen Informationen in einfachen Worten/mit Formulierungshilfen zusammen.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Bildergeschichte, -sequenz, Bild-Wort-Domino, Fachwörterlexikon mit Visua-
+ lisierung, Informationsbeschaffungsstrategie, Kartenabfrage, Lesestrategie, Mar-
+ kiertechnik, Pantomime, Puzzle-Wortbildung, Scaffolding, Sprechblase, Think-
+ Pair-Share, Textoptimierung, Wort-Bild-Karte, Wortliste, Wortfeld
+
+
+
+
+Seite 22
+Deutsch                                                                    Basislehrplan
+
+
+
+
+ Basislehrplan                       Berufsintegrationsvorklasse/Deutschklasse
+
+
+
+ Handlungsphase                                                                planen
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. absprechen, auswählen, beachten, berücksichtigen, einstufen, entscheiden,
+ festlegen, initiieren, klassifizieren, koordinieren, ordnen, organisieren, skizzieren,
+ überprüfen, unterscheiden, vergleichen, vorbereiten
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − wählen Vorgehensweisen zur Lösung von Aufgaben aus.
+ − legen sich eine bereits erprobte Vorgehensweise zur Bewältigung der Aufga-
+   benstellung selbstständig zurecht.
+ − treffen unter Einhaltung der bereits eingeführten Gesprächsregeln einfache Ab-
+   sprachen zur Aufgabenverteilung (ggf. teilvorstrukturierte Aufgabenverteilung).
+ − skizzieren getroffene Absprachen schriftlich.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Ablaufdiagramm, Arbeits- und Zeitplan, Cluster, Maßnahmenplan, Ressour-
+ censtrategie, Sprechblase, Thematische Zettelgeschichte, Zeitmanagement
+
+
+
+
+                                                                                Seite 23
+Basislehrplan                                                                Deutsch
+
+
+
+
+ Basislehrplan                       Berufsintegrationsvorklasse/Deutschklasse
+
+
+
+ Handlungsphase                                                       durchführen
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. anfertigen, anwenden, ausfüllen, bearbeiten, beschreiben, besprechen, emp-
+ fehlen, ergänzen, erklären, erledigen, erstellen, formulieren, Gespräche führen,
+ gestalten, informieren, kommunizieren, Stellung nehmen, umsetzen
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − lösen die Aufgabe unter Anleitung erfolgreich und sprachlich nachvollziehbar.
+ − lesen teilweise stockend kurze einfache Sätze Satz für Satz und verstehen die-
+   se (ggf. mit Unterstützung).
+ − verwenden einfache grammatische Strukturen und Satzmuster auf Basis bereits
+   geübter Sprachstrukturen (z. B. Wortbildung, Satzbau, grammatische und stilis-
+   tische Phänomene, Kontext- und Situationsabhängigkeit sprachlicher Äußerun-
+   gen).
+ − setzen sehr kurze, vorgefertigte Äußerungen ein.
+ − verbinden Wörter und Wortgruppen durch einfache Konnektoren.
+ − nutzen Pausen, um geeignete Ausdrücke zu finden, weniger vertraute Wörter zu
+   artikulieren und Abbrüche in der Kommunikation zu reparieren.
+ − verstehen und verwenden vertraute, alltägliche Ausdrücke sowie einfache Sät-
+   ze, die auf die Befriedigung konkreter Bedürfnisse zielen.
+ − bearbeiten Verständigungsprobleme, wenn die Gesprächspartnerinnen und Ge-
+   sprächspartner langsam und deutlich sprechen sowie bereit sind zu helfen.
+ − beschreiben einfache Abbildungen unter Rückgriff auf Formulierungshilfen.
+ − formulieren Aussagen aus mehrmals abgespielten kurzen Audio- und Videoda-
+   teien in eigenen Worten mit Formulierungshilfen.
+ − erfassen Inhalte aus einfachen Sprechakten, Texten und Medien.
+ − formulieren einfache Sprechakte adressatenorientiert, ggf. mit Formulierungshil-
+   fen.
+ − begründen zielorientiert mit Hilfestellung.
+ − wenden ihren Wortschatz bei der Erarbeitung unbekannter Texte an.
+
+
+
+Seite 24
+Deutsch                                                                 Basislehrplan
+
+
+
+ − formulieren situationsbezogen eigene thematisch vertraute Texte.
+ − überarbeiten Texte anhand einfacher Vorgaben.
+ − erledigen sehr einfache berufsübliche und alltägliche Korrespondenz formal rich-
+   tig (z. B. Formular ausfüllen, kurze E-Mail verfassen, situationsgerechte Gruß-
+   und Abschiedsformel verwenden usw.).
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Ausschlussverfahren, Checkliste, Elaborationsstrategie, Filmleiste, Rede mit
+ Zielsatz, Rollenspiel, Schreibkonferenz, Strategie zur funktionalen Lesekompe-
+ tenz, Problemlösungsstrategie, Quiz, Textverarbeitung, Verbalisieren eines
+ Filmclips, Vergleich mit ähnlichen Problemstellungen, Wortgeländer
+
+
+
+
+                                                                             Seite 25
+Basislehrplan                                                                Deutsch
+
+
+
+
+ Basislehrplan                      Berufsintegrationsvorklasse/Deutschklasse
+
+
+
+ Handlungsphase                                                       präsentieren
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. aufnehmen, aufzeigen, beschreiben, darstellen, formulieren, skizzieren,
+ übertragen, vorstellen
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − gestalten einfache thematisch bekannte Kurzvorträge adressatengerecht unter
+   Rückgriff auf Notizen und erprobte Redemittel.
+ − präsentieren ihre Ergebnisse situationsangemessen.
+ − artikulieren weitgehend verständlich.
+ − schätzen die Verständlichkeit ihrer Beiträge angemessen ein und wiederholen
+   ggf. einzelne Wörter.
+ − sprechen weitgehend in ganzen Sätzen unter Rückgriff auf ihre Notizen.
+ − verarbeiten die Rückmeldungen mit Hilfe angebotener Formulierungen konstruk-
+   tiv.
+ − nehmen Stellung zu einfachen Fragen.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. gelenkte Diskussion, Kurzvortrag, Lernplakat, Info-Markt, Rollenspiel, Stand-
+ bild, Ton- oder Videoaufnahme, Visualisierung
+
+
+
+
+Seite 26
+Deutsch                                                                      Basislehrplan
+
+
+
+
+ Basislehrplan                        Berufsintegrationsvorklasse/Deutschklasse
+
+
+
+ Handlungsphase                                                         dokumentieren
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. aufzeichnen, benennen, darstellen, eingrenzen, adressatengerecht und situ-
+ ationsangemessen formulieren, kommunizieren, optimieren, überarbeiten
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − schreiben Notizen, um jemanden zu informieren.
+ − halten Arbeitsergebnisse unter Rückgriff auf Hilfsmittel strukturiert fest.
+ − ergänzen bereits vorliegende Aufzeichnungen zur weiteren Nutzung.
+ − überarbeiten eigene Aufzeichnungen unter Berücksichtigung orthografischer
+   Strategien.
+ − visualisieren unter Anleitung Gehörtes, Gelesenes und Gesprochenes.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Bild-Text-Karte, Brief, Diagramm, Dokumentationsmappe, Fachwörterlexikon
+ mit Visualisierung, Foto, Lernkartei, Lernplakat, Mitschrift, Notizen, Skizze
+
+
+
+
+                                                                                  Seite 27
+Basislehrplan                                                                Deutsch
+
+
+
+
+ Basislehrplan                       Berufsintegrationsvorklasse/Deutschklasse
+
+
+
+ Handlungsphase                                                          bewerten
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. abschätzen, auswerten, beurteilen, einschätzen, gegenüberstellen, kontrol-
+ lieren, qualifizieren, Rückmeldung geben, urteilen, überprüfen, verantworten, wür-
+ digen
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − würdigen den Zweck von Bewertungsverfahren.
+ − begutachten unterschiedliche Bewertungsinstrumente.
+ − beurteilen Arbeitsergebnisse hinsichtlich Inhalt und Form nach vorab gemein-
+   sam festgelegten Kriterien.
+ − bewerten die Effizienz und den Erfolg des Arbeitsprozesses sowie die Qualität
+   der Lösung anhand vorgegebener visualisierender Bewertungsinstrumente.
+ − geben Feedback, ggf. unter Einbezug bereitgestellter Redemittel.
+ − geben sich gegenseitig fair Rückmeldungen unter Einhaltung von Feedbackre-
+   geln.
+ − respektieren die Wertvorstellung und emotionale Lage anderer.
+ − lassen eine positive Fehlerkultur zu.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. sprachlich reduzierter Bewertungsbogen, Checkliste mit Bildern, konstrukti-
+ ves Feedback, Positionslinie, Zielscheibe
+
+
+
+
+Seite 28
+Deutsch                                                                 Basislehrplan
+
+
+
+
+ Basislehrplan                     Berufsintegrationsvorklasse/Deutschklasse
+
+
+
+ Handlungsphase                                                        reflektieren
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. bedenken, bewusst werden, einbeziehen, einschätzen, gegenüberstellen,
+ Konsequenzen ziehen, optimieren, überdenken, wahrnehmen, werten, Wirkung
+ einschätzen
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − erweitern ihren Wortschatz zum Thema Lernen und sprachlich Handeln.
+ − werden sich der eigenen Rolle beim Lernen bewusst.
+ − erkennen unter Anleitung eigene Stärken sowie Fehlerschwerpunkte an und
+   schlussfolgern daraus sprachlich-kommunikative Ziele.
+ − hinterfragen das eigene Gesprächs- und Arbeitsverhalten sowie das der Part-
+   ner, auch hinsichtlich kulturell differenter Kommunikationsverfahren.
+ − schätzen ihre Wirkung auf andere ein.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Blitzlicht, Ein-Punkt-Abfrage, vorstrukturiertes Lerntagebuch, Logbuch, Per-
+ spektivwechsel, Alpha-Portfolio, Reflexionsstrategie, Regulationsstrategie, Spin-
+ nennetz, Standbild, Stimmungsbarometer
+
+
+
+
+                                                                             Seite 29
+Basislehrplan                                                                  Deutsch
+
+Klassen des Berufsvorbereitungsjahres
+(inkl. Berufsintegrationsklasse)
+
+  Basislehrplan                           Klassen des Berufsvorbereitungsjahres
+
+
+
+ Handlungsphase                                           orientieren und informieren
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. abgrenzen, ableiten, analysieren, aufnehmen, auswählen, auswerten, be-
+ schaffen, bestimmen, definieren, einbeziehen, eingrenzen, erfassen, erkennen,
+ erkunden, ermitteln, erschließen, Kenntnisse erwerben, klären, lesen, konkretisie-
+ ren, recherchieren, sammeln, sich mit Informationsmaterial auseinandersetzen,
+ sich befassen mit, sich einen Überblick verschaffen, sich informieren, sich vertraut
+ machen, strukturieren
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − erkennen die Aufgabenstellung.
+ − erfassen die gestellten Anforderungen und klären diese im kooperativen Lernen
+   unter Einhaltung der Gesprächsregeln.
+ − identifizieren Schlüsselbegriffe aus der Aufgabenstellung.
+ − beschaffen sich Informationen ggf. mit Anleitung zielorientiert.
+ − formulieren ausgewählte Erwartungen an Sprechakte, Texte und Medien.
+ − entnehmen Sprechakten, Texten und Medien wesentliche Aussagen zur Aufga-
+   benlösung und notieren die Ergebnisse schriftlich.
+ − entschlüsseln die Fachsprache auf Wortebene.
+ − fassen zunehmend eigenständig Informationen in eigenen Worten zusammen.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Expertenbefragung, Fachwörterlexikon, Informationsbeschaffungsstrategie,
+ Kartenabfrage, Lesestrategie, Markiertechnik, Mitschrift, Placemat, Puzzle-
+ Wortbildung, Think-Pair-Share, Textoptimierung, Verstehensinsel
+
+
+
+
+Seite 30
+Deutsch                                                                  Basislehrplan
+
+
+
+
+ Basislehrplan                          Klassen des Berufsvorbereitungsjahres
+
+
+
+ Handlungsphase                                                              planen
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. abgrenzen, absprechen, analysieren, anpassen, auswählen, beachten, be-
+ rücksichtigen, einstufen, entscheiden, entwerfen, entwickeln, festlegen, initiieren,
+ klassifizieren, konzipieren, koordinieren, ordnen, organisieren, prüfen, skizzieren,
+ überprüfen, unterscheiden, untersuchen, vergleichen, vorbereiten
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − konzipieren eine sinnvolle Vorgehensweise zur Bewältigung der Aufgabenstel-
+   lung.
+ − treffen unter Einhaltung der Gesprächsregeln Absprachen zur Aufgabenvertei-
+   lung.
+ − wenden bekannte Lesetechniken an, um ihre Textverständnis abzusichern bzw.
+   um auch einem Text gezielt Informationen zu entnehmen.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Ablaufdiagramm, Arbeits- und Zeitplan, Cluster, Maßnahmenplan, Mindmap,
+ Ressourcenstrategie, Sprechblase, thematische Zettelgeschichte, Zeitmanage-
+ ment
+
+
+
+
+                                                                              Seite 31
+Basislehrplan                                                                Deutsch
+
+
+
+
+ Basislehrplan                         Klassen des Berufsvorbereitungsjahres
+
+
+
+ Handlungsphase                                                       durchführen
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. anfertigen, anwenden, ausarbeiten, ausfüllen, bearbeiten, beauftragen, bera-
+ ten, beschreiben, besprechen, empfehlen, ergänzen, erklären, erläutern, erledi-
+ gen, erörtern, erstellen, formulieren, Gespräche führen, gestalten, informieren,
+ kommunizieren, Stellung nehmen, umsetzen, unterweisen, verhandeln
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − lösen die Aufgabe zunehmend eigenständig, sprachlich angemessen und erfolg-
+   reich.
+ − führen Gespräche im schulischen und beruflichen Kontext und gehen ggf. an-
+   gemessen auf Nachfragen ein.
+ − formulieren einfache Sinnzusammenhänge inhaltlich nachvollziehbar und
+   sprachlich angemessen.
+ − lesen Texte zunehmend angemessen schnell und flüssig, um Texte immer bes-
+   ser zu verstehen sowie Inhalte anwendbar zu machen.
+ − lesen sinnerfassend, indem sie Textsegmente inhaltlich verknüpfen und anhand
+   ihres Vorwissens verstehbar machen.
+ − beschreiben Abbildungen mit Hilfestellung.
+ − formulieren einfache Aussagen aus Text, Audio- und Videodateien in eigenen
+   Worten.
+ − halten vorbereitete Kurzvorträge zu vertrauten Themen adressatenorientiert und
+   strukturiert.
+ − berichten zusammenhängend und sprachlich angemessen über Erfahrungen,
+   Ereignisse und Ziele.
+ − wenden Strukturierungsmerkmale an, um in ihren selbstverfassten Texten eine
+   Binnenstruktur herzustellen.
+ − formulieren zunehmende grammatikalisch und orthografisch korrekt.
+ − erfassen aufgaben- und situationsbezogen Inhalte aus Sprechakten, Texten und
+   Medien.
+ − formulieren Sprechakte adressatenorientiert.
+
+
+
+Seite 32
+Deutsch                                                                  Basislehrplan
+
+
+
+ − begründen Aussagen nachvollziehbar und äußern ihre eigene Meinung struktu-
+   riert.
+ − schreiben weitgehend fehlerfrei.
+ − formulieren situationsbezogen eigene Texte.
+ − überarbeiten Texte nach individueller Anleitung.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Ausschlussverfahren, Checkliste, Elaborationsstrategie, Filmleiste, Hand-
+ buch, Lesestrategie-Karte, Rede mit Zielsatz, Rollenspiel, Schreibkonferenz, Stra-
+ tegie zur funktionalen Lesekompetenz, Problemlösungsstrategie, Quiz, Textlupe,
+ Textverarbeitung, Verbalisieren eines Filmclips, Vierer-Skript, Vergleich mit ähnli-
+ chen Problemstellungen, Wortgeländer
+
+
+
+
+                                                                              Seite 33
+Basislehrplan                                                               Deutsch
+
+
+
+
+ Basislehrplan                         Klassen des Berufsvorbereitungsjahres
+
+
+
+ Handlungsphase                                                      präsentieren
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. aufnehmen, aufzeigen, beschreiben, darstellen, formulieren, skizzieren,
+ übertragen, vorstellen
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − präsentieren ihre Ergebnisse mit vorstrukturierten Hilfen situationsangemessen.
+ − gestalten Vorträge adressatengerecht.
+ − sprechen weitgehend frei.
+ − lesen sinngestaltend und ausdrucksstark vor.
+ − artikulieren auf angemessenem Niveau und setzen ggf. vorbereitete berufliche
+   Fachsprache ein.
+ − verarbeiten die Rückmeldungen unter Anleitung konstruktiv.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Diskussion, Expertenkongress, Info-Markt, Pecha Kucha, Rollenspiel,
+ Schaufensterbummel, Ton- oder Videoaufnahme, Visualisierung, Vortrag
+
+
+
+
+Seite 34
+Deutsch                                                              Basislehrplan
+
+
+
+
+ Basislehrplan                        Klassen des Berufsvorbereitungsjahres
+
+
+
+ Handlungsphase                                                  dokumentieren
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. aufzeichnen, benennen, darstellen, demonstrieren, eingrenzen, adressaten-
+ gerecht und situationsangemessen formulieren, kommunizieren, optimieren, pro-
+ tokollieren, überarbeiten
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − fassen Arbeitsergebnisse strukturiert zusammen.
+ − protokollieren Prozesse und Ergebnisse.
+ − ergänzen eigene Aufzeichnungen zur weiteren Bearbeitung und für den Transfer
+   auf neue Aufgaben.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Diagramm, Dokumentationsmappe, Fachwörterlexikon, Foto, Lernkartei, Mit-
+ schrift, Portfolio, Skizze
+
+
+
+
+                                                                          Seite 35
+Basislehrplan                                                                Deutsch
+
+
+
+
+ Basislehrplan                          Klassen des Berufsvorbereitungsjahres
+
+
+
+ Handlungsphase                                                           bewerten
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. abschätzen, abwägen, auswerten, beurteilen, einschätzen, gegenüberstel-
+ len, kontrollieren, qualifizieren, Rückmeldung geben, urteilen, überprüfen, verant-
+ worten, würdigen
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − beurteilen Arbeitsergebnisse hinsichtlich Inhalt, Form und Sprache.
+ − bewerten die Effizienz und den Erfolg des Arbeitsprozesses sowie die Qualität
+   der Lösung.
+ − geben konstruktives Feedback unter Berücksichtigung der Selbst- und
+   Fremdwahrnehmung.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Bewertungsbogen, Checkliste, konstruktives Feedback, Kriterienkatalog,
+ Positionslinie, Zielscheibe
+
+
+
+
+Seite 36
+Deutsch                                                             Basislehrplan
+
+
+
+
+ Basislehrplan                        Klassen des Berufsvorbereitungsjahres
+
+
+
+ Handlungsphase                                                    reflektieren
+
+
+ Sprachhandlungsverben aus Lehrplanrichtlinien
+ z. B. abwägen, bedenken, bewusst werden, einbeziehen, einschätzen, gegen-
+ überstellen, Konsequenzen ziehen, korrigieren, optimieren, überdenken, verant-
+ worten, wahrnehmen, werten, Wirkung einschätzen
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − erkennen eigene Stärken sowie Fehlerschwerpunkte.
+ − hinterfragen das eigene Gesprächs- und Arbeitsverhalten und das der Partner,
+   auch hinsichtlich kulturell differenter Kommunikationsverfahren.
+ − durchdenken ihr Lese- und Hörverstehen und stellen Bezüge zur eigenen Le-
+   benswelt her.
+ − formulieren mögliche Alternativen bzw. Transfermöglichkeiten zum Arbeitspro-
+   zess/Arbeitsergebnis.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Blitzlicht, Ein-Punkt-Abfrage, Lerntagebuch, Logbuch, Perspektivwechsel,
+ Portfolio, Reflexionsstrategie, Regulationsstrategie, Spinnennetz, Standbild,
+ Selbst- und Fremdwahrnehmung, Stimmungsbarometer, Zeugnis, Zielvereinba-
+ rung
+
+
+
+
+                                                                         Seite 37
+Basislehrplan                                                                Deutsch
+
+
+
+
+ Basislehrplan                               Indikatoren zur Leistungsmessung
+
+
+
+ Handlungsphase                                                         bewerten
+
+
+ Indikatoren (offene Liste, ggf. berufsfeldspezifische Schwerpunktsetzung)
+ − inhaltliche Vollständigkeit
+ − strukturierter Aufbau/Sinneinheiten
+ − logischer Zusammenhang
+ − sprachliche und fachliche Überzeugungskraft
+ − zielgerichteter Einsatz von Mitteln zur Veranschaulichung
+ − Sicherheit im sprachlichen Ausdruck, im Einsatz von Redemitteln, im nonverba-
+   len Verhalten
+ − sinnerfassendes Erschließen von Informationen
+ − erfolgreiche Kommunikation zwischen Sender und Empfänger, adressatenge-
+   rechte Ausdrucksweise
+ − Aufbau zusammenhängenden Wissens und Transferleistung
+ − eigenverantwortliche und passende Anwendung von Methoden, Lernstrategien
+   und Arbeitstechniken, Planung der Vorgehensweise und objektive Reflexion des
+   Arbeitsprozesses
+ − autonome Umsetzung des sprachlichen Handlungsprodukts
+ − selbstständige und zielführende Dokumentation eigener Gedanken
+
+
+
+
+Seite 38
+Deutsch                                                                 Regellehrplan
+
+
+3 Regellehrplan
+Der Regellehrplan legt den Schwerpunkt auf eine berufsspezifische sowie allgemeine
+Sprachausbildung und definiert die Anforderungen der sprachlich-kommunikativen
+Kompetenzbereiche näher. Er baut auf dem Basislehrplan auf, erweitert die Anforde-
+rungen und stellt in Verbindung mit dem Wahlpflichtlehrplan die Grundlage zur Er-
+langung des Mittleren Schulabschlusses dar. Anwendung findet der Regellehrplan im
+Deutschunterricht, im sprachsensiblen Fachunterricht und im integrierten Lernfeldun-
+terricht der Berufsschule.
+Im Unterschied zum Basislehrplan ist der Regellehrplan in die drei Kompetenzberei-
+che „Sprechen und Zuhören“, „Lesen – mit Texten und Medien umgehen“ und
+„Schreiben“ sowie die jeweilige Jahrgangsstufe (10, 11, 12/13) gegliedert. Die Unter-
+gliederung erfolgt jeweils durch Zuordnung der Kompetenzerwartungen zu den sie-
+ben Handlungsphasen im Sinne der ganzheitlichen Handlung.
+Der vierte Kompetenzbereich „Sprache und Sprachgebrauch untersuchen“ ist in die
+drei oben genannten Bereiche „Sprechen und Zuhören“, „Lesen – mit Texten und
+Medien umgehen“ und „Schreiben“ integriert. Im Lehrplan stehen die passenden
+Kompetenzen am Beginn jedes Kompetenzbereichs (Seite 33, 41 und 48); diese sind
+im Unterricht sinnvoll in einer Phase des Lernprozesses und entsprechend der Jahr-
+gangsstufenprogression zu vermitteln.
+
+− Sprechen und Zuhören. Dieser Kompetenzbereich umfasst die Teilbereiche
+  „verstehend zuhören“, „zu und vor anderen sprechen“ und „mit anderen sprechen“.
+  Im Vordergrund steht die adressatengerechte Gestaltung der Sprechakte in unter-
+  schiedlichen Kommunikationssituationen. Zudem entwickeln die Schülerinnen und
+  Schüler die Kompetenz, konstruktiv an der Erarbeitung von Lösungsvorschlägen
+  mitzuwirken.
+
+− Lesen – mit Texten und Medien umgehen. Dieser Kompetenzbereich beinhaltet
+  die Teilbereiche „Lesetechniken und -strategien anwenden“, „pragmatische und li-
+  terarische Texte verstehen und nutzen“ sowie „weitere Medien verstehen und nut-
+  zen“. Besonders der reflexive, gleichzeitig auch der produktive Umgang mit unter-
+  schiedlichen Texten und Medien stehen hier im Zentrum des Kompetenzerwerbs.
+  Lesekompetenz wird als Schlüsselkompetenz verstanden und trägt in umfassen-
+  der Weise zum Verständnis der Welt und zur Interaktion mit ihr bei.
+
+− Schreiben. Dieser Kompetenzbereich umfasst die Teilbereiche „Schreibfertigkei-
+  ten und -fähigkeiten“, „Texte planen und schreiben“ sowie „Texte überarbeiten“.
+  Die Schülerinnen und Schüler erlernen vielfältige Formen des zielorientierten und
+  adressatengerechten Schreibens. Sie erweitern ihre schriftlichen Ausdrucksmög-
+  lichkeiten in der Planung, Gestaltung und Überarbeitung von Texten.
+
+− Sprache und Sprachgebrauch untersuchen. Dieser Kompetenzbereich legt den
+  Schwerpunkt auf die Teilbereiche „Äußerungen/Texte untersuchen und gestalten“,
+  „Textbeschaffenheit analysieren und reflektieren“ und „über Verwendung von
+  Sprache nachdenken, sie als System verstehen und für die eigene Sprachentwick-
+  lung nutzen“.
+
+
+                                                                             Seite 39
+Regellehrplan                                                                    Deutsch
+
+
+
+Jede Handlungsphase des Regellehrplans ist wie folgt aufgebaut:
+
+
+
+ Regellehrplan                                                     Kompetenzbereich
+
+
+ Handlungsphase                                                  Phase im Lernprozess
+
+
+ Kompetenzerwartungen
+ Formulierung der sprachlichen Anforderung auf Zielniveau
+
+
+ 10
+                Progression gemäß den Jahrgangsstufen
+                Die in der 12. Jahrgangsstufe ausgewiesenen Kompetenzerwartun-
+ 11
+                gen sind auf Zielniveau formuliert, d. h. diese gelten entsprechend für
+                verkürzte und für dreieinhalbjährige Ausbildungsberufe.
+
+ 12
+
+
+ Methoden, Strategien und Arbeitstechniken
+ Vorschläge zur unterrichtlichen Umsetzung (offene Liste)
+
+
+
+
+Seite 40
+Deutsch                                                                Regellehrplan
+
+Sprechen und Zuhören
+
+
+  Regellehrplan                      Sprache und Sprachgebrauch untersuchen
+
+
+
+ Handlungsphase      jede Phase des Kompetenzbereichs Sprechen und Zuhören
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − drücken Inhalte zusammenhängend und präzise mit Fachbegriffen aus.
+ − formulieren Textpassagen verständlich und mit eigenen Worten.
+ − analysieren (Fach-)Begriffe auf der Wort-, Satz- und Textebene, um die inhaltli-
+   che Bedeutung zu erschließen sowie die korrekte Anwendung zu sichern.
+ − wenden berufliche Fachsprache bewusst an.
+ − analysieren die Wortbildung fach- und fremdsprachlicher Begriffe.
+ − nutzen verständnisfördernde Mittel wie Wortbildung, Kontextwissen und Laut-
+   stärke für das Hörverstehen.
+ − vergleichen verschiedene Sprachebenen.
+ − wenden Kommunikationsmodelle an.
+ − kommunizieren die Wirkung von Texten auf den Leser.
+ − untersuchen Sprechweisen.
+ − nehmen mögliche Kommunikationsprobleme wahr.
+ − variieren in ihrer Wortwahl, um inhaltliche Zusammenhänge angemessen darzu-
+   stellen.
+ − deuten rhetorische Stilmittel, um die Aussageabsicht zu erfassen.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Domino, Memory, Puzzle-Wortbildung, Satzbaukasten, Satzmuster, Text-
+ Puzzle
+
+
+
+
+                                                                            Seite 41
+Regellehrplan                                                              Deutsch
+
+
+
+
+ Regellehrplan                                           Sprechen und Zuhören
+
+
+
+ Handlungsphase                                        orientieren und informieren
+
+
+ Die Schülerinnen und Schüler
+
+
+       − erfassen die Gesprächssituation.
+       − halten Gesprächsregeln ein.
+ 10    − entnehmen Sprechakten (z. B. Arbeitsanweisung, Kundengespräch, Dia-
+         log, Hörspiel) wesentliche Aussagen.
+       − hinterfragen Sprechakte kritisch.
+
+
+       − erkennen die Redesituation/-absicht und fragen bei Verständnisproblemen
+         nach (z. B. Beschwerde, Verkaufsgespräch, Vorstellungsgespräch, Kon-
+         fliktgespräch).
+ 11
+       − fassen die Inhalte von Sprechakten in eigenen Worten zusammen.
+       − berücksichtigen para- und nonverbale Äußerungen (z. B. Stimmung, Kör-
+         persprache).
+
+
+       − entschlüsseln Aussagen aus umfangreichen Sprechakten.
+ 12    − geben Aussagen aus Sprechakten umfassend und strukturiert wieder.
+       − reflektieren Äußerungen im Hinblick auf Inhalts- und Beziehungsebene.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Brainstorming, Drei-Minuten-Gespräch, fiktives Interview, Ideen-Karussell,
+ Kartenabfrage, Kugellager, Sprachnachricht, Statement-Wiedergabe, Thesentopf,
+ Umfrage, wachsende Gruppe
+
+
+
+
+Seite 42
+Deutsch                                                                  Regellehrplan
+
+
+
+
+ Regellehrplan                                              Sprechen und Zuhören
+
+
+
+ Handlungsphase                                                               planen
+
+
+ Die Schülerinnen und Schüler
+
+
+      − untersuchen eigene Vorschläge zur Lösung der Aufgabe/Situation.
+      − beziehen gesprächslenkende Strategien ein.
+ 10
+      − sprechen sich ab und fragen bei Verständnisproblemen nach.
+      − organisieren eine strukturierte und zielorientierte Vorgehensweise.
+
+
+      − verknüpfen das Gesagte mit dem eigenen Wissenskontext.
+      − beziehen alle Gesprächspartner bei der Aufgabenlösung ein.
+ 11   − legen gesprächslenkende Strategien fest, um einen ergebnisorientierten
+        und fairen Austausch zu ermöglichen.
+      − wählen sprachliche Mittel zielorientiert aus.
+
+
+      − gehen auf andere Gesprächsteilnehmer mit gegensätzlichen Vorschlägen
+        zur Aufgabenlösung ein.
+ 12   − gleichen aus und finden Kompromisse, um eine Aufgabe erfolgreich zu
+        lösen.
+      − leiten aus dem Gesagten neue Impulse zur Aufgabenlösung ab.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. (digitaler) Arbeits- und Zeitplan, Entscheidungstorte, Prioritätenspiel, Rede-
+ kärtchen, Schneeball, strukturierte Kontroverse, Trimino, Zeitmanagement
+
+
+
+
+                                                                              Seite 43
+Regellehrplan                                                                       Deutsch
+
+
+
+
+ Regellehrplan                                                  Sprechen und Zuhören
+
+
+
+ Handlungsphase                                                              durchführen
+
+
+ Die Schülerinnen und Schüler
+
+
+           − entnehmen Audiobeiträgen sinnerfassend ausgewählte (Fach-)Inhalte
+             und verstehen inhaltliche Zusammenhänge.
+           − formulieren kurze Sprechakte (z. B. Telefonat, fachliche Anleitung).
+           − versprachlichen einfache Abbildungen, Diagramme und grafische Darstel-
+ 10          lungen.
+           − artikulieren Gedanken und Anliegen aus ihrem Erfahrungsbereich.
+           − begründen alltägliche und fachliche Entscheidungen bzw. Meinungen
+             nachvollziehbar und adressatengerecht (z. B. Stellungnahme, Kundenge-
+             spräch).
+
+
+           − tauschen sich im privaten, beruflichen oder öffentlichen Bereich über ge-
+             lesene Inhalte adressatengerecht und strukturiert aus (z. B. soziale Netz-
+             werke, Fachforum).
+           − formulieren Sprechakte zielorientiert und strukturiert (z. B. Produktvorstel-
+             lung, Fachgespräch).
+ 11        − erläutern komplexe diskontinuierliche Texte zielführend und adressaten-
+             gerecht.
+           − variieren entsprechend der Aussageabsicht sprachliche und außer-
+             sprachliche Gestaltungsmittel.
+           − vertreten ihre Position und begründen sachlogisch (z. B. Debatte, Video-
+             konferenz)
+
+
+
+
+Seite 44
+Deutsch                                                                  Regellehrplan
+
+
+
+
+          − erweitern ihren Lesevorgang durch Formen der (digitalen) Interaktion und
+            Anschlusskommunikation über das Gelesene im privaten, beruflichen
+            oder öffentlichen Bereich (z. B. Fachgespräche und Blogbeitrag).
+          − gestalten unterschiedliche Sprechsituationen adressaten-, situations- und
+ 12         zielorientiert angemessen (z. B. Betriebsversammlung, Debatte, Mitarbei-
+            tergespräch, Vorstellungsgespräch).
+          − wenden gesprächslenkende Strategien sicher an.
+          − nehmen in Kommunikationssituationen überzeugend Stellung, indem sie
+            Zusammenhänge erörtern und ihre Position begründen.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Blogbeitrag, Buchtrailer, Chat, Expertenpodium, Forum, Gruppenpuzzle,
+ Hörspiel, Kommunikation in sozialen Netzwerken, Kreuzverhör, Lawinengespräch,
+ Redekette, Podcast, Positionsspiel, Stationengespräch, Sprachmemo, Zitatoppo-
+ sition, Vier-Ecken-Spiel
+
+
+
+
+                                                                               Seite 45
+Regellehrplan                                                                   Deutsch
+
+
+
+
+ Regellehrplan                                                  Sprechen und Zuhören
+
+
+
+ Handlungsphase                                                            präsentieren
+
+
+ Die Schülerinnen und Schüler
+
+
+           − gestalten kurze Präsentationssituationen (z. B. Beratung, Kurzvortrag)
+             adressatengerecht.
+ 10        − artikulieren mit verbalen und nonverbalen Ausdrucksmitteln.
+           − unterscheiden verschiedene Formen mündlicher Darstellung (z. B. be-
+             richten, argumentieren, appellieren) und wenden sie unter Anleitung an.
+
+
+           − halten Redebeiträge weitgehend frei (z. B. Fachgespräch, Stegreifrede).
+ 11        − setzen zielgerichtet Präsentationstechniken ein.
+           − variieren verbale und nonverbale Gestaltungsmittel angemessen, um
+             ihre Aussageabsicht zu verdeutlichen.
+
+
+           − gestalten selbstständig Präsentationssituationen zu komplexen Sachver-
+             halten.
+           − veranschaulichen Zusammenhänge, begründen ihre Position, ziehen
+ 12          Schlussfolgerungen und zeigen weiterführende Aspekte auf.
+           − präsentieren vor einem erweiterten Personenkreis.
+           − koordinieren Gruppenpräsentationen.
+           − setzen Überzeugungsstrategien ein.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Bildschirmaufnahme, Erklärvideo, Galeriegang, Hörspiel, Lernvideo, Pod-
+ cast, Talkshow, Online-Konferenz, Rede mit Zielsatz, Sandwich-Vortrag, Sprach-
+ memo, sukzessives Aufdecken
+
+
+
+
+Seite 46
+Deutsch                                                                 Regellehrplan
+
+
+
+
+ Regellehrplan                                              Sprechen und Zuhören
+
+
+
+ Handlungsphase                                                      dokumentieren
+
+
+ Die Schülerinnen und Schüler
+
+
+          − fassen Arbeitsergebnisse zusammen, um sie an andere strukturiert wei-
+            terzugeben.
+ 10
+          − variieren Sprachprodukte adressatengerecht.
+          − erstellen Zusammenfassungen und klassifizieren diese.
+
+
+          − nehmen längere Redebeiträge auf, um den Inhalt detailliert anhand
+ 11         selbstständig angefertigter Mitschriften zu erfassen.
+          − übertragen Gehörtes auf eigene Arbeitsergebnisse.
+
+
+          − veranschaulichen Informationen und Arbeitsergebnisse strukturiert (z. B.
+ 12         Diagramm, Schaubild, Skizze), auch mit Hilfe unterschiedlicher Medien.
+          − modifizieren eigene Arbeitsergebnisse und sprachliche Produkte.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Erstellen von Audiodateien, Videodateien, digitalen Audioprotokollen, Fokus-
+ Methode, Fünfsatztechnik, Gruppenrallye, Prioritätenspiel
+
+
+
+
+                                                                              Seite 47
+Regellehrplan                                                                 Deutsch
+
+
+
+
+ Regellehrplan                                               Sprechen und Zuhören
+
+
+
+ Handlungsphase                                                             bewerten
+
+
+ Die Schülerinnen und Schüler
+
+
+           − bewerten Arbeitsergebnisse anhand sachorientierter Kriterienkataloge
+             (z. B. Checkliste, Bewertungsbogen).
+ 10        − tolerieren die Standpunkte anderer.
+           − geben unter Anleitung konstruktives Feedback.
+           − schätzen die Wirkung der eigenen Worte ein.
+
+
+           − überprüfen ihre Ergebnisse selbstständig.
+ 11        − bewerten Arbeitsergebnisse selbstständig und sachorientiert.
+           − wenden Feedbackregeln sicher an.
+
+
+           − prüfen verschiedene Möglichkeiten des Feedbacks.
+ 12        − führen Feedbackgespräche verantwortungsbewusst.
+           − holen sich regelmäßig Feedback ein und nutzen dies für ihre persönliche
+             Weiterentwicklung.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Blitzlicht, Fokus-Methode, Feedbackregeln, lösungsorientiertes Rückmelden,
+ Online-Umfrage, Punktabfrage
+
+
+
+
+Seite 48
+Deutsch                                                                  Regellehrplan
+
+
+
+
+ Regellehrplan                                              Sprechen und Zuhören
+
+
+
+ Handlungsphase                                                           reflektieren
+
+
+ Die Schülerinnen und Schüler
+
+
+          − hinterfragen das eigene Gesprächs- und Arbeitsverhalten sowie das der
+            Gesprächspartner, auch hinsichtlich kulturell differenter Kommunikati-
+            onsverfahren (z. B. Herkunft, Position, Sprache).
+ 10
+          − folgern, wie die eigene Arbeit bzw. die Aufgabenlösung verbessert wer-
+            den kann.
+          − nutzen vorgegebene Möglichkeiten zur Fremd- und Selbsteinschätzung.
+
+
+          − überdenken Verbesserungsvorschläge für das zukünftige Gesprächs-
+            und Arbeitsverhalten.
+ 11       − vergegenwärtigen sich Handlungsalternativen.
+          − optimieren ihre interkulturellen Fähigkeiten zur Wertschätzung anderer.
+          − nutzen selbstständig Möglichkeiten zur Fremd- und Selbsteinschätzung.
+
+
+          − leiten selbstständig Erkenntnisse aus der Fremd- und Selbsteinschät-
+            zung für das zukünftige Gesprächs- und Arbeitsverhalten ab.
+ 12
+          − verantworten ihr Verhalten in Kommunikationssituationen.
+          − schätzen ihre eigene Rolle im Team/Arbeitsumfeld ein.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Bienenkorb, digitales Meinungsbild, Gruppenbild, Gruppeninterview, Hüh-
+ nerhof, Stimmungsbarometer
+
+
+
+
+                                                                               Seite 49
+Regellehrplan                                                                  Deutsch
+
+Lesen – mit Texten und Medien umgehen
+
+
+  Regellehrplan                      Sprache und Sprachgebrauch untersuchen
+
+
+
+ Handlungsphase                         jede Phase des Kompetenzbereichs Lesen
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ - erweitern und festigen ihren allgemeinen und fachspezifischen Grundwortschatz
+   sowie ihr Textverständnis.
+ −analysieren verschiedene Texte hinsichtlich des verwendeten Wortschatzes.
+ − erkennen in Texten strukturelle Besonderheiten (z. B. Passiv, Gerundium).
+ − festigen die Rechtschreibung berufstypischer Fachbegriffe.
+ − erschließen Sprachvarietäten (z. B. Fachsprache, Dialekt).
+ − analysieren (Fach-)Begriffe auf der Wort-, Satz- und Textebene, um die inhaltli-
+   che Bedeutung zu erschließen sowie die korrekte Anwendung zu sichern.
+ − nehmen Aspekte des Sprachwandels wahr (z. B. fremdsprachlicher und media-
+   ler Einfluss, Abkürzung).
+ − achten auf bewusst verborgene Textaussagen (z. B. Werbung, Vertragsbedin-
+   gung) und schätzen deren Konsequenzen ein.
+ − nehmen sprachliche Gestaltungsmittel und ihre Wirkung wahr.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. digitale Werkzeuge zur Textanalyse, Domino, Memory, Satzbaukasten,
+ Satzmuster
+
+
+
+
+Seite 50
+Deutsch                                                               Regellehrplan
+
+
+
+
+ Regellehrplan                        Lesen – mit Texten und Medien umgehen
+
+
+
+ Handlungsphase                                        orientieren und informieren
+
+
+ Die Schülerinnen und Schüler
+
+
+      − erfassen die gestellten Anforderungen (z. B. Anfrage, Prüfungsaufgabe).
+      − nutzen verschiedene Medien (z. B. Fachzeitschrift, Lehrbuch) und wenden
+        einfache Recherchestrategien an. bereiten sich auf das Lesen vor, indem
+        sie Vorwissen aktivieren.
+ 10   − lesen flüssig, angemessen schnell und genau, um (Fach-)Texte unter An-
+        leitung zu erschließen.
+      − wenden ausgewählte Lesestrategien an.
+      − verwenden Register und Kataloge (z. B. Inhaltsverzeichnis, Sachwortver-
+        zeichnis), um sich Informationen strategisch zu beschaffen.
+
+
+      − nutzen weitgehend eigenständig Medien zur Informationsgewinnung.
+      − lesen flüssig, angemessen schnell und genau, um (Fach-)Texte zu er-
+ 11     schließen.
+      − entschlüsseln die Aussageabsicht ausgewählter Texte.
+      − zeigen Empathie für die Motive und Emotionen der Figuren.
+
+
+      − nutzen Medien eigenständig und zielgerichtet als Informationsquelle
+        (z. B. für eine Präsentation, ein Projekt).
+      − lesen flüssig, angemessen schnell und genau, um (Fach-)Texte sicher und
+        sachlogisch zu erschließen.
+ 12   − setzen sich mit Aussageabsichten meinungsbildender Medien auseinander
+        (z. B. Arbeitszeugnis, Beschwerde, Kommentar, Werbetext).
+      − beziehen Techniken zur zielgerichteten Lösungserarbeitung mit ein.
+      − wenden selbstständig Strategien zum Verständnis von Anforderungen
+        (z. B. Prüfungsaufgabe, Stellenbeschreibung) an.
+
+
+
+
+                                                                             Seite 51
+Regellehrplan                                                                 Deutsch
+
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Ausschlussverfahren, Bild-/Textimpulse, „bottom up“/„top down“-Lesetechnik,
+ digital analytisches Lesen, globales/detailliertes/selektives Lesen, Hypertexte, Le-
+ sestrategien zur funktionalen Lesekompetenz, Paarlesen, reziprokes Lesen, Onli-
+ ne-Zeitung, Tandemlesen, Textdidaktisierung, Textoptimierung, (digitale) Visuali-
+ sierung von Begriffen zur Gedankenordnung, Verstehensinsel
+
+
+
+
+Seite 52
+Deutsch                                                                 Regellehrplan
+
+
+
+
+ Regellehrplan                            Lesen – mit Texten und Medien umgehen
+
+
+
+ Handlungsphase                                                               planen
+
+
+ Die Schülerinnen und Schüler
+
+
+          − erschließen Operatoren/Schlüsselbegriffe aus der Aufgabenstellung.
+          − beziehen die äußere Form des Textes zur Aufgabenlösung mit ein.
+          − wählen aus Texten die zur Aufgabenlösung notwendigen Informationen
+            aus.
+          − formulieren eigene Leseziele und Erwartungen an den Text.
+          − entscheiden sich zielgerichtet für passende Lesestrategien und Lese-
+            techniken, um ihr Leseziel zu erreichen.
+ 10
+          − rufen Informationen mit Hilfestellung selektiv und passgenau aus Hyper-
+            texten ab, navigieren mit Unterstützung und entscheiden über relevante
+            und irrelevante Informationen.
+          − filtern aus Hypertexten Inhalte und Zusammenhänge unter Anleitung
+            heraus, indem sie ihr Leseziel festlegen und ihre Lesetiefe und Lesege-
+            schwindigkeit permanent anpassen.
+          − berücksichtigen textsortenspezifisches Wissen und Gestaltungsmittel
+            eines Textes bei der Erschließung des Inhalts.
+
+
+          − wählen weitgehend selbstständig Ressourcenstrategien (z. B. zur ar-
+            beitsteiligen Bearbeitung) aus.
+          − klassifizieren Texte bezüglich Fiktion bzw. Wirklichkeit.
+ 11       − rufen Informationen selektiv und passgenau aus Hypertexten ab, navi-
+            gieren und entscheiden über relevante und irrelevante Informationen.
+          − filtern aus komplexeren Hypertexten Inhalte und Zusammenhänge her-
+            aus, indem sie ihr Leseziel festlegen und ihre Lesetiefe und -
+            geschwindigkeit permanent anpassen.
+
+
+
+
+                                                                              Seite 53
+Regellehrplan                                                                  Deutsch
+
+
+
+
+           − setzen selbstständig Ressourcenstrategien im Leseprozess ein.
+           − kategorisieren Texte hinsichtlich der Textsorte, um den Leseprozess zu
+             unterstützen.
+           − rufen Informationen selbstständig, selektiv und passgenau aus Hypertex-
+             ten ab, navigieren zielgerichtet und entscheiden über relevante und irre-
+             levante Informationen.
+ 12
+           − filtern aus komplexen Hypertexten Inhalte und heraus, indem sie selbst-
+             ständig ihr Leseziel festlegen und ihre Lesetiefe und -geschwindigkeit
+             permanent anpassen. analysieren Texte bezüglich Fiktion bzw. Wirklich-
+             keit.
+           − strukturieren Texte eigenständig zur Aufgabenlösung.
+           − erfassen die Intention verschiedener Textsorten.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Aufteilung in Sinnabschnitte, „bottom up“/„top down“-Lesetechnik, digitale
+ Textbearbeitung und -markierung, globales/detailliertes/selektives Lesen, Prioritä-
+ tenspiel, reziprokes Lesen, Textdidaktisierung, Wiki
+
+
+
+
+Seite 54
+Deutsch                                                                 Regellehrplan
+
+
+
+
+ Regellehrplan                          Lesen – mit Texten und Medien umgehen
+
+
+
+ Handlungsphase                                                         durchführen
+
+
+ Die Schülerinnen und Schüler
+
+
+          − lesen Texte zu allgemeinbildenden und beruflichen Themen flüssig (vor).
+          − erschließen wesentliche Inhalte aus Texten, Grafiken und Abbildungen.
+          − vergleichen Inhalte verschiedenartiger Texte und Medien kritisch (z. B.
+ 10         Internet, Zeitung).
+          − entschlüsseln selbstständig die Fachsprache auf Wortebene (z. B. Fach-
+            begriff, Kompositum, Substantivierung).
+          − erkennen inhaltliche Zusammenhänge in Texten.
+
+
+          − entnehmen aufgaben- und situationsbezogen Inhalte aus verschiedenar-
+            tigen Texten und Medien (z. B. Sachtext, literarisches Werk).
+          − analysieren aufgaben- und situationsbezogen verschiedenartige Texte
+            und Medien sowie zahlenbasierte Darstellungen (z. B. Anleitung, Dia-
+ 11
+            gramm, Leserbrief).
+          − entschlüsseln selbstständig die Fachsprache in beruflichen Texten auf
+            Satz- und Textebene.
+          − erkennen Bedeutungs- und Argumentationszusammenhänge in Texten.
+
+
+          − analysieren selbstständig Inhalt und Intention verschiedenartiger Texte
+            und Medien.
+          − interpretieren literarische Texte und Inszenierungen hinsichtlich Hand-
+ 12         lung und Figuren (z. B. innere/äußere Handlung, Figurenkonstellation).
+          − stellen lesend inhaltliche Zusammenhänge her, um Bedeutungs- und
+            Argumentationszusammenhänge zu erkennen.
+          − nutzen Texte und Medien, um eigene Standpunkte zu entwickeln.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Wechsel der Abstraktionsform, digitale Autorenlesung, Comicstrip, E-Book,
+ Formatierung, Filmleiste, Hypertext, Lesehilfen (Randmarkierung, Aufbau, Layout
+ etc.), digitale Lesekiste, digitale Lesekonferenz, Lesepartitur, Online-Zeitung
+
+
+
+                                                                             Seite 55
+Regellehrplan                                                                     Deutsch
+
+
+
+
+ Regellehrplan                            Lesen – mit Texten und Medien umgehen
+
+
+
+ Handlungsphase                                       präsentieren und dokumentieren
+
+
+ Die Schülerinnen und Schüler
+
+
+           − lesen Arbeitsergebnisse angemessen vor (z. B. Betonung, Lautstärke,
+             Tempo, Körperhaltung).
+ 10
+           − verwenden schriftliche Hilfsmittel während der Präsentation.
+           − markieren Informationen und fertigen Notizen oder Markierungen an.
+
+
+           − lesen zielgerichtet und adressatenbezogen vor.
+ 11        − verwenden Fremdmaterial während der Präsentation (z. B. Umfrageer-
+             gebnis, Grafik).
+
+
+           − lesen Texte ziel- und adressatenbezogen in der Öffentlichkeit vor.
+ 12        − verwenden situativ interaktive Medien während des Vortrags (z. B. Inter-
+             net, Whiteboard).
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. digitales Storytelling, Flussdiagramm, Gruppenspiegel, Gutachten, Lese-
+ baum, (digitales) Lesetagebuch, Punktwertung, Redaktionskonferenz, Rezension,
+ Rückmeldebogen, Skizze, Stichwortzettel, Tandemlesen
+
+
+
+
+Seite 56
+Deutsch                                                                    Regellehrplan
+
+
+
+
+ Regellehrplan                            Lesen – mit Texten und Medien umgehen
+
+
+
+ Handlungsphase                                                               bewerten
+
+
+ Die Schülerinnen und Schüler
+
+
+          − erschließen Inhalt und Zielsetzung von Bewertungs- und Feedbackbö-
+            gen.
+ 10       − beurteilen Informationsgehalt, Aussage und äußere Form der Arbeitser-
+            gebnisse bzw. Arbeitsprozesse.
+          − kontrollieren Arbeitsergebnisse auf Vollständigkeit und Richtigkeit.
+
+
+          − vergleichen eigene mit anderen Standpunkten und setzen diese in Be-
+            zug zum persönlichen/beruflichen Kontext.
+ 11       − stellen Zusammenhänge zwischen Text- und Bilddaten her und bewerten
+            diese.
+          − setzen Textinterpretationen in Bezug zu anderen Lebenswirklichkeiten.
+
+
+          − vergleichen gesellschaftspolitische Standpunkte mit der Textvorlage.
+ 12       − werten Rezensionen aus.
+          − bewerten Informationen aus Medien kritisch.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Punktwertung, Rezension, „Schultasche – Papierkorb“, Spinnennetz, Vier-
+ Ecken-Spiel, Zahlenroulette
+
+
+
+
+                                                                                   Seite 57
+Regellehrplan                                                                    Deutsch
+
+
+
+
+ Regellehrplan                             Lesen – mit Texten und Medien umgehen
+
+
+
+ Handlungsphase                                                              reflektieren
+
+
+ Die Schülerinnen und Schüler
+
+
+           − erfassen eigene Fehlerschwerpunkte auf Basis der Korrektur sowie der
+             Feedback-/Bewertungsbögen und bauen diese ab.
+           − stellen Bezüge zur eigenen Lebenswelt her, indem sie ihr Leseverstehen
+             überdenken.
+ 10        − hinterfragen die eigene Mediennutzung.
+           − korrigieren angewandte Lesestrategien hinsichtlich eines effizienten Le-
+             seprozesses.
+           − reflektieren andere bzw. kulturell differente Kommunikationsverfahren
+             (z. B. Herkunft, Position, Sprache).
+
+
+           − schätzen eigene Fehlerschwerpunkte unter Verwendung von Hilfsmitteln
+             ein (z. B. Nachschlagewerk, Kontrollbogen, Erwartungshorizont).
+ 11        − stellen die Intention und Ästhetik literarischer Texte in Bezug zur eigenen
+             Lebenswirklichkeit.
+           − hinterfragen eigene Wertvorstellungen auf Basis literarischer Texte.
+
+
+           − bauen selbstreguliert eigene Fehlerschwerpunkte ab.
+           − überprüfen ihr eigenes Medienverhalten bezüglich des Jugendmedien-
+ 12          schutzes und des Urheberrechtes.
+           − entwickeln eigene Wertvorstellungen und emotionale Kompetenzen auf
+             der Basis literarischer Texte weiter.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Entwicklungsgespräch, digitale Lesekonferenz, Feedbackgespräch, Portfolio,
+ Schreibkonferenz, Stimmungskurve, Textlupe
+
+
+
+
+Seite 58
+Deutsch                                                                Regellehrplan
+
+Schreiben
+
+
+  Regellehrplan                     Sprache und Sprachgebrauch untersuchen
+
+
+
+ Handlungsphase                    jede Phase des Kompetenzbereichs Schreiben
+
+
+ Kompetenzerwartungen
+ Die Schülerinnen und Schüler
+ − wenden die Grundregeln der Rechtschreibung und Zeichensetzung in eigenen
+   Texten sicher an.
+ − festigen orthografische und grammatikalische Normen und kontrollieren deren
+   Einhaltung.
+ − erkennen individuelle Fehlerschwerpunkte und bauen diese ab.
+ − achten auf eine der beruflichen Situation entsprechende Wortwahl und einen
+   angemessenen Stil.
+ − analysieren (Fach-)Begriffe auf der Wort-, Satz- und Textebene, um die inhaltli-
+   che Bedeutung zu erschließen sowie die korrekte Anwendung zu sichern.
+ − überarbeiten Texte formal.
+ − werden sich sprachlicher Bilder von Texten bewusst.
+ − erweitern ihren Wortschatz in der Fach- und Bildungssprache.
+
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Buchstabengitter, digitale Lernbausteine, Kreuzworträtsel, Online-
+ Ortografietrainer, Rechtschreibstrategien, Synonym, Textlupe, Textverarbeitung,
+ Textverfremdung, Umstellprobe, Wortfamilie, Wortfeld, Wortkette, Wortreihe
+
+
+
+
+                                                                            Seite 59
+Regellehrplan                                                                  Deutsch
+
+
+
+
+ Regellehrplan                                                             Schreiben
+
+
+
+ Handlungsphase                                            orientieren und informieren
+
+
+ Die Schülerinnen und Schüler
+
+
+           − nutzen Techniken des Mitschreibens (z. B. Notizzettel, Spickzettel, Glie-
+             derung, Randnotiz).
+           − notieren die Bedeutung berufsüblicher Fachbegriffe oder Fremdwörter
+             (z. B. Legende, Fachwörterlexikon).
+ 10
+           − notieren Ergebnisse der Informationsgewinnung in eigenen Worten
+             (z. B. Kernaussage, Schlüsselbegriffe).
+           − erstellen einfache Stoffsammlungen und ordnen Informationen zielorien-
+             tiert.
+
+
+           − formulieren selbstreguliert die Bedeutung ihnen unbekannter, für den
+             Kontext relevanter Fachbegriffe.
+ 11
+           − erstellen strukturierte Stoffsammlungen unter Verwendung geeigneter
+             Visualisierungstechniken und -methoden.
+
+
+           − erstellen Zusammenfassungen und Gliederungen zu selbst ausgewähl-
+             ten Informationsmaterialien (z. B. Vorschrift, Richtlinie, Exzerpt).
+ 12
+           − erstellen einfache Quellennachweise für Informationen und zitieren re-
+             gelgerecht (z. B. direktes und indirektes Zitat, Quellenverzeichnis).
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Baumdiagramm, Cluster, (digitales) Fachwörterlexikon, Fragebogen, Ideen-
+ blatt, Ideen- und Klagemauer, Kartenabfrage, Placemat, Schreibgespräch,
+ Textoptimierung, Übertragung des Textes in eine andere Darstellungsform, Vie-
+ rer-Skript, 635-Methode, Wörterwolke
+
+
+
+
+Seite 60
+Deutsch                                                                   Regellehrplan
+
+
+
+
+ Regellehrplan                                                            Schreiben
+
+
+
+ Handlungsphase                                                                planen
+
+
+ Die Schülerinnen und Schüler
+
+
+          − entwerfen einfache Texte ziel-, adressaten- und situationsbezogen, bei
+            Bedarf auch materialgestützt.
+ 10
+          − notieren übersichtlich die Aufgabenverteilung sowie die Vorgehensweise
+            für nachfolgende Arbeitsphasen.
+
+
+          − formulieren komplexe Texte ziel- und adressatenbezogen.
+ 11
+          − wählen die zur Aufgabe passende Schreibstrategie aus.
+
+
+          − entwickeln selbstreguliert Bewertungskriterien für das Schreibprodukt.
+ 12       − erstellen selbstständig strukturierte Unterlagen zur Aufgabenverteilung
+            und Vorgehensweise, vorzugsweise mit Hilfe von Textverarbeitungspro-
+            grammen.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Arbeits- und Zeitplan, Drehbuch, In- und Out-Liste, kollaborative Online-
+ Schreibumgebung, Leitfaden, Modellierungstechnik, Planungsbaum, Projektplan,
+ Schreibplan, Strukturhilfen, Textbausteine, Textmuster
+
+
+
+
+                                                                               Seite 61
+Regellehrplan                                                                     Deutsch
+
+
+
+
+ Regellehrplan                                                                Schreiben
+
+
+
+ Handlungsphase                                                              durchführen
+
+
+ Die Schülerinnen und Schüler
+
+
+           − füllen berufsübliche Formulare (z. B. Unfallanzeige, Vertrag) korrekt aus.
+           − überarbeiten Texte kriteriengeleitet (z. B. Fachsprache, Layout).
+           − verfassen berufsbezogene informierende Texte (z. B. Regiebericht, Re-
+ 10          zept, Rundschreiben) formal richtig.
+           − dekodieren funktionale Texte nach vorgegebenen Kriterien (z. B. Textab-
+             sicht, Textlogik).
+           − formulieren Argumente nach vorgegebenen Kriterien.
+
+
+           − verfassen zielgerichtet und adressatenbezogen informierende (z. B. Be-
+             triebsanleitung, Produktinformation), argumentierende (z. B. Reklamati-
+             on, Kommentar) und appellierende Texte (z. B. Werbetext, Arbeitsanwei-
+             sung).
+ 11        − erstellen berufsübliche Vorlagen (z. B. Formular) und berücksichtigen
+             dabei den Datenschutz.
+           − nehmen Stellung zu beruflichen Themen.
+           − verdeutlichen ihre Aussageabsicht in eigenen Texten, indem sie gezielt
+             aus Textsorten wählen.
+
+
+           − verfassen Texte zum Bewerbungsprozess.
+           − formulieren stringente Argumentationen.
+ 12        − stellen komplexe Zusammenhänge von Texten strukturiert dar.
+           − zitieren regelgerecht.
+           − verdeutlichen ihr Anliegen mit Hilfe rhetorischer Stilmittel.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Blogbeitrag, E-Book, Kommunikation in sozialen Netzwerken, kollaborative
+ Online-Schreibumgebung, Lerntempo-Duett, Online-Zeitung, Portfolio, Schreib-
+ konferenz, Schreibwerkstatt, Textverarbeitung
+
+
+
+Seite 62
+Deutsch                                                                  Regellehrplan
+
+
+
+
+ Regellehrplan                                                            Schreiben
+
+
+
+ Handlungsphase                                                         präsentieren
+
+
+ Die Schülerinnen und Schüler
+
+
+          − erstellen Vorlagen zur Unterstützung der Präsentation.
+ 10
+          − ergänzen und korrigieren die eigenen Ergebnisse stichwortartig.
+
+
+ 11       − skizzieren den Präsentationsablauf mit Verweis auf passende Präsenta-
+            tionstechniken für die Gruppenpräsentation.
+
+
+ 12       − formulieren Arbeitsprozesse/-ergebnisse für die Öffentlichkeit (z. B. Be-
+            trieb, Veranstaltung, Jahresbericht, Homepage).
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Broschüre, Chatbeitrag, Drehbuch, E-Book, (digitale) Karteikarte, Online-
+ Konferenz, Online-Zeitung, Präsentationsprogramm (mit Notizenseite), Rollenkar-
+ te, Spickzettel, Thesenpapier, Wandzeitung, Webseite
+
+
+
+
+                                                                              Seite 63
+Regellehrplan                                                                       Deutsch
+
+
+
+
+ Regellehrplan                                                                  Schreiben
+
+
+
+ Handlungsphase                                                              dokumentieren
+
+
+ Die Schülerinnen und Schüler
+
+
+           − stellen Arbeitsergebnisse strukturiert und übersichtlich dar.
+           − informieren adressatengerecht, indem sie berufsrelevante Prozesse und
+ 10          bildliche Darstellungen beschreiben (z. B. Funktionsbeschreibung, Re-
+             gie- und Prüfbericht, Schaubild, Personenbeschreibung).
+           − bearbeiten analoge und digitale Formulare (z. B. Bestellung, Fragebo-
+             gen, Registrierung im Internet, Handyvertrag).
+
+
+           − protokollieren Verlauf und Inhalt von Gesprächen (z. B. Telefonnotiz,
+             Vermerk, Protokoll).
+ 11
+           − fertigen Zusammenfassungen an (z. B. Checkliste, Handout, Thesenpa-
+             pier, Exzerpt).
+
+
+           − gestalten ausführliche berufstypische Dokumentationen (z. B. Mahnver-
+ 12          fahren, Prozessablauf, Betriebsanweisung, Schadensaufnahme).
+           − fertigen selbstreguliert Mitschriften und Visualisierungen an.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Ergebnisprotokoll, Hefteintrag, Lapbook, Lernvideo, Mitschrift, (digitales)
+ Portfolio, Stichwortzettel, Strukturdiagramm, (Online-)Mindmap
+
+
+
+
+Seite 64
+Deutsch                                                                    Regellehrplan
+
+
+
+
+ Regellehrplan                                                              Schreiben
+
+
+
+ Handlungsphase                                                              bewerten
+
+
+ Die Schülerinnen und Schüler
+
+
+          − kontrollieren eigene Texte unter Zuhilfenahme eines vorgegebenen Kri-
+            terienkatalogs auf inhaltliche Vollständigkeit, Struktur und Aufbau, Rich-
+            tigkeit und Nachvollziehbarkeit.
+ 10       − begutachten eigene Texte gemäß den sprachlichen und stilistischen Re-
+            geln für den jeweiligen Schreibanlass (z. B. informieren, argumentieren,
+            appellieren).
+          − überprüfen Rechtschreibung und Zeichensetzung.
+
+
+          − beurteilen eigene Texte gemäß sprachlich-stilistischer Regeln (z. B.
+ 11         Fachwortschatz, Stil, logischer Aufbau, Sprachrichtigkeit) für den jeweili-
+            gen Schreibanlass, indem sie Strategien zur selbstständigen Überprü-
+            fung anwenden.
+
+
+ 12       − analysieren selbstständig Arbeitsergebnisse und Arbeitsprozesse unter
+            Nutzung von Bewertungsstrategien.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Abgleich mit Zielen, computergestütztes Korrekturprogramm, Feedbackbrief,
+ interaktives Quiz, Juryurteil, Online-Suchmaschine, Soll-Ist-Vergleich, Textlupe,
+ Wandspeicher, Wörterbuch
+
+
+
+
+                                                                                Seite 65
+Regellehrplan                                                                  Deutsch
+
+
+
+
+ Regellehrplan                                                            Schreiben
+
+
+
+ Handlungsphase                                                           reflektieren
+
+
+ Die Schülerinnen und Schüler
+
+
+           − reflektieren andere sowie kulturell differente Kommunikationsverfahren
+             (z. B. Herkunft, Position, Sprache).
+ 10
+           − hinterfragen ihr Arbeitsverhalten und verbessern eigene Fehlerschwer-
+             punkte.
+
+
+           − nutzen verschiedene Möglichkeiten zur Fremd-/Selbsteinschätzung und
+             wägen Handlungsalternativen zur Behebung individueller Defizite ab.
+ 11
+           − reflektieren gewählte Arbeits- und Lernstrategien, indem sie Erkenntnis-
+             se und Alternativen für das zukünftige Handeln notieren.
+
+
+           − beziehen eigenständig Handlungsalternativen ein.
+ 12
+           − evaluieren selbstständig Arbeitsprozesse und -ergebnisse.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. (digitales) Fehler- und Arbeitsprotokoll, (digitales) Lerntagebuch, Mittel-
+ Zweck-Analyse, (E-)Portfolio, Pro- und Kontraliste, Spinnennetz, Zielvereinbarung
+
+
+
+
+Seite 66
+Deutsch                                                             Wahlpflichtlehrplan
+
+4 Wahlpflichtlehrplan
+Dem Wahlpflichtlehrplan kommt eine besondere Bedeutung zur Erlangung des Mitt-
+leren Schulabschlusses und zur Weiterentwicklung der Persönlichkeit der Schülerin-
+nen und Schüler zu.
+
+Der Wahlpflichtlehrplan gliedert sich in sechs Wahlpflichtmodule. In jeder Jahrgangs-
+stufe ist ein Wahlpflichtmodul verpflichtend im Unterricht zu behandeln. Je nach Ziel-
+gruppe und Vorwissen können weitere Module ausgewählt werden; insbesondere gilt
+dies für dreieinhalbjährige Ausbildungsberufe.
+
+Jedes Modul kann grundsätzlich in jeder Jahrgangsstufe Anwendung finden. Die
+Lehrkraft wählt angepasst an die Lernergruppe die passende Niveaustufe (Jahr-
+gangsstufe 10, 11 oder 12/13) aus. Die Leitgedanken für den Unterricht gelten hier
+entsprechend.
+
+Aus folgenden Wahlpflichtmodulen kann gewählt werden:
+−   Umgang mit literarischen Texten (Epik, Lyrik, Dramatik)
+−   Analyse, Nutzung, Produktion und Präsentation von Filmen
+−   Kreatives Schreiben und Nutzung sprachlicher Gestaltungsmittel
+−   Teilhabe am kulturellen Leben (Bildende Kunst, Musik und Theater)
+−   Umgang und Kommunikation mit digitalen Medien
+−   Interkulturelle Kommunikation und kulturelle Bildung
+
+
+
+Die Wahlpflichtmodule fördern die nachfolgend genannten Zielkompetenzen:
+
+Die Schülerinnen und Schüler
+
+−   erfassen literarische Sprache als Ausdrucksmittel thematischer Perspektivierun-
+    gen und als Kommunikationsmittel verschiedener Akteure (Dialogprinzip).
+
+−   erfassen Aspekte und Erscheinungsformen von Sprache. Sie erleben das Dia-
+    logprinzip von Sprache, z. B. in der Realisierung von Themen und Texten durch
+    unterschiedliche Kunstformen.
+
+−   erfahren die Kreativität von Sprache, also vom Wort zum Satz, von der Verknap-
+    pung/Verdichtung zur Lyrik, vom Satz zur Anreicherung und Erzählung, vom Satz
+    zum Dialog und Drama, wobei die Fassbarkeit, Konkretheit und Relevanz der
+    Themen und Texte grundlegend sind.
+
+−   präsentieren und produzieren auch eigene Texte in unterschiedlichen Realisie-
+    rungen (Texte schreiben, vortragen, szenisch umsetzen).
+
+
+
+
+                                                                              Seite 67
+Wahlpflichtlehrplan                                                             Deutsch
+
+−     begreifen die Sprache digitaler Medien sowie deren Ausdrucksmöglichkeiten. Sie
+      erfassen digitale Medien als Kommunikationsmittel zwischen Akteuren und sind
+      sich der Wirkung bewusst.
+
+−     werden für Aspekte und Erscheinungsformen der Sprachvariation, Mehrspra-
+      chigkeit und interkulturellen Kommunikation sensibilisiert. Sie erfassen Differenz
+      in Sprache und Kommunikation als Bereicherung für die eigene Persönlichkeits-
+      entwicklung; weiter erkennen sie Zusammenhänge von Sprache, Kultur und Dif-
+      ferenz sowie Sprachnormen.
+
+
+
+Jedes Wahlpflichtmodul des Wahlpflichtlehrplans ist wie folgt aufgebaut:
+
+
+    Wahlpflichtlehrplan                             Kurztitel des Wahlpflichtmoduls
+
+
+    genaue Bezeichnung des Wahlpflichtmoduls
+
+
+    Kompetenzerwartungen
+    Formulierung der sprachlichen Anforderung auf Zielniveau
+
+    10
+                 Progression gemäß den Jahrgangsstufen
+
+    11           Hinweis: Die in der 12. Jahrgangsstufe ausgewiesenen Kompe-
+                 tenzerwartungen sind auf Zielniveau formuliert, d. h. diese gelten
+                 entsprechend für verkürzte und für dreieinhalbjährige Ausbildungs-
+    12           berufe.
+
+
+    Methoden, Strategien und Arbeitstechniken
+    Vorschläge zur unterrichtlichen Umsetzung (offene Liste)
+
+
+
+
+Seite 68
+Deutsch                                                            Wahlpflichtlehrplan
+
+
+
+
+ Wahlpflichtlehrplan                                            Literarische Texte
+
+
+
+ Umgang mit literarischen Texten (Epik, Lyrik, Dramatik)
+
+
+ Die Schülerinnen und Schüler
+
+
+      − erleben und verstehen kurze literarische Texte, die einen Bezug zur eige-
+        nen Lebenswelt beinhalten (z. B. Kurzgeschichte, Gedicht, Anekdote,
+        Märchen, Liedtext).
+ 10   − erwerben Kenntnisse über Gattungsmerkmale ausgewählter literarischer
+        Texte (z. B. Aufbau einer Kurzgeschichte) und erkennen die Wirkung ein-
+        facher Texte auf den Leser.
+      − entwickeln individuelle Leseinteressen und tauschen sich zu ihren persön-
+        lichen Leseerfahrungen mit anderen aus.
+
+
+      − unterscheiden literarische Gattungen und analysieren ausgewählte Texte
+        nach Aufbau, Form, Sprache und Intention (z. B. Gedicht, Sketch, Einak-
+        ter, Fabel, Jugendroman).
+ 11   − erfassen wesentliche Aussagen aus literarischen Vorträgen und Ge-
+        sprächssituationen (z. B. Hörspiel, Hörbuch, Theaterstück, Lesung).
+      − entwickeln individuelle Leseinteressen und diskutieren über gesellschaft-
+        lich relevante Themen aus Texten.
+
+
+      − erfassen biografische, gesellschaftliche und historische Hintergründe der
+        Literatur (z. B. Lebensumstände, politische Situation, Werte, Sitten).
+ 12   − deuten literarische Texte (z. B. Personencharakteristik, Erzählperspektive,
+        rhetorische Mittel, Sprachebene).
+      − entwickeln selbstständig individuelle Leseinteressen und debattieren Moti-
+        ve und Themen der Texte.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Autorenlesung, Buchempfehlung, Buchtrailer, (digitaler) Comic, E-Book,
+ Filmplakat, handlungs- und produktionsorientierter Literaturunterricht, (digitales)
+ Klangbild, Lesereise, (digitales) Lesetagebuch, Perspektivenwechsel, Schreib-
+ wettbewerb, Stop-Motion-Film, Storytelling, Szenisches Spiel, Textingstory, Über-
+ nahme von Sprechrollen
+
+
+
+
+                                                                             Seite 69
+Wahlpflichtlehrplan                                                          Deutsch
+
+
+
+
+ Wahlpflichtlehrplan                                                   Filmbildung
+
+
+
+ Analyse, Nutzung, Produktion und Präsentation von Filmen
+
+
+ Die Schülerinnen und Schüler
+
+
+       − beschreiben die eigene Filmnutzung und ihre Motivation (z. B. Häufigkeit,
+         Thema).
+       − nutzen Fachbegriffe (z. B. Montagemuster, Elemente der Narration, Plot)
+         zur Unterscheidung verschiedener Filmgattungen (z. B. Unterhaltung, Do-
+ 10      kumentation, Biografie) und Filmgenres (z. B. Actionfilm, Western, Anima-
+         tionsfilm).
+       − deuten Filminhalte/Schlüsselszenen und bekommen Einblicke in die filmi-
+         sche Darstellung (z. B. Vergleich Bild- und Tonebene, Kameraführung,
+         Perspektive).
+
+
+       − analysieren einzelne Filmbilder/Bildfolgen und erkennen die Funktion der
+         Geräusche, Sprache und Musik (z. B. Krimi-/Liebesfilm).
+       − untersuchen verschiedene Filmgattungen und Genres anhand wesentli-
+ 11      cher filmischer Mittel (z. B. Kameraführung, Bild- und Tongestaltung, Figu-
+         ren, Konflikt, Schlüsselszene).
+       − nutzen bewusst das Medium Film, reflektieren Wirkungen und Einflüsse
+         zwischen Film und neuen virtuellen Welten.
+
+
+       − planen und realisieren Filmproduktionen auf der Grundlage eigener Filmi-
+         deen (z. B. Casting, Werbefilm, Videorundgang).
+ 12    − erfassen die Produktion eines Filmes als einen zu planenden Gruppenpro-
+         zess mit vielfältigen kreativen Möglichkeiten.
+       − analysieren die Sprachebene in Filmen/Filmausschnitten.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Beobachtungsbogen, Bild-/Tonausfall, Einfrieren, Erklärvideo, (digitale)
+ Filmbox, Figurenschaubild, Filmkritik, (digitales) Filmplakat, Hör-Assoziation, Le-
+ getechnikvideo, Rhythmuskette, Standbild, (digitales) Storyboard, Subtext, Tran-
+ skription, Verbalisieren eines Filmclips
+
+
+
+
+Seite 70
+Deutsch                                                           Wahlpflichtlehrplan
+
+
+
+
+ Wahlpflichtlehrplan                              Kreativer Umgang mit Sprache
+
+
+
+ Kreatives Schreiben und Nutzung sprachlicher Gestaltungsmittel
+
+
+ Die Schülerinnen und Schüler
+
+
+      − formulieren eigene Vorstellungen, Gedanken und Gefühle.
+ 10   − experimentieren mit Sprache auf Basis kurzer Textformen (z. B. Akros-
+        tichon, Vergleich, Konkrete Poesie).
+      − gestalten kurze eigene Texte oder Textpassagen.
+
+
+      − experimentieren mit Ausdrucks- und Gestaltungsformen (z. B. Vertonung,
+        Liedform, Illustration, Märchen).
+      − verfassen eigene sprachlich fantasievolle Texte/Textpassagen.
+ 11
+      − nutzen moderne Medien zur Gestaltung und Präsentation eigener Texte.
+      − setzen ausgewählte sprachliche Gestaltungsmittel ein.
+      − tragen eigene Texte unter Anleitung frei vor.
+
+
+      − wenden eine für sie geeignete Ausdrucksweise an und schaffen eigene
+        Erzählfiguren (z. B. Personifizierung, Rollenwechsel).
+ 12   − tragen eigene Texte in geeigneter Weise frei vor.
+      − reflektieren Wirkung und Ausdrucksweise eigener Werke.
+      − nutzen kreativ sprachliche Gestaltungsmittel.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Anagramm, Clustern, (digitaler) Comic, Fantasiereise, Greenscreenaufnah-
+ me, Haiku, Hörspiel, Poetry Slam, Übertragen in andere Darstellungsformen,
+ Rückwärtsgeschichte, Schreiben zu Stimuli, Schreibspiele, Sprechmotette, Sto-
+ rytelling
+
+
+
+
+                                                                            Seite 71
+Wahlpflichtlehrplan                                                          Deutsch
+
+
+
+
+ Wahlpflichtlehrplan                                         Kulturelle Teilhabe
+
+
+
+ Teilhabe am kulturellen Leben (Bildende Kunst, Musik und Theater)
+
+
+ Die Schülerinnen und Schüler
+
+
+       − erleben gemeinsam Kultur (z. B. Theaterbesuch, Weihnachtskonzert, Ver-
+         nissage) und erkennen deren ästhetische Wirkung.
+ 10    − durchleuchten eine (über-)regionale Kulturstätte (z. B. Schauspielhaus,
+         Museum) hinsichtlich Organisation und künstlerischer Ausrichtung.
+       − erfassen Werke (über-)regionaler Künstler, indem sie eigene Eindrücke
+         formulieren (z. B. im Gespräch mit Künstlern).
+
+
+       − organisieren, erleben und erschließen eine Aufführung/Ausstellung (z. B.
+         Theater, Kabarett, Musical, Poetry-Slam, Konzert).
+ 11
+       − interpretieren dramaturgische Elemente und Werke Bildender Kunst.
+       − erkennen den Wert des geistigen Eigentums an.
+
+
+       − entwerfen eigene Kunstformen (z. B. Kulturzeitung, Sketch, Comic, Zeich-
+         nung, Gedichtvertonung).
+       − präsentieren eigene Produktionen.
+ 12
+       − erkennen die Mechanismen des Kulturmarkts (z. B. Auktion, Kulturförde-
+         rung).
+       − begreifen die Bedeutung verschiedener Strömungen der Kulturgeschichte.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Bilddiktat, Bodypercussion, Figurenbefragung, Fotoroman, Metamorphose,
+ Programmmusik, Rollenbiografie, Standbild
+
+
+
+
+Seite 72
+Deutsch                                                            Wahlpflichtlehrplan
+
+
+
+
+ Wahlpflichtlehrplan                                               Digitale Medien
+
+
+
+ Umgang und Kommunikation mit digitalen Medien
+
+
+ Die Schülerinnen und Schüler
+
+
+      − kennen die verschiedenen Mediensysteme und deren Anwendung.
+      − lösen unter Anleitung berufliche Aufgabenstellungen mit fachspezifisch
+        relevanten Medien.
+      − kommunizieren angemessen und regelgemäß in digitalen Umgebungen.
+ 10
+      − reflektieren den Stellenwert von persönlichen Informationen in öffentlichen
+        Netzwerken und berücksichtigen Regeln der Datensicherheit.
+      − erkennen Hassreden, Falschmeldungen, Verschwörungsideologien sowie
+        Extremismus in sozialen Netzwerken und gehen angemessen mit diesen
+        um.
+
+
+      − suchen und verarbeiten Informationen aus digitalen Medien reflektiert.
+      − lösen berufliche Aufgabenstellungen mit fachspezifisch relevanten Medien.
+      − erfassen die Bedeutung digitaler Technologien und die Auswirkungen der
+        fortschreitenden Digitalisierung für Entwicklungen in der Arbeitswelt und in
+        der Gesellschaft.
+ 11   − sind sich der Außenwirkungen, der Sichtbarkeit und der möglichen Konse-
+        quenzen des eigenen Handelns in digitaler Umgebung bewusst.
+      − reflektieren ihre Rolle als Prosument von Medien.
+      − erkennen Hassreden, Falschmeldungen, Verschwörungsideologien sowie
+        Extremismus in sozialen Netzwerken und reagieren angemessen auf die-
+        se.
+
+
+      − nutzen digitale Medien gezielt und reflektiert als Lösungsstrategie für per-
+        sönliche und berufliche Anforderungen, indem sie passende digitale Werk-
+        zeuge identifizieren und angemessen anwenden.
+ 12   − gehen verantwortungsvoll mit digitalen Medien um, indem sie Risiken ein-
+        schätzen und Chancen selbstbestimmt erkennen.
+      − reflektieren die Rolle der digitalen Medien in der Überwindung von Beteili-
+        gungs- und Sprachbarrieren als eine Grundlage für weltweite Kooperation
+
+
+
+                                                                             Seite 73
+Wahlpflichtlehrplan                                                        Deutsch
+
+
+           und das Voranschreiten von Demokratisierung.
+       − entwickeln Zivilcourage in sozialen Netzwerken gegen Hassreden,
+         Falschmeldungen, Verschwörungsideologien und Extremismus.
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Audio- und Videochat, Bildkommentar, Blogbeitrag, Forumsbeitrag, Internet-
+ forum, Kurznachricht, (digitaler) Kommentar, Kommunikation in sozialen Netzwer-
+ ken, Lernplattform, Lernsoftware, digitaler Leserbrief, Meme, Messengerdienste,
+ Podcast, thematische Projektwebseite, flashbasierte Präsentation, Videoclip, Vi-
+ deoportal, Weblog
+
+
+
+
+Seite 74
+Deutsch                                                             Wahlpflichtlehrplan
+
+
+
+
+ Wahlpflichtlehrplan                  Differenz in Sprache und Kommunikation
+
+
+
+ Interkulturelle Kommunikation und kulturelle Bildung
+
+
+ Die Schülerinnen und Schüler
+
+
+      − erschließen die Bedeutung von Migration in Geschichte und Gegenwart.
+ 10   − erfassen kulturelle Unterschiede in Gesprächen oder in der Auseinander-
+        setzung mit literarischen Werken.
+      − erleben Sprache als wichtiges Instrument der Integration.
+
+
+      − setzen sich mit kontroversen Meinungen auseinander.
+ 11   − erkennen die Bedeutung des friedlichen Miteinanders zwischen den Kultu-
+        ren.
+      − gestalten Aktionen, die Jugendliche anderer Kulturkreise miteinbeziehen.
+
+
+      − erleben Lesungen und Diskussionen mit Autoren/Persönlichkeiten anderer
+        Kulturkreise.
+ 12   − formulieren und reflektieren ihr Wissen um fremde Kulturen und tauschen
+        sich darüber aus.
+      − wenden sich an örtliche Organisationen, um eine dauerhafte Kommunika-
+        tion aufzubauen (z. B. Patenschaft).
+
+ Methoden, Strategien und Arbeitstechniken
+ z. B. Biografie, Debatte, Menschendomino, Strukturierte Kontroverse
+
+
+
+
+                                                                              Seite 75
+ANHANG                                                                          Deutsch
+
+
+ANHANG
+
+
+Überarbeitung des Lehrplans (2020)
+
+Martina Hoffmann               Staatsinstitut für Schulqualität und Bildungs-
+                               forschung, München
+Petra Sogl                     Staatliche FOS/BOS Landshut
+
+
+Mitglieder der Lehrplankommission (2016)
+
+Christina Kühnel               Staatliche Berufsschule II Deggendorf
+Andrea Mühlisch                Staatliche Berufsschule Mindelheim
+Maria Raasch                   Staatliches Berufliches Schulzentrum Sulzbach-
+                               Rosenberg
+Elvira Wudy-Engleder           Staatliche Berufsschule Regen
+
+
+Wissenschaftliche Beratung (2016)
+
+Prof. Dr. Jörg Roche           Institut für Deutsch als Fremdsprache, Ludwig-
+                               Maximilians-Universität München
+Dr. Elisabetta Terrasi-Haufe   Institut für Deutsch als Fremdsprache, Ludwig-
+                               Maximilians-Universität München
+
+
+
+
+Seite 76
+

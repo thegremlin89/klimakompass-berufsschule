@@ -377,7 +377,7 @@ function fachPruefen(eintrag) {
     text(m, 'fundstelle', o);
     if (!jg.has(m.jgst)) F(o, `"jgst" ${JSON.stringify(m.jgst)} steht nicht in "jahrgangsstufen".`);
     if (!['P', 'W'].includes(m.art)) F(o, '"art" muss P (Pflichtmodul) oder W (Wahlmodul) sein.');
-    zahl(m, 'stunden', o, { pflicht: true });
+    zahl(m, 'stunden', o, { pflicht: true, nullOk: true });
   });
   module.forEach((m, k) => {
     const o = `module[${k}] (${m.nr || '?'})`;

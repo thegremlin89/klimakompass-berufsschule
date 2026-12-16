@@ -166,7 +166,9 @@ Für Fächer mit eigenem Lehrplan über alle Berufe (zuerst Politik und Gesellsc
 | `quellen[]` | wie beim Beruf |
 | `uebergreifend[]` | Bezüge aus Einführung und Fachprofil |
 | `jahrgangsstufen[]` | `id`, `name`, `stunden` (verbindliche Stunden je Jahrgangsstufe) |
-| `module[]` | `nr` (Text, zum Beispiel „12.2.1“), `titel`, `jgst`, `bereich` (Lebensbereich), `art` (`P` oder `W`), `stunden`, `fundstelle`, `bezuege[]`, `ideen[]`, optional `hinweis` |
+| `module[]` | `nr` (Text, zum Beispiel „12.2.1“), `titel`, `jgst`, `bereich` (Lebensbereich), `art` (`P` oder `W`), `stunden` (`null`, wenn der Plan keine nennt), `fundstelle`, `bezuege[]`, `ideen[]`, optional `hinweis` |
+| `modularten` | optional, eigene Bezeichnungen für `P` und `W` (Deutsch: Regellehrplan, Wahlpflichtmodul), Standard Pflichtmodul und Wahlmodul |
+| `bereich_bezeichnung` | optional, Bezeichnung für `bereich` in der Anzeige, Standard Lebensbereich |
 
 Ideen wie beim Lernfeld; `baut_auf` nennt Modulnummern als Text. Adressen: `#/fach/<id>` und `#/fach/<id>/modul/<nr>`.
 

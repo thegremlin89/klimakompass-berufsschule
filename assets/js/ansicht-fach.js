@@ -8,6 +8,11 @@ import { ausarbeitung, ausgearbeitet, leitfrage, ideeBezuege, ideeAttr, ideeBezu
 import { esc, badge, bezugHtml, legende, staerkste, sdgListe, STUFE_INFO, SDG, druckeBlatt, druckeAnsicht, heute, druckKopf } from './hilfen.js';
 
 const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
+// Ein Fach kann eigene Bezeichnungen mitbringen (zum Beispiel Deutsch: Regellehrplan und Wahlpflichtmodul).
+const artName = (f, a) => f.modularten?.[a] || ART[a] || '';
+const bereichName = (f) => f.bereich_bezeichnung || 'Lebensbereich';
+// Zeitrichtwert eines Moduls, fehlt er im Lehrplan, ist stunden null.
+const hatStunden = (m) => typeof m.stunden === 'number';
 // Alle SDGs der Bezüge eines Eintrags (für den Filter).
 const sdgAttr = (bezuege) => [...new Set((bezuege || []).flatMap((x) => x.sdg || []))].join(',');
 
@@ -22,13 +27,13 @@ function nichtGefunden(main, text) {
 function modulKarte(f, m) {
   const st = staerkste(m.bezuege);
   const ideen = (m.ideen || []).length;
-  const fuss = [`${m.stunden} Std.`];
+  const fuss = hatStunden(m) ? [`${m.stunden} Std.`] : [];
   if (ideen) fuss.push(`${ideen} ${ideen === 1 ? 'Idee' : 'Ideen'}`);
   return `<li class="lfk st-${st}" data-sdg="${sdgAttr(m.bezuege)}">
     <a href="${modulLink(f, m.nr)}">
-      <span class="lfk-nr">Modul ${esc(m.nr)} · ${ART[m.art] || ''}</span>
+      <span class="lfk-nr">Modul ${esc(m.nr)} · ${esc(artName(f, m.art))}</span>
       <span class="lfk-titel">${esc(m.titel)}</span>
-      <span class="lfk-fuss">${badge(st)}<span>${fuss.join(' · ')}</span></span>
+      <span class="lfk-fuss">${badge(st)}${fuss.length ? `<span>${fuss.join(' · ')}</span>` : ''}</span>
     </a>
   </li>`;
 }
@@ -106,8 +111,8 @@ function ideePrompt(f, m, i) {
     lernfeld: false,
     jgst: m.jgst,
     fach: f.name,
-    einheit: `Modul ${m.nr} ${m.titel} (${ART[m.art] || ''}${m.bereich ? `, Lebensbereich ${m.bereich}` : ''})`,
-    stunden: m.stunden,
+    einheit: `Modul ${m.nr} ${m.titel} (${artName(f, m.art)}${m.bereich ? `, ${bereichName(f)} ${m.bereich}` : ''})`,
+    stunden: hatStunden(m) ? m.stunden : '',
     kompetenz: '',
     bezuege: zugeordnet.length ? zugeordnet : m.bezuege || [],
     idee: i,
@@ -128,7 +133,7 @@ function ideeHtml(f, m, i, n) {
       ${leitfrage(i)}
       <p>${esc(i.beschreibung)}</p>
       ${ideeLehrplan(bzs, (x) => bezugId(m, x))}
-      ${ausarbeitung(i, { stunden: m.stunden })}
+      ${ausarbeitung(i, { stunden: hatStunden(m) ? m.stunden : 0 })}
       ${bauen.length ? `<p class="baut"><span class="baut-l">Baut auf:</span> ${bauen.map((x) => `<a href="${modulLink(f, x)}">Modul ${esc(x)}</a> <span class="klein">${esc(modulTitel(f, x))}</span>`).join('<br>')}</p>` : ''}
       ${promptBox(ideePrompt(f, m, i))}
       ${akt}
@@ -141,7 +146,7 @@ export function ideeBlatt(f, m, i) {
   const zugeordnet = m.bezuege.filter((x) => (i.zu || []).includes(x.thema));
   const bz = zugeordnet.length ? zugeordnet : m.bezuege;
   const vorher = (i.baut_auf || []).map((nr) => `<li><b>Modul ${esc(nr)}</b> ${esc(modulTitel(f, nr))}</li>`);
-  const meta = [`Jahrgangsstufe ${m.jgst}`, ART[m.art], `Zeitrichtwert ${m.stunden} Std.`, i.dauer ? `Zeitansatz: ${zeitansatz(i.dauer)}` : ''].filter(Boolean);
+  const meta = [`Jahrgangsstufe ${m.jgst}`, artName(f, m.art), hatStunden(m) ? `Zeitrichtwert ${m.stunden} Std.` : '', i.dauer ? `Zeitansatz: ${zeitansatz(i.dauer)}` : ''].filter(Boolean);
   return `<article class="blatt${ausgearbeitet(i) ? ' lang' : ''}">
     ${druckKopf('Unterrichtsidee')}
     <header class="bl-kopf">
@@ -155,7 +160,7 @@ export function ideeBlatt(f, m, i) {
     ${bz.length ? `<section><h2>Bezug zum Lehrplan</h2><ul class="bl-bezuege">${bz
       .map((x) => `<li><span class="bl-st">${esc(STUFE_INFO[x.stufe].name)}</span><span><b>${esc(x.thema)}:</b> ${x.zitat ? `„${esc(x.text)}“` : esc(x.text)} <span class="klein">(${esc(x.fundstelle || '')})</span></span></li>`)
       .join('')}</ul></section>` : ''}
-    <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i, { stunden: m.stunden, druck: true })}</section>
+    <section><h2>Idee</h2><p>${esc(i.beschreibung)}</p>${ausarbeitung(i, { stunden: hatStunden(m) ? m.stunden : 0, druck: true })}</section>
     ${vorher.length ? `<section><h2>Baut auf</h2><ul class="bl-liste">${vorher.join('')}</ul></section>` : ''}
     <section class="bl-notiz"><h2>Notizen</h2><div class="linien"></div></section>
     <footer class="bl-fuss">Vorschlag aus „Nachhaltig unterrichten“, nicht Teil des Lehrplans. Bezüge nach: ${esc(q ? `${q.titel} (${q.stand})` : 'Lehrplan')}. Gedruckt am ${heute()}.</footer>
@@ -182,17 +187,17 @@ export async function modulAnsicht(main, r) {
   const st = staerkste(m.bezuege);
   const meta = [
     ['Jahrgangsstufe', m.jgst],
-    ['Lebensbereich', m.bereich],
-    ['Art', ART[m.art] || m.art],
-    ['Zeitrichtwert', `${m.stunden} ${m.stunden === 1 ? 'Stunde' : 'Stunden'}`],
+    [bereichName(f), m.bereich],
+    ['Art', artName(f, m.art) || m.art],
+    hatStunden(m) ? ['Zeitrichtwert', `${m.stunden} ${m.stunden === 1 ? 'Stunde' : 'Stunden'}`] : null,
     ['Fundstelle', m.fundstelle]
-  ];
+  ].filter(Boolean);
   const hatIdeen = (m.ideen || []).length > 0;
   main.innerHTML = `<div class="wrap lf-seite">
     <nav class="brot noprint" aria-label="Pfad"><a href="#/">Alle Berufe</a> <span aria-hidden="true">›</span> <a href="#/fach/${esc(f.id)}">${esc(f.name)}</a> <span aria-hidden="true">›</span> <span>Modul ${esc(m.nr)}</span></nav>
     <p class="druck-only druck-beruf">${esc(f.name)}</p>
     <div class="lf-kopf st-${st}">
-      <p class="kicker">Modul ${esc(m.nr)} · ${esc(ART[m.art] || '')}</p>
+      <p class="kicker">Modul ${esc(m.nr)} · ${esc(artName(f, m.art))}</p>
       <h1>${esc(m.titel)}</h1>
       <p class="lf-stufe">${badge(st)}</p>
     </div>

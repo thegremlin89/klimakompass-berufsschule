@@ -1,0 +1,2603 @@
+{
+  "id": "deutsch",
+  "name": "Deutsch",
+  "art": "Allgemeinbildendes Fach",
+  "modularten": {
+    "P": "Regellehrplan",
+    "W": "Wahlpflichtmodul"
+  },
+  "bereich_bezeichnung": "Lehrplanbereich",
+  "einleitung": "Der Lehrplan Deutsch gilt für alle Ausbildungsberufe der Berufsschule. Er beschreibt sprachlich-kommunikative Kompetenzen im Sprechen und Zuhören, Lesen und Schreiben und sechs Wahlpflichtmodule. Der Bildungsauftrag nennt die Mitgestaltung von Arbeitswelt und Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung. Bezüge zur nachhaltigen Entwicklung liegen vor allem in der sozialen Dimension: Umgang mit Differenz und interkulturelle Kommunikation, fairer Austausch und Mitbestimmung, Arbeitsschutz in berufsüblichen Texten, kritischer Umgang mit Werbung und Medien, Zivilcourage gegen Hassrede sowie Migration und Integration.",
+  "planhinweise": [
+    "Der Lehrplan gliedert sich in Basislehrplan (Berufsvorbereitung und Fachklassen mit erhöhtem Sprachförderbedarf, mit Alphabetisierungslehrplan), Regellehrplan und Wahlpflichtlehrplan (S. 6 und 7). Hier erfasst sind Regellehrplan und Wahlpflichtlehrplan.",
+    "Der Regellehrplan ist nach den Kompetenzbereichen „Sprechen und Zuhören“, „Lesen“ (mit Texten und Medien umgehen) und „Schreiben“ und nach Jahrgangsstufen (10, 11, 12/13) gegliedert, innerhalb der Bereiche nach sieben Handlungsphasen. „Sprache und Sprachgebrauch untersuchen“ ist in die drei Bereiche integriert (S. 39).",
+    "Die Einteilung in Module dient hier der Übersicht: je Jahrgangsstufe ein Eintrag je Kompetenzbereich und je Wahlpflichtmodul. Die Kompetenzerwartungen der Jahrgangsstufe 12 sind auf Zielniveau formuliert und gelten entsprechend für verkürzte und dreieinhalbjährige Ausbildungsberufe (S. 40).",
+    "In jeder Jahrgangsstufe ist mindestens ein Wahlpflichtmodul verpflichtend. Jedes Modul kann in jeder Jahrgangsstufe behandelt werden, die Lehrkraft wählt die passende Niveaustufe (S. 7 und 67).",
+    "Der Lehrplan nennt keine Stunden je Kompetenzbereich oder Modul. Der Stundenumfang ergibt sich aus der Stundentafel in den Lehrplanrichtlinien des jeweiligen Ausbildungsberufs (S. 12).",
+    "Der Lehrplan gilt auch im sprachsensiblen Fachunterricht und im integrierten Lernfeldunterricht (S. 39). Die Ideen lassen sich daher mit Lernfeldern des Ausbildungsberufs verbinden."
+  ],
+  "quellen": [
+    {
+      "kuerzel": "LP Deutsch",
+      "titel": "Lehrplan für die Berufsschule und Berufsfachschule, Unterrichtsfach Deutsch",
+      "stand": "Juli 2016, Aktualisierung Juni 2020",
+      "herausgeber": "Staatsinstitut für Schulqualität und Bildungsforschung, München"
+    }
+  ],
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Mitgestaltung in sozialer, ökonomischer und ökologischer Verantwortung",
+      "text": "Damit werden die Schülerinnen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf sowie zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung, insbesondere vor dem Hintergrund sich wandelnder Anforderungen, qualifiziert.",
+      "zitat": true,
+      "fundstelle": "LP Deutsch (2016) S. 5, Bildungs- und Erziehungsauftrag",
+      "sdg": [
+        4
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Verantwortlicher Umgang mit Differenz und Teilhabe",
+      "text": "Die Schülerinnen und Schüler werden befähigt, sich „im Umgang mit Differenz verantwortlich zu verhalten“ und mit kulturellen, gesellschaftlichen, fachlichen und persönlichen Differenzen umzugehen. Das sichert nach dem Lehrplan ihre Teilhabe am beruflichen, gesellschaftlichen, politischen, kulturellen und religiösen Leben.",
+      "zitat": false,
+      "fundstelle": "LP Deutsch (2016) S. 5 und 6, Bildungs- und Erziehungsauftrag",
+      "sdg": [
+        10
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Urteilsfähigkeit als mündige Bürgerinnen und Bürger",
+      "text": "Die Schülerinnen und Schüler erwerben zentrale Schlüsselkompetenzen wie Urteilsfähigkeit und Konfliktlösefähigkeit für ihr Handeln als mündige Bürger und zur Identifikation mit der freiheitlichen demokratischen Grundordnung.",
+      "zitat": true,
+      "fundstelle": "LP Deutsch (2016) S. 5, Bildungs- und Erziehungsauftrag",
+      "sdg": [
+        16
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Differenzierte Sprachbildung und inklusive berufliche Bildung",
+      "text": "Die zunehmende Heterogenität der Schülerschaft und die inklusive berufliche Bildung erfordern nach dem Lehrplan eine durchgängige und differenzierte Sprachbildung von der Berufsvorbereitung bis zum erfolgreichen Berufsabschluss.",
+      "zitat": false,
+      "fundstelle": "LP Deutsch (2016) S. 10, Leitgedanken für den Unterricht",
+      "sdg": [
+        4
+      ]
+    },
+    {
+      "stufe": "indirekt",
+      "thema": "Werteorientierter Umgang mit digitalen Medien",
+      "text": "Der „bewusste, reflektierte und werteorientierte Umgang mit digitalen Medien und die Kommunikation in sozialen Netzwerken“ sind Querschnittsaufgaben und damit permanenter Gegenstand des Unterrichts.",
+      "zitat": false,
+      "fundstelle": "LP Deutsch (2016) S. 11, Leitgedanken für den Unterricht, Medienbildung",
+      "sdg": [
+        16
+      ]
+    }
+  ],
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10"
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11"
+    },
+    {
+      "id": "12",
+      "name": "Jahrgangsstufe 12 und 13"
+    }
+  ],
+  "module": [
+    {
+      "nr": "10.1",
+      "titel": "Sprechen und Zuhören",
+      "jgst": "10",
+      "bereich": "Regellehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 41 bis 49",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Kulturell differente Kommunikationsverfahren",
+          "text": "Die Schülerinnen und Schüler hinterfragen das eigene Gesprächs- und Arbeitsverhalten sowie das der Gesprächspartner, auch hinsichtlich kulturell differenter Kommunikationsverfahren (z. B. Herkunft, Position, Sprache).",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 49, Handlungsphase reflektieren",
+          "sdg": [
+            10
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Entscheidungen und Meinungen begründen",
+          "text": "Die Schülerinnen und Schüler begründen alltägliche und fachliche Entscheidungen bzw. Meinungen nachvollziehbar und adressatengerecht (z. B. Stellungnahme, Kundengespräch).",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 44, Handlungsphase durchführen",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Gesprächsverhalten in Teams mit unterschiedlicher Herkunft",
+          "beschreibung": "Die Klasse untersucht kurze Gesprächsszenen aus dem Arbeitsalltag, in denen Missverständnisse entstehen: unterschiedliche Direktheit, Rücksicht auf die Position im Betrieb, Fachsprache gegenüber Kolleginnen und Kollegen mit Deutsch als Zweitsprache. Mit einem Kommunikationsmodell ordnen die Lernenden die Ursachen und vereinbaren Gesprächsregeln für gemischte Teams.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            10
+          ],
+          "zu": [
+            "Kulturell differente Kommunikationsverfahren"
+          ],
+          "leitfrage": "Wie gestalten die Lernenden Gespräche im Team so, dass alle verstanden werden, unabhängig von Herkunft, Position und Sprache?",
+          "ziele": [
+            "Die Lernenden beschreiben Missverständnisse in Gesprächsszenen mit einem Kommunikationsmodell.",
+            "Die Lernenden unterscheiden Ursachen, die in Herkunft, Position im Betrieb oder Sprache liegen, von persönlichen Eigenheiten.",
+            "Die Lernenden formulieren Gesprächsregeln für Teams mit unterschiedlichen Kommunikationsgewohnheiten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann an einer Szene zeigen, was gesagt und was verstanden wurde.",
+            "Ich kann eine Ursache für das Missverständnis begründet benennen.",
+            "Ich kann eine Gesprächsregel formulieren, die das Missverständnis verhindert hätte."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft liest eine kurze Szene vor: Ein Vorarbeiter sagt „Das könnte man vielleicht noch einmal anschauen“, der neue Kollege versteht einen Vorschlag und lässt die Arbeit liegen. Frage: Was war gemeint, was wurde verstanden?"
+            },
+            {
+              "phase": "Modell",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt ein Kommunikationsmodell vor (zum Beispiel die vier Seiten einer Nachricht nach Schulz von Thun). Die Klasse ordnet die Einstiegsszene ein: Sachinhalt, Appell, Beziehung, Selbstkundgabe."
+            },
+            {
+              "phase": "Analyse",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe erhält zwei Szenen (direkte und indirekte Anweisungen, Duzen und Siezen, Widerspruch gegenüber Vorgesetzten, Fachbegriffe gegenüber neuen Kolleginnen mit Deutsch als Zweitsprache). Sie beschreiben das Missverständnis mit dem Modell und prüfen, ob Herkunft, Position im Betrieb, Sprache oder schlicht eine persönliche Eigenheit die Ursache ist."
+            },
+            {
+              "phase": "Gesprächsregeln",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen formulieren je zwei Gesprächsregeln, die ihre Szenen entschärft hätten (zum Beispiel Rückfragen ausdrücklich erlauben, Anweisungen als Anweisungen formulieren, Fachbegriffe beim ersten Mal erklären)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt die Regeln und wählt fünf für die eigene Zusammenarbeit aus. Persönliche Erfahrungen werden nur freiwillig eingebracht."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Jede Gruppe nennt für eine Szene die Seite der Nachricht, auf der das Missverständnis entsteht.",
+            "dann": "Wird nur die Sachebene genannt, gemeinsam die Appellseite und die Beziehungsseite der Szene untersuchen."
+          },
+          "ergebnis": "Analyse von Gesprächsszenen und fünf Gesprächsregeln für die Klasse.",
+          "material": {
+            "vorhanden": [
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Sechs kurze Gesprächsszenen aus dem Arbeitsalltag",
+              "Übersicht zum Kommunikationsmodell"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Missverständnisse im Team liegen an der Herkunft der anderen.",
+              "klaerung": "Herkunft ist eine mögliche Ursache neben Position im Betrieb, Sprache, Alter und persönlicher Art. Menschen derselben Herkunft kommunizieren sehr unterschiedlich, deshalb hilft der Blick auf die konkrete Situation mehr als ein Etikett."
+            },
+            {
+              "vorstellung": "Wer nachfragt, zeigt, dass er nichts kann.",
+              "klaerung": "Rückfragen sichern Arbeitsqualität und Arbeitssicherheit. Viele Fehler im Betrieb entstehen, weil eine Anweisung missverstanden und nicht nachgefragt wurde."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Ausbilderin sagt zu einem Auszubildenden: „Wenn du Zeit hast, könntest du dir die Maschine mal anschauen.“ Er erledigt zuerst andere Aufgaben, die Maschine steht zwei Stunden still. Erklären Sie das Missverständnis mit den vier Seiten einer Nachricht und formulieren Sie die Anweisung so, dass sie eindeutig ist.",
+            "erwartung": "Sachinhalt: An der Maschine ist etwas zu prüfen. Appell gemeint: Bitte sofort prüfen. Verstanden wurde der Appell als freundlicher Vorschlag ohne Dringlichkeit. Die Beziehungsseite (höfliche, zurückhaltende Form) überdeckt den Appell. Eindeutig: „Bitte prüfe jetzt die Maschine, sie steht. Melde dich, wenn du Hilfe brauchst.“"
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren eigene und fremde Kommunikationsgewohnheiten. Überprüfbar über die Analyse und die Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen erarbeiten gemeinsam Regeln für die Zusammenarbeit."
+            }
+          ]
+        },
+        {
+          "titel": "Kurzstellungnahme zu einer betrieblichen Ressourcenfrage",
+          "beschreibung": "Die Lernenden wählen eine kleine Entscheidung aus dem Betriebsalltag, die mit Ressourcen zu tun hat (zum Beispiel doppelseitig drucken, Maschinen in Pausen abschalten, Mehrwegbecher in der Kantine, Fahrgemeinschaften). Sie formulieren dazu eine mündliche Stellungnahme in fünf Sätzen und tragen sie vor.",
+          "dauer": "1 UE",
+          "baut_auf": [],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Entscheidungen und Meinungen begründen"
+          ],
+          "leitfrage": "Welche kleine Entscheidung im Betrieb würden die Lernenden anders treffen, und wie begründen sie das so, dass andere zuhören?",
+          "ziele": [
+            "Die Lernenden formulieren eine Stellungnahme nach der Fünfsatztechnik.",
+            "Die Lernenden begründen eine Meinung nachvollziehbar und adressatengerecht.",
+            "Die Lernenden geben kriteriengeleitet Rückmeldung zu einer Stellungnahme."
+          ],
+          "erfolgskriterien": [
+            "Ich kann meine Meinung in einem Satz klar sagen.",
+            "Ich kann zwei Begründungen mit je einem Beispiel nennen.",
+            "Ich kann meine Stellungnahme in unter einer Minute frei vortragen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft nennt eine Situation: Im Betrieb laufen die Druckluftkompressoren auch in der Mittagspause. Zwei Lernende sagen spontan ihre Meinung. Frage: Was überzeugt mehr?"
+            },
+            {
+              "phase": "Fünfsatz",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt die Fünfsatztechnik vor: Einstieg, Begründung, Beispiel, weitere Begründung oder Gegenargument, Schlusssatz mit Forderung. Ein Beispiel wird gemeinsam zerlegt."
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden wählen eine Situation von einer Liste oder aus dem eigenen Betrieb und schreiben eine Stellungnahme auf eine Karteikarte. Adressat ist die Ausbilderin oder der Ausbilder."
+            },
+            {
+              "phase": "Vortrag",
+              "min": 15,
+              "sozialform": "Kugellager",
+              "text": "Im Kugellager tragen die Lernenden ihre Stellungnahme dreimal vor, jedes Mal mit weniger Blick auf die Karte. Die Zuhörenden geben je eine Rückmeldung zu Klarheit und Begründung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Steht bei jeder Person die eigene Meinung im ersten Satz?",
+            "dann": "Fehlt die klare Meinung, den Einstiegssatz mit „Ich bin dafür, dass …“ oder „Ich schlage vor, …“ beginnen lassen."
+          },
+          "ergebnis": "Stellungnahme auf einer Karteikarte und Rückmeldungen aus dem Kugellager.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb",
+            "text": "Wer möchte, trägt die Stellungnahme im Betrieb vor. Ob und wie, entscheiden die Lernenden selbst."
+          },
+          "material": {
+            "vorhanden": [
+              "Karteikarten"
+            ],
+            "vorbereiten": [
+              "Liste mit Situationen aus dem Betriebsalltag",
+              "Beispielstellungnahme nach der Fünfsatztechnik"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine gute Begründung ist eine laute oder lange Begründung.",
+              "klaerung": "Überzeugend ist eine klare Meinung mit nachvollziehbarer Begründung und einem konkreten Beispiel, die den Adressaten und seine Interessen berücksichtigt."
+            },
+            {
+              "vorstellung": "Ressourcen zu sparen lohnt sich nur bei großen Maßnahmen.",
+              "klaerung": "Viele kleine Maßnahmen summieren sich, etwa abgeschaltete Maschinen in Pausen über ein ganzes Jahr. Die Stellungnahme kann mit einer einfachen Abschätzung arbeiten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie eine Stellungnahme in fünf Sätzen an Ihre Ausbilderin: In der Werkstatt brennt nachts das Licht, weil niemand zuständig ist.",
+            "erwartung": "Zum Beispiel: „Ich schlage vor, dass die letzte Person am Abend das Licht in der Werkstatt ausschaltet. Nachts brennt es oft, obwohl niemand da ist. Letzte Woche war es an drei Abenden so. Das kostet elektrische Energie und Geld, ohne dass es jemandem nützt. Deshalb sollten wir eine feste Zuständigkeit auf den Schichtplan schreiben.“ Bewertet werden klare Meinung, Begründung, Beispiel und Schluss mit Vorschlag."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden werben mit einer begründeten Stellungnahme für eine Veränderung im Betrieb."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.2",
+      "titel": "Lesen (mit Texten und Medien umgehen)",
+      "jgst": "10",
+      "bereich": "Regellehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 50 bis 58",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Verborgene Textaussagen in Werbung",
+          "text": "Die Schülerinnen und Schüler „achten auf bewusst verborgene Textaussagen (z. B. Werbung, Vertragsbedingung) und schätzen deren Konsequenzen ein“. In der Jahrgangsstufe 10 „vergleichen [sie] Inhalte verschiedenartiger Texte und Medien kritisch (z. B. Internet, Zeitung)“.",
+          "zitat": false,
+          "fundstelle": "LP Deutsch (2016) S. 50 und 55, Sprache und Sprachgebrauch untersuchen sowie Handlungsphase durchführen",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Umweltaussagen in der Werbung sprachlich untersuchen",
+          "beschreibung": "Die Klasse untersucht Werbetexte und Verpackungen mit Umweltaussagen wie „klimaneutral“, „umweltfreundlich“ oder „nachhaltig“. Die Lernenden prüfen, was die Aussage wörtlich behauptet, was im Kleingedruckten steht und welche Belege genannt werden. Sie vergleichen die Werbung mit einer unabhängigen Quelle.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Verborgene Textaussagen in Werbung"
+          ],
+          "leitfrage": "Woran erkennen die Lernenden, ob eine Umweltaussage in der Werbung belegt ist, und wie entscheiden sie danach selbst?",
+          "ziele": [
+            "Die Lernenden unterscheiden überprüfbare und unbestimmte Aussagen in Werbetexten.",
+            "Die Lernenden erschließen verborgene Aussagen im Kleingedruckten und schätzen deren Konsequenzen ein.",
+            "Die Lernenden vergleichen eine Werbeaussage kritisch mit einer unabhängigen Quelle."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, welches Wort in der Werbung unbestimmt ist.",
+            "Ich kann eine Information aus dem Kleingedruckten wiedergeben, die die Aussage einschränkt.",
+            "Ich kann begründen, ob die Aussage für mich belegt ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt drei Verpackungen oder Anzeigen mit Umweltaussagen. Die Lernenden schätzen per Handzeichen, welche Aussage am glaubwürdigsten ist."
+            },
+            {
+              "phase": "Wortarbeit",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare markieren in fünf Werbetexten alle Wörter mit Umweltbezug und ordnen sie in eine Tabelle: überprüfbar (zum Beispiel „80 Prozent recyceltes Material“), unbestimmt (zum Beispiel „umweltfreundlich“), bildhaft (grüne Blätter, Erdkugel)."
+            },
+            {
+              "phase": "Kleingedrucktes",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen suchen bei je einem Produkt die genaueren Angaben (Kleingedrucktes, Internetseite des Herstellers, Siegel). Sie notieren, was die Aussage einschränkt, etwa „klimaneutral durch Ausgleichszahlungen“ oder „Verpackung, nicht Inhalt“, und welche Konsequenz das für die Kaufentscheidung hat."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen ihr Produkt mit einer unabhängigen Quelle (zum Beispiel Verbraucherzentrale oder Siegelübersicht, von der Lehrkraft vorbereitet) und formulieren eine Beurteilung in zwei Sätzen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Beurteilung vor. Die Klasse wiederholt die Schätzung vom Beginn und erstellt eine Prüfliste mit vier Fragen für Umweltaussagen. Hinweis: Die Rechtslage zu Umweltaussagen ändert sich, die Lehrkraft prüft den aktuellen Stand."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Wortarbeit",
+            "text": "Welches Wort hat jedes Paar als unbestimmt markiert?",
+            "dann": "Wird kaum etwas als unbestimmt erkannt, gemeinsam fragen: Könnte man diese Aussage messen oder nachprüfen?"
+          },
+          "ergebnis": "Tabelle der Umweltwörter, Beurteilung eines Produkts und Prüfliste für Umweltaussagen.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Drei Verpackungen oder Anzeigen für den Einstieg",
+              "Fünf Werbetexte mit Umweltaussagen",
+              "Unabhängige Informationen zu den Produkten oder Siegeln (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Was auf der Verpackung steht, muss stimmen, sonst wäre es verboten.",
+              "klaerung": "Unbestimmte Wörter wie „umweltfreundlich“ lassen sich kaum widerlegen. Entscheidend ist, was genau behauptet und belegt wird. Die rechtlichen Regeln werden strenger, prüfen müssen Verbraucherinnen und Verbraucher trotzdem selbst."
+            },
+            {
+              "vorstellung": "Ein grünes Bild oder ein Siegel bedeutet, dass das Produkt umweltfreundlich ist.",
+              "klaerung": "Bilder sind keine Aussage, und Siegel unterscheiden sich stark. Manche werden unabhängig vergeben, andere sind Eigenmarken des Herstellers."
+            }
+          ],
+          "aufgabe": {
+            "text": "Auf einem Getränkekarton steht groß „klimaneutral“, im Kleingedruckten „durch Unterstützung zertifizierter Klimaschutzprojekte“. Erklären Sie, was die Aussage verschweigt, und nennen Sie zwei Fragen, mit denen Sie die Aussage prüfen.",
+            "erwartung": "Die Aussage verschweigt, dass bei Herstellung und Transport weiterhin Treibhausgase entstehen und nur rechnerisch über Zahlungen an andere Projekte ausgeglichen werden. Prüffragen: Wie viel Treibhausgas entsteht beim Produkt, und wird es gesenkt? Welches Projekt wird unterstützt, und wer prüft es unabhängig?"
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen die Unsicherheit unbestimmter Aussagen und wägen ab. Überprüfbar über die Beurteilung und die Aufgabe."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren, wonach sie selbst Kaufentscheidungen treffen."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Der Bereich „Sprache und Sprachgebrauch untersuchen“ ist in den Kompetenzbereich integriert und gilt ohne Jahrgangsstufe. Er steht hier bei der Jahrgangsstufe 10."
+    },
+    {
+      "nr": "10.3",
+      "titel": "Schreiben",
+      "jgst": "10",
+      "bereich": "Regellehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 59 bis 66",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Unfallanzeige ausfüllen",
+          "text": "Die Schülerinnen und Schüler füllen berufsübliche Formulare (z. B. Unfallanzeige, Vertrag) korrekt aus.",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 62, Handlungsphase durchführen",
+          "sdg": [
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Unfallanzeige nach einem Arbeitsunfall",
+          "beschreibung": "Die Lernenden erhalten die Schilderung eines Arbeitsunfalls aus ihrem Berufsfeld, einen Bericht der verletzten Person und die Aussage einer Zeugin. Sie füllen die Unfallanzeige der gesetzlichen Unfallversicherung aus und beschreiben den Unfallhergang sachlich, vollständig und ohne Schuldzuweisung. Zum Schluss leiten sie eine Maßnahme ab, die einen gleichen Unfall verhindert.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            8
+          ],
+          "zu": [
+            "Unfallanzeige ausfüllen"
+          ],
+          "leitfrage": "Wie beschreiben die Lernenden einen Arbeitsunfall so, dass der Versicherungsschutz gesichert ist und der Betrieb daraus lernen kann?",
+          "ziele": [
+            "Die Lernenden füllen das Formular der Unfallanzeige vollständig und korrekt aus.",
+            "Die Lernenden beschreiben einen Unfallhergang sachlich, in zeitlicher Reihenfolge und ohne Wertung.",
+            "Die Lernenden leiten aus dem Unfallhergang eine Schutzmaßnahme ab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann alle Pflichtfelder der Unfallanzeige ausfüllen.",
+            "Ich kann den Unfallhergang in sachlichen Sätzen ohne Wertung beschreiben.",
+            "Ich kann eine Maßnahme nennen, die den Unfall verhindert hätte."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft liest zwei Unfallbeschreibungen vor: „Er hat wie immer nicht aufgepasst“ und „Beim Tragen der Leiter blieb er an der Türschwelle hängen“. Frage: Welche Beschreibung hilft der Unfallversicherung, welche dem Betrieb?"
+            },
+            {
+              "phase": "Formular",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse betrachtet das Formular der Unfallanzeige und klärt: Wann ist sie zu erstatten, wer füllt sie aus, wer erhält sie (Beispielregel: bei mehr als drei Tagen Arbeitsunfähigkeit, aktuell prüfen)? Die Fachbegriffe werden in einer Wortliste gesammelt."
+            },
+            {
+              "phase": "Ausfüllen",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare füllen mit den Unterlagen zum Fall die Unfallanzeige aus. Für den Unfallhergang gelten Regeln: Präteritum, zeitliche Reihenfolge, Ort, Tätigkeit, Gegenstand, Verletzung, keine Vermutungen über Schuld."
+            },
+            {
+              "phase": "Textlupe",
+              "min": 15,
+              "sozialform": "Gruppenarbeit",
+              "text": "Je zwei Paare tauschen ihre Anzeigen und prüfen mit einer Checkliste Vollständigkeit, Sachlichkeit und Rechtschreibung. Sie markieren wertende Wörter."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht zwei Fassungen des Unfallhergangs und leitet gemeinsam ab, welche technische, organisatorische oder persönliche Maßnahme einen gleichen Unfall verhindert. Hinweis: Eigene Unfallerfahrungen werden nur freiwillig erzählt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Ausfüllen",
+            "text": "Enthält der Unfallhergang Wörter wie „leichtsinnig“ oder „wie immer“?",
+            "dann": "Wenn ja, gemeinsam umformulieren: nur beschreiben, was zu sehen und zu hören war."
+          },
+          "ergebnis": "Ausgefüllte Unfallanzeige, Wortliste mit Fachbegriffen und eine abgeleitete Schutzmaßnahme.",
+          "material": {
+            "vorhanden": [
+              "Formular Unfallanzeige der gesetzlichen Unfallversicherung (aktuelle Fassung)"
+            ],
+            "vorbereiten": [
+              "Fallschilderung aus dem Berufsfeld mit Bericht der verletzten Person und Zeugenaussage",
+              "Checkliste für die Textlupe"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine Unfallanzeige schadet der verletzten Person oder dem Betrieb.",
+              "klaerung": "Die Anzeige sichert die Leistungen der Unfallversicherung für die verletzte Person, etwa Heilbehandlung und Rehabilitation. Für den Betrieb ist sie ein Anlass, Gefährdungen zu beseitigen."
+            },
+            {
+              "vorstellung": "Im Unfallhergang muss stehen, wer schuld ist.",
+              "klaerung": "Die gesetzliche Unfallversicherung leistet unabhängig von der Schuldfrage. Gefragt ist eine sachliche Beschreibung, aus der sich der Ablauf nachvollziehen lässt."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie den folgenden Unfall sachlich für die Unfallanzeige: Ein Auszubildender stellt am Montag gegen 9.30 Uhr in der Lagerhalle eine schwere Kiste auf ein Regal, rutscht auf ausgelaufenem Öl aus und verstaucht sich das Handgelenk. Nennen Sie eine Maßnahme gegen einen gleichen Unfall.",
+            "erwartung": "Zum Beispiel: „Am Montag gegen 9.30 Uhr stellte der Versicherte in der Lagerhalle eine Kiste auf ein Regal. Dabei rutschte er auf einer Ölpfütze vor dem Regal aus und fiel auf die rechte Hand. Das rechte Handgelenk wurde verstaucht.“ Maßnahme: Auffangwannen unter Ölgebinden, ausgelaufene Flüssigkeiten sofort binden und melden, rutschhemmende Sicherheitsschuhe."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen und leiten Schutzmaßnahmen ab. Überprüfbar über die Aufgabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.W1",
+      "titel": "Umgang mit literarischen Texten (Epik, Lyrik, Dramatik)",
+      "jgst": "10",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 69, Niveaustufe Jahrgangsstufe 10",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "10.W2",
+      "titel": "Analyse, Nutzung, Produktion und Präsentation von Filmen",
+      "jgst": "10",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 70, Niveaustufe Jahrgangsstufe 10",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "10.W3",
+      "titel": "Kreatives Schreiben und Nutzung sprachlicher Gestaltungsmittel",
+      "jgst": "10",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 71, Niveaustufe Jahrgangsstufe 10",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "10.W4",
+      "titel": "Teilhabe am kulturellen Leben (Bildende Kunst, Musik und Theater)",
+      "jgst": "10",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 72, Niveaustufe Jahrgangsstufe 10",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Gemeinsames Kulturerleben und Erkundung einer Kulturstätte",
+          "text": "Die Schülerinnen und Schüler erleben gemeinsam Kultur (z. B. Theaterbesuch, Weihnachtskonzert, Vernissage) und erkennen deren ästhetische Wirkung. Sie durchleuchten eine (über-)regionale Kulturstätte (z. B. Schauspielhaus, Museum) hinsichtlich Organisation und künstlerischer Ausrichtung.",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 72, Niveaustufe Jahrgangsstufe 10",
+          "sdg": [
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Erkundung einer regionalen Kulturstätte unter dem Gesichtspunkt der Teilhabe",
+          "beschreibung": "Die Klasse bereitet den Besuch einer Kulturstätte in der Region vor (Theater, Museum, Konzerthaus). Neben Organisation und künstlerischer Ausrichtung erkunden die Lernenden, wer das Angebot nutzen kann: Eintrittspreise und Ermäßigungen für Auszubildende, Öffnungszeiten im Verhältnis zu Arbeitszeiten, Barrierefreiheit und Angebote in anderen Sprachen. Ergebnis ist ein Steckbrief, der beim Besuch ergänzt wird.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            10
+          ],
+          "zu": [
+            "Gemeinsames Kulturerleben und Erkundung einer Kulturstätte"
+          ],
+          "leitfrage": "Wer kann das Angebot einer Kulturstätte in der Region nutzen, und was würde es Auszubildenden leichter machen?",
+          "ziele": [
+            "Die Lernenden beschaffen Informationen über Organisation und künstlerische Ausrichtung einer Kulturstätte.",
+            "Die Lernenden untersuchen die Zugänglichkeit des Angebots nach Preis, Zeit, Barrierefreiheit und Sprache.",
+            "Die Lernenden stellen die Ergebnisse in einem Steckbrief adressatengerecht dar."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, wer die Kulturstätte trägt und was sie zeigt.",
+            "Ich kann zwei Hürden und zwei Erleichterungen für den Besuch nennen.",
+            "Ich kann einen Vorschlag formulieren, der Auszubildenden den Besuch erleichtert."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Kurze Umfrage in der Klasse: Wann war jede Person zuletzt im Theater, Museum oder Konzert, und was hat sie davon abgehalten oder dazu gebracht? Die Antworten werden ohne Wertung gesammelt."
+            },
+            {
+              "phase": "Recherche",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen recherchieren auf der Internetseite der Kulturstätte zu je einem Bereich: Träger und Organisation, Programm und künstlerische Ausrichtung, Preise und Ermäßigungen, Öffnungszeiten und Anfahrt mit öffentlichen Verkehrsmitteln, Barrierefreiheit und Angebote in anderen Sprachen oder in Leichter Sprache."
+            },
+            {
+              "phase": "Steckbrief",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen tragen ihre Ergebnisse in einen gemeinsamen Steckbrief ein und notieren offene Fragen, die beim Besuch geklärt werden sollen, etwa im Gespräch mit einer Mitarbeiterin der Kulturstätte."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse bespricht den Steckbrief und formuliert zwei Vorschläge, was Auszubildenden den Besuch erleichtern würde. Der Besuch selbst findet an einem gesonderten Termin statt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Recherche",
+            "text": "Hat jede Gruppe mindestens eine konkrete Zahl oder Angabe gefunden (Preis, Uhrzeit, Angebot)?",
+            "dann": "Fehlen Angaben, gezielt im Bereich „Service“ oder „Besuch planen“ der Internetseite suchen oder die Frage für den Besuch notieren."
+          },
+          "ergebnis": "Steckbrief der Kulturstätte mit offenen Fragen und zwei Vorschlägen zur Erleichterung des Besuchs.",
+          "wirkung": {
+            "an": "Kulturstätte",
+            "text": "Die Klasse übergibt den Steckbrief mit den Vorschlägen beim Besuch an die Kulturstätte als Rückmeldung aus Sicht von Auszubildenden."
+          },
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Kontakt zur Kulturstätte und Termin für den Besuch",
+              "Vorlage für den Steckbrief"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Theater und Museen sind nur etwas für ältere oder gebildete Menschen.",
+              "klaerung": "Viele Kulturstätten haben Angebote für junge Menschen, Ermäßigungen für Auszubildende und Formate wie Poetry-Slam oder Konzerte. Ob das bekannt ist, ist eine der Fragen der Erkundung."
+            },
+            {
+              "vorstellung": "Teilhabe an Kultur ist eine reine Geldfrage.",
+              "klaerung": "Neben dem Preis spielen Zeit, Anfahrt, Barrierefreiheit, Sprache und das Gefühl, willkommen zu sein, eine Rolle."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie für eine Kulturstätte Ihrer Region drei Hürden, die Auszubildende vom Besuch abhalten können, und schlagen Sie zu einer davon eine Lösung vor.",
+            "erwartung": "Zum Beispiel: Vorstellungen beginnen, während Schichtarbeit läuft; Ermäßigung gilt nur für Studierende; schlechte Verbindung mit öffentlichen Verkehrsmitteln am Abend. Lösung: Ermäßigung ausdrücklich auch für Auszubildende anbieten und auf der Internetseite nennen. Gute Antworten beziehen sich auf die recherchierte Kulturstätte."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden prüfen, ob der Zugang zu Kultur für alle gleich offen ist."
+            },
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erweitern ihr Wissen über das kulturelle Angebot der Region."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.W5",
+      "titel": "Umgang und Kommunikation mit digitalen Medien",
+      "jgst": "10",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 73 und 74, Niveaustufe Jahrgangsstufe 10",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Hassrede, Falschmeldungen und Extremismus erkennen",
+          "text": "Die Schülerinnen und Schüler erkennen Hassreden, Falschmeldungen, Verschwörungsideologien sowie Extremismus in sozialen Netzwerken und gehen angemessen mit diesen um.",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 73, Niveaustufe Jahrgangsstufe 10",
+          "sdg": [
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Falschmeldungen und Hassrede in sozialen Netzwerken erkennen",
+          "beschreibung": "Die Klasse untersucht erfundene, realistisch gestaltete Beiträge aus sozialen Netzwerken. Die Lernenden prüfen sie mit festen Schritten (Quelle, Datum, Bild, zweite Quelle) und unterscheiden Meinung, Falschmeldung und Hassrede. Sie lernen Meldewege der Plattformen und Beratungsstellen kennen.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            16
+          ],
+          "zu": [
+            "Hassrede, Falschmeldungen und Extremismus erkennen"
+          ],
+          "leitfrage": "Wie prüfen die Lernenden Beiträge in sozialen Netzwerken, bevor sie sie teilen, und was tun sie, wenn ein Beitrag Menschen herabsetzt?",
+          "ziele": [
+            "Die Lernenden prüfen Beiträge mit festen Prüfschritten auf ihre Glaubwürdigkeit.",
+            "Die Lernenden unterscheiden Meinungsäußerung, Falschmeldung und Hassrede.",
+            "Die Lernenden nennen angemessene Reaktionen, darunter Meldewege und Beratungsangebote."
+          ],
+          "erfolgskriterien": [
+            "Ich kann vier Prüfschritte für einen Beitrag anwenden.",
+            "Ich kann an einem Beispiel erklären, warum es eine Meinung, eine Falschmeldung oder Hassrede ist.",
+            "Ich kann sagen, wie ich einen Beitrag melde und wo es Hilfe gibt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt einen erfundenen Beitrag mit einem dramatischen Foto und einer Behauptung über eine Personengruppe. Frage: Würden Sie den Beitrag teilen? Was müssten Sie vorher wissen?"
+            },
+            {
+              "phase": "Prüfschritte",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse erarbeitet vier Prüfschritte: Wer ist die Quelle? Wann ist der Beitrag entstanden? Stammt das Bild aus diesem Zusammenhang (umgekehrte Bildersuche)? Berichtet eine zweite, unabhängige Quelle darüber?"
+            },
+            {
+              "phase": "Prüfung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare prüfen drei vorbereitete Beiträge mit den Prüfschritten und ordnen sie ein: zulässige Meinung, Falschmeldung, Hassrede (Herabsetzung von Menschen wegen einer Gruppenzugehörigkeit). Sie begründen die Einordnung schriftlich."
+            },
+            {
+              "phase": "Reaktionen",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln Reaktionen für jeden Fall: nicht teilen, sachlich widersprechen, melden, Betroffene unterstützen, Screenshot sichern. Sie suchen die Meldefunktion einer Plattform und eine Beratungsstelle heraus."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse erstellt eine Karte mit den Prüfschritten und Meldewegen für das Smartphone. Hinweis: Kontroverse Meinungen sind erlaubt und erwünscht, Hassrede richtet sich gegen Menschen und ist teils strafbar."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Prüfung",
+            "text": "Welchen Beitrag haben die Paare als Hassrede eingeordnet, und woran haben sie das festgemacht?",
+            "dann": "Bei Unsicherheit gemeinsam fragen: Wird eine Sache kritisiert oder werden Menschen wegen ihrer Gruppenzugehörigkeit herabgesetzt?"
+          },
+          "ergebnis": "Begründete Einordnung von drei Beiträgen und eine Karte mit Prüfschritten und Meldewegen.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang",
+              "Smartphones der Lernenden (freiwillig)"
+            ],
+            "vorbereiten": [
+              "Drei bis vier erfundene Beiträge im Stil sozialer Netzwerke ohne reale Personen",
+              "Übersicht zu Meldewegen und Beratungsstellen (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Alles, was man sagen will, ist Meinungsfreiheit.",
+              "klaerung": "Die Meinungsfreiheit schützt auch scharfe Kritik. Sie findet ihre Grenzen, wo Menschen beleidigt, bedroht oder zu Hass gegen sie aufgerufen wird. Solche Äußerungen können strafbar sein."
+            },
+            {
+              "vorstellung": "Falschmeldungen erkennt man sofort.",
+              "klaerung": "Falschmeldungen sind oft gut gemacht, mit echten Bildern aus anderen Zusammenhängen oder echten Zahlen in falschem Zusammenhang. Feste Prüfschritte helfen mehr als das Bauchgefühl."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Beitrag zeigt ein Foto einer überfluteten Straße mit dem Text „Das verschweigen die Medien: Gestern in unserer Stadt!“. Beschreiben Sie, wie Sie den Beitrag prüfen, bevor Sie ihn teilen.",
+            "erwartung": "Quelle prüfen (wer hat gepostet, gibt es ein Impressum), Datum und Ort klären, umgekehrte Bildersuche, ob das Foto älter ist oder aus einem anderen Ort stammt, und in einer unabhängigen Quelle (zum Beispiel Lokalzeitung, Stadtverwaltung) nach einer Meldung suchen. Ohne Bestätigung nicht teilen. Die Formulierung „das verschweigen die Medien“ ist ein typisches Warnsignal."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen die Glaubwürdigkeit von Informationen ein. Überprüfbar über die Einordnung und die Aufgabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.W6",
+      "titel": "Interkulturelle Kommunikation und kulturelle Bildung",
+      "jgst": "10",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 75, Niveaustufe Jahrgangsstufe 10",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Migration und Sprache als Instrument der Integration",
+          "text": "Die Schülerinnen und Schüler „erschließen die Bedeutung von Migration in Geschichte und Gegenwart“ und „erleben Sprache als wichtiges Instrument der Integration“.",
+          "zitat": false,
+          "fundstelle": "LP Deutsch (2016) S. 75, Niveaustufe Jahrgangsstufe 10",
+          "sdg": [
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Migrationsgeschichten aus Arbeitswelt und Region",
+          "beschreibung": "Die Klasse erarbeitet anhand kurzer Biografien, wie Migration die Arbeitswelt in Deutschland geprägt hat, von der Anwerbung von Arbeitskräften seit den 1950er-Jahren bis zu Fachkräften und Auszubildenden heute. Die Lernenden untersuchen, welche Rolle Sprache für das Ankommen im Betrieb und in der Gesellschaft spielt, und erstellen eine Zeitleiste.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            10
+          ],
+          "zu": [
+            "Migration und Sprache als Instrument der Integration"
+          ],
+          "leitfrage": "Welche Spuren hat Migration in der Arbeitswelt und in der Region hinterlassen, und was hilft Menschen heute beim Ankommen im Betrieb?",
+          "ziele": [
+            "Die Lernenden beschreiben Phasen der Migration in die Bundesrepublik anhand von Biografien.",
+            "Die Lernenden erklären die Bedeutung von Sprache für Ausbildung, Arbeit und gesellschaftliche Teilhabe.",
+            "Die Lernenden stellen Ergebnisse in einer Zeitleiste dar."
+          ],
+          "erfolgskriterien": [
+            "Ich kann zwei Phasen der Migration nach Deutschland mit Beispielen beschreiben.",
+            "Ich kann an einer Biografie zeigen, wie Sprache das Ankommen erleichtert oder erschwert hat.",
+            "Ich kann einen Vorschlag machen, wie ein Betrieb neue Kolleginnen und Kollegen sprachlich unterstützen kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein historisches Foto von Arbeitskräften bei der Ankunft am Bahnhof (zum Beispiel München Hauptbahnhof in den 1960er-Jahren) und ein aktuelles Foto einer Ausbildungsklasse. Frage: Was verbindet die beiden Bilder?"
+            },
+            {
+              "phase": "Biografien",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe erhält eine kurze Biografie (Beispiele: angeworbene Arbeitskraft der 1960er-Jahre, Spätaussiedlerin, Geflüchteter mit Ausbildung im Handwerk, Fachkraft aus der Europäischen Union). Die Gruppen notieren Zeit, Gründe, Arbeit, Hürden und die Rolle der Sprache."
+            },
+            {
+              "phase": "Zeitleiste",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Biografie vor und tragen sie in eine gemeinsame Zeitleiste ein. Die Klasse ergänzt, was sie aus Familie, Betrieb oder Region weiß. Persönliche Geschichten werden nur freiwillig erzählt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person schreibt drei Sätze: Was hat Sprache in den Biografien bewirkt? Was würde neuen Kolleginnen und Kollegen im eigenen Betrieb helfen? Einige Antworten werden vorgelesen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Biografien",
+            "text": "Hat jede Gruppe mindestens eine Hürde und eine Hilfe beim Ankommen gefunden?",
+            "dann": "Fehlt eine Hilfe, gezielt nach Personen, Kursen oder Regelungen in der Biografie suchen."
+          },
+          "ergebnis": "Zeitleiste zur Migration in die Arbeitswelt und drei Sätze zur Bedeutung der Sprache.",
+          "wirkung": {
+            "an": "Schulgemeinschaft",
+            "text": "Wer möchte, gestaltet aus der Zeitleiste eine kleine Ausstellung im Schulhaus."
+          },
+          "material": {
+            "vorhanden": [
+              "Tafel oder lange Papierbahn für die Zeitleiste"
+            ],
+            "vorbereiten": [
+              "Vier bis fünf kurze Biografien",
+              "Zwei Fotos für den Einstieg",
+              "Hintergrundinformationen zu den Phasen der Migration (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Migration ist ein neues Phänomen der letzten Jahre.",
+              "klaerung": "Migration prägt die Arbeitswelt in Deutschland seit Jahrzehnten, etwa durch die Anwerbung von Arbeitskräften ab 1955, durch Aussiedlerinnen und Aussiedler oder die Freizügigkeit in der Europäischen Union."
+            },
+            {
+              "vorstellung": "Wer Deutsch lernt, ist automatisch integriert.",
+              "klaerung": "Sprache ist ein wichtiges Instrument, aber Integration hängt auch von Anerkennung von Abschlüssen, Arbeit, Wohnung und Kontakten ab. Sie ist ein gegenseitiger Prozess."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie an einem Beispiel aus dem Unterricht, warum Sprache ein wichtiges Instrument der Integration ist, und nennen Sie zwei Maßnahmen, mit denen ein Betrieb neue Auszubildende mit Deutsch als Zweitsprache unterstützen kann.",
+            "erwartung": "Zum Beispiel: Ohne Deutschkenntnisse konnte die Person die Berufsschule und die Prüfung nicht bestehen, nach einem Sprachkurs gelang die Ausbildung. Sprache ermöglicht Verständigung im Team, Arbeitssicherheit und Kontakte außerhalb der Arbeit. Maßnahmen: Patin oder Pate im Betrieb, Fachbegriffe als Wortliste, Unterweisungen mit Bildern, Freistellung für Sprachkurse."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden bauen Wissen über Migration auf und verbinden verschiedene Perspektiven. Überprüfbar über die Zeitleiste und die Aufgabe."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in die Lage von Menschen, die neu im Land und im Betrieb sind."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.1",
+      "titel": "Sprechen und Zuhören",
+      "jgst": "11",
+      "bereich": "Regellehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 41 bis 49",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Fairer Austausch und Beteiligung aller",
+          "text": "Die Schülerinnen und Schüler „beziehen alle Gesprächspartner bei der Aufgabenlösung ein“ und „legen gesprächslenkende Strategien fest, um einen ergebnisorientierten und fairen Austausch zu ermöglichen“.",
+          "zitat": false,
+          "fundstelle": "LP Deutsch (2016) S. 43, Handlungsphase planen",
+          "sdg": [
+            16
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Interkulturelle Fähigkeiten zur Wertschätzung anderer",
+          "text": "Die Schülerinnen und Schüler optimieren ihre interkulturellen Fähigkeiten zur Wertschätzung anderer.",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 49, Handlungsphase reflektieren",
+          "sdg": [
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Teambesprechung mit fairer Beteiligung moderieren",
+          "beschreibung": "Die Klasse führt eine Teambesprechung zu einer betrieblichen Frage im Fishbowl durch (zum Beispiel Urlaubsplanung, Aufgabenverteilung oder eine Maßnahme zur Energieeinsparung). Beobachtende halten Redeanteile, Unterbrechungen und Rückfragen fest. Danach erproben die Lernenden gesprächslenkende Strategien, die alle beteiligen, auch Kolleginnen und Kollegen mit weniger Deutschkenntnissen.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            10,
+            16
+          ],
+          "zu": [
+            "Fairer Austausch und Beteiligung aller",
+            "Interkulturelle Fähigkeiten zur Wertschätzung anderer"
+          ],
+          "leitfrage": "Wie leiten die Lernenden eine Besprechung so, dass alle zu Wort kommen und das Ergebnis von allen getragen wird?",
+          "ziele": [
+            "Die Lernenden beobachten Gesprächsverläufe kriteriengeleitet.",
+            "Die Lernenden wenden gesprächslenkende Strategien für einen fairen Austausch an.",
+            "Die Lernenden berücksichtigen unterschiedliche Sprachkenntnisse und Kommunikationsgewohnheiten wertschätzend."
+          ],
+          "erfolgskriterien": [
+            "Ich kann aus dem Beobachtungsbogen ablesen, wer wie oft gesprochen hat.",
+            "Ich kann drei Strategien nennen, mit denen eine Moderation alle einbezieht.",
+            "Ich kann eine Besprechung von zehn Minuten moderieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft fragt: Wer hat schon eine Besprechung erlebt, in der immer dieselben gesprochen haben? Die Klasse sammelt Folgen für Ergebnis und Stimmung."
+            },
+            {
+              "phase": "Erste Runde",
+              "min": 20,
+              "sozialform": "Fishbowl",
+              "text": "Fünf Lernende besprechen ohne Vorgaben eine Aufgabe mit Rollenkarten (darunter eine Kollegin, die erst seit kurzem Deutsch spricht, und ein Kollege, der ungern widerspricht). Die übrigen füllen einen Beobachtungsbogen aus: Redeanteile, Unterbrechungen, Rückfragen, wer gefragt wird."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Beobachtenden berichten. Die Klasse sammelt gesprächslenkende Strategien: Redekärtchen, Blitzlicht, gezielte Fragen an Stille, Zusammenfassen in einfachen Worten, Fachbegriffe erklären, Zeit für Antworten lassen."
+            },
+            {
+              "phase": "Zweite Runde",
+              "min": 30,
+              "sozialform": "Fishbowl",
+              "text": "Eine neue Gruppe führt die Besprechung mit einer Moderatorin oder einem Moderator durch, die die Strategien anwenden. Die Beobachtenden vergleichen mit der ersten Runde."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht beide Runden und erstellt eine Moderationskarte mit fünf Strategien. Die Rollenspielenden berichten, wie sie sich in ihrer Rolle gefühlt haben."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Auswertung",
+            "text": "Welche Strategie würde der Person mit der Rollenkarte „erst seit kurzem Deutsch“ am meisten helfen?",
+            "dann": "Wird keine genannt, die Person aus dem Rollenspiel fragen, was ihr gefehlt hat."
+          },
+          "ergebnis": "Beobachtungsbögen beider Runden und eine Moderationskarte mit fünf Strategien.",
+          "material": {
+            "vorhanden": [
+              "Stuhlkreis für den Fishbowl"
+            ],
+            "vorbereiten": [
+              "Rollenkarten",
+              "Beobachtungsbogen",
+              "Aufgabe für die Besprechung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Fair ist eine Besprechung, wenn jeder reden darf, der will.",
+              "klaerung": "Wer schnell und laut spricht, setzt sich dann durch. Fair wird ein Austausch, wenn die Moderation gezielt alle einbezieht und Zeit für Antworten lässt."
+            },
+            {
+              "vorstellung": "Wer wenig sagt, hat nichts beizutragen.",
+              "klaerung": "Zurückhaltung kann an Sprache, Position im Team, Gewohnheit oder Unsicherheit liegen. Oft kommen gerade von stillen Personen wichtige Hinweise."
+            }
+          ],
+          "aufgabe": {
+            "text": "Sie moderieren eine Besprechung im Betrieb. Ein Kollege spricht ständig, eine neue Kollegin mit wenig Deutschkenntnissen sagt nichts. Nennen Sie drei Schritte, mit denen Sie beide fair einbeziehen.",
+            "erwartung": "Zum Beispiel: Zu Beginn eine Runde einführen, in der jede Person kurz ihre Sicht sagt; den Vielredner freundlich bremsen und auf die Zeit verweisen; die Kollegin direkt und in einfachen Worten fragen und Zeit zum Antworten lassen; Zwischenergebnisse zusammenfassen und Fachbegriffe erklären."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden gestalten Entscheidungsprozesse im Team, an denen alle beteiligt sind."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in Kolleginnen und Kollegen mit weniger Deutschkenntnissen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.2",
+      "titel": "Lesen (mit Texten und Medien umgehen)",
+      "jgst": "11",
+      "bereich": "Regellehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 50 bis 58",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Zahlenbasierte Darstellungen analysieren",
+          "text": "Die Schülerinnen und Schüler analysieren aufgaben- und situationsbezogen verschiedenartige Texte und Medien sowie zahlenbasierte Darstellungen (z. B. Anleitung, Diagramm, Leserbrief).",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 55, Handlungsphase durchführen",
+          "sdg": [
+            13
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Gesellschaftspolitische Standpunkte vergleichen",
+          "text": "Die Schülerinnen und Schüler „vergleichen gesellschaftspolitische Standpunkte mit der Textvorlage“ und „setzen Textinterpretationen in Bezug zu anderen Lebenswirklichkeiten“.",
+          "zitat": false,
+          "fundstelle": "LP Deutsch (2016) S. 57, Handlungsphase bewerten",
+          "sdg": [
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Leserbriefe und Diagramme zu einem regionalen Energieprojekt",
+          "beschreibung": "Die Klasse untersucht zwei Leserbriefe mit gegensätzlichen Standpunkten zu einem Energieprojekt in der Region (zum Beispiel Windpark oder Freiflächen-Photovoltaik) und ein Diagramm zur Stromerzeugung. Die Lernenden prüfen, wie das Diagramm aufgebaut ist und was es zeigt, unterscheiden in den Leserbriefen Tatsachen, Meinungen und Interessen und setzen die Standpunkte zu den Lebenswirklichkeiten verschiedener Betroffener in Bezug.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.2"
+          ],
+          "sdg": [
+            7,
+            13,
+            16
+          ],
+          "zu": [
+            "Zahlenbasierte Darstellungen analysieren",
+            "Gesellschaftspolitische Standpunkte vergleichen"
+          ],
+          "leitfrage": "Wie bilden sich die Lernenden ein eigenes Urteil zu einem Energieprojekt, über das in der Region gestritten wird?",
+          "ziele": [
+            "Die Lernenden analysieren ein Diagramm nach Achsen, Einheiten, Zeitraum und Quelle.",
+            "Die Lernenden unterscheiden in Leserbriefen Tatsachenbehauptungen, Meinungen und Interessen.",
+            "Die Lernenden vergleichen Standpunkte verschiedener Betroffener und begründen eine eigene Position."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, was ein Diagramm zeigt und was nicht.",
+            "Ich kann in einem Leserbrief eine Tatsachenbehauptung und eine Meinung markieren.",
+            "Ich kann eine eigene Position mit zwei Gründen nennen und die Gegenposition fair wiedergeben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt die Überschriften der beiden Leserbriefe. Die Lernenden stellen sich auf eine Linie zwischen Zustimmung und Ablehnung des Projekts. Die Positionen werden notiert."
+            },
+            {
+              "phase": "Diagramm",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare analysieren das Diagramm (zum Beispiel Anteil erneuerbarer Energien an der Stromerzeugung in Bayern über zehn Jahre, Beispielwerte): Achsen und Einheiten, Zeitraum, Quelle, Aussage in einem Satz. Ein zweites Diagramm mit abgeschnittener Achse zeigt, wie die Darstellung die Wirkung verändert."
+            },
+            {
+              "phase": "Leserbriefe",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen markieren in beiden Leserbriefen Tatsachenbehauptungen, Meinungen und erkennbare Interessen (Anwohnende, Landwirtschaft, Gemeinde, Betriebe, Naturschutz). Sie prüfen eine Tatsachenbehauptung mit dem Diagramm oder einer weiteren Quelle."
+            },
+            {
+              "phase": "Perspektiven",
+              "min": 15,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe formuliert, wie das Projekt aus zwei Lebenswirklichkeiten aussieht, die in den Briefen nicht vorkommen (zum Beispiel Auszubildende in einem Solarbetrieb, eine Familie mit hohen Energiekosten)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden stellen sich erneut auf die Linie. Wer die Position verändert hat, begründet das. Die Lehrkraft hält fest, dass verschiedene begründete Urteile möglich sind."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Leserbriefe",
+            "text": "Welche Tatsachenbehauptung hat jede Gruppe geprüft, und mit welchem Ergebnis?",
+            "dann": "Wurde keine prüfbare Behauptung gefunden, gemeinsam nach Zahlen und Ereignissen im Text suchen."
+          },
+          "ergebnis": "Diagrammanalyse, markierte Leserbriefe und eine begründete eigene Position.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Zwei Leserbriefe zu einem regionalen Energieprojekt (Lokalzeitung oder von der Lehrkraft verfasst)",
+              "Zwei Diagramme mit Beispielwerten (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Diagramm zeigt immer die objektive Wahrheit.",
+              "klaerung": "Auswahl der Daten, Zeitraum, Achsenteilung und Darstellung beeinflussen die Wirkung. Ein Diagramm ist nur so gut wie seine Quelle und seine Darstellung."
+            },
+            {
+              "vorstellung": "Wer gegen ein Energieprojekt vor Ort ist, ist gegen Klimaschutz.",
+              "klaerung": "Einwände können sich auf Standort, Beteiligung, Naturschutz oder Kosten beziehen. Die Ziele mögen geteilt werden, der Weg ist umstritten. Ein faires Urteil gibt beide Seiten korrekt wieder."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Leserbrief behauptet: „Windräder liefern bei uns ohnehin kaum elektrische Energie.“ Beschreiben Sie, wie Sie diese Behauptung mit einem Diagramm prüfen, und nennen Sie zwei Angaben, die das Diagramm dafür enthalten muss.",
+            "erwartung": "Ein Diagramm zur Stromerzeugung in der Region oder in Bayern nach Energieträgern heranziehen und den Anteil der Windenergie ablesen. Das Diagramm muss Einheit (zum Beispiel Prozent oder Gigawattstunden), Zeitraum, Bezugsgebiet und Quelle enthalten. Wichtig ist auch, ob die Achse bei null beginnt und ob Jahreswerte oder einzelne Tage dargestellt sind."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Interessen und Zielkonflikte bei einem Energieprojekt ab."
+            },
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden prüfen Darstellungen und Behauptungen auf ihre Belastbarkeit. Überprüfbar über die Aufgabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.3",
+      "titel": "Schreiben",
+      "jgst": "11",
+      "bereich": "Regellehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 59 bis 66",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Argumentierende und appellierende Texte verfassen",
+          "text": "Die Schülerinnen und Schüler verfassen zielgerichtet und adressatenbezogen informierende (z. B. Betriebsanleitung, Produktinformation), argumentierende (z. B. Reklamation, Kommentar) und appellierende Texte (z. B. Werbetext, Arbeitsanweisung).",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 62, Handlungsphase durchführen",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Appellierender Aushang zur Ressourcenschonung im Betrieb",
+          "beschreibung": "Die Lernenden untersuchen, warum Aushänge wie „Bitte Licht aus!“ oft wenig bewirken, und verfassen einen appellierenden Aushang für eine konkrete Situation im Betrieb oder in der Schule (zum Beispiel Abfalltrennung, Druckluftleckagen melden, Wasser sparen beim Reinigen). Die Texte werden in einer Schreibkonferenz überarbeitet.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.2"
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Argumentierende und appellierende Texte verfassen"
+          ],
+          "leitfrage": "Welchen Aushang würden Kolleginnen und Kollegen wirklich lesen und befolgen, und wie formulieren die Lernenden ihn?",
+          "ziele": [
+            "Die Lernenden beschreiben sprachliche und gestalterische Mittel appellierender Texte.",
+            "Die Lernenden verfassen einen adressatenbezogenen Aushang mit Begründung und konkreter Handlung.",
+            "Die Lernenden überarbeiten Texte kriteriengeleitet in einer Schreibkonferenz."
+          ],
+          "erfolgskriterien": [
+            "Mein Aushang nennt eine konkrete Handlung.",
+            "Mein Aushang begründet kurz, warum die Handlung sinnvoll ist.",
+            "Mein Aushang ist in fünf Sekunden erfassbar."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt drei Fotos von Aushängen aus Betrieben und Schulen (vergilbt, nur Ausrufezeichen, mit Drohung). Frage: Was bewirken sie?"
+            },
+            {
+              "phase": "Analyse",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen zwei Fassungen eines Aushangs und sammeln Merkmale wirksamer Appelle: Adressat, konkrete Handlung am Ort, kurze Begründung, positive Formulierung, Bild oder Symbol, Lesbarkeit aus der Entfernung."
+            },
+            {
+              "phase": "Schreiben",
+              "min": 30,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person wählt eine Situation aus Betrieb oder Schule und verfasst einen Aushang. Wer möchte, nimmt eine echte Situation aus dem eigenen Betrieb."
+            },
+            {
+              "phase": "Schreibkonferenz",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "In Vierergruppen lesen die Lernenden die Aushänge reihum und geben nach den Merkmalen schriftlich Rückmeldung. Danach überarbeitet jede Person ihren Text."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Galerie der überarbeiteten Aushänge. Die Klasse wählt drei Aushänge, die besonders schnell erfassbar sind, und begründet die Wahl."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Schreiben",
+            "text": "Steht in jedem Entwurf eine Handlung, die man am Ort sofort ausführen kann?",
+            "dann": "Fehlt sie, fragen: Was genau soll die Person in dem Moment tun, in dem sie den Aushang liest?"
+          },
+          "ergebnis": "Überarbeiteter Aushang mit Rückmeldungen aus der Schreibkonferenz.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb oder Schule",
+            "text": "Wer möchte, bespricht den Aushang mit den Ausbildenden oder der Schulleitung und hängt ihn mit deren Zustimmung auf."
+          },
+          "material": {
+            "vorhanden": [
+              "Textverarbeitung oder Papier und Stifte"
+            ],
+            "vorbereiten": [
+              "Fotos von Aushängen für den Einstieg",
+              "Zwei Fassungen eines Aushangs zum Vergleich",
+              "Rückmeldebogen für die Schreibkonferenz"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Appell wirkt, wenn er möglichst streng formuliert ist.",
+              "klaerung": "Drohungen und viele Ausrufezeichen werden schnell übersehen oder lösen Widerstand aus. Wirksamer sind konkrete Handlungen, eine kurze Begründung und eine freundliche, klare Sprache."
+            },
+            {
+              "vorstellung": "Ein Aushang ändert sowieso nichts.",
+              "klaerung": "Ein gut platzierter Hinweis am Ort der Handlung kann Verhalten verändern, vor allem, wenn er die Handlung leicht macht. Allein genügt er selten, er ergänzt andere Maßnahmen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie einen Aushang für den Pausenraum, der dazu auffordert, Verpackungen getrennt zu entsorgen. Begründen Sie zwei Gestaltungsentscheidungen.",
+            "erwartung": "Zum Beispiel: „Verpackungen in den gelben Sack, Papier in die blaue Tonne. So werden die Stoffe wieder verwertet. Danke!“ mit Symbolen der Tonnen. Begründungen: Die Handlung steht am Anfang, damit sie sofort klar ist; die Symbole helfen auch Kolleginnen und Kollegen mit wenig Deutschkenntnissen; die Begründung ist ein Satz, damit der Aushang schnell erfassbar bleibt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden gestalten einen Text, der andere zum Handeln bewegt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.W1",
+      "titel": "Umgang mit literarischen Texten (Epik, Lyrik, Dramatik)",
+      "jgst": "11",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 69, Niveaustufe Jahrgangsstufe 11",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Gesellschaftlich relevante Themen literarischer Texte",
+          "text": "Die Schülerinnen und Schüler entwickeln individuelle Leseinteressen und diskutieren über gesellschaftlich relevante Themen aus Texten.",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 69, Niveaustufe Jahrgangsstufe 11",
+          "sdg": [
+            13
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Klimawandel in kurzen literarischen Texten",
+          "beschreibung": "Die Klasse liest eine Kurzgeschichte oder ein Gedicht, in dem der Klimawandel oder ein Umweltereignis eine Rolle spielt (Auswahl durch die Lehrkraft). Die Lernenden untersuchen Aufbau, Sprache und Wirkung, unterscheiden zwischen Fiktion und Wirklichkeit und diskutieren, welche Fragen der Text an ihr eigenes Leben stellt. Gefühle, die der Text auslöst, haben ausdrücklich Platz.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            13
+          ],
+          "zu": [
+            "Gesellschaftlich relevante Themen literarischer Texte"
+          ],
+          "leitfrage": "Was macht ein literarischer Text mit einem Thema wie dem Klimawandel, das die Lernenden sonst nur aus Nachrichten kennen?",
+          "ziele": [
+            "Die Lernenden analysieren einen kurzen literarischen Text nach Aufbau, Sprache und Intention.",
+            "Die Lernenden unterscheiden fiktionale Elemente von Sachinformationen.",
+            "Die Lernenden diskutieren das Thema des Textes mit Bezug zur eigenen Lebenswelt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Inhalt des Textes in drei Sätzen wiedergeben.",
+            "Ich kann ein sprachliches Mittel und seine Wirkung benennen.",
+            "Ich kann sagen, welche Frage der Text an mich stellt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft liest den Anfang des Textes vor und unterbricht an einer spannenden Stelle. Die Lernenden notieren, wie es weitergehen könnte."
+            },
+            {
+              "phase": "Lesen",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden lesen den ganzen Text und notieren in einem Lesetagebuch: Was passiert? Welche Stelle bleibt hängen? Welches Gefühl löst der Text aus?"
+            },
+            {
+              "phase": "Analyse",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare untersuchen Aufbau (Einstieg, Wendepunkt, offenes Ende), Erzählperspektive und zwei sprachliche Mittel. Sie markieren, was erfunden ist und was der Wirklichkeit entspricht, und prüfen eine Sachangabe mit einer Quelle."
+            },
+            {
+              "phase": "Gespräch",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Literarisches Gespräch im Kreis: Welche Frage stellt der Text? Was würden die Figuren heute in der Ausbildung tun? Was macht Hoffnung, was macht Sorge? Die Lehrkraft achtet darauf, dass Sorgen ernst genommen und Handlungsmöglichkeiten benannt werden."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person schreibt einen Eintrag ins Lesetagebuch: eine Empfehlung oder Nichtempfehlung des Textes mit Begründung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Hat jedes Paar eine erfundene und eine wirklichkeitsnahe Stelle gefunden?",
+            "dann": "Bei Unsicherheit gemeinsam fragen: Könnte das in einer Zeitung stehen?"
+          },
+          "ergebnis": "Lesetagebuch mit Analyse und begründeter Empfehlung.",
+          "material": {
+            "vorhanden": [
+              "Lesetagebuch oder Heft"
+            ],
+            "vorbereiten": [
+              "Kurzgeschichte oder Gedicht zum Klimawandel oder zu einem Umweltereignis (Auswahl der Lehrkraft)",
+              "Arbeitsblatt zu Aufbau und sprachlichen Mitteln"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Literatur über den Klimawandel hat mit Fakten nichts zu tun.",
+              "klaerung": "Literarische Texte erfinden Figuren und Handlung, beziehen sich aber oft auf reale Entwicklungen. Sie zeigen, wie Menschen sie erleben, was Sachtexte selten leisten. Die Unterscheidung von Fiktion und Wirklichkeit ist Teil der Analyse."
+            },
+            {
+              "vorstellung": "Über Gefühle zum Klimawandel zu sprechen, macht Angst nur größer.",
+              "klaerung": "Sorgen anzusprechen und gemeinsam Handlungsmöglichkeiten zu benennen, entlastet eher. Wichtig sind ein geschützter Rahmen und die Freiwilligkeit persönlicher Äußerungen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erläutern Sie an einer Textstelle, wie der Text mit sprachlichen Mitteln eine Stimmung erzeugt, und beurteilen Sie, ob der Text zum Nachdenken über das eigene Handeln anregt.",
+            "erwartung": "Gute Antworten zitieren eine Stelle, benennen das Mittel (zum Beispiel Vergleich, Wiederholung, Gegensatz, kurze Sätze) und beschreiben die Wirkung. Das Urteil ist offen und wird mit dem Text begründet, etwa: Das offene Ende lässt die Leserin entscheiden, was die Figur tut, und regt dadurch zum Nachdenken an."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren eigene Werte und Haltungen am literarischen Text."
+            },
+            {
+              "nr": 2,
+              "stufe": "thematisiert",
+              "lern": "Der Text zeigt mögliche Zukünfte, die Lernenden fragen nach ihrer Wahrscheinlichkeit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.W2",
+      "titel": "Analyse, Nutzung, Produktion und Präsentation von Filmen",
+      "jgst": "11",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 70, Niveaustufe Jahrgangsstufe 11",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "11.W3",
+      "titel": "Kreatives Schreiben und Nutzung sprachlicher Gestaltungsmittel",
+      "jgst": "11",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 71, Niveaustufe Jahrgangsstufe 11",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "11.W4",
+      "titel": "Teilhabe am kulturellen Leben (Bildende Kunst, Musik und Theater)",
+      "jgst": "11",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 72, Niveaustufe Jahrgangsstufe 11",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "11.W5",
+      "titel": "Umgang und Kommunikation mit digitalen Medien",
+      "jgst": "11",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 73 und 74, Niveaustufe Jahrgangsstufe 11",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Auswirkungen der Digitalisierung auf Arbeitswelt und Gesellschaft",
+          "text": "Die Schülerinnen und Schüler erfassen die Bedeutung digitaler Technologien und die Auswirkungen der fortschreitenden Digitalisierung für Entwicklungen in der Arbeitswelt und in der Gesellschaft.",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 73, Niveaustufe Jahrgangsstufe 11",
+          "sdg": [
+            8,
+            9
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Digitalisierung im eigenen Ausbildungsberuf",
+          "beschreibung": "Die Lernenden sammeln digitale Werkzeuge und Systeme, mit denen sie im Betrieb arbeiten, und untersuchen in einem Gruppenpuzzle Auswirkungen der Digitalisierung: auf Tätigkeiten und Qualifikationen, auf Arbeitszeit und Erreichbarkeit, auf Datenschutz und auf den Energie- und Ressourcenbedarf. Sie verfassen ein Thesenpapier mit Chancen und Risiken.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            8,
+            9
+          ],
+          "zu": [
+            "Auswirkungen der Digitalisierung auf Arbeitswelt und Gesellschaft"
+          ],
+          "leitfrage": "Wie verändert die Digitalisierung den Ausbildungsberuf der Lernenden, und was davon wollen sie mitgestalten?",
+          "ziele": [
+            "Die Lernenden beschreiben digitale Technologien in ihrem Ausbildungsberuf.",
+            "Die Lernenden erläutern Auswirkungen der Digitalisierung auf Arbeit, Gesellschaft und Umwelt.",
+            "Die Lernenden formulieren begründete Thesen zu Chancen und Risiken."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei digitale Werkzeuge aus meinem Betrieb nennen und ihren Zweck erklären.",
+            "Ich kann eine Chance und ein Risiko der Digitalisierung für meinen Beruf begründen.",
+            "Ich kann eine These so formulieren, dass man ihr widersprechen kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lernenden notieren auf Karten, welche digitalen Werkzeuge sie in der letzten Arbeitswoche genutzt haben. Die Karten werden an der Tafel nach Zweck geordnet."
+            },
+            {
+              "phase": "Expertengruppen",
+              "min": 30,
+              "sozialform": "Gruppenpuzzle",
+              "text": "Expertengruppen erarbeiten mit kurzen Texten je einen Bereich: Tätigkeiten und Qualifikationen, Arbeitszeit und ständige Erreichbarkeit, Daten und Datenschutz, Energie- und Ressourcenbedarf digitaler Geräte und Rechenzentren."
+            },
+            {
+              "phase": "Stammgruppen",
+              "min": 25,
+              "sozialform": "Gruppenpuzzle",
+              "text": "In den Stammgruppen berichten die Expertinnen und Experten. Die Gruppe ordnet die Auswirkungen nach Chancen und Risiken für den eigenen Beruf."
+            },
+            {
+              "phase": "Thesenpapier",
+              "min": 15,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Stammgruppe formuliert drei Thesen zur Digitalisierung im Beruf (zum Beispiel „Ständige Erreichbarkeit per Messenger braucht feste Regeln im Betrieb“)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen je eine These vor. Die Klasse stimmt per Handzeichen ab, ob sie zustimmt, und begründet einzelne Gegenstimmen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Stammgruppen",
+            "text": "Hat jede Gruppe mindestens eine Auswirkung auf Umwelt oder Ressourcen notiert?",
+            "dann": "Wenn nicht, gezielt an Herstellung und Entsorgung von Geräten und an den Energiebedarf von Datenübertragung denken."
+          },
+          "ergebnis": "Übersicht der digitalen Werkzeuge, Tabelle der Chancen und Risiken und ein Thesenpapier je Gruppe.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Moderationskarten",
+              "Vier kurze Sachtexte für die Expertengruppen (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Digitalisierung nimmt Menschen die Arbeit weg.",
+              "klaerung": "Manche Tätigkeiten fallen weg, andere verändern sich oder entstehen neu. Für viele Berufe ändern sich vor allem die Anforderungen. Weiterbildung und Mitbestimmung beeinflussen, wie der Wandel verläuft."
+            },
+            {
+              "vorstellung": "Digitale Arbeit verbraucht keine Ressourcen.",
+              "klaerung": "Geräte, Netze und Rechenzentren benötigen Rohstoffe und elektrische Energie. Ihre Herstellung und Entsorgung haben ökologische und soziale Folgen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie eine digitale Technologie aus Ihrem Ausbildungsberuf und erläutern Sie je eine Auswirkung auf die Arbeitsbedingungen und auf die Umwelt.",
+            "erwartung": "Zum Beispiel: Ein digitales Auftragsmanagement auf dem Tablet. Arbeitsbedingungen: weniger Papierarbeit und schnellere Information, aber mehr Kontrolle und Erwartung ständiger Erreichbarkeit. Umwelt: weniger Papier und Fahrten, aber Energie- und Rohstoffbedarf für Geräte und Server. Gute Antworten wägen ab."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden analysieren Entwicklungen in ihrem Beruf vorausschauend. Überprüfbar über Thesenpapier und Aufgabe."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden technische, soziale und ökologische Gesichtspunkte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.W6",
+      "titel": "Interkulturelle Kommunikation und kulturelle Bildung",
+      "jgst": "11",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 75, Niveaustufe Jahrgangsstufe 11",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Friedliches Miteinander und gemeinsame Aktionen",
+          "text": "Die Schülerinnen und Schüler „erkennen die Bedeutung des friedlichen Miteinanders zwischen den Kulturen“ und „gestalten Aktionen, die Jugendliche anderer Kulturkreise miteinbeziehen“.",
+          "zitat": false,
+          "fundstelle": "LP Deutsch (2016) S. 75, Niveaustufe Jahrgangsstufe 11",
+          "sdg": [
+            10,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Gemeinsame Aktion mit einer Klasse der Berufsvorbereitung planen",
+          "beschreibung": "Die Klasse plant eine gemeinsame Aktion mit einer Berufsintegrationsklasse oder Deutschklasse der eigenen Schule, etwa ein Sprachtandem zu Fachbegriffen des Berufs, eine Werkstattführung oder ein gemeinsames Sportturnier. Die Lernenden klären Ziel, Ablauf, Aufgaben und Sprache der Einladung und erstellen einen Projektplan.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.W6"
+          ],
+          "sdg": [
+            10,
+            16
+          ],
+          "zu": [
+            "Friedliches Miteinander und gemeinsame Aktionen"
+          ],
+          "leitfrage": "Was kann die Klasse gemeinsam mit Jugendlichen aus einer Berufsintegrationsklasse unternehmen, sodass beide Seiten etwas davon haben?",
+          "ziele": [
+            "Die Lernenden planen eine Aktion, die Jugendliche anderer Herkunft gleichberechtigt einbezieht.",
+            "Die Lernenden erstellen einen Projektplan mit Aufgaben, Zeiten und Zuständigkeiten.",
+            "Die Lernenden formulieren eine Einladung in einfacher, verständlicher Sprache."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, was beide Klassen von der Aktion haben.",
+            "Ich kann meine Aufgabe im Projektplan nennen.",
+            "Ich kann die Einladung so formulieren, dass sie mit wenig Deutschkenntnissen verständlich ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt die Partnerklasse kurz vor (Herkunftsländer, Sprachen, Berufswünsche, mit deren Einverständnis). Frage: Was könnten wir gemeinsam tun, das für beide Seiten interessant ist?"
+            },
+            {
+              "phase": "Ideen",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln je eine Idee und prüfen sie mit drei Fragen: Haben beide Klassen etwas davon? Ist es mit einfacher Sprache machbar? Lässt es sich in zwei Unterrichtsstunden umsetzen?"
+            },
+            {
+              "phase": "Entscheidung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Ideen vor. Die Klasse entscheidet sich mit Punktabfrage für eine Aktion."
+            },
+            {
+              "phase": "Projektplan",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Arbeitsgruppen übernehmen Teile: Ablauf und Zeitplan, Material und Raum, Einladung in einfacher Sprache mit Bildern, Begrüßung und Kennenlernspiel. Alle Aufgaben kommen in einen gemeinsamen Projektplan."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse geht den Projektplan durch und klärt offene Fragen mit der Lehrkraft der Partnerklasse, sofern sie anwesend ist."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Ideen",
+            "text": "Haben beide Klassen bei jeder Idee eine aktive Rolle, nicht nur eine zuschauende?",
+            "dann": "Wenn nicht, die Idee so ändern, dass auch die Partnerklasse etwas zeigt, erklärt oder beiträgt."
+          },
+          "ergebnis": "Gewählte Aktion mit Projektplan und Einladung in einfacher Sprache.",
+          "wirkung": {
+            "an": "Berufsintegrationsklasse der Schule",
+            "text": "Die Klasse lädt die Partnerklasse ein und führt die Aktion gemeinsam mit deren Lehrkraft durch."
+          },
+          "material": {
+            "vorhanden": [
+              "Projektplanvorlage"
+            ],
+            "vorbereiten": [
+              "Absprache mit der Lehrkraft einer Berufsintegrationsklasse oder Deutschklasse",
+              "Kurze Vorstellung der Partnerklasse mit deren Einverständnis"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wir helfen denen, die weniger können.",
+              "klaerung": "Eine gemeinsame Aktion ist ein Austausch auf Augenhöhe. Jugendliche der Partnerklasse bringen Sprachen, Erfahrungen und Fähigkeiten mit, von denen auch die eigene Klasse lernt."
+            },
+            {
+              "vorstellung": "Ohne gute Deutschkenntnisse ist eine Zusammenarbeit kaum möglich.",
+              "klaerung": "Mit einfacher Sprache, Bildern, Zeigen und gemeinsamem Tun gelingt viel. Gerade Fachpraxis und Sport verbinden ohne viele Worte."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie eine Einladung an die Partnerklasse in einfacher Sprache mit höchstens fünf kurzen Sätzen und nennen Sie zwei Regeln für einfache Sprache, die Sie angewendet haben.",
+            "erwartung": "Zum Beispiel: „Hallo! Wir sind die Klasse 11b. Wir zeigen euch unsere Werkstatt. Am Dienstag um 10 Uhr, Raum 104. Wir freuen uns auf euch!“ Regeln: kurze Sätze mit einer Aussage, bekannte Wörter, keine Fachbegriffe ohne Erklärung, Zeit und Ort eindeutig, Bilder ergänzen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse plant gemeinsam mit einer Partnerklasse eine Aktion."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden gestalten eine Begegnung, in der sich Jugendliche neu im Land willkommen fühlen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.1",
+      "titel": "Sprechen und Zuhören",
+      "jgst": "12",
+      "bereich": "Regellehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 41 bis 49",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Sprechsituationen in der Betriebsversammlung",
+          "text": "Die Schülerinnen und Schüler gestalten unterschiedliche Sprechsituationen adressaten-, situations- und zielorientiert angemessen (z. B. Betriebsversammlung, Debatte, Mitarbeitergespräch, Vorstellungsgespräch).",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 45, Handlungsphase durchführen",
+          "sdg": [
+            8,
+            16
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Ausgleichen und Kompromisse finden",
+          "text": "Die Schülerinnen und Schüler gleichen aus und finden Kompromisse, um eine Aufgabe erfolgreich zu lösen.",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 43, Handlungsphase planen",
+          "sdg": [
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Redebeitrag auf einer Betriebsversammlung",
+          "beschreibung": "Die Klasse simuliert eine Betriebsversammlung, zu der der Betriebsrat einlädt. Auszubildende bereiten Redebeiträge von höchstens zwei Minuten zu einem Anliegen vor (zum Beispiel Hitzeschutz in der Werkhalle, Fahrradstellplätze, Übernahme nach der Ausbildung). Anschließend sucht eine Arbeitsgruppe aus Betriebsrat und Geschäftsleitung einen Kompromiss.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.1"
+          ],
+          "sdg": [
+            8,
+            16
+          ],
+          "zu": [
+            "Sprechsituationen in der Betriebsversammlung",
+            "Ausgleichen und Kompromisse finden"
+          ],
+          "leitfrage": "Wie bringen die Lernenden ein Anliegen auf einer Betriebsversammlung so vor, dass es gehört wird und zu einer Lösung führt?",
+          "ziele": [
+            "Die Lernenden beschreiben Zweck und Ablauf einer Betriebsversammlung.",
+            "Die Lernenden halten einen adressaten- und zielorientierten Redebeitrag.",
+            "Die Lernenden handeln in einer Arbeitsgruppe einen Kompromiss aus."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, wer zur Betriebsversammlung einlädt und wer teilnehmen darf.",
+            "Mein Redebeitrag nennt Anliegen, Begründung und Vorschlag in höchstens zwei Minuten.",
+            "Ich kann einen Kompromiss beschreiben, mit dem beide Seiten leben können."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt eine Einladung zur Betriebsversammlung mit Tagesordnung. Die Klasse klärt: Wer lädt ein, wer darf teilnehmen, was wird dort besprochen (Grundlage Betriebsverfassungsgesetz, aktuell prüfen)? Wer möchte, berichtet aus dem eigenen Betrieb."
+            },
+            {
+              "phase": "Vorbereitung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare wählen ein Anliegen und bereiten einen Redebeitrag vor: Anrede, Anliegen in einem Satz, Begründung mit Beispiel, Vorschlag, Schlusssatz. Sie üben ihn mit Zeitnahme."
+            },
+            {
+              "phase": "Versammlung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Simulation: Eine Lernende leitet als Betriebsratsvorsitzende, eine Gruppe spielt die Geschäftsleitung. Vier bis sechs Redebeiträge werden gehalten. Die Zuhörenden bewerten mit einem kurzen Bogen Klarheit, Begründung und Wirkung."
+            },
+            {
+              "phase": "Kompromiss",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Zu einem Anliegen verhandelt eine Arbeitsgruppe aus Betriebsrat, Geschäftsleitung und Auszubildenden einen Kompromiss. Die übrigen beobachten, welche Strategien zum Ausgleich führen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt Merkmale wirkungsvoller Redebeiträge und Strategien für Kompromisse. Hinweis: Wo es keinen Betriebsrat gibt, sind Jugend- und Auszubildendenvertretung, Ausbildende oder Kammer mögliche Ansprechpartner."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vorbereitung",
+            "text": "Kann jedes Paar sein Anliegen in einem Satz nennen?",
+            "dann": "Wenn nicht, mit der Frage helfen: Was soll sich nach Ihrem Beitrag ändern?"
+          },
+          "ergebnis": "Redebeiträge, Rückmeldebögen und ein ausgehandelter Kompromiss.",
+          "wirkung": {
+            "an": "Betriebsrat oder Jugend- und Auszubildendenvertretung",
+            "text": "Wer ein echtes Anliegen hat, kann es freiwillig im eigenen Betrieb an die Interessenvertretung herantragen."
+          },
+          "material": {
+            "vorhanden": [
+              "Stoppuhr"
+            ],
+            "vorbereiten": [
+              "Beispiel einer Einladung zur Betriebsversammlung",
+              "Rollenkarten für Versammlungsleitung und Geschäftsleitung",
+              "Rückmeldebogen für Redebeiträge"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Auszubildende haben auf einer Betriebsversammlung nichts zu sagen.",
+              "klaerung": "Alle Beschäftigten des Betriebs, auch Auszubildende, dürfen teilnehmen und das Wort ergreifen. Die Jugend- und Auszubildendenvertretung vertritt ihre Anliegen zusätzlich."
+            },
+            {
+              "vorstellung": "Ein Kompromiss heißt, dass beide verlieren.",
+              "klaerung": "Ein guter Kompromiss sucht eine Lösung, die die wichtigsten Interessen beider Seiten berücksichtigt. Oft entstehen dabei neue Vorschläge, an die zu Beginn niemand gedacht hat."
+            }
+          ],
+          "aufgabe": {
+            "text": "Halten Sie einen Redebeitrag von höchstens einer Minute für eine Betriebsversammlung: In der Werkhalle wird es im Sommer über 30 Grad heiß. Formulieren Sie Anrede, Anliegen, Begründung und Vorschlag.",
+            "erwartung": "Zum Beispiel: „Liebe Kolleginnen und Kollegen, ich spreche für die Auszubildenden in Halle 2. Im Sommer haben wir dort an vielen Tagen über 30 Grad. Wir können uns schlechter konzentrieren, das erhöht das Unfallrisiko. Wir schlagen vor, an heißen Tagen früher zu beginnen und Getränke bereitzustellen. Bitte nehmen Sie das in die Planung für den Sommer auf.“ Bewertet werden Struktur, Adressatenbezug und Sachlichkeit."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden beteiligen sich an Entscheidungsprozessen im Betrieb."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden berücksichtigen beim Kompromiss die Interessen beider Seiten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.2",
+      "titel": "Lesen (mit Texten und Medien umgehen)",
+      "jgst": "12",
+      "bereich": "Regellehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 50 bis 58",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Meinungsbildende Medien kritisch bewerten",
+          "text": "Die Schülerinnen und Schüler „setzen sich mit Aussageabsichten meinungsbildender Medien auseinander (z. B. Arbeitszeugnis, Beschwerde, Kommentar, Werbetext)“ und „bewerten Informationen aus Medien kritisch“.",
+          "zitat": false,
+          "fundstelle": "LP Deutsch (2016) S. 51 und 57, Handlungsphasen orientieren und informieren sowie bewerten",
+          "sdg": [
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Kommentare zu einer klimapolitischen Frage vergleichen",
+          "beschreibung": "Die Klasse vergleicht zwei Zeitungskommentare mit gegensätzlichen Positionen zu einer aktuellen klimapolitischen Frage (zum Beispiel CO₂-Preis, Förderung von Wärmepumpen, Tempolimit). Die Lernenden untersuchen Aussageabsicht, Argumente, rhetorische Mittel und Wortwahl und prüfen je eine Tatsachenbehauptung. Am Ende verfassen sie eine kurze Bewertung beider Kommentare.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.2"
+          ],
+          "sdg": [
+            13,
+            16
+          ],
+          "zu": [
+            "Meinungsbildende Medien kritisch bewerten"
+          ],
+          "leitfrage": "Woran erkennen die Lernenden, wie ein Kommentar sie überzeugen will, und wie bilden sie sich trotzdem ein eigenes Urteil?",
+          "ziele": [
+            "Die Lernenden unterscheiden Kommentar und Bericht nach Aussageabsicht.",
+            "Die Lernenden analysieren Argumente, rhetorische Mittel und wertende Wortwahl.",
+            "Die Lernenden prüfen Tatsachenbehauptungen und bewerten beide Kommentare begründet."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die These jedes Kommentars in einem Satz nennen.",
+            "Ich kann zwei wertende Wörter und ihre Wirkung benennen.",
+            "Ich kann begründen, welcher Kommentar besser belegt ist, unabhängig von meiner Meinung."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt zwei Überschriften zum selben Thema, eine mit „Verbot“, eine mit „Umstieg“. Frage: Wie wirkt die Wortwahl, bevor man den Text gelesen hat?"
+            },
+            {
+              "phase": "Lesen",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden lesen beide Kommentare und notieren die These, die zwei wichtigsten Argumente und die Schlussfolgerung."
+            },
+            {
+              "phase": "Analyse",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare markieren wertende Wörter, rhetorische Fragen, Übertreibungen und Beispiele. Sie wählen je Kommentar eine Tatsachenbehauptung und prüfen sie mit einer seriösen Quelle (zum Beispiel Umweltbundesamt, Statistisches Bundesamt, von der Lehrkraft vorbereitet)."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person schreibt eine kurze Bewertung: Welcher Kommentar ist besser belegt, welcher arbeitet stärker mit Gefühlen? Die eigene Meinung zur Sache wird getrennt davon in einem Satz genannt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Einige Bewertungen werden vorgelesen. Die Klasse hält fest: Ein Kommentar darf einseitig sein, er sollte aber Tatsachen korrekt wiedergeben. Verschiedene Urteile zur Sache sind legitim."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Hat jedes Paar eine Tatsachenbehauptung gefunden und geprüft?",
+            "dann": "Wenn nicht, im Text nach Zahlen, Ereignissen oder Zitaten suchen, die sich nachschlagen lassen."
+          },
+          "ergebnis": "Analyse beider Kommentare, Prüfung zweier Tatsachenbehauptungen und eine schriftliche Bewertung.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Zwei aktuelle Kommentare mit gegensätzlichen Positionen",
+              "Linkliste mit seriösen Quellen zur Prüfung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Kommentar muss neutral sein.",
+              "klaerung": "Ein Kommentar ist eine Meinungsäußerung und darf eine klare Position vertreten. Neutral sein soll der Bericht. Wichtig ist, dass Leserinnen und Leser die Textsorte erkennen."
+            },
+            {
+              "vorstellung": "Der Kommentar, dem ich zustimme, ist der bessere.",
+              "klaerung": "Die Qualität eines Kommentars bemisst sich an Belegen, Logik und fairer Darstellung der Gegenseite, nicht an der Übereinstimmung mit der eigenen Meinung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kommentar enthält den Satz: „Mit dieser Abgabe wird das Autofahren für Normalverdiener unbezahlbar.“ Bestimmen Sie, ob es sich um eine Tatsachenbehauptung oder eine Wertung handelt, und beschreiben Sie, wie Sie die Aussage prüfen.",
+            "erwartung": "Der Satz verbindet eine Wertung („unbezahlbar“, „Normalverdiener“) mit einer überprüfbaren Annahme über Mehrkosten. Prüfen: Um wie viel steigt der Preis je Liter oder je Monat bei durchschnittlicher Fahrleistung (Beispielrechnung mit aktuellen Werten), und gibt es Ausgleichsmaßnahmen? „Unbezahlbar“ ist eine Übertreibung, die die Wirkung verstärkt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden prüfen Informationen und erkennen Unsicherheiten. Überprüfbar über Analyse und Aufgabe."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden trennen die Bewertung eines Textes von der eigenen Haltung zur Sache."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.3",
+      "titel": "Schreiben",
+      "jgst": "12",
+      "bereich": "Regellehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 59 bis 66",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Betriebsanweisung gestalten",
+          "text": "Die Schülerinnen und Schüler gestalten ausführliche berufstypische Dokumentationen (z. B. Mahnverfahren, Prozessablauf, Betriebsanweisung, Schadensaufnahme).",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 64, Handlungsphase dokumentieren",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Arbeitsergebnisse für die Öffentlichkeit formulieren",
+          "text": "Die Schülerinnen und Schüler formulieren Arbeitsprozesse/-ergebnisse für die Öffentlichkeit (z. B. Betrieb, Veranstaltung, Jahresbericht, Homepage).",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 63, Handlungsphase präsentieren",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Betriebsanweisung für einen Gefahrstoff",
+          "beschreibung": "Die Lernenden erstellen aus dem Sicherheitsdatenblatt eines Stoffes aus ihrem Berufsfeld (zum Beispiel Reinigungsmittel, Lösemittel, Kühlschmierstoff) eine Betriebsanweisung. Sie übertragen Fachtext in klare Handlungsanweisungen, gliedern nach dem üblichen Aufbau und achten auf Verständlichkeit für alle Beschäftigten, auch mit Deutsch als Zweitsprache. Die Entsorgung gehört als eigener Abschnitt dazu.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.3"
+          ],
+          "sdg": [
+            3,
+            8,
+            12
+          ],
+          "zu": [
+            "Betriebsanweisung gestalten"
+          ],
+          "leitfrage": "Wie schreiben die Lernenden eine Betriebsanweisung, die alle im Betrieb verstehen und befolgen können?",
+          "ziele": [
+            "Die Lernenden entnehmen einem Sicherheitsdatenblatt die für die Betriebsanweisung nötigen Angaben.",
+            "Die Lernenden gestalten eine Betriebsanweisung nach dem üblichen Aufbau in klarer Sprache.",
+            "Die Lernenden prüfen die Verständlichkeit der Anweisung kriteriengeleitet."
+          ],
+          "erfolgskriterien": [
+            "Meine Betriebsanweisung enthält alle Abschnitte vom Anwendungsbereich bis zur Entsorgung.",
+            "Jede Handlungsanweisung ist ein kurzer Satz im Imperativ.",
+            "Die Piktogramme passen zum Sicherheitsdatenblatt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Sicherheitsdatenblatt (16 Abschnitte, mehrere Seiten) neben einer Betriebsanweisung (eine Seite). Frage: Wer liest was, und warum braucht es beides?"
+            },
+            {
+              "phase": "Aufbau",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse klärt den üblichen Aufbau einer Betriebsanweisung: Anwendungsbereich, Gefahren für Mensch und Umwelt, Schutzmaßnahmen und Verhaltensregeln, Verhalten im Gefahrfall, Erste Hilfe, sachgerechte Entsorgung (Grundlage Gefahrstoffverordnung, aktuell prüfen)."
+            },
+            {
+              "phase": "Erstellen",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen mit dem Sicherheitsdatenblatt eines Stoffes aus ihrem Berufsfeld eine Betriebsanweisung. Regeln: kurze Sätze, Imperativ, eine Handlung je Satz, Fachbegriffe nur mit Erklärung, Piktogramme aus dem Datenblatt."
+            },
+            {
+              "phase": "Verständlichkeit",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Je zwei Paare tauschen und prüfen mit einer Checkliste: Vollständigkeit, Richtigkeit gegenüber dem Datenblatt, Verständlichkeit. Eine Person liest die Anweisung so, als hätte sie wenig Deutschkenntnisse, und markiert schwierige Stellen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Paare überarbeiten die markierten Stellen. Die Klasse sammelt Formulierungen, die sich bewährt haben."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erstellen",
+            "text": "Enthält jede Betriebsanweisung einen Abschnitt zur Entsorgung?",
+            "dann": "Fehlt er, im Sicherheitsdatenblatt Abschnitt 13 (Hinweise zur Entsorgung) aufschlagen."
+          },
+          "ergebnis": "Betriebsanweisung für einen Gefahrstoff mit Rückmeldung zur Verständlichkeit.",
+          "material": {
+            "vorhanden": [
+              "Textverarbeitung",
+              "Vorlage für Betriebsanweisungen (zum Beispiel der Berufsgenossenschaft)"
+            ],
+            "vorbereiten": [
+              "Sicherheitsdatenblätter von zwei bis drei Stoffen aus dem Berufsfeld",
+              "Checkliste zur Verständlichkeit"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Die Betriebsanweisung ist das gekürzte Sicherheitsdatenblatt.",
+              "klaerung": "Das Sicherheitsdatenblatt richtet sich an Fachleute, die Betriebsanweisung an die Beschäftigten am Arbeitsplatz. Sie wählt aus, was dort zu tun ist, und formuliert es als Handlungsanweisung für die konkrete Tätigkeit."
+            },
+            {
+              "vorstellung": "Reste kann man in den Ausguss geben, wenn man viel Wasser nachspült.",
+              "klaerung": "Viele Stoffe schädigen Gewässer und Kläranlagen auch verdünnt. Die Entsorgung richtet sich nach Abschnitt 13 des Sicherheitsdatenblatts und den Regeln des Betriebs."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie aus folgender Angabe des Sicherheitsdatenblatts drei Handlungsanweisungen für eine Betriebsanweisung: „Kann allergische Hautreaktionen verursachen. Schutzhandschuhe tragen. Bei Berührung mit der Haut mit viel Wasser waschen. Nicht in die Kanalisation gelangen lassen.“",
+            "erwartung": "Zum Beispiel: „Trage Schutzhandschuhe aus Nitril.“ „Wasche die Haut bei Kontakt sofort mit viel Wasser.“ „Gib Reste in den gekennzeichneten Sammelbehälter, nie in den Ausguss.“ Gute Antworten nennen das konkrete Handschuhmaterial nach Datenblatt, formulieren im Imperativ und je Satz eine Handlung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen für Mensch und Umwelt und übersetzen sie in Schutzmaßnahmen. Überprüfbar über Betriebsanweisung und Aufgabe."
+            }
+          ]
+        },
+        {
+          "titel": "Beitrag über ein Nachhaltigkeitsprojekt für die Schulhomepage",
+          "beschreibung": "Die Klasse dokumentiert ein Projekt zu nachhaltiger Entwicklung aus Schule, Klasse oder Ausbildungsbetrieb (zum Beispiel eine Aktion der Klimaschule, ein Reparaturtag, eine Spendenaktion) und verfasst einen Beitrag für die Schulhomepage oder den Jahresbericht. Die Lernenden achten auf Adressaten, Aufbau nach den W-Fragen, Zitate, Bildrechte und Datenschutz.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.3"
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Arbeitsergebnisse für die Öffentlichkeit formulieren"
+          ],
+          "leitfrage": "Wie berichten die Lernenden über ein Projekt so, dass Außenstehende verstehen, was erreicht wurde, und Lust bekommen, mitzumachen?",
+          "ziele": [
+            "Die Lernenden verfassen einen Bericht für die Öffentlichkeit nach den W-Fragen.",
+            "Die Lernenden zitieren regelgerecht und beachten Bildrechte und Datenschutz.",
+            "Die Lernenden überarbeiten den Text kriteriengeleitet für die Veröffentlichung."
+          ],
+          "erfolgskriterien": [
+            "Mein Beitrag beantwortet die W-Fragen in den ersten Sätzen.",
+            "Mein Beitrag enthält ein korrekt wiedergegebenes Zitat.",
+            "Für jedes Foto ist geklärt, ob es veröffentlicht werden darf."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse betrachtet zwei Beiträge von Schulhomepages und vergleicht Überschrift, ersten Absatz und Bilder. Frage: Welcher Beitrag wird zu Ende gelesen?"
+            },
+            {
+              "phase": "Planung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln Informationen zum Projekt: Was, wer, wann, wo, wie, warum, was wurde erreicht? Sie planen ein Zitat (kurze Befragung einer beteiligten Person) und ein bis zwei Fotos."
+            },
+            {
+              "phase": "Schreiben",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen verfassen den Beitrag: Überschrift, Vorspann mit den wichtigsten W-Fragen, Hauptteil, Zitat, Ausblick. Sie klären Bildrechte und Einwilligungen der abgebildeten Personen."
+            },
+            {
+              "phase": "Überarbeitung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Je zwei Gruppen tauschen die Texte und prüfen mit einer Checkliste: Verständlichkeit für Außenstehende, Sachlichkeit, Zitat, Rechtschreibung, Rechte an Fotos. Danach wird überarbeitet."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse wählt einen Beitrag für die Veröffentlichung aus oder fügt die besten Teile zusammen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Schreiben",
+            "text": "Beantwortet der Vorspann jeder Gruppe mindestens vier W-Fragen?",
+            "dann": "Wenn nicht, die W-Fragen als Liste neben den Vorspann legen und abhaken."
+          },
+          "ergebnis": "Beitrag für die Schulhomepage oder den Jahresbericht mit geklärten Bildrechten.",
+          "wirkung": {
+            "an": "Schulhomepage oder Jahresbericht",
+            "text": "Der ausgewählte Beitrag wird nach Freigabe durch die Schulleitung veröffentlicht."
+          },
+          "material": {
+            "vorhanden": [
+              "Textverarbeitung",
+              "Kamera oder Smartphone"
+            ],
+            "vorbereiten": [
+              "Zwei Beispielbeiträge von Schulhomepages",
+              "Checkliste für die Überarbeitung",
+              "Vorlage für Einwilligungen zur Veröffentlichung von Fotos (Schulleitung)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Bericht über ein Projekt soll vor allem loben.",
+              "klaerung": "Ein guter Bericht informiert sachlich, nennt Ergebnisse und auch Schwierigkeiten. Das macht ihn glaubwürdiger und für andere nützlicher."
+            },
+            {
+              "vorstellung": "Fotos aus dem Unterricht darf die Schule einfach veröffentlichen.",
+              "klaerung": "Für Fotos, auf denen Personen erkennbar sind, ist eine Einwilligung nötig, bei Minderjährigen auch der Erziehungsberechtigten. Außerdem müssen die Rechte der Fotografin oder des Fotografen geklärt sein."
+            }
+          ],
+          "aufgabe": {
+            "text": "Schreiben Sie den Vorspann (höchstens drei Sätze) für einen Homepagebeitrag über einen Reparaturtag, an dem Ihre Klasse 40 Elektrogeräte geprüft und 25 davon repariert hat.",
+            "erwartung": "Zum Beispiel: „Am 14. März haben Auszubildende der Klasse 12b in der Schulwerkstatt 40 Elektrogeräte von Besucherinnen und Besuchern geprüft. 25 Geräte konnten repariert werden und müssen nicht entsorgt werden. Die Aktion fand im Rahmen der Klimaschule statt.“ Bewertet werden W-Fragen, Sachlichkeit und Verständlichkeit für Außenstehende."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden machen ein Projekt öffentlich sichtbar und laden andere zum Mitmachen ein."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.W1",
+      "titel": "Umgang mit literarischen Texten (Epik, Lyrik, Dramatik)",
+      "jgst": "12",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 69, Niveaustufe Jahrgangsstufe 12",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "12.W2",
+      "titel": "Analyse, Nutzung, Produktion und Präsentation von Filmen",
+      "jgst": "12",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 70, Niveaustufe Jahrgangsstufe 12",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "12.W3",
+      "titel": "Kreatives Schreiben und Nutzung sprachlicher Gestaltungsmittel",
+      "jgst": "12",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 71, Niveaustufe Jahrgangsstufe 12",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "12.W4",
+      "titel": "Teilhabe am kulturellen Leben (Bildende Kunst, Musik und Theater)",
+      "jgst": "12",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 72, Niveaustufe Jahrgangsstufe 12",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "12.W5",
+      "titel": "Umgang und Kommunikation mit digitalen Medien",
+      "jgst": "12",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 73 und 74, Niveaustufe Jahrgangsstufe 12",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Zivilcourage in sozialen Netzwerken",
+          "text": "Die Schülerinnen und Schüler entwickeln Zivilcourage in sozialen Netzwerken gegen Hassreden, Falschmeldungen, Verschwörungsideologien und Extremismus.",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 74, Niveaustufe Jahrgangsstufe 12",
+          "sdg": [
+            16
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Digitale Medien zur Überwindung von Beteiligungs- und Sprachbarrieren",
+          "text": "Die Schülerinnen und Schüler reflektieren die Rolle der digitalen Medien in der Überwindung von Beteiligungs- und Sprachbarrieren als eine Grundlage für weltweite Kooperation und das Voranschreiten von Demokratisierung.",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 73 und 74, Niveaustufe Jahrgangsstufe 12",
+          "sdg": [
+            10,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Gegenrede in sozialen Netzwerken",
+          "beschreibung": "Die Lernenden erproben an einem erfundenen Kommentarverlauf mit abwertenden Beiträgen über eine Personengruppe Formen der Gegenrede: sachlich widersprechen, nachfragen, Betroffene unterstützen, mit Humor entschärfen, melden und dokumentieren. Sie bewerten, welche Reaktion in welcher Lage angemessen ist, und achten auf den eigenen Schutz.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.W5"
+          ],
+          "sdg": [
+            16
+          ],
+          "zu": [
+            "Zivilcourage in sozialen Netzwerken"
+          ],
+          "leitfrage": "Was tun die Lernenden, wenn in einer Gruppe oder unter einem Beitrag Hass gegen Menschen verbreitet wird, und wie schützen sie sich dabei selbst?",
+          "ziele": [
+            "Die Lernenden beschreiben Strategien der Gegenrede und ihre Wirkung.",
+            "Die Lernenden formulieren sachliche Gegenrede adressatengerecht.",
+            "Die Lernenden wägen ab, wann Melden, Dokumentieren oder Unterstützen angemessen ist, und berücksichtigen den eigenen Schutz."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Formen der Gegenrede nennen.",
+            "Ich kann einen sachlichen Kommentar gegen einen abwertenden Beitrag formulieren.",
+            "Ich kann sagen, wann ich lieber melde und Hilfe hole, statt selbst zu antworten."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt einen erfundenen Kommentarverlauf unter einem Lokalnachrichtenbeitrag, in dem eine Personengruppe abgewertet wird. Frage: Wer liest hier eigentlich mit?"
+            },
+            {
+              "phase": "Strategien",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse erarbeitet Formen der Gegenrede und ihr Ziel: Die mitlesende Mehrheit soll sehen, dass Hass nicht unwidersprochen bleibt. Strategien: Fakten nennen, nachfragen, Betroffene unterstützen, Humor, melden, Screenshot sichern."
+            },
+            {
+              "phase": "Erprobung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare formulieren zu drei Beiträgen je eine Gegenrede und wählen eine Strategie. Sie prüfen: Ist der Ton sachlich? Spricht der Kommentar die Mitlesenden an? Gibt er persönliche Daten preis?"
+            },
+            {
+              "phase": "Abwägung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ordnen Situationen (Klassenchat, öffentlicher Beitrag, Gruppe mit extremistischen Inhalten, Drohung gegen eine Person) den passenden Reaktionen zu und notieren, wann sie Hilfe holen (Vertrauensperson, Beratungsstelle, Polizei)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt Formulierungen für Gegenrede, die sich bewährt haben. Hinweis: Niemand ist verpflichtet, sich selbst einer Gefahr auszusetzen. Melden und Unterstützen ist auch Zivilcourage."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erprobung",
+            "text": "Hat jedes Paar mindestens eine Gegenrede, die ohne Gegenbeleidigung auskommt?",
+            "dann": "Wenn nicht, gemeinsam die Regel „Kritik an der Aussage, nicht an der Person“ anwenden."
+          },
+          "ergebnis": "Gegenreden zu drei Beiträgen und eine Übersicht, welche Reaktion in welcher Lage angemessen ist.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Erfundener Kommentarverlauf ohne reale Personen",
+              "Übersicht zu Beratungsstellen und Meldewegen (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Gegenrede bringt nichts, die Hassenden ändern ihre Meinung ohnehin nicht.",
+              "klaerung": "Gegenrede richtet sich vor allem an die stille Mehrheit, die mitliest. Sie zeigt Betroffenen, dass sie nicht allein sind, und verschiebt, was als normal gilt."
+            },
+            {
+              "vorstellung": "Zivilcourage heißt, jeden Streit selbst auszufechten.",
+              "klaerung": "Zivilcourage kann auch heißen, Beiträge zu melden, Beweise zu sichern, Betroffenen zu schreiben oder Hilfe zu holen. Der eigene Schutz geht vor."
+            }
+          ],
+          "aufgabe": {
+            "text": "In Ihrem Klassenchat teilt jemand ein Bild, das Menschen einer Religion als Gefahr darstellt. Beschreiben Sie zwei mögliche Reaktionen und begründen Sie, welche Sie wählen.",
+            "erwartung": "Zum Beispiel: sachlich im Chat widersprechen („Das Bild verallgemeinert und setzt Menschen herab, das möchte ich hier nicht“) oder die Person direkt ansprechen und die Lehrkraft oder eine Vertrauensperson informieren, wenn es sich wiederholt. Bei strafbaren Inhalten Screenshot sichern und melden. Die Begründung berücksichtigt Wirkung auf die Gruppe und den eigenen Schutz."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden stellen sich an die Seite von Menschen, die herabgesetzt werden."
+            },
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden begründen ihr Handeln mit der Würde aller Menschen."
+            }
+          ]
+        },
+        {
+          "titel": "Digitale Werkzeuge gegen Sprach- und Beteiligungsbarrieren",
+          "beschreibung": "Die Klasse untersucht, wie digitale Medien Verständigung und Beteiligung erleichtern: Übersetzungsprogramme im Betrieb, automatische Untertitel, Informationen in Leichter Sprache, Beteiligungsplattformen von Kommunen und Online-Petitionen. Die Lernenden prüfen Chancen und Grenzen, etwa Fehlübersetzungen in einer Sicherheitsunterweisung oder Menschen ohne Zugang zum Internet.",
+          "dauer": "1 UE",
+          "baut_auf": [
+            "11.W5"
+          ],
+          "sdg": [
+            10,
+            16
+          ],
+          "zu": [
+            "Digitale Medien zur Überwindung von Beteiligungs- und Sprachbarrieren"
+          ],
+          "leitfrage": "Wem helfen digitale Werkzeuge, sich zu verständigen und mitzureden, und wer bleibt dabei außen vor?",
+          "ziele": [
+            "Die Lernenden beschreiben digitale Werkzeuge, die Sprach- und Beteiligungsbarrieren verringern.",
+            "Die Lernenden prüfen Chancen und Grenzen an einem Beispiel aus dem Betrieb.",
+            "Die Lernenden beurteilen die Rolle digitaler Medien für Beteiligung in der Gesellschaft."
+          ],
+          "erfolgskriterien": [
+            "Ich kann zwei digitale Werkzeuge nennen, die Verständigung erleichtern.",
+            "Ich kann eine Grenze eines Übersetzungsprogramms an einem Beispiel zeigen.",
+            "Ich kann eine Gruppe nennen, die von digitaler Beteiligung ausgeschlossen sein kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft lässt einen Satz aus einer Betriebsanweisung von einem Übersetzungsprogramm in eine andere Sprache und zurück übersetzen. Die Klasse vergleicht das Ergebnis mit dem Original."
+            },
+            {
+              "phase": "Erkundung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erproben je ein Werkzeug: Übersetzungsprogramm für eine Arbeitsanweisung, automatische Untertitel eines Videos, eine Internetseite in Leichter Sprache, eine Beteiligungsplattform der Kommune oder die Petitionsseite eines Parlaments. Sie notieren, wem das Werkzeug hilft und wo es versagt."
+            },
+            {
+              "phase": "Austausch",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen berichten. Die Klasse ordnet die Ergebnisse in eine Tabelle: Chance, Grenze, wer ausgeschlossen sein kann."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person schreibt einen Satz: Was nehme ich für die Zusammenarbeit im Betrieb mit?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erkundung",
+            "text": "Hat jede Gruppe eine konkrete Grenze ihres Werkzeugs gefunden?",
+            "dann": "Wenn nicht, mit Fachbegriffen oder Mundart testen."
+          },
+          "ergebnis": "Tabelle mit Chancen und Grenzen digitaler Werkzeuge für Verständigung und Beteiligung.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang",
+              "Smartphones oder Rechner"
+            ],
+            "vorbereiten": [
+              "Satz aus einer Betriebsanweisung",
+              "Links zu Beispielwerkzeugen und Beteiligungsplattformen (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mit einem Übersetzungsprogramm sind Sprachbarrieren gelöst.",
+              "klaerung": "Übersetzungsprogramme helfen im Alltag, machen aber bei Fachbegriffen, Mundart und Sicherheitsfragen Fehler. Wichtige Anweisungen sollten von Menschen geprüft und mit Bildern ergänzt werden."
+            },
+            {
+              "vorstellung": "Online kann jeder mitreden.",
+              "klaerung": "Wer kein Gerät, keinen Internetzugang, wenig Lesekompetenz oder keine Kenntnis der Sprache hat, bleibt leicht außen vor. Digitale Beteiligung braucht deshalb auch andere Wege."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ihr Betrieb will die Sicherheitsunterweisung für neue Kolleginnen und Kollegen mit einem Übersetzungsprogramm in mehrere Sprachen übersetzen. Nennen Sie einen Vorteil, ein Risiko und einen Vorschlag zur Absicherung.",
+            "erwartung": "Vorteil: Die Unterweisung liegt schnell in vielen Sprachen vor. Risiko: Fachbegriffe oder Warnhinweise werden falsch übersetzt, ein Fehler kann zu Unfällen führen. Absicherung: Übersetzung von einer Person mit Sprach- und Fachkenntnis prüfen lassen, Piktogramme verwenden, Verständnis in der Unterweisung durch Rückfragen und Vorführen prüfen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden fragen, wer an Verständigung und Beteiligung teilhaben kann."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.W6",
+      "titel": "Interkulturelle Kommunikation und kulturelle Bildung",
+      "jgst": "12",
+      "bereich": "Wahlpflichtlehrplan",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Deutsch (2016) S. 75, Niveaustufe Jahrgangsstufe 12",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Dauerhafte Kommunikation mit örtlichen Organisationen",
+          "text": "Die Schülerinnen und Schüler wenden sich an örtliche Organisationen, um eine dauerhafte Kommunikation aufzubauen (z. B. Patenschaft).",
+          "zitat": true,
+          "fundstelle": "LP Deutsch (2016) S. 75, Niveaustufe Jahrgangsstufe 12",
+          "sdg": [
+            10,
+            17
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Patenschaft mit einer örtlichen Organisation anbahnen",
+          "beschreibung": "Die Klasse recherchiert örtliche Organisationen, die mit zugewanderten Menschen arbeiten (zum Beispiel Jugendmigrationsdienst, Integrationsbeirat, Sprachcafé, Ehrenamtskreis), und entwickelt ein Angebot für eine dauerhafte Zusammenarbeit, etwa Ausbildungspatenschaften oder Bewerbungstraining. Die Lernenden verfassen die Kontaktaufnahme per E-Mail und bereiten ein Telefonat vor.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.W6"
+          ],
+          "sdg": [
+            10,
+            17
+          ],
+          "zu": [
+            "Dauerhafte Kommunikation mit örtlichen Organisationen"
+          ],
+          "leitfrage": "Mit welcher Organisation vor Ort möchte die Klasse dauerhaft zusammenarbeiten, und was kann sie selbst einbringen?",
+          "ziele": [
+            "Die Lernenden recherchieren örtliche Organisationen und ihre Aufgaben.",
+            "Die Lernenden entwickeln ein realistisches Angebot für eine dauerhafte Zusammenarbeit.",
+            "Die Lernenden verfassen eine E-Mail zur Kontaktaufnahme und bereiten ein Telefonat vor."
+          ],
+          "erfolgskriterien": [
+            "Ich kann zwei Organisationen vor Ort und ihre Aufgaben nennen.",
+            "Ich kann sagen, was die Klasse anbieten kann und was nicht.",
+            "Meine E-Mail nennt Absender, Anliegen, Angebot und eine Bitte um Rückmeldung."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt die Frage: Was wissen Sie über die Ausbildung in Deutschland, das ein junger Mensch, der neu hier ist, nicht weiß? Die Klasse sammelt Wissen, das sie weitergeben könnte."
+            },
+            {
+              "phase": "Recherche",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen recherchieren je eine Organisation am Schulort oder Wohnort: Aufgaben, Zielgruppe, Ansprechperson, bestehende Angebote. Sie prüfen, wo ein Angebot der Klasse passen würde."
+            },
+            {
+              "phase": "Angebot",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen vor. Die Klasse entscheidet sich für eine Organisation und formuliert ein Angebot, das sie über das Schuljahr hinaus tragen kann (zum Beispiel eine Ansprechperson je Ausbildungsberuf, ein jährliches Bewerbungstraining, Patenschaften mit Einverständnis der Beteiligten)."
+            },
+            {
+              "phase": "Kontaktaufnahme",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Eine Gruppe verfasst die E-Mail, eine zweite bereitet einen Gesprächsleitfaden für das Telefonat vor, eine dritte plant, wie die Zusammenarbeit an die nächste Klasse übergeben wird."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse prüft die E-Mail gemeinsam und klärt, wer sie absendet und wer das Telefonat führt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Angebot",
+            "text": "Ist das Angebot so gewählt, dass die Klasse es tatsächlich leisten kann?",
+            "dann": "Wenn es zu groß ist, auf einen ersten, kleinen Schritt verkleinern."
+          },
+          "ergebnis": "Steckbriefe örtlicher Organisationen, ein Angebot zur Zusammenarbeit, E-Mail und Gesprächsleitfaden.",
+          "wirkung": {
+            "an": "Örtliche Organisation",
+            "text": "Die Klasse sendet die E-Mail mit Zustimmung der Lehrkraft ab und führt das vereinbarte Gespräch."
+          },
+          "material": {
+            "vorhanden": [
+              "Internetzugang",
+              "E-Mail-Adresse der Schule"
+            ],
+            "vorbereiten": [
+              "Liste örtlicher Organisationen als Ausgangspunkt (aktuell prüfen)",
+              "Vorlage für einen Gesprächsleitfaden"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Organisationen warten nicht auf Angebote von Schulklassen.",
+              "klaerung": "Viele Organisationen suchen Kontakt zu Auszubildenden, weil sie aus erster Hand über Ausbildung berichten können. Ein konkretes, kleines Angebot wird eher angenommen als ein großes, unklares."
+            },
+            {
+              "vorstellung": "Eine Patenschaft ist eine einmalige Aktion.",
+              "klaerung": "Eine Patenschaft lebt von Verlässlichkeit über längere Zeit. Deshalb gehört die Übergabe an die nächste Klasse von Anfang an zur Planung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Verfassen Sie eine E-Mail an den Jugendmigrationsdienst Ihrer Stadt, in der Ihre Klasse ein Bewerbungstraining für junge Zugewanderte anbietet.",
+            "erwartung": "Gute Antworten enthalten eine aussagekräftige Betreffzeile, eine passende Anrede, eine kurze Vorstellung der Klasse und Schule, das konkrete Angebot mit möglichem Zeitraum, eine Bitte um Rückmeldung oder ein Gespräch, einen Gruß mit Kontaktdaten der Lehrkraft. Der Ton ist höflich, sachlich und auf Augenhöhe."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse plant mit einer Organisation eine dauerhafte Zusammenarbeit."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden übernehmen Verantwortung für Kontaktaufnahme und Übergabe."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

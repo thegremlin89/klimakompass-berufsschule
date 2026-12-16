@@ -16,5 +16,9 @@ Dateiname: `<beruf-id>_<art>-<land>-<jahr>.pdf`, für gemeinsame Pläne eines Be
 | `kaufmann-gross-aussenhandelsmanagement_lpr-bayern-2020` | Lehrplanrichtlinien Kaufmann/Kauffrau für Groß- und Außenhandelsmanagement, Jgst. 10 bis 12, Mai 2020. | ISB / StMUK |
 | `kaufmann-gesundheitswesen_lpr-bayern-2001` | Lehrplanrichtlinien Kaufmann/Kauffrau im Gesundheitswesen, Jgst. 10 bis 12, August 2001. | ISB / StMUK |
 | `kueche_lpr-bayern-2022` | Gemeinsame Lehrplanrichtlinien Fachkraft Küche, Koch und Köchin, Jgst. 10 bis 12, August 2022 (verbindlich ab Schuljahr 2022/23). Die Ausbildungsordnung vom 14.03.2022 ist nur genannt, nicht beigefügt. Seitenangaben in den Daten sind die gedruckten Seitenzahlen (PDF-Seite minus 3). | ISB / StMUK |
+| `deutsch_lp-bayern-2016` | Lehrplan Deutsch für Berufsschule und Berufsfachschule, Jgst. 10 bis 12/13, Juli 2016 (Aktualisierung Juni 2020). Basis-, Regel- und Wahlpflichtlehrplan. Seitenangaben sind die gedruckten Seitenzahlen. | ISB |
+| `katholische-religionslehre_lp-bayern-2013` | Lehrplan Katholische Religionslehre für Berufsschule und Berufsfachschule, 2013. Gespeichert, noch nicht eingearbeitet. | ISB |
+| `ethik_lp-bayern-2021` | Lehrplan Ethik für Berufsschule und Berufsfachschule, 2021. Gespeichert, noch nicht eingearbeitet. | ISB |
+| `sport_lp-bayern-2019` | Lehrplan Sport für Berufsschule und Berufsfachschule, 2019. Gespeichert, noch nicht eingearbeitet. | ISB |
 
 Es handelt sich um amtliche, frei veröffentlichte Lehrpläne. Neue Pläne einfach hier ablegen und Claude Code bitten, sie einzuarbeiten.

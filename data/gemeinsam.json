@@ -74,9 +74,11 @@
     },
     {
       "fach": "Deutsch",
+      "id": "deutsch",
+      "datei": "faecher/deutsch.json",
       "bezuege": [],
       "ideen": [],
-      "hinweis": "Lehrplan noch nicht eingearbeitet."
+      "hinweis": "Lehrplan vom Juli 2016 (Aktualisierung Juni 2020) eingearbeitet."
     },
     {
       "fach": "Religionslehre",
