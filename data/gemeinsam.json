@@ -88,9 +88,11 @@
     },
     {
       "fach": "Ethik",
+      "id": "ethik",
+      "datei": "faecher/ethik.json",
       "bezuege": [],
       "ideen": [],
-      "hinweis": "Lehrplan noch nicht eingearbeitet."
+      "hinweis": "Lehrplan vom Mai 2021 eingearbeitet."
     },
     {
       "fach": "Sport",

@@ -1,0 +1,2209 @@
+{
+  "id": "ethik",
+  "name": "Ethik",
+  "art": "Allgemeinbildendes Fach",
+  "bereich_bezeichnung": "Bereich",
+  "einleitung": "Ethik ist an der Berufsschule Pflichtfach für Schülerinnen und Schüler, die nicht am Religionsunterricht teilnehmen (Art. 47 BayEUG). Der Lehrplan gliedert sich je Jahrgangsstufe in ein Pflichtmodul mit philosophischen Grundlagen und zwei Wahlmodule der Angewandten Ethik, von denen die Lehrkraft eines passend zum Ausbildungsberuf wählt. Bezüge zur nachhaltigen Entwicklung liegen in allen drei Dimensionen: Umweltethik mit Nachhaltigkeit in Produktion und Konsum und dem ökologischen Imperativ, Technikethik mit Energiegewinnung und Entsorgung, Verantwortung in einer globalen Welt, Wirtschaftsethik mit verantwortlichem Wirtschaften und Lohngerechtigkeit, Gerechtigkeit und Barrierefreiheit, Zivilcourage, Friedensethik, Medizinethik und digitale Ethik.",
+  "planhinweise": [
+    "Je Jahrgangsstufe 38 Stunden verbindlich. Zeitrichtwerte je Modul nennt der Plan nicht, damit Schwerpunkte nach pädagogischem Ermessen gesetzt werden können (S. 6).",
+    "Je Jahrgangsstufe ein Pflichtmodul und zwei Wahlmodule, von denen die Lehrkraft eines unter Berücksichtigung der beruflichen Fachrichtung wählt (S. 5 und 12).",
+    "Das Pflichtmodul mit den grundlegenden Theorien und Positionen steht vor dem gewählten Wahlmodul der Angewandten Ethik (S. 6 und 12).",
+    "Inhalte mit „z. B.“ sind eine Auswahl, die Lehrkraft kann sie ergänzen (S. 6)."
+  ],
+  "quellen": [
+    {
+      "kuerzel": "LP Ethik",
+      "titel": "Lehrplan für die Berufsschule und Berufsfachschule, Unterrichtsfach Ethik, Jahrgangsstufen 10 bis 12",
+      "stand": "Mai 2021",
+      "herausgeber": "Staatsinstitut für Schulqualität und Bildungsforschung, München"
+    }
+  ],
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Mitgestaltung in sozialer, ökonomischer und ökologischer Verantwortung",
+      "text": "Die Schülerinnen und Schüler werden „zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung, insbesondere vor dem Hintergrund sich wandelnder Anforderungen, befähigt“.",
+      "zitat": true,
+      "fundstelle": "LP Ethik (2021) S. 4, Bildungs- und Erziehungsauftrag",
+      "sdg": [
+        4
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Gelingendes Leben unter Berücksichtigung der Umwelt",
+      "text": "Der Ethikunterricht behandelt die Frage nach dem gelingenden Leben. Dies beinhaltet „das eigene Leben ebenso wie das Leben der anderen sowie unter Berücksichtigung der Umwelt“. Ethische Fragen ergeben sich unter anderem aus der Wirtschafts- und Arbeitswelt und aus dem Verhältnis des Menschen zur Natur.",
+      "zitat": false,
+      "fundstelle": "LP Ethik (2021) S. 8 und 11, Fachprofil, Selbstverständnis und Perspektiven",
+      "sdg": [
+        12
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Wertschätzung und Toleranz im Miteinander",
+      "text": "Der Unterricht legt eine Grundlage „für ein von Wertschätzung und Toleranz geprägtes Miteinander von Menschen unterschiedlicher Herkunft und Glaubensvorstellungen“. Dem respektvollen Umgang mit Menschen mit besonderen Bedürfnissen kommt eine wichtige Rolle zu.",
+      "zitat": false,
+      "fundstelle": "LP Ethik (2021) S. 7 und 8, Fachprofil, Selbstverständnis und Zielsetzung",
+      "sdg": [
+        10
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Gewaltlosigkeit als Prinzip der Konfliktbewältigung",
+      "text": "Die Schülerinnen und Schüler „erfassen Gewaltlosigkeit als unverzichtbares Prinzip für die Bewältigung von Meinungsverschiedenheiten und Konflikten“.",
+      "zitat": true,
+      "fundstelle": "LP Ethik (2021) S. 7, Fachprofil, Selbstverständnis und Zielsetzung",
+      "sdg": [
+        16
+      ]
+    }
+  ],
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "stunden": 38
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "stunden": 38
+    },
+    {
+      "id": "12",
+      "name": "Jahrgangsstufe 12",
+      "stunden": 38
+    }
+  ],
+  "module": [
+    {
+      "nr": "10.1",
+      "titel": "Moral und Ethik",
+      "jgst": "10",
+      "bereich": "Grundlagen",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Ethik (2021) S. 13",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Schutz der Religionsfreiheit",
+          "text": "Zu den Inhalten gehört der „Schutz der Religionsfreiheit durch Menschenrechtskonvention Art. 9, GG Art. 4“. Die Schülerinnen und Schüler vollziehen ethische Grundaussagen verschiedener Kulturkreise und Weltreligionen nach und diskutieren deren Vereinbarkeit mit den eigenen Wertvorstellungen.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 13, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            16
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Wertekonflikte in beruflichen Situationen",
+          "text": "Die Schülerinnen und Schüler „wägen die Konsequenzen ethischer Positionen in diversen privaten und beruflichen Anwendungssituationen ab und entwickeln daraus verantwortbare Handlungsperspektiven“. Inhalte sind unter anderem Wertewandel, Wertekonflikt und Pluralismus der Werte sowie Gesinnungs- und Verantwortungsethik, Tugend-, Pflicht- und Nutzenethik.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 13, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Religionsfreiheit im Arbeitsalltag",
+          "beschreibung": "Die Klasse untersucht Fallbeispiele aus dem Betrieb, in denen Religionsausübung und betriebliche Abläufe zusammentreffen: Gebetszeit während der Schicht, Fasten bei körperlich schwerer Arbeit, Urlaub an religiösen Feiertagen, religiöse Kleidung und Arbeitsschutz. Die Lernenden klären Art. 4 GG und Art. 9 EMRK, ordnen ein, was geschützt ist und wo Grenzen liegen, und entwickeln faire Lösungen für alle Beteiligten.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            16
+          ],
+          "zu": [
+            "Schutz der Religionsfreiheit"
+          ],
+          "leitfrage": "Wie gestalten die Lernenden im Betrieb ein Miteinander, in dem Religionsfreiheit und betriebliche Anforderungen beide zu ihrem Recht kommen?",
+          "ziele": [
+            "Die Lernenden geben den Schutz der Religionsfreiheit nach Art. 4 GG und Art. 9 EMRK sinngemäß wieder.",
+            "Die Lernenden unterscheiden in Fallbeispielen geschützte Religionsausübung von Grenzen durch Rechte anderer und durch Arbeitsschutz.",
+            "Die Lernenden entwickeln Lösungen, die die Interessen aller Beteiligten berücksichtigen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, was die Religionsfreiheit schützt.",
+            "Ich kann an einem Fall zeigen, wo ihre Grenze liegt und warum.",
+            "Ich kann eine Lösung vorschlagen, mit der beide Seiten leben können."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft liest den Wortlaut von Art. 4 Abs. 1 und 2 GG vor. Die Klasse sammelt, welche Handlungen darunter fallen könnten (glauben, beten, Kleidung tragen, Feiertage begehen, keinen Glauben haben)."
+            },
+            {
+              "phase": "Rechtliche Grundlage",
+              "min": 15,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen Art. 4 GG mit Art. 9 EMRK. Sie markieren, wo die EMRK Einschränkungen ausdrücklich nennt (Schutz der öffentlichen Sicherheit, der Gesundheit, der Rechte anderer) und halten das Ergebnis in zwei Sätzen fest."
+            },
+            {
+              "phase": "Fallarbeit",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe erhält einen Fall: eine Auszubildende möchte in der Pause beten und braucht dafür einen ruhigen Ort; ein Auszubildender fastet im Ramadan und arbeitet auf der Baustelle; ein Kollege wünscht Urlaub an einem orthodoxen Osterfest; eine Kopfbedeckung kollidiert mit der Schutzausrüstung; ein Kollege fühlt sich durch religiöse Gespräche im Pausenraum bedrängt. Die Gruppen klären, welches Recht betroffen ist, welche Gegeninteressen bestehen und welche Lösung beiden Seiten gerecht wird."
+            },
+            {
+              "phase": "Präsentation",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen Fall und Lösung vor. Die Klasse prüft jede Lösung mit der Frage: Würde ich sie auch akzeptieren, wenn ich auf der anderen Seite stünde (Goldene Regel)?"
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person formuliert einen Grundsatz für den Umgang mit Religion im Betrieb. Eigene religiöse Überzeugungen werden nur freiwillig eingebracht."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Fallarbeit",
+            "text": "Hat jede Gruppe benannt, welches Gegeninteresse der Religionsfreiheit im Fall gegenübersteht?",
+            "dann": "Fehlt es, mit der Frage weiterarbeiten: Wer wäre betroffen, wenn der Wunsch ohne Einschränkung erfüllt würde?"
+          },
+          "ergebnis": "Fallanalysen mit Lösungsvorschlag und persönliche Grundsätze zum Umgang mit Religion im Betrieb.",
+          "material": {
+            "vorhanden": [
+              "Grundgesetz (Art. 4)",
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Auszug aus Art. 9 EMRK",
+              "Fünf Fallkarten aus dem Arbeitsalltag"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Religionsfreiheit bedeutet, dass jede religiöse Handlung überall erlaubt sein muss.",
+              "klaerung": "Die Religionsfreiheit ist ein starkes Grundrecht, sie steht aber neben anderen Rechten. Arbeitsschutz, die Rechte von Kolleginnen und Kollegen und betriebliche Abläufe können zu Einschränkungen führen, die dann im Einzelfall abgewogen werden."
+            },
+            {
+              "vorstellung": "Religionsfreiheit betrifft nur gläubige Menschen.",
+              "klaerung": "Geschützt ist auch die negative Religionsfreiheit: niemand muss einen Glauben haben, bekennen oder an religiösen Handlungen teilnehmen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Auszubildender möchte während der Arbeitszeit zweimal täglich für einige Minuten beten. Der Ausbilder lehnt ab, weil die Arbeit sonst liegen bleibe. Beurteilen Sie den Fall unter Bezug auf Art. 4 GG und schlagen Sie eine Lösung vor.",
+            "erwartung": "Die Religionsausübung ist durch Art. 4 GG geschützt. Dem steht das Interesse des Betriebs an geordneten Abläufen gegenüber. Eine gute Lösung wägt ab, zum Beispiel Gebet in den vorhandenen Pausen oder kurze Unterbrechung mit Nacharbeit, wenn der Ablauf es erlaubt, und ein ruhiger Raum. Eine pauschale Ablehnung ohne Prüfung von Alternativen ist schwer zu begründen. Bewertet werden die Nennung des Grundrechts, des Gegeninteresses und eine begründete Lösung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren eigene und fremde Wertvorstellungen zur Religion. Überprüfbar über Fallanalyse und Aufgabe."
+            },
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nutzen die Goldene Regel als Maßstab für gerechte Lösungen."
+            }
+          ]
+        },
+        {
+          "titel": "Ethische Theorien an einer betrieblichen Entscheidung",
+          "beschreibung": "Die Klasse wendet Pflichtethik, Nutzenethik und Tugendethik auf eine Entscheidung aus dem Betrieb an, in der ein Wertekonflikt steckt: Ein Kunde wünscht eine günstige Lösung, die mehr Material verbraucht oder kürzer hält als eine teurere. Die Lernenden prüfen, zu welchem Ergebnis jede Theorie kommt, und entwickeln eine verantwortbare Handlungsperspektive.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Wertekonflikte in beruflichen Situationen"
+          ],
+          "leitfrage": "Wie entscheiden die Lernenden in einem beruflichen Wertekonflikt so, dass sie ihre Entscheidung vor sich und anderen begründen können?",
+          "ziele": [
+            "Die Lernenden geben den Kern von Pflichtethik, Nutzenethik und Tugendethik in eigenen Worten wieder.",
+            "Die Lernenden wenden die drei Theorien auf einen beruflichen Wertekonflikt an und vergleichen die Ergebnisse.",
+            "Die Lernenden formulieren eine begründete Handlungsperspektive und benennen ihre Grenzen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann jede der drei Theorien in einem Satz erklären.",
+            "Ich kann zeigen, zu welchem Ergebnis eine Theorie im Fall kommt.",
+            "Ich kann meine eigene Entscheidung begründen und sagen, was dagegen spricht."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft schildert den Fall: Ein Kunde möchte die billigste Lösung. Eine etwas teurere hält doppelt so lange und verbraucht weniger Energie und Material. Der Betrieb verdient an der billigen Lösung mehr, weil sie schneller wieder ersetzt werden muss. Spontane Abstimmung: Was soll die Fachkraft empfehlen?"
+            },
+            {
+              "phase": "Theorien",
+              "min": 20,
+              "sozialform": "Gruppenpuzzle",
+              "text": "Expertengruppen erarbeiten je eine Theorie mit einem kurzen Text: Pflichtethik (I. Kant, kategorischer Imperativ), Nutzenethik (J. Bentham, J. S. Mill: größtes Glück der größten Zahl), Tugendethik (Aristoteles: Wie handelt eine gute Fachkraft?). Jede Gruppe formuliert eine Leitfrage, mit der man ihre Theorie anwendet."
+            },
+            {
+              "phase": "Anwendung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "In gemischten Stammgruppen wendet jede Person ihre Leitfrage auf den Fall an. Die Gruppe hält in einer Tabelle fest: Ergebnis je Theorie, wessen Interessen berücksichtigt werden (Kunde, Betrieb, Umwelt, spätere Generationen), was offen bleibt."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen vergleichen ihre Tabellen. Die Lehrkraft ergänzt den Unterschied von Gesinnungsethik und Verantwortungsethik (M. Weber): zählt die gute Absicht oder die Folge?"
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person schreibt eine Empfehlung an den Kunden in drei Sätzen und notiert, welche Theorie sie dabei am stärksten leitet. Die Abstimmung vom Beginn wird wiederholt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Anwendung",
+            "text": "Hat jede Stammgruppe für alle drei Theorien ein Ergebnis eingetragen?",
+            "dann": "Fehlt ein Ergebnis, die Leitfrage der Expertin oder des Experten wörtlich auf den Fall anwenden lassen."
+          },
+          "ergebnis": "Tabelle mit den Ergebnissen der drei Theorien und eine begründete Empfehlung an den Kunden.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb",
+            "text": "Wer möchte, fragt im Betrieb nach, wie dort in vergleichbaren Fällen beraten wird, und berichtet in der nächsten Stunde."
+          },
+          "material": {
+            "vorhanden": [
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Fallbeschreibung, an den Ausbildungsberuf der Klasse angepasst",
+              "Drei Kurztexte zu Pflicht-, Nutzen- und Tugendethik",
+              "Tabellenvorlage"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ethik liefert für jeden Fall die eine richtige Antwort.",
+              "klaerung": "Ethische Theorien liefern Maßstäbe und Begründungen. Sie können zu unterschiedlichen Ergebnissen kommen. Die Aufgabe ist, die eigene Entscheidung begründet zu treffen und Gegenargumente ernst zu nehmen."
+            },
+            {
+              "vorstellung": "Was dem Betrieb Geld bringt, ist automatisch unethisch.",
+              "klaerung": "Wirtschaftlicher Erfolg ist ein berechtigtes Interesse und sichert Arbeitsplätze. Der Konflikt entsteht erst, wenn er auf Kosten anderer geht, etwa durch unvollständige Beratung. Gute Lösungen verbinden beides, zum Beispiel durch ehrliche Beratung und faire Preise für langlebige Produkte."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Kollegin sagt: „Wir sagen dem Kunden nichts von der langlebigeren Variante, er hat ja nach der billigsten gefragt.“ Prüfen Sie diese Haltung mit der Pflichtethik und der Nutzenethik.",
+            "erwartung": "Pflichtethik: Könnte die Maxime „Ich verschweige Kunden Informationen, wenn es mir nützt“ allgemeines Gesetz werden? Nein, dann könnte niemand mehr einer Beratung vertrauen; außerdem wird der Kunde nur als Mittel behandelt. Nutzenethik: Abzuwägen sind der Nutzen für den Betrieb und die Nachteile für Kunden und Umwelt (höhere Kosten über die Zeit, mehr Material und Energie, Vertrauensverlust). Beide Theorien sprechen für eine vollständige Beratung, die Entscheidung bleibt beim Kunden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden berücksichtigen Zielkonflikte zwischen Kosten, Betriebsinteresse und Ressourcen. Überprüfbar über Tabelle und Aufgabe."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren, welche ethische Haltung ihre eigene Entscheidung leitet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.2.1",
+      "titel": "Technikethik",
+      "jgst": "10",
+      "bereich": "Angewandte Ethik",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Ethik (2021) S. 14",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Technikfolgenabschätzung mit dem Werteoktogon",
+          "text": "Die Schülerinnen und Schüler „ziehen zur Technikfolgenabschätzung das Werteoktogon unter besonderer Berücksichtigung zentraler Prinzipien des Humanismus heran“ und wägen den verantwortungsvollen Einsatz von Technik ab. Genannt sind unter anderem die Prinzipien Menschenwürde, Autonomie und Gleichberechtigung sowie die Positionen von G. Ropohl und H. Jonas.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 14, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            9
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Energiegewinnung, Entsorgung und Automatisierung",
+          "text": "Als aktuelle Themenfelder nennt der Lehrplan unter anderem „Energiegewinnung, Entsorgung, Automatisierung, Rüstung, künstliche Intelligenz“. Die Schülerinnen und Schüler überprüfen eine technikethische Position auf ihre Relevanz für das eigene Berufsfeld.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 14, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            7,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Technikfolgenabschätzung für eine Technik aus dem eigenen Beruf",
+          "beschreibung": "Die Lernenden wählen eine Technik aus ihrem Berufsfeld (zum Beispiel Wärmepumpe, Kassensystem mit Selbstbedienung, Industrieroboter, digitale Warenwirtschaft) und bewerten sie mit dem Werteoktogon des VDI. Sie stellen fest, welche Werte gefördert werden und wo Zielkonflikte entstehen, und formulieren eine Empfehlung für den Einsatz.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            9
+          ],
+          "zu": [
+            "Technikfolgenabschätzung mit dem Werteoktogon"
+          ],
+          "leitfrage": "Wie entscheiden die Lernenden, ob und wie eine neue Technik in ihrem Beruf verantwortungsvoll eingesetzt wird?",
+          "ziele": [
+            "Die Lernenden beschreiben die acht Werte des Werteoktogons.",
+            "Die Lernenden bewerten eine Technik ihres Berufsfelds mit dem Werteoktogon und benennen Zielkonflikte.",
+            "Die Lernenden formulieren eine begründete Empfehlung für den Einsatz der Technik."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die acht Werte nennen und an einem Beispiel erklären.",
+            "Ich kann zeigen, wo bei meiner Technik zwei Werte gegeneinander stehen.",
+            "Ich kann eine Empfehlung geben und begründen, unter welchen Bedingungen sie gilt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Bild einer Technik aus dem Berufsfeld der Klasse. Frage: Wer hat einen Nutzen davon, wer trägt Nachteile?"
+            },
+            {
+              "phase": "Werteoktogon",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt das Werteoktogon (VDI-Richtlinie 3780) vor: Funktionsfähigkeit, Wirtschaftlichkeit, Wohlstand, Sicherheit, Gesundheit, Umweltqualität, Persönlichkeitsentfaltung, Gesellschaftsqualität. Die Klasse ordnet die Antworten vom Einstieg den Werten zu."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe wählt eine Technik und bewertet sie für jeden Wert mit fördert, neutral oder beeinträchtigt, jeweils mit Begründung. Sie markiert die zwei stärksten Zielkonflikte (zum Beispiel Wirtschaftlichkeit gegen Persönlichkeitsentfaltung bei Automatisierung, Umweltqualität gegen Wirtschaftlichkeit bei der Anschaffung)."
+            },
+            {
+              "phase": "Präsentation",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihr Oktogon als Plakat vor. Die Klasse prüft, ob die Prinzipien Menschenwürde, Autonomie und Gleichberechtigung berücksichtigt sind."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person formuliert eine Empfehlung: Die Technik sollte eingesetzt werden, wenn … Sie nennt eine Bedingung, die einen Zielkonflikt entschärft."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Bewertung",
+            "text": "Hat jede Gruppe mindestens einen Wert als beeinträchtigt bewertet?",
+            "dann": "Wird alles positiv bewertet, die Gruppe aus Sicht einer betroffenen Person bewerten lassen, zum Beispiel einer Beschäftigten, deren Tätigkeit wegfällt."
+          },
+          "ergebnis": "Werteoktogon je Technik als Plakat und eine Empfehlung mit Bedingung.",
+          "material": {
+            "vorhanden": [
+              "Plakate und Stifte"
+            ],
+            "vorbereiten": [
+              "Übersicht zum Werteoktogon nach VDI 3780",
+              "Bildkarten mit Techniken aus dem Berufsfeld der Klasse"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Technik ist neutral, es kommt nur darauf an, wer sie benutzt.",
+              "klaerung": "Technik prägt schon durch ihre Gestaltung, was leicht oder schwer möglich ist, wer sie bedienen kann und welche Folgen sie hat. Deshalb lohnt die Bewertung schon bei Planung und Auswahl."
+            },
+            {
+              "vorstellung": "Eine Technik ist gut, wenn sie wirtschaftlich ist.",
+              "klaerung": "Wirtschaftlichkeit ist ein Wert unter acht. Eine Technik kann wirtschaftlich sein und trotzdem Gesundheit, Umweltqualität oder Persönlichkeitsentfaltung beeinträchtigen. Die Bewertung macht diese Zielkonflikte sichtbar und verhandelbar."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Betrieb ersetzt eine manuelle Tätigkeit durch einen Roboter. Wählen Sie drei Werte des Werteoktogons und beurteilen Sie die Entscheidung. Nennen Sie eine Bedingung, unter der Sie den Einsatz empfehlen.",
+            "erwartung": "Zum Beispiel: Sicherheit und Gesundheit werden gefördert, wenn schwere oder gefährliche Arbeit entfällt. Wirtschaftlichkeit steigt durch höhere Produktivität. Persönlichkeitsentfaltung und Gesellschaftsqualität können leiden, wenn Beschäftigte ihre Arbeit verlieren. Bedingung: Die betroffenen Beschäftigten werden weitergebildet und für neue Aufgaben eingesetzt. Bewertet werden drei zutreffend zugeordnete Werte mit Begründung und eine passende Bedingung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Entwicklungen vorausschauend. Überprüfbar über Oktogon und Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden benennen Zielkonflikte zwischen den Werten."
+            }
+          ]
+        },
+        {
+          "titel": "Verantwortung für künftige Generationen bei Energie und Entsorgung",
+          "beschreibung": "Die Klasse untersucht mit dem Prinzip Verantwortung von H. Jonas zwei Themenfelder des Lehrplans: Energiegewinnung und Entsorgung. Am Beispiel von Energieträgern und von Abfällen aus dem Berufsalltag prüfen die Lernenden, welche Folgen heutiges Handeln für spätere Generationen hat, und leiten Regeln für ihr eigenes Berufsfeld ab.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            7,
+            12
+          ],
+          "zu": [
+            "Energiegewinnung, Entsorgung und Automatisierung"
+          ],
+          "leitfrage": "Welche Verantwortung tragen die Lernenden in ihrem Beruf für Menschen, die heute noch nicht leben, und wie setzen sie diese um?",
+          "ziele": [
+            "Die Lernenden geben den Grundgedanken des Prinzips Verantwortung von H. Jonas wieder.",
+            "Die Lernenden prüfen Folgen von Energiegewinnung und Entsorgung für spätere Generationen.",
+            "Die Lernenden überprüfen die Relevanz der Position für ihr eigenes Berufsfeld und leiten Regeln ab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Imperativ von Jonas in eigenen Worten wiedergeben.",
+            "Ich kann eine Folge heutigen Handelns nennen, die erst spätere Generationen trifft.",
+            "Ich kann eine Regel für meinen Beruf aus dem Prinzip ableiten."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft fragt: Wer wird in hundert Jahren von dem betroffen sein, was wir heute bauen, verbrauchen oder wegwerfen? Die Klasse sammelt Beispiele."
+            },
+            {
+              "phase": "Textarbeit",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen einen kurzen Auszug aus „Das Prinzip Verantwortung“ (H. Jonas, 1979), darunter den Imperativ „Handle so, daß die Wirkungen deiner Handlung verträglich sind mit der Permanenz echten menschlichen Lebens auf Erden“. Sie erklären, warum Jonas eine neue Ethik für nötig hält (Reichweite der modernen Technik, Folgen über Generationen)."
+            },
+            {
+              "phase": "Themenfelder",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Hälfte der Gruppen untersucht Energiegewinnung (fossile Energieträger, Kernenergie mit Endlagerfrage, erneuerbare Energien mit Flächen- und Rohstoffbedarf), die andere Hälfte Entsorgung (Abfälle aus dem eigenen Berufsalltag, Elektroschrott, Kunststoffe). Leitfragen: Welche Folgen reichen über unsere Lebenszeit hinaus? Wer entscheidet heute, wer trägt die Folgen? Was folgt aus dem Imperativ? Die Lehrkraft stellt Material mit Sachinformationen bereit."
+            },
+            {
+              "phase": "Austausch",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen berichten. Die Klasse diskutiert, wo das Prinzip an Grenzen stößt (Unsicherheit über die Zukunft, Interessen heute lebender Menschen). Verschiedene Bewertungen einzelner Energieträger bleiben nebeneinander stehen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen formulieren je zwei Regeln für ihr Berufsfeld im Sinne von Jonas (zum Beispiel Material so wählen, dass es sich trennen und verwerten lässt; Kundschaft über Langzeitfolgen beraten)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Themenfelder",
+            "text": "Hat jede Gruppe eine Folge benannt, die erst nach der eigenen Lebenszeit eintritt?",
+            "dann": "Wenn nicht, gemeinsam auf Zeiträume schauen: Verweildauer von Kunststoffen in der Umwelt, Lagerdauer radioaktiver Abfälle, Verweildauer von CO₂ in der Atmosphäre."
+          },
+          "ergebnis": "Übersicht zu Langzeitfolgen von Energiegewinnung und Entsorgung und Regeln für das eigene Berufsfeld.",
+          "wirkung": {
+            "an": "Schule oder Ausbildungsbetrieb",
+            "text": "Die Klasse prüft, ob eine ihrer Regeln an der Schule oder im Betrieb schon umgesetzt ist, und schlägt sie, wenn sie möchte, der zuständigen Stelle vor."
+          },
+          "material": {
+            "vorhanden": [
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Textauszug aus H. Jonas, Das Prinzip Verantwortung",
+              "Sachinformationen zu Energieträgern und Entsorgung (Zahlen aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer heute noch nicht lebt, hat keine Rechte, also gibt es auch keine Pflicht.",
+              "klaerung": "Jonas begründet die Pflicht gerade damit, dass künftige Menschen sich nicht wehren können. Wer heute über Folgen entscheidet, die andere tragen, hat eine besondere Verantwortung."
+            },
+            {
+              "vorstellung": "Der Einzelne kann an Langzeitfolgen nichts ändern.",
+              "klaerung": "Fachkräfte entscheiden täglich über Material, Entsorgungswege und Beratung. Viele solche Entscheidungen bestimmen mit, welche Abfälle und Emissionen entstehen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie den Imperativ von Hans Jonas in eigenen Worten und wenden Sie ihn auf eine Entscheidung aus Ihrem Berufsalltag an.",
+            "erwartung": "Sinngemäß: Ich soll so handeln, dass auch künftig Menschen gut auf der Erde leben können. Anwendung zum Beispiel: Bei der Wahl zwischen einem Verbundmaterial, das sich nicht trennen lässt, und einem sortenreinen Material wähle ich das verwertbare, auch wenn es etwas teurer ist, und berate die Kundschaft entsprechend. Bewertet werden eine zutreffende Wiedergabe und eine schlüssige Anwendung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden analysieren Folgen über lange Zeiträume. Überprüfbar über Übersicht und Aufgabe."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Risiken und Unsicherheiten von Energiegewinnung und Entsorgung ab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.2.2",
+      "titel": "Umweltethik",
+      "jgst": "10",
+      "bereich": "Angewandte Ethik",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Ethik (2021) S. 15",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltigkeit in Produktion und Konsum",
+          "text": "Inhalt ist „Nachhaltigkeit in Produktion und Konsum, z. B. verantwortungsvoller Umgang mit Ressourcen, Müllvermeidung, Energieeffizienz, Rohstoffe, Ernährung, Kleidung“, und zwar „vor allem im beruflichen Kontext“. Die Schülerinnen und Schüler entwerfen Lösungsansätze für verantwortliches Handeln zu alltags- und berufsbezogenen Problemstellungen.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 15, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Ökologischer Imperativ",
+          "text": "Die Schülerinnen und Schüler „beurteilen die Bedeutung und Umsetzbarkeit des ökologischen Imperativs für den Einzelnen, die Gesellschaft und Unternehmen bzw. Betriebe“. Inhalt ist der „ökologische Imperativ“ nach H. Jonas.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 15, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            12,
+            13
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Verhältnis von Mensch und Natur",
+          "text": "Die Schülerinnen und Schüler unterscheiden Positionen zum Verhältnis zwischen dem Menschen und seiner (belebten) Umwelt: Anthropozentrismus, Pathozentrismus, Biozentrismus und Ökozentrismus. Sie reflektieren Wertungen wie „natürlich“ und „unnatürlich“ und den Auftrag zur Bewahrung der Natur.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 15, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            15
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Positionen der Umweltethik an einem Eingriff in die Natur",
+          "beschreibung": "Die Klasse untersucht einen Eingriff in die Natur aus dem Umfeld des Berufs, zum Beispiel ein neues Gewerbegebiet am Ortsrand, eine Freiflächen-Photovoltaikanlage oder die Rodung für eine Lagerhalle. Die Lernenden prüfen den Fall aus Sicht von Anthropozentrismus, Pathozentrismus, Biozentrismus und Ökozentrismus und beurteilen mit dem ökologischen Imperativ von H. Jonas, was Einzelne, Gemeinde und Betrieb tun sollten.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            15,
+            13
+          ],
+          "zu": [
+            "Verhältnis von Mensch und Natur",
+            "Ökologischer Imperativ"
+          ],
+          "leitfrage": "Wessen Interessen zählen für die Lernenden, wenn über einen Eingriff in die Natur entschieden wird, und wie begründen sie ihre Antwort?",
+          "ziele": [
+            "Die Lernenden unterscheiden vier Positionen zum Verhältnis von Mensch und Natur.",
+            "Die Lernenden wenden die Positionen auf einen konkreten Eingriff an und vergleichen die Ergebnisse.",
+            "Die Lernenden beurteilen die Umsetzbarkeit des ökologischen Imperativs für Einzelne, Gesellschaft und Betrieb."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, wem jede Position einen eigenen Wert zuspricht.",
+            "Ich kann zeigen, wie zwei Positionen den Fall unterschiedlich beurteilen.",
+            "Ich kann begründen, was der Betrieb nach dem ökologischen Imperativ tun sollte und was dem entgegensteht."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Luftbild einer Wiese am Ortsrand und kündigt an, dass dort eine Lagerhalle entstehen soll. Die Klasse stellt sich auf einer Linie auf: dafür, unentschieden, dagegen. Zwei Personen je Position begründen kurz."
+            },
+            {
+              "phase": "Positionen",
+              "min": 20,
+              "sozialform": "Gruppenpuzzle",
+              "text": "Expertengruppen erarbeiten je eine Position: Anthropozentrismus (nur Menschen haben eigenen Wert, I. Kant), Pathozentrismus (alle leidensfähigen Wesen, P. Singer), Biozentrismus (alles Lebendige, A. Schweitzer: Ehrfurcht vor dem Leben), Ökozentrismus (auch Arten und Ökosysteme). Jede Gruppe formuliert, welche Frage ihre Position an den Fall stellt."
+            },
+            {
+              "phase": "Fallprüfung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "In gemischten Gruppen prüft jede Person den Fall aus ihrer Position. Die Gruppe hält fest, was jede Position fordert und wo sie zum gleichen Ergebnis kommen."
+            },
+            {
+              "phase": "Ökologischer Imperativ",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt den ökologischen Imperativ von H. Jonas vor. Die Klasse prüft an der Tafel: Was folgt daraus für die einzelne Person (zum Beispiel als Beschäftigte), für die Gemeinde, für den Betrieb? Was steht der Umsetzung entgegen (Kosten, Arbeitsplätze, Flächenbedarf)?"
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden stellen sich erneut auf die Linie. Wer die Position gewechselt hat, begründet das. Jede Person notiert die Position der Umweltethik, die ihrer eigenen Haltung am nächsten kommt, mit einer Begründung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Fallprüfung",
+            "text": "Hat jede gemischte Gruppe mindestens eine Stelle gefunden, an der zwei Positionen zum gleichen Ergebnis kommen?",
+            "dann": "Wenn nicht, nach Maßnahmen fragen, denen mehrere Positionen zustimmen würden, etwa Ausgleichsflächen oder Nutzung bereits versiegelter Flächen."
+          },
+          "ergebnis": "Übersicht der vier Positionen am Fall und Beurteilung des ökologischen Imperativs für Einzelne, Gemeinde und Betrieb.",
+          "material": {
+            "vorhanden": [
+              "Tafel oder Whiteboard",
+              "Klebeband für die Meinungslinie"
+            ],
+            "vorbereiten": [
+              "Luftbild oder Lageplan eines Eingriffs aus der Region",
+              "Vier Kurztexte zu den Positionen der Umweltethik",
+              "Auszug zum ökologischen Imperativ von H. Jonas"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Umweltschutz und Anthropozentrismus schließen sich aus.",
+              "klaerung": "Auch wer nur Menschen einen eigenen Wert zuspricht, kann Naturschutz gut begründen: mit den Lebensgrundlagen heutiger und künftiger Menschen."
+            },
+            {
+              "vorstellung": "Was natürlich ist, ist auch gut.",
+              "klaerung": "Aus der Tatsache, dass etwas natürlich ist, folgt nicht, dass es gut ist (naturalistischer Fehlschluss). Die Bewertung braucht eine Begründung, die über die Feststellung hinausgeht."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Betrieb möchte für einen Parkplatz eine alte Streuobstwiese roden. Beurteilen Sie das Vorhaben aus Sicht des Biozentrismus und des Anthropozentrismus und schlagen Sie eine Lösung im Sinne des ökologischen Imperativs vor.",
+            "erwartung": "Biozentrismus: Jedes Lebewesen auf der Wiese hat eigenen Wert, die Rodung wiegt schwer und braucht starke Gründe. Anthropozentrismus: Zu fragen ist, welchen Nutzen die Wiese für Menschen hat (Erholung, Klima, Bestäubung, Obst) und ob der Parkplatz ihn überwiegt. Lösung zum Beispiel: Parkplatz auf bereits versiegelter Fläche, Fahrgemeinschaften fördern, Wiese erhalten. Bewertet werden zutreffende Anwendung beider Positionen und eine begründete Lösung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren das eigene Naturverständnis und das anderer. Überprüfbar über die Begründung und die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden berücksichtigen Zielkonflikte zwischen Naturschutz, Arbeitsplätzen und Kosten."
+            }
+          ]
+        },
+        {
+          "titel": "Verantwortlicher Umgang mit Ressourcen im eigenen Beruf",
+          "beschreibung": "Die Lernenden untersuchen ihren Ausbildungsberuf auf Ressourcenfragen: Welche Rohstoffe, Energie, Abfälle, Lebensmittel oder Textilien spielen eine Rolle? Sie wählen eine Problemstellung, bewerten sie ethisch und entwerfen einen Lösungsansatz, den sie im Betrieb oder an der Schule vorstellen können.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Nachhaltigkeit in Produktion und Konsum"
+          ],
+          "leitfrage": "An welcher Stelle ihres Berufs möchten die Lernenden verantwortlicher mit Ressourcen umgehen, und wie gewinnen sie andere dafür?",
+          "ziele": [
+            "Die Lernenden benennen Ressourcenfragen ihres Ausbildungsberufs.",
+            "Die Lernenden bewerten eine Problemstellung mit einem ethischen Argument.",
+            "Die Lernenden entwerfen einen realistischen Lösungsansatz für verantwortliches Handeln im Betrieb."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Ressourcen nennen, mit denen ich in meinem Beruf umgehe.",
+            "Ich kann begründen, warum ein bestimmter Umgang damit ethisch fragwürdig ist.",
+            "Ich kann einen Vorschlag machen, den mein Betrieb umsetzen könnte."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt die Liste des Lehrplans: Ressourcen, Müllvermeidung, Energieeffizienz, Rohstoffe, Ernährung, Kleidung. Die Lernenden markieren, was in ihrem Beruf vorkommt."
+            },
+            {
+              "phase": "Bestandsaufnahme",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen eine Ressourcenkarte ihres Arbeitsplatzes: was hineingeht (Material, Energie, Wasser, Lebensmittel, Arbeitskleidung) und was herauskommt (Produkte, Abfälle, Abwärme, Reste). Betriebsinterne Angaben werden nur gemacht, wenn sie unbedenklich sind."
+            },
+            {
+              "phase": "Ethische Bewertung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen wählen eine Problemstellung (zum Beispiel Wegwerfen noch nutzbarer Ware, Maschinen im Leerlauf, Einwegverpackungen) und bewerten sie mit einem praktischen Syllogismus: allgemeine Norm, Situation, Schluss. Sie prüfen, ob dabei ein naturalistischer Fehlschluss vorliegt („Das war schon immer so, also ist es richtig“)."
+            },
+            {
+              "phase": "Lösungsansatz",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwerfen einen Lösungsansatz mit Maßnahme, Zuständigkeit, Aufwand und erwarteter Wirkung. Sie bedenken, was der Lösung im Betrieb entgegenstehen könnte, und wie sie Kolleginnen und Kollegen gewinnen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Galeriegang mit den Lösungsansätzen. Jede Person vergibt einen Punkt an den Vorschlag, der sich am leichtesten umsetzen lässt, und einen an den mit der größten Wirkung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Ethische Bewertung",
+            "text": "Enthält jeder Syllogismus eine allgemeine Norm als Obersatz?",
+            "dann": "Fehlt die Norm, fragen: Welcher Grundsatz steckt hinter der Bewertung, zum Beispiel „Brauchbare Dinge soll man nicht verschwenden“?"
+          },
+          "ergebnis": "Ressourcenkarte des Arbeitsplatzes, ethische Bewertung als praktischer Syllogismus und Lösungsansatz.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb",
+            "text": "Wer möchte, stellt den Lösungsansatz im Betrieb vor, etwa in einem Gespräch mit der Ausbilderin oder dem Ausbilder. Die Entscheidung über die Umsetzung liegt beim Betrieb."
+          },
+          "material": {
+            "vorhanden": [
+              "Plakate und Stifte"
+            ],
+            "vorbereiten": [
+              "Vorlage für die Ressourcenkarte",
+              "Beispiel für einen praktischen Syllogismus"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ressourcenschonung ist Sache der Geschäftsleitung.",
+              "klaerung": "Viele Ressourcenentscheidungen fallen am Arbeitsplatz: wie viel Material zugeschnitten, welche Maschine eingeschaltet, was entsorgt wird. Auszubildende sehen oft Abläufe neu und können Vorschläge machen."
+            },
+            {
+              "vorstellung": "Nachhaltig wirtschaften heißt verzichten.",
+              "klaerung": "Oft spart verantwortlicher Umgang mit Ressourcen auch Kosten, etwa weniger Ausschuss oder geringerer Energiebedarf. Wo er etwas kostet, lässt sich das offen abwägen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie zu einer Ressourcenfrage aus Ihrem Beruf einen praktischen Syllogismus und leiten Sie eine Maßnahme ab.",
+            "erwartung": "Zum Beispiel: Obersatz: Ressourcen, die noch genutzt werden können, soll man nicht verschwenden. Untersatz: In unserem Betrieb werden Reststücke ab einer bestimmten Größe weggeworfen, obwohl sie für kleinere Aufträge passen würden. Schluss: Reststücke sollten gesammelt und für kleine Aufträge verwendet werden. Maßnahme: eine Restekiste mit Größenangabe an der Säge. Bewertet werden ein allgemeiner Obersatz, ein zutreffender Untersatz und ein folgerichtiger Schluss."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen selbstständig einen Lösungsansatz für ihren Arbeitsplatz."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden überlegen, wie sie andere für die Lösung gewinnen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.1",
+      "titel": "Gewissen und Verantwortung",
+      "jgst": "11",
+      "bereich": "Grundlagen",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Ethik (2021) S. 16",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Verantwortung in einer globalen Welt",
+          "text": "Die Schülerinnen und Schüler „verstehen sich als eigenverantwortlichen Teil einer Gemeinschaft sowie der globalisierten Welt und prüfen Möglichkeiten der sinnhaften Beteiligung an der Lösung aktueller gesellschaftlicher Herausforderungen“. Inhalt ist die „Verantwortung innerhalb einer globalen Welt, z. B. Nachhaltigkeit, Friedenssicherung“.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 16, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            16,
+            17
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Gesellschaftliche Gerechtigkeit und Barrierefreiheit",
+          "text": "Die Schülerinnen und Schüler stellen verschiedene Formen der Gerechtigkeit gegenüber (zum Beispiel Gerechtigkeit als Fairness nach J. Rawls) und beurteilen deren Anwendbarkeit auf gesellschaftliche und berufliche Gerechtigkeitsfragen. Inhalt ist „gesellschaftliche Gerechtigkeit und Barrierefreiheit, z. B. in Bezug auf Geschlecht, Lohn, Zugang zu Ressourcen, z. B. Wasser, medizinische Versorgung, Bildung, Internet“.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 16, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            5,
+            10
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Minderheitenschutz und Zivilcourage",
+          "text": "Inhalt ist die „Verantwortung des Einzelnen in der Gesellschaft, z. B. Minderheitenschutz, Zivilcourage“. Die Schülerinnen und Schüler setzen sich mit Beispielen für vorbildhaftes Handeln auseinander und mit den Beweggründen von Menschen mit wachem Gewissen.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 16, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            10,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Globale Verantwortung im eigenen Handlungsfeld",
+          "beschreibung": "Die Klasse verfolgt ein Produkt aus dem Berufsalltag (zum Beispiel Arbeitsschuhe, ein Smartphone, Kaffee in der Pausenküche, ein Bauteil) über seine Lieferkette zurück und fragt, wer an welcher Stelle betroffen ist. Mit dem Begriff der Verantwortung (Wer ist wofür vor wem verantwortlich?) prüfen die Lernenden, welche Beteiligung für sie sinnvoll und möglich ist.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            16,
+            17
+          ],
+          "zu": [
+            "Verantwortung in einer globalen Welt"
+          ],
+          "leitfrage": "Wofür übernehmen die Lernenden Verantwortung, wenn ihr Handeln Menschen am anderen Ende der Welt betrifft, und wo liegen die Grenzen?",
+          "ziele": [
+            "Die Lernenden beschreiben Verantwortung als Beziehung aus Träger, Gegenstand und Instanz.",
+            "Die Lernenden verfolgen eine Lieferkette und benennen Betroffene und Verantwortliche.",
+            "Die Lernenden prüfen Möglichkeiten der eigenen Beteiligung und unterscheiden individuelle und strukturelle Verantwortung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, wer in der Lieferkette wofür verantwortlich ist.",
+            "Ich kann eine Möglichkeit nennen, wie ich mich beteiligen kann.",
+            "Ich kann begründen, wo meine Verantwortung endet und die von Unternehmen oder Staat beginnt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft legt ein Alltagsprodukt auf den Tisch. Die Klasse schätzt, durch wie viele Länder und Hände es gegangen ist, bevor es hier lag."
+            },
+            {
+              "phase": "Verantwortungsbegriff",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt die Struktur der Verantwortung vor: Wer (Träger) ist für was (Gegenstand) vor wem (Instanz, zum Beispiel Gewissen, Gericht, Öffentlichkeit) verantwortlich? Die Klasse wendet die Frage auf ein einfaches Beispiel aus dem Betrieb an."
+            },
+            {
+              "phase": "Lieferkette",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen verfolgen mit vorbereitetem Material je ein Produkt von der Rohstoffgewinnung bis zur Entsorgung. Sie markieren Stellen mit Risiken für Menschen oder Umwelt (zum Beispiel Kinderarbeit, Gesundheitsgefahren, Wasserverbrauch) und tragen ein, wer dort Verantwortung trägt: Beschäftigte, Unternehmen, Staaten, Kundschaft."
+            },
+            {
+              "phase": "Beteiligung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln Möglichkeiten der Beteiligung auf drei Ebenen: persönlich (Kauf, Nutzung, Reparatur), beruflich (Beratung, Beschaffung, Vorschläge im Betrieb), gesellschaftlich (Engagement, Wahl, Petition). Sie bewerten jede Möglichkeit nach Wirkung und Aufwand."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse diskutiert die Grenzen individueller Verantwortung und die Rolle von Unternehmen und Staat, zum Beispiel durch gesetzliche Sorgfaltspflichten in Lieferketten (Stand der Regelung aktuell prüfen). Jede Person notiert eine Möglichkeit, die sie selbst nutzen möchte."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Lieferkette",
+            "text": "Hat jede Gruppe an mindestens einer Stelle Träger, Gegenstand und Instanz benannt?",
+            "dann": "Wenn nicht, an einer Station gemeinsam die drei Fragen durchgehen."
+          },
+          "ergebnis": "Lieferkette mit Risiken und Verantwortlichen sowie eine Übersicht der Beteiligungsmöglichkeiten.",
+          "material": {
+            "vorhanden": [
+              "Tafel oder Whiteboard",
+              "Plakate"
+            ],
+            "vorbereiten": [
+              "Material zu Lieferketten ausgewählter Produkte (aktuell prüfen)",
+              "Übersicht zur Struktur der Verantwortung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Für globale Probleme ist man als Einzelner nicht verantwortlich.",
+              "klaerung": "Verantwortung ist abgestuft. Einzelne tragen Verantwortung für ihr Handeln und ihre Möglichkeiten, Unternehmen und Staaten tragen eine größere, weil sie Strukturen gestalten. Beides schließt sich nicht aus."
+            },
+            {
+              "vorstellung": "Wer verantwortlich handeln will, muss alles richtig machen.",
+              "klaerung": "Niemand kann alle Folgen kennen. Verantwortlich handelt, wer sich informiert, abwägt und dort handelt, wo er Einfluss hat. Überforderung hilft niemandem, ein erster Schritt schon."
+            }
+          ],
+          "aufgabe": {
+            "text": "Wählen Sie ein Produkt, das Sie im Beruf verwenden. Beschreiben Sie eine Stelle in seiner Lieferkette, an der Menschen zu Schaden kommen können, und benennen Sie Träger, Gegenstand und Instanz der Verantwortung.",
+            "erwartung": "Zum Beispiel: Baumwolle für Arbeitskleidung; beim Anbau können Pestizide die Gesundheit der Arbeiterinnen und Arbeiter gefährden. Träger: das Textilunternehmen und seine Zulieferer, in geringerem Maß die Käuferinnen und Käufer. Gegenstand: Arbeitsbedingungen und Gesundheitsschutz. Instanz: Gesetzgebung, Öffentlichkeit, eigenes Gewissen. Bewertet werden eine zutreffende Beschreibung und die vollständige Struktur."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden bauen Wissen über globale Zusammenhänge auf. Überprüfbar über Lieferkette und Aufgabe."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nehmen die Lage von Menschen am Anfang der Lieferkette wahr."
+            }
+          ]
+        },
+        {
+          "titel": "Barrierefreiheit im Ausbildungsbetrieb nach Rawls",
+          "beschreibung": "Die Lernenden prüfen ihren Ausbildungsbetrieb oder die Schule mit dem Gedankenexperiment des Schleiers des Nichtwissens von J. Rawls. Sie stellen sich vor, nicht zu wissen, ob sie im Rollstuhl sitzen, schlecht sehen, wenig Deutsch sprechen oder alleinerziehend sind, und fragen, welche Regeln und Zugänge sie dann für gerecht hielten.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            5,
+            10
+          ],
+          "zu": [
+            "Gesellschaftliche Gerechtigkeit und Barrierefreiheit"
+          ],
+          "leitfrage": "Welche Regeln würden die Lernenden für ihren Betrieb wählen, wenn sie nicht wüssten, welche Person sie dort sind?",
+          "ziele": [
+            "Die Lernenden erklären den Schleier des Nichtwissens und das Differenzprinzip nach J. Rawls.",
+            "Die Lernenden unterscheiden ausgleichende und austeilende Gerechtigkeit an Beispielen.",
+            "Die Lernenden prüfen Zugänge und Regeln eines Betriebs oder der Schule auf Barrieren und formulieren Verbesserungen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann das Gedankenexperiment von Rawls erklären.",
+            "Ich kann eine Barriere benennen, die mir vorher nicht aufgefallen ist.",
+            "Ich kann eine Verbesserung vorschlagen und mit Rawls begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft verteilt verdeckt Rollenkarten (zum Beispiel Rollstuhl, Sehbeeinträchtigung, Deutsch als Zweitsprache, Kind in der Kita, keine Einschränkung). Ohne die Karte anzusehen, beantworten die Lernenden: Wie soll die Schichtplanung in unserem Betrieb geregelt sein?"
+            },
+            {
+              "phase": "Theorie",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten mit einem kurzen Text den Schleier des Nichtwissens und das Differenzprinzip (Ungleichheiten sind nur gerecht, wenn sie den am wenigsten Begünstigten nützen). Sie grenzen ausgleichende Gerechtigkeit (Leistung gegen Gegenleistung) und austeilende Gerechtigkeit (Verteilung nach Bedarf oder Verdienst) ab."
+            },
+            {
+              "phase": "Barrierencheck",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen decken ihre Rollenkarten auf und gehen gedanklich oder im Schulhaus einen Ausbildungstag durch: Weg zum Arbeitsplatz, Eingang, Toiletten, Arbeitsanweisungen, Software, Schichtzeiten, Bewerbungsverfahren. Sie notieren Barrieren und wer davon betroffen ist, auch bei Geschlecht und Lohn."
+            },
+            {
+              "phase": "Verbesserungen",
+              "min": 15,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe wählt zwei Barrieren und formuliert Verbesserungen, die sie hinter dem Schleier des Nichtwissens wählen würde, mit Aufwand und Nutzen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen vor. Die Klasse vergleicht die Antworten zur Schichtplanung vom Beginn mit dem jetzigen Stand. Persönliche Einschränkungen werden nicht abgefragt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Barrierencheck",
+            "text": "Hat jede Gruppe mindestens eine Barriere gefunden, die nicht baulich ist (zum Beispiel Sprache, Zeiten, Software)?",
+            "dann": "Wenn nicht, die Arbeitsanweisungen und Abläufe aus Sicht der Rollenkarte noch einmal durchgehen."
+          },
+          "ergebnis": "Liste von Barrieren im Betrieb oder in der Schule mit begründeten Verbesserungen.",
+          "wirkung": {
+            "an": "Schulleitung oder Ausbildungsbetrieb",
+            "text": "Die Klasse gibt eine Verbesserung, die die Schule betrifft, an die Schulleitung oder die Schülermitverantwortung weiter. Wer möchte, bespricht eine Verbesserung im Betrieb."
+          },
+          "material": {
+            "vorhanden": [
+              "Schulhaus für einen kurzen Rundgang (optional)"
+            ],
+            "vorbereiten": [
+              "Rollenkarten",
+              "Kurztext zu J. Rawls, Gerechtigkeit als Fairness",
+              "Checkliste für einen Ausbildungstag"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Gerecht ist, wenn alle genau das Gleiche bekommen.",
+              "klaerung": "Gleiche Behandlung kann ungerecht sein, wenn Menschen ungleiche Voraussetzungen haben. Eine Rampe nützt allen und benachteiligt niemanden, eine Treppe allein schließt manche aus."
+            },
+            {
+              "vorstellung": "Barrierefreiheit betrifft nur Menschen im Rollstuhl.",
+              "klaerung": "Barrieren gibt es auch bei Sprache, Sehen, Hören, Lernen, Zeit und Technik. Viele Verbesserungen helfen vielen, etwa verständliche Anweisungen oder klare Beschilderung."
+            }
+          ],
+          "aufgabe": {
+            "text": "In einem Betrieb werden Arbeitsanweisungen nur schriftlich und in Fachsprache ausgegeben. Beurteilen Sie diese Regel mit dem Schleier des Nichtwissens und schlagen Sie eine gerechtere Regel vor.",
+            "erwartung": "Hinter dem Schleier wüsste ich nicht, ob ich gut lese, gut Deutsch spreche oder gut sehe. Ich würde eine Regel wählen, die auch dann funktioniert. Rein schriftliche Fachsprache benachteiligt Menschen mit Lese- oder Sprachschwierigkeiten. Vorschlag: Anweisungen zusätzlich mit Piktogrammen, in einfacher Sprache und mündlich mit Rückfrage. Bewertet werden die korrekte Anwendung des Gedankenexperiments und ein begründeter Vorschlag."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden nutzen eine Gerechtigkeitstheorie als Entscheidungsgrundlage. Überprüfbar über Verbesserungen und Aufgabe."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in benachteiligte Personen."
+            }
+          ]
+        },
+        {
+          "titel": "Zivilcourage im Betrieb und im Alltag",
+          "beschreibung": "Die Klasse untersucht Beweggründe von Menschen, die sich für Minderheiten eingesetzt haben, und überträgt sie auf Situationen aus Betrieb und Alltag: abwertende Sprüche gegenüber einer Kollegin, Ausgrenzung eines neuen Auszubildenden, eine Beleidigung im Bus. Die Lernenden erproben im Rollenspiel Handlungsmöglichkeiten, die ohne Selbstgefährdung auskommen.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            10,
+            16
+          ],
+          "zu": [
+            "Minderheitenschutz und Zivilcourage"
+          ],
+          "leitfrage": "Was können die Lernenden tun, wenn jemand in ihrer Umgebung ausgegrenzt oder herabgewürdigt wird, und was hält sie davon ab?",
+          "ziele": [
+            "Die Lernenden beschreiben Beweggründe für verantwortliches Handeln (Mitleid, Pflichtbewusstsein, Gerechtigkeitsempfinden) an einem Beispiel.",
+            "Die Lernenden erklären Gründe, warum Menschen in kritischen Situationen nicht eingreifen.",
+            "Die Lernenden erproben Handlungsmöglichkeiten der Zivilcourage, die ohne Selbstgefährdung auskommen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann an einem Vorbild zeigen, was die Person zum Handeln bewegt hat.",
+            "Ich kann einen Grund nennen, warum viele Menschen nicht eingreifen.",
+            "Ich kann drei Dinge nennen, die ich in einer Situation tun kann, ohne mich zu gefährden."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft schildert eine Szene: In der Pause macht ein Geselle wiederholt abwertende Witze über die Herkunft eines Auszubildenden. Alle lachen mit oder schweigen. Frage: Warum sagt niemand etwas?"
+            },
+            {
+              "phase": "Vorbilder",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten je eine Person mit wachem Gewissen (zum Beispiel aus dem Widerstand im Nationalsozialismus, der Bürgerrechtsbewegung oder eine Person, die für Zivilcourage ausgezeichnet wurde). Sie notieren: Was hat die Person getan? Was hat sie bewegt? Was hat es sie gekostet?"
+            },
+            {
+              "phase": "Hemmnisse",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt den Zuschauereffekt vor (Verantwortung verteilt sich, Unsicherheit, Angst vor Ablehnung). Die Klasse ordnet die Gründe aus dem Einstieg zu."
+            },
+            {
+              "phase": "Rollenspiel",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen spielen drei Situationen mit jeweils zwei Lösungen durch: die Situation aus dem Einstieg, Ausgrenzung beim gemeinsamen Mittagessen, eine Beleidigung im Bus. Handlungsmöglichkeiten: Ich-Botschaft an die handelnde Person, Hinwenden zur betroffenen Person, andere direkt ansprechen, Hilfe holen (Ausbildungsleitung, Betriebsrat, Jugend- und Auszubildendenvertretung, im Notfall Polizei). Grundsatz: keine Selbstgefährdung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt die Handlungsmöglichkeiten, die sich im Rollenspiel bewährt haben. Wer spielen möchte, spielt freiwillig, Zuschauen ist jederzeit möglich."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Rollenspiel",
+            "text": "Hat jede Gruppe in mindestens einer Lösung die betroffene Person direkt einbezogen?",
+            "dann": "Wenn nicht, die Szene wiederholen und fragen: Was braucht die betroffene Person jetzt?"
+          },
+          "ergebnis": "Steckbriefe zu Vorbildern und eine Liste erprobter Handlungsmöglichkeiten der Zivilcourage.",
+          "material": {
+            "vorhanden": [
+              "Freie Fläche im Raum für das Rollenspiel"
+            ],
+            "vorbereiten": [
+              "Kurzbiografien von Menschen mit wachem Gewissen",
+              "Situationskarten für das Rollenspiel",
+              "Kontakt der Jugend- und Auszubildendenvertretung oder eines Beratungsangebots am Schulort (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Zivilcourage heißt, sich heldenhaft einer Gefahr auszusetzen.",
+              "klaerung": "Zivilcourage beginnt oft mit kleinen Schritten: widersprechen, sich zur betroffenen Person stellen, andere ansprechen, Hilfe holen. Sich selbst zu gefährden ist nicht nötig und nicht sinnvoll."
+            },
+            {
+              "vorstellung": "Ein Witz ist kein Grund, einzugreifen.",
+              "klaerung": "Abwertende Witze grenzen Menschen aus und machen weitere Abwertung normal. Wer widerspricht, setzt eine Grenze und zeigt der betroffenen Person, dass sie nicht allein ist."
+            }
+          ],
+          "aufgabe": {
+            "text": "In der Berufsschule wird ein Mitschüler wegen seiner Herkunft in einer Chatgruppe der Klasse verspottet. Beschreiben Sie zwei Handlungsmöglichkeiten der Zivilcourage und begründen Sie, warum sie sinnvoll sind.",
+            "erwartung": "Zum Beispiel: Im Chat sachlich widersprechen („Das ist herabwürdigend, hört bitte auf“), weil das anderen zeigt, dass die Abwertung nicht von allen geteilt wird. Den Mitschüler direkt ansprechen und fragen, was er braucht, weil er sich so nicht allein gelassen fühlt. Inhalte sichern und die Lehrkraft oder Vertrauensperson informieren, wenn es weitergeht. Bewertet werden zwei geeignete Möglichkeiten ohne Selbstgefährdung mit Begründung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden zeigen Solidarität mit ausgegrenzten Personen."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden ermutigen andere, nicht wegzuschauen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.2.1",
+      "titel": "Wirtschaftsethik",
+      "jgst": "11",
+      "bereich": "Angewandte Ethik",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Ethik (2021) S. 17",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Modelle verantwortlichen wirtschaftlichen Handelns",
+          "text": "Inhalt sind „(regionale) Modelle verantwortlichen und gerechten wirtschaftlichen Handelns im Sinne von z. B. Nachhaltigkeit und Umweltschutz, Einhaltung der Menschenrechte, Behebung von Armut“. Die Schülerinnen und Schüler reflektieren Möglichkeiten und Grenzen verantwortlichen wirtschaftlichen Handelns in einer globalisierten Welt.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 17, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            1,
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Lohngerechtigkeit und menschenwürdige Arbeit",
+          "text": "Als aktuelle Themenfelder nennt der Lehrplan unter anderem „Lohngerechtigkeit, Korruption, Lobbyarbeit, Schattenwirtschaft, Leiharbeit, Zwangsarbeit und Sklaverei“. Hinzu kommen Berufsethos, „ehrbarer Kaufmann“ und die soziale Marktwirtschaft mit Sozialer Frage und christlicher Soziallehre.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 17, Inhalte zu den Kompetenzen",
+          "sdg": [
+            8,
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Regionale Modelle verantwortlichen Wirtschaftens",
+          "beschreibung": "Die Klasse lernt Modelle verantwortlichen Wirtschaftens kennen und sucht Beispiele in der Region: Gemeinwohlbilanz, Genossenschaften, Fairtrade-Kommunen, Reparaturbetriebe, regionale Erzeugergemeinschaften, Unternehmen mit Nachhaltigkeitsbericht. Die Lernenden prüfen, wie die Modelle Nachhaltigkeit, Menschenrechte und Armutsbekämpfung verbinden und wo ihre Grenzen liegen.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.1"
+          ],
+          "sdg": [
+            1,
+            8,
+            12
+          ],
+          "zu": [
+            "Modelle verantwortlichen wirtschaftlichen Handelns"
+          ],
+          "leitfrage": "Welches Modell verantwortlichen Wirtschaftens überzeugt die Lernenden, und was müsste geschehen, damit ihr eigener Betrieb davon etwas übernimmt?",
+          "ziele": [
+            "Die Lernenden beschreiben zwei Modelle verantwortlichen Wirtschaftens.",
+            "Die Lernenden prüfen, wie ein Modell ökologische, soziale und ökonomische Ziele verbindet.",
+            "Die Lernenden beurteilen Möglichkeiten und Grenzen eines Modells für den eigenen Ausbildungsbetrieb."
+          ],
+          "erfolgskriterien": [
+            "Ich kann ein Modell und seine Idee in drei Sätzen beschreiben.",
+            "Ich kann zeigen, welches Ziel das Modell für Umwelt, Menschen und Wirtschaft verfolgt.",
+            "Ich kann sagen, was mein Betrieb davon übernehmen könnte und was dem entgegensteht."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt den „ehrbaren Kaufmann“ vor (Leitbild verantwortlichen Handelns von Kaufleuten seit dem Mittelalter). Die Klasse überlegt: Was würde ein ehrbarer Kaufmann heute anders machen als ein reiner homo oeconomicus?"
+            },
+            {
+              "phase": "Modelle",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten je ein Modell mit einem regionalen Beispiel, das die Lehrkraft vorbereitet oder die Gruppe recherchiert: Gemeinwohlökonomie, Genossenschaft, fairer Handel, Kreislaufwirtschaft im Handwerk, Nachhaltigkeitsbericht eines regionalen Unternehmens. Leitfragen: Was ist die Idee? Wie werden Umwelt, Menschenrechte und Armut berücksichtigt? Wie trägt sich das wirtschaftlich?"
+            },
+            {
+              "phase": "Präsentation",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihr Modell in drei Minuten vor. Die Klasse ordnet die Modelle in eine Tabelle mit den drei Dimensionen der Nachhaltigkeit."
+            },
+            {
+              "phase": "Übertragung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare prüfen für einen ihrer Ausbildungsbetriebe: Welches Element eines Modells passt? Was stünde entgegen (Kosten, Wettbewerb, fehlende Nachfrage)? Wer müsste zustimmen? Angaben über den Betrieb werden nur gemacht, wenn sie unbedenklich sind."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person notiert, welches Modell sie am meisten überzeugt und warum. Verschiedene Bewertungen bleiben stehen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Modelle",
+            "text": "Hat jede Gruppe für ihr Modell beantwortet, wie es sich wirtschaftlich trägt?",
+            "dann": "Fehlt es, nach Einnahmen, Kosten und Kundschaft des regionalen Beispiels fragen."
+          },
+          "ergebnis": "Steckbriefe zu Modellen verantwortlichen Wirtschaftens mit regionalen Beispielen und Prüfung für einen Ausbildungsbetrieb.",
+          "wirkung": {
+            "an": "Regionales Unternehmen oder Ausbildungsbetrieb",
+            "text": "Wer möchte, lädt eine Person aus einem regionalen Beispielbetrieb in die Klasse ein oder stellt im eigenen Betrieb ein Element vor, das übertragbar wäre."
+          },
+          "material": {
+            "vorhanden": [
+              "Internetzugang",
+              "Plakate"
+            ],
+            "vorbereiten": [
+              "Kurzinformationen zu den Modellen",
+              "Regionale Beispiele (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Verantwortliches Wirtschaften lohnt sich nicht.",
+              "klaerung": "Manche Modelle kosten zunächst mehr, andere sparen Kosten, binden Kundschaft oder Fachkräfte. Ob und wie es sich trägt, hängt vom Modell und vom Markt ab und lässt sich am Beispiel prüfen."
+            },
+            {
+              "vorstellung": "Ein Nachhaltigkeitsbericht beweist, dass ein Unternehmen nachhaltig ist.",
+              "klaerung": "Ein Bericht beschreibt Ziele und Kennzahlen. Wie aussagekräftig er ist, hängt davon ab, was er misst, ob er unabhängig geprüft wird und ob die Ziele erreicht werden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie ein Modell verantwortlichen Wirtschaftens und beurteilen Sie, ob Ihr Ausbildungsbetrieb ein Element davon übernehmen könnte.",
+            "erwartung": "Zum Beispiel Genossenschaft: Die Mitglieder sind zugleich Eigentümer, Gewinne dienen der Förderung der Mitglieder, Entscheidungen werden nach dem Grundsatz ein Mitglied, eine Stimme getroffen. Übertragbar wäre die Beteiligung der Beschäftigten an Entscheidungen, etwa über ein Vorschlagswesen. Grenzen: Eigentumsverhältnisse und Entscheidungswege des Betriebs. Bewertet werden eine zutreffende Beschreibung und eine begründete Beurteilung mit Möglichkeit und Grenze."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden ökologische, soziale und ökonomische Gesichtspunkte."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden berücksichtigen Zielkonflikte bei der Übertragung auf den Betrieb. Überprüfbar über die Prüfung für den Ausbildungsbetrieb und die Aufgabe."
+            }
+          ]
+        },
+        {
+          "titel": "Lohngerechtigkeit und Leiharbeit ethisch beurteilen",
+          "beschreibung": "Die Klasse untersucht Fragen der Lohngerechtigkeit an Fällen: gleiche Arbeit von Stammbeschäftigten und Leiharbeitskräften, Lohnunterschiede zwischen Berufen und Geschlechtern, Mindestlohn. Die Lernenden argumentieren mit dem Toulmin-Schema und prüfen die Argumente an der sozialen Marktwirtschaft und der christlichen Soziallehre.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.1"
+          ],
+          "sdg": [
+            8,
+            10
+          ],
+          "zu": [
+            "Lohngerechtigkeit und menschenwürdige Arbeit"
+          ],
+          "leitfrage": "Was halten die Lernenden für einen gerechten Lohn, und wie begründen sie das so, dass andere es nachprüfen können?",
+          "ziele": [
+            "Die Lernenden unterscheiden Maßstäbe für Lohngerechtigkeit (Leistung, Bedarf, Markt, Gleichbehandlung).",
+            "Die Lernenden bauen ein Argument nach dem Toulmin-Schema auf.",
+            "Die Lernenden beurteilen einen Fall von Lohnungleichheit unter Bezug auf die soziale Marktwirtschaft oder die christliche Soziallehre."
+          ],
+          "erfolgskriterien": [
+            "Ich kann vier Maßstäbe für einen gerechten Lohn nennen.",
+            "Ich kann ein Argument mit Behauptung, Daten, Schlussregel und Einschränkung aufbauen.",
+            "Ich kann einen Fall beurteilen und meine Bewertung begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft fragt: Wer sollte mehr verdienen, eine Pflegefachkraft oder ein Fußballprofi? Die Klasse sammelt Gründe und ordnet sie den Maßstäben Leistung, Bedarf, Markt und Gleichbehandlung zu."
+            },
+            {
+              "phase": "Toulmin-Schema",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt das Toulmin-Schema vor: Behauptung, Daten, Schlussregel, Stützung, Einschränkung, Ausnahme. Die Klasse baut gemeinsam ein Argument zum Einstieg auf."
+            },
+            {
+              "phase": "Fallarbeit",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe erhält einen Fall: Leiharbeitskraft und Stammkraft an derselben Maschine mit unterschiedlichem Lohn; Frauen und Männer in vergleichbaren Tätigkeiten mit unterschiedlichem Verdienst; eine Auszubildende, deren Vergütung kaum für die Miete reicht; ein Unternehmen, das Teile aus einer Fabrik mit Zwangsarbeit bezieht. Die Gruppen formulieren ein Argument nach Toulmin und prüfen es an einem Grundsatz der sozialen Marktwirtschaft oder der christlichen Soziallehre (Personalität, Solidarität, Subsidiarität). Zahlen aus Statistiken prüft die Lehrkraft aktuell."
+            },
+            {
+              "phase": "Streitgespräch",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Je zwei Gruppen mit gegensätzlichen Argumenten zum gleichen Fall führen ein kurzes Streitgespräch. Die Klasse achtet darauf, ob die Schlussregel und die Einschränkung genannt werden. Unterschiedliche Positionen bleiben nebeneinander stehen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person notiert ihren wichtigsten Maßstab für einen gerechten Lohn und begründet ihn in zwei Sätzen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Fallarbeit",
+            "text": "Enthält jedes Argument eine ausdrücklich formulierte Schlussregel?",
+            "dann": "Fehlt sie, fragen: Welcher allgemeine Grundsatz verbindet die Daten mit der Behauptung?"
+          },
+          "ergebnis": "Argumente nach dem Toulmin-Schema zu vier Fällen und eine persönliche Begründung zum gerechten Lohn.",
+          "material": {
+            "vorhanden": [
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Fallkarten zu Lohngerechtigkeit, Leiharbeit und Zwangsarbeit",
+              "Übersicht zum Toulmin-Schema",
+              "Kurztext zu Grundsätzen der christlichen Soziallehre und der sozialen Marktwirtschaft"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der Markt bestimmt den Lohn, also ist jeder Lohn gerecht.",
+              "klaerung": "Der Markt bildet Preise, sagt aber nicht, ob sie gerecht sind. Die soziale Marktwirtschaft verbindet den Markt mit sozialem Ausgleich, etwa durch Tarifverträge, Mindestlohn und Sozialversicherung."
+            },
+            {
+              "vorstellung": "Lohnunterschiede zwischen Frauen und Männern gibt es nur, weil Frauen andere Berufe wählen.",
+              "klaerung": "Die Berufswahl erklärt einen Teil der Unterschiede. Ein weiterer Teil bleibt auch bei vergleichbarer Tätigkeit und Qualifikation bestehen. Die Lehrkraft stellt dazu aktuelle Zahlen bereit."
+            }
+          ],
+          "aufgabe": {
+            "text": "Formulieren Sie ein Argument nach dem Toulmin-Schema zu der Frage, ob Leiharbeitskräfte für gleiche Arbeit gleich bezahlt werden sollten.",
+            "erwartung": "Zum Beispiel: Behauptung: Leiharbeitskräfte sollten für gleiche Arbeit gleich bezahlt werden. Daten: Sie leisten an derselben Maschine dieselbe Arbeit. Schlussregel: Gleiche Leistung verdient gleichen Lohn. Stützung: Grundsatz der Gleichbehandlung, Würde der Arbeit in der christlichen Soziallehre. Einschränkung: in der Regel, sofern Qualifikation und Verantwortung vergleichbar sind. Ausnahme: kurze Einarbeitungszeiten können anders geregelt sein. Bewertet werden Vollständigkeit und Schlüssigkeit."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden nutzen Vorstellungen von Gerechtigkeit als Grundlage ihres Urteils. Überprüfbar über Argument und Aufgabe."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren eigene und fremde Maßstäbe für einen gerechten Lohn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.2.2",
+      "titel": "Medizinethik",
+      "jgst": "11",
+      "bereich": "Angewandte Ethik",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Ethik (2021) S. 18",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Medizinethische Konfliktsituationen",
+          "text": "Die Schülerinnen und Schüler beschreiben Chancen und Herausforderungen der medizinischen Einflussnahme auf den Einzelnen und die Gesellschaft und gelangen zu einem eigenen Urteil in medizinethischen Konfliktsituationen. Genannt sind unter anderem Organspende, Triage, Sterbehilfe und Sterbebegleitung sowie die vier Prinzipien der Medizinethik.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 18, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            3
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Organspende mit den vier Prinzipien der Medizinethik",
+          "beschreibung": "Die Klasse wendet die vier Prinzipien der Medizinethik (Autonomie, Nichtschaden, Fürsorge, Gerechtigkeit) auf die Frage der Organspende an. Die Lernenden vergleichen Entscheidungslösung und Widerspruchslösung, berücksichtigen die individuelle und die gesellschaftliche Perspektive und kommen zu einem eigenen, begründeten Urteil. Die persönliche Entscheidung bleibt jeder Person selbst überlassen.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            3
+          ],
+          "zu": [
+            "Medizinethische Konfliktsituationen"
+          ],
+          "leitfrage": "Wie kommen die Lernenden in der Frage der Organspende zu einer Entscheidung, die sie selbst tragen können, und wie respektieren sie die Entscheidung anderer?",
+          "ziele": [
+            "Die Lernenden erklären die vier Prinzipien der Medizinethik.",
+            "Die Lernenden vergleichen Entscheidungs- und Widerspruchslösung aus individueller und gesellschaftlicher Perspektive.",
+            "Die Lernenden formulieren ein begründetes Urteil und respektieren abweichende Urteile."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die vier Prinzipien an einem Beispiel erklären.",
+            "Ich kann den Unterschied zwischen Entscheidungs- und Widerspruchslösung erklären.",
+            "Ich kann mein Urteil mit mindestens einem Prinzip begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft nennt eine Beispielzahl: Menschen auf der Warteliste für ein Spenderorgan in Deutschland (aktuelle Zahl der Deutschen Stiftung Organtransplantation prüfen). Die Klasse sammelt Fragen, die sich daraus ergeben. Persönliche Erfahrungen mit Krankheit oder Tod werden nicht abgefragt."
+            },
+            {
+              "phase": "Prinzipien",
+              "min": 15,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten die vier Prinzipien nach Beauchamp und Childress (Autonomie, Nichtschaden, Fürsorge, Gerechtigkeit) und finden zu jedem ein Beispiel aus dem Alltag einer Arztpraxis oder eines Krankenhauses."
+            },
+            {
+              "phase": "Regelungen",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen untersuchen die Entscheidungslösung (Spende nur bei ausdrücklicher Zustimmung, geltende Regelung in Deutschland, Stand aktuell prüfen) und die Widerspruchslösung (Spende, wenn nicht widersprochen wurde). Sie prüfen jede Lösung mit den vier Prinzipien und unterscheiden die Sicht der einzelnen Person, der Angehörigen und der Wartenden."
+            },
+            {
+              "phase": "Urteil",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse führt eine Pro-und-Kontra-Debatte zur Frage: Sollte Deutschland die Widerspruchslösung einführen? Die Rollen werden zugelost, nicht nach eigener Meinung vergeben."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person schreibt ein begründetes Urteil zur Regelung, nicht zur eigenen Spendebereitschaft. Die Lehrkraft weist auf amtliche Informationsangebote zur Organspende und auf das Organspende-Register hin (aktuell prüfen), ohne zu einer Entscheidung zu drängen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Regelungen",
+            "text": "Hat jede Gruppe beide Lösungen mit dem Prinzip der Autonomie geprüft?",
+            "dann": "Wenn nicht, fragen: Wer entscheidet in jeder Lösung, wenn die verstorbene Person nichts festgelegt hat?"
+          },
+          "ergebnis": "Prüfung beider Regelungen mit den vier Prinzipien und ein begründetes Urteil zur Regelung.",
+          "material": {
+            "vorhanden": [
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Übersicht zu den vier Prinzipien der Medizinethik",
+              "Informationen zur Entscheidungs- und Widerspruchslösung (aktuell prüfen)",
+              "Rollenkarten für die Debatte"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer gegen die Widerspruchslösung ist, ist gegen Organspende.",
+              "klaerung": "Man kann die Organspende befürworten und trotzdem eine ausdrückliche Zustimmung für nötig halten, um die Autonomie zu schützen. Regelung und persönliche Haltung sind zu unterscheiden."
+            },
+            {
+              "vorstellung": "Ethik sagt, was jeder Einzelne entscheiden muss.",
+              "klaerung": "Ethik hilft, Gründe zu prüfen und ein eigenes Urteil zu bilden. Die Entscheidung über die eigene Organspende bleibt eine persönliche Entscheidung, die andere respektieren."
+            }
+          ],
+          "aufgabe": {
+            "text": "Prüfen Sie die Widerspruchslösung mit den Prinzipien Autonomie und Fürsorge. Formulieren Sie anschließend Ihr eigenes Urteil zur Regelung.",
+            "erwartung": "Autonomie: Die Widerspruchslösung lässt jeder Person die Möglichkeit zu widersprechen, setzt aber voraus, dass alle informiert sind; Schweigen wird als Zustimmung gewertet, das kann die Selbstbestimmung schwächen. Fürsorge: Mehr Spenden könnten mehr Menschen auf der Warteliste helfen. Das eigene Urteil wägt beide Prinzipien begründet ab, jede gut begründete Position ist zulässig."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Risiken und Unsicherheiten einer Regelung ab. Überprüfbar über Prüfung und Aufgabe."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren eigene und fremde Werthaltungen und respektieren abweichende Urteile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.1",
+      "titel": "Glück und Sinnorientierung",
+      "jgst": "12",
+      "bereich": "Grundlagen",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Ethik (2021) S. 19",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Glücksvorstellungen und empirische Glücksforschung",
+          "text": "Die Schülerinnen und Schüler reflektieren persönliche Vorstellungen von einem gelingenden Leben und von Glück und setzen eine philosophische Position in Bezug zu Ergebnissen der empirischen Glücksforschung. Inhalte sind unter anderem Glücksvorstellungen wie (beruflicher) Erfolg und Selbstoptimierung sowie inneres und äußeres Glück.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 19, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Sinnfindung und psychische Gesundheit",
+          "text": "Inhalt ist der Sinn des Lebens, unter anderem „Sinnfindung als Beitrag zum Umgang mit Zeit und eigener Endlichkeit und zur Prävention von z. B. Depression, Sucht, Suizid“. Die Schülerinnen und Schüler sind sich der Bedeutung der Sinnsetzung bewusst, „auch in belastenden oder existenziellen Lebenssituationen“, und prüfen Sinnangebote wie Partnerschaft, Freundschaft, berufliche Tätigkeit, soziales Engagement und Glaube.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 19, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            3
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Glück, Konsum und gelingendes Leben",
+          "beschreibung": "Die Klasse vergleicht eigene Glücksvorstellungen mit der Philosophie Epikurs und mit Ergebnissen der empirischen Glücksforschung. Im Mittelpunkt steht die Frage, welchen Anteil Besitz und Konsum am Lebensglück haben und welchen Beziehungen, sinnvolle Tätigkeit und Gesundheit. Daraus ergibt sich ein Anknüpfungspunkt zu genügsamem Konsum, ohne Verzicht vorzuschreiben.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Glücksvorstellungen und empirische Glücksforschung"
+          ],
+          "leitfrage": "Was macht die Lernenden auf Dauer glücklich, und welche Rolle spielen dabei Dinge, die man kaufen kann?",
+          "ziele": [
+            "Die Lernenden unterscheiden inneres und äußeres Glück sowie Zufallsglück, Glück des Augenblicks und Lebensglück.",
+            "Die Lernenden setzen die Position Epikurs in Bezug zu Ergebnissen der empirischen Glücksforschung.",
+            "Die Lernenden reflektieren die Bedeutung von Konsum für ihr eigenes Lebensglück."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Bedeutungen von Glück unterscheiden.",
+            "Ich kann Epikurs Unterscheidung der Bedürfnisse erklären.",
+            "Ich kann begründen, was für mein Lebensglück wichtiger ist als ein bestimmter Kauf."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person notiert anonym auf einer Karte: Wann war ich zuletzt richtig glücklich? Die Karten werden gemischt und vorgelesen, die Klasse ordnet sie nach Gruppen (Menschen, Erlebnisse, Erfolg, Dinge)."
+            },
+            {
+              "phase": "Glücksbegriffe",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt die Glücksbegriffe des Lehrplans vor: Zufallsglück, Glück des Augenblicks, Lebensglück, inneres und äußeres Glück. Die Klasse ordnet die Karten zu."
+            },
+            {
+              "phase": "Epikur",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen einen Auszug aus Epikurs Brief an Menoikeus und erarbeiten die Unterscheidung natürlicher und notwendiger, natürlicher nicht notwendiger und eitler Begierden. Sie ordnen Wünsche aus dem eigenen Alltag zu."
+            },
+            {
+              "phase": "Glücksforschung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erhalten aufbereitete Ergebnisse der Glücksforschung (zum Beispiel Flow nach M. Csíkszentmihályi, Bedeutung von Beziehungen nach M. E. P. Seligman, abnehmender Zuwachs an Zufriedenheit bei steigendem Einkommen, Gewöhnung an neue Anschaffungen; Befunde von der Lehrkraft aktuell geprüft). Sie vergleichen die Befunde mit Epikur: Wo stimmen sie überein, wo nicht?"
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person schreibt einen kurzen Text: Was würde Epikur zu meinem letzten größeren Kauf sagen? Was trägt zu meinem Lebensglück mehr bei? Die Texte bleiben privat, wer möchte, liest vor."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Glücksforschung",
+            "text": "Hat jede Gruppe mindestens eine Übereinstimmung und einen Unterschied zu Epikur gefunden?",
+            "dann": "Wenn nicht, gezielt nach der Rolle von Freundschaft fragen, die bei Epikur und in der Forschung wichtig ist."
+          },
+          "ergebnis": "Zuordnung der Glücksbegriffe, Vergleich Epikur und Glücksforschung, persönlicher Text.",
+          "material": {
+            "vorhanden": [
+              "Moderationskarten",
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Auszug aus Epikur, Brief an Menoikeus",
+              "Aufbereitete Befunde der Glücksforschung (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Epikur hat zu hemmungslosem Genuss aufgerufen.",
+              "klaerung": "Epikur verstand unter Lust vor allem die Abwesenheit von Schmerz und Unruhe. Er empfahl, Begierden zu prüfen, und hielt einfache Lebensweise und Freundschaft für Quellen dauerhaften Glücks."
+            },
+            {
+              "vorstellung": "Wer weniger konsumiert, ist unglücklicher.",
+              "klaerung": "Die Glücksforschung zeigt, dass zusätzlicher Besitz die Zufriedenheit oft nur kurz erhöht. Beziehungen, sinnvolle Tätigkeit und Gesundheit tragen stärker zum Lebensglück bei. Das ist ein Befund, keine Vorschrift für den eigenen Konsum."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie Epikurs Unterscheidung der Begierden und wenden Sie sie auf den Wunsch nach einem neuen Smartphone an, obwohl das alte noch funktioniert.",
+            "erwartung": "Epikur unterscheidet natürliche und notwendige Begierden (zum Beispiel Nahrung, Schutz), natürliche, aber nicht notwendige (zum Beispiel besonderes Essen) und eitle Begierden (zum Beispiel Ruhm, Luxus). Ein funktionierendes Smartphone erfüllt das Bedürfnis nach Kommunikation; der Wunsch nach dem neuesten Modell gehört eher zu den nicht notwendigen oder eitlen Begierden. Nach Epikur trägt seine Erfüllung wenig zu dauerhaftem Glück bei. Bewertet werden zutreffende Wiedergabe und schlüssige Anwendung, eine eigene Bewertung ist zulässig."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren ihre Leitbilder vom guten Leben. Überprüfbar über den persönlichen Text und die Aufgabe."
+            }
+          ]
+        },
+        {
+          "titel": "Sinnquellen und Unterstützung in belastenden Lebenslagen",
+          "beschreibung": "Die Klasse sammelt Sinnquellen, die der Lehrplan nennt (Partnerschaft und Familie, Freundschaft, berufliche Tätigkeit, soziales Engagement, Glaube), und lernt mit V. E. Frankl, dass Sinn auch in schweren Situationen gefunden werden kann. Die Lernenden erstellen eine Übersicht über Unterstützung am Schulort und im Betrieb. Die Lehrkraft spricht vorab mit Beratungslehrkraft oder Schulpsychologie und hält deren Erreichbarkeit bereit.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            3
+          ],
+          "zu": [
+            "Sinnfindung und psychische Gesundheit"
+          ],
+          "leitfrage": "Was gibt den Lernenden Halt, wenn es schwierig wird, und wo finden sie und andere Unterstützung?",
+          "ziele": [
+            "Die Lernenden beschreiben Sinnquellen und ihre Bedeutung für ein gelingendes Leben.",
+            "Die Lernenden geben Frankls Gedanken wieder, dass Sinn auch in belastenden Situationen gefunden werden kann.",
+            "Die Lernenden kennen Unterstützungsangebote am Schulort und im Betrieb und wissen, wie man sie erreicht."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Sinnquellen nennen und erklären, wie sie Halt geben.",
+            "Ich kann Frankls Gedanken in eigenen Worten wiedergeben.",
+            "Ich kann zwei Stellen nennen, an die ich mich oder jemand anderen wenden kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft nennt das Thema und den Rahmen: Niemand muss über eigene Belastungen sprechen, es geht um Wissen und Möglichkeiten. Frage an die Klasse: Was hilft Menschen allgemein, wenn eine Zeit schwierig ist?"
+            },
+            {
+              "phase": "Sinnquellen",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten je eine Sinnquelle aus dem Lehrplan mit einem kurzen Text oder Fallbeispiel: Was gibt sie, was verlangt sie, was passiert, wenn sie wegfällt (zum Beispiel Trennung, Ausbildungsabbruch, Tod eines Angehörigen)?"
+            },
+            {
+              "phase": "Frankl",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen einen Auszug aus V. E. Frankl (zum Beispiel aus „… trotzdem Ja zum Leben sagen“) und erarbeiten seine drei Wege zum Sinn: etwas schaffen, etwas erleben oder jemanden lieben, und eine Haltung zu unabänderlichem Leid finden."
+            },
+            {
+              "phase": "Unterstützung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen eine Übersicht über Unterstützung: Ansprechpersonen an der Schule (Beratungslehrkraft, Schulpsychologie, Schulsozialarbeit), im Betrieb (Ausbildungsleitung, Jugend- und Auszubildendenvertretung), außerhalb (Hausarzt, Beratungsstellen, Telefonseelsorge, Nummer gegen Kummer; Rufnummern und Angebote aktuell prüfen). Sie formulieren, wie man eine andere Person behutsam auf Hilfe hinweisen kann."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse fasst die Übersicht zu einem Aushang oder einer Karte für das Klassenzimmer zusammen. Die Lehrkraft nennt ihre eigene Gesprächsbereitschaft und die der Beratungslehrkraft."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Unterstützung",
+            "text": "Enthält jede Übersicht mindestens ein Angebot an der Schule, eines im Betrieb und eines außerhalb?",
+            "dann": "Wenn nicht, gemeinsam ergänzen. Die Lehrkraft prüft die Angaben vor dem Aushang."
+          },
+          "ergebnis": "Übersicht über Sinnquellen und eine geprüfte Liste mit Unterstützungsangeboten für die Klasse.",
+          "wirkung": {
+            "an": "Klasse und Schule",
+            "text": "Die geprüfte Übersicht hängt im Klassenzimmer aus. Wenn die Klasse möchte, bietet sie sie der Schülermitverantwortung für andere Klassen an."
+          },
+          "material": {
+            "vorhanden": [
+              "Plakat oder Karte im Format A5"
+            ],
+            "vorbereiten": [
+              "Kurztexte oder Fallbeispiele zu den Sinnquellen",
+              "Auszug aus V. E. Frankl",
+              "Aktuelle Angaben zu Unterstützungsangeboten am Schulort (vorab mit Beratungslehrkraft abstimmen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer Hilfe sucht, ist schwach.",
+              "klaerung": "Sich Unterstützung zu holen ist eine Fähigkeit. Viele Belastungen lassen sich mit Hilfe früher und leichter bewältigen."
+            },
+            {
+              "vorstellung": "Über schwere Gedanken spricht man besser nicht, sonst wird es schlimmer.",
+              "klaerung": "Behutsames Nachfragen und Zuhören entlastet in der Regel. Wichtig ist, nicht allein zu bleiben und auf fachliche Hilfe hinzuweisen. Bei akuter Gefahr gilt der Notruf."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Freundin wirkt seit Wochen bedrückt und hat ihre Hobbys aufgegeben. Beschreiben Sie, wie Sie sie ansprechen könnten, und nennen Sie zwei Stellen, auf die Sie hinweisen würden.",
+            "erwartung": "Gute Antworten beschreiben ein ruhiges Gespräch unter vier Augen mit einer Ich-Botschaft („Mir fällt auf, dass du in letzter Zeit …, wie geht es dir?“), Zuhören ohne Bewerten, das Angebot, gemeinsam Hilfe zu suchen, und zwei geeignete Stellen (zum Beispiel Schulsozialarbeit, Hausarzt, Telefonseelsorge). Sie enthalten den Hinweis, bei akuter Gefahr nicht allein zu bleiben und Hilfe zu holen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden zeigen Empathie und Solidarität mit Menschen in belastenden Lebenslagen."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wissen, wo sie selbst Unterstützung finden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.2.1",
+      "titel": "Friedensethik",
+      "jgst": "12",
+      "bereich": "Angewandte Ethik",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Ethik (2021) S. 20",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Gewaltfreie Konfliktlösung",
+          "text": "Die Schülerinnen und Schüler „erkennen Voraussetzungen für einen wertschätzenden und friedlichen Umgang im Alltag und wenden mindestens ein ausgewähltes Verfahren zur gewaltfreien Lösung von Konfliktsituationen im beruflichen wie im privaten Umfeld an“. Genannt sind die gewaltfreie Kommunikation nach M. Rosenberg und die Mediation.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 20, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            16
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Persönliches Engagement für den Frieden",
+          "text": "Die Schülerinnen und Schüler entwickeln „Möglichkeiten und Grenzen des persönlichen Engagements als Beitrag zum Frieden in ihrem Umfeld und in einer globalisierten Welt“. Inhalte sind unter anderem kommunalpolitisches Engagement, Friedensprojekte wie das Weltethos nach H. Küng, Nichtregierungsorganisationen, Demonstrationsrecht und ziviler Ungehorsam sowie positiver und negativer Frieden nach J. Galtung.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 20, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Gewaltfreie Kommunikation in einem Konflikt am Arbeitsplatz",
+          "beschreibung": "Die Lernenden wenden die vier Schritte der gewaltfreien Kommunikation nach M. Rosenberg (Beobachtung, Gefühl, Bedürfnis, Bitte) auf Konflikte aus dem Arbeitsalltag an, zum Beispiel unaufgeräumte Werkzeuge, Pausenregelung, Kritik vor Kundschaft. Sie formulieren Vorwürfe um und erproben die Schritte im Gespräch.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.1"
+          ],
+          "sdg": [
+            16
+          ],
+          "zu": [
+            "Gewaltfreie Konfliktlösung"
+          ],
+          "leitfrage": "Wie sprechen die Lernenden einen Konflikt im Betrieb so an, dass er gelöst wird, ohne dass jemand das Gesicht verliert?",
+          "ziele": [
+            "Die Lernenden beschreiben die vier Schritte der gewaltfreien Kommunikation.",
+            "Die Lernenden unterscheiden Beobachtung von Bewertung und Gefühle von Vorwürfen.",
+            "Die Lernenden wenden die vier Schritte in einem Konfliktgespräch an."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Beobachtung ohne Bewertung formulieren.",
+            "Ich kann ein Bedürfnis hinter meinem Ärger benennen.",
+            "Ich kann eine konkrete, erfüllbare Bitte formulieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft liest zwei Sätze vor: „Du räumst nie dein Werkzeug weg, typisch.“ und „Ich habe heute zweimal dein Werkzeug auf meiner Werkbank gefunden.“ Frage: Welcher Satz führt eher zu einer Lösung, und warum?"
+            },
+            {
+              "phase": "Vier Schritte",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt die vier Schritte nach Rosenberg vor und zeigt an einem Beispiel, wie aus einem Vorwurf eine Mitteilung wird. Die Klasse unterscheidet Gefühle (verärgert, besorgt) von Scheingefühlen (übergangen, ausgenutzt), die einen Vorwurf enthalten."
+            },
+            {
+              "phase": "Umformulieren",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare formulieren fünf Vorwürfe aus dem Arbeitsalltag in die vier Schritte um."
+            },
+            {
+              "phase": "Gespräch",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Zu dritt spielen die Lernenden Konfliktgespräche: eine Person spricht den Konflikt an, eine antwortet, eine beobachtet anhand einer Checkliste. Die Rollen wechseln. Die Situationen sind ausgedacht, eigene Konflikte werden nur freiwillig eingebracht."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse bespricht, wann die gewaltfreie Kommunikation hilft und wo sie an Grenzen stößt (zum Beispiel bei Machtgefälle oder wiederholter Grenzüberschreitung). Die Lehrkraft nennt die Mediation als nächstes Verfahren, wenn zwei Seiten allein nicht weiterkommen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Umformulieren",
+            "text": "Enthält jede Beobachtung eine konkrete Situation ohne „immer“ oder „nie“?",
+            "dann": "Wenn nicht, fragen: Was genau hast du wann gesehen oder gehört?"
+          },
+          "ergebnis": "Umformulierte Vorwürfe und Beobachtungsbögen aus den Konfliktgesprächen.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb",
+            "text": "Wer möchte, wendet die vier Schritte in einem echten Gespräch im Betrieb an und berichtet in der nächsten Stunde, was sich verändert hat."
+          },
+          "material": {
+            "vorhanden": [
+              "Freie Fläche im Raum"
+            ],
+            "vorbereiten": [
+              "Übersicht zu den vier Schritten",
+              "Liste mit Gefühlen und Bedürfnissen",
+              "Situationskarten und Beobachtungsbogen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Gewaltfreie Kommunikation heißt, immer freundlich zu sein und nichts Unangenehmes zu sagen.",
+              "klaerung": "Gewaltfreie Kommunikation spricht Konflikte offen an, aber ohne Abwertung. Sie macht deutlich, was jemand braucht, und lädt den anderen ein, darauf einzugehen."
+            },
+            {
+              "vorstellung": "Gewalt ist nur körperliche Gewalt.",
+              "klaerung": "Auch Abwertung, Bloßstellen, Drohen oder Ausgrenzen verletzen. J. Galtung spricht außerdem von struktureller Gewalt, wenn Verhältnisse Menschen schaden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kollege kritisiert Sie vor einem Kunden laut für einen Fehler. Formulieren Sie mit den vier Schritten, wie Sie ihn danach darauf ansprechen.",
+            "erwartung": "Zum Beispiel: Beobachtung: „Vorhin hast du mich vor dem Kunden laut auf den Fehler beim Anschluss hingewiesen.“ Gefühl: „Ich war beschämt und auch verärgert.“ Bedürfnis: „Mir ist wichtig, dass wir vor Kunden als Team auftreten und ich aus Fehlern lernen kann.“ Bitte: „Kannst du mir so etwas künftig unter vier Augen sagen?“ Bewertet werden Beobachtung ohne Bewertung, ein echtes Gefühl, ein Bedürfnis und eine konkrete Bitte."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden lösen Konflikte gemeinsam mit anderen."
+            },
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren eigene Bedürfnisse und die anderer. Überprüfbar über Umformulierungen und Aufgabe."
+            }
+          ]
+        },
+        {
+          "titel": "Möglichkeiten des Engagements für den Frieden",
+          "beschreibung": "Die Klasse unterscheidet mit J. Galtung negativen Frieden (Abwesenheit von Krieg) und positiven Frieden (Abwesenheit auch struktureller Gewalt) und untersucht Formen des Engagements: kommunale Beteiligung, Nichtregierungsorganisationen, Friedensprojekte, Demonstration. Die Lernenden prüfen Möglichkeiten und Grenzen und entwerfen einen eigenen Beitrag für ihr Umfeld.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.1"
+          ],
+          "sdg": [
+            16
+          ],
+          "zu": [
+            "Persönliches Engagement für den Frieden"
+          ],
+          "leitfrage": "Was können die Lernenden in ihrem Umfeld zu einem Frieden beitragen, der mehr ist als die Abwesenheit von Krieg?",
+          "ziele": [
+            "Die Lernenden unterscheiden negativen und positiven Frieden nach J. Galtung.",
+            "Die Lernenden beschreiben Formen des Engagements für den Frieden und deren rechtlichen Rahmen.",
+            "Die Lernenden beurteilen Möglichkeiten und Grenzen des persönlichen Engagements und entwerfen einen eigenen Beitrag."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Unterschied zwischen negativem und positivem Frieden an einem Beispiel zeigen.",
+            "Ich kann zwei Formen des Engagements und ihren rechtlichen Rahmen beschreiben.",
+            "Ich kann einen Beitrag nennen, den ich in meinem Umfeld leisten könnte."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft fragt: Herrscht in unserer Stadt Frieden? Die Klasse sammelt Gründe für Ja und für Nein."
+            },
+            {
+              "phase": "Friedensbegriffe",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt Galtungs Unterscheidung vor: direkte, strukturelle und kulturelle Gewalt, negativer und positiver Frieden. Die Klasse ordnet die Gründe vom Einstieg zu."
+            },
+            {
+              "phase": "Formen des Engagements",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten je eine Form: kommunalpolitisches Engagement (Jugendparlament, Bürgerversammlung), Nichtregierungsorganisationen, das Projekt Weltethos nach H. Küng, Demonstrationsrecht nach Art. 8 GG, ziviler Ungehorsam als umstrittene Form. Leitfragen: Was wird getan, welche Wirkung ist möglich, welche Grenzen gibt es (rechtlich, zeitlich, persönlich)?"
+            },
+            {
+              "phase": "Bewertung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen vor. Die Klasse diskutiert, besonders beim zivilen Ungehorsam, unterschiedliche Bewertungen. Die Lehrkraft achtet darauf, dass die Positionen kontrovers stehen bleiben und keine Haltung vorgegeben wird."
+            },
+            {
+              "phase": "Eigener Beitrag",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person entwirft einen kleinen Beitrag zum positiven Frieden im eigenen Umfeld (zum Beispiel Konfliktlotse, Begegnung mit Geflüchteten, Mitarbeit in der Jugend- und Auszubildendenvertretung) mit erstem Schritt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Formen des Engagements",
+            "text": "Hat jede Gruppe eine rechtliche und eine persönliche Grenze ihrer Form benannt?",
+            "dann": "Wenn nicht, nach Art. 8 GG und dem zeitlichen Aufwand neben Ausbildung und Beruf fragen."
+          },
+          "ergebnis": "Übersicht über Formen des Engagements mit Möglichkeiten und Grenzen und ein persönlicher Beitrag mit erstem Schritt.",
+          "wirkung": {
+            "an": "Gemeinde oder Organisation am Schulort",
+            "text": "Wer möchte, nimmt Kontakt zu einer Stelle auf, die zum eigenen Beitrag passt, etwa dem Jugendparlament oder einer Initiative am Ort. Ob und wie, entscheiden die Lernenden selbst."
+          },
+          "material": {
+            "vorhanden": [
+              "Grundgesetz (Art. 8)",
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Kurztext zu J. Galtung",
+              "Informationen zu Engagementmöglichkeiten am Schulort (aktuell prüfen)",
+              "Kurzinformation zum Projekt Weltethos"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Frieden herrscht, wenn kein Krieg ist.",
+              "klaerung": "Das beschreibt den negativen Frieden. Galtung zeigt, dass auch Armut, Ausgrenzung oder ungleiche Chancen Menschen schaden. Positiver Frieden bedeutet, diese Formen von Gewalt abzubauen."
+            },
+            {
+              "vorstellung": "Als Einzelner kann man für den Frieden nichts tun.",
+              "klaerung": "Positiver Frieden beginnt im eigenen Umfeld: im Umgang miteinander, in der Beteiligung vor Ort und im Einsatz gegen Ausgrenzung. Zusammengeschlossen in Organisationen wirken Einzelne auch über ihr Umfeld hinaus."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie den Unterschied zwischen negativem und positivem Frieden nach Galtung an einem Beispiel aus Ihrer Umgebung und nennen Sie einen Beitrag, den Sie leisten könnten.",
+            "erwartung": "Zum Beispiel: In der Stadt gibt es keinen Krieg (negativer Frieden), aber Jugendliche aus einem Stadtteil finden schwerer einen Ausbildungsplatz (strukturelle Gewalt), daher ist der positive Frieden unvollständig. Beitrag: als Auszubildende oder Auszubildender bei einer Bewerbungswerkstatt im Stadtteil mitwirken. Bewertet werden zutreffende Unterscheidung, passendes Beispiel und realistischer Beitrag."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden lernen Wege kennen, an Entscheidungen in Gemeinde und Gesellschaft teilzuhaben."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen einen eigenen Beitrag und ermutigen andere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.2.2",
+      "titel": "Digitale Ethik",
+      "jgst": "12",
+      "bereich": "Angewandte Ethik",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Ethik (2021) S. 21",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Menschenwürde und Datenmissbrauch",
+          "text": "Die Schülerinnen und Schüler erörtern die Notwendigkeit ethischer Richtlinien „zur Verwirklichung von Menschenwürde und Gemeinwohl in einer digitalisierten Welt“. Inhalte sind unter anderem Datensammlung und Datennutzung, Datenmissbrauch durch Überwachung und Kontrolle, Datenkapitalismus sowie Leitlinien wie Ethics by Design und Ethics by Default.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 21, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            16
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Gerechte Gestaltung digitaler Anwendungen",
+          "text": "Die Schülerinnen und Schüler entwerfen „mögliche gerechte und verantwortungsvolle Handlungsoptionen“ zu Aspekten der digitalen Welt. Als Themenfelder nennt der Lehrplan unter anderem künstliche Intelligenz, Profiling, Dynamic Pricing, Filterblasen und Fake News.",
+          "zitat": false,
+          "fundstelle": "LP Ethik (2021) S. 21, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Daten im Arbeitsalltag und Menschenwürde",
+          "beschreibung": "Die Klasse untersucht, welche Daten im Arbeitsalltag anfallen: Zeiterfassung, Fahrzeugortung, Kassensysteme, Kameras, Arbeitshandys, Kundenkonten. Die Lernenden prüfen mit der Pflichtethik Kants, wann Datensammlung Menschen als bloßes Mittel behandelt, und entwickeln Grundsätze nach Ethics by Design und Ethics by Default.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            16
+          ],
+          "zu": [
+            "Menschenwürde und Datenmissbrauch"
+          ],
+          "leitfrage": "Welche Daten über sich und andere halten die Lernenden im Betrieb für vertretbar, und wie würden sie Systeme gestalten, die die Menschenwürde achten?",
+          "ziele": [
+            "Die Lernenden benennen Daten, die im Arbeitsalltag über Beschäftigte und Kundschaft entstehen.",
+            "Die Lernenden prüfen Datensammlung mit der Selbstzweckformel Kants.",
+            "Die Lernenden formulieren Grundsätze für die Gestaltung digitaler Systeme nach Ethics by Design und Ethics by Default."
+          ],
+          "erfolgskriterien": [
+            "Ich kann fünf Arten von Daten nennen, die in meinem Arbeitsalltag entstehen.",
+            "Ich kann erklären, wann Datensammlung einen Menschen nur als Mittel behandelt.",
+            "Ich kann einen Gestaltungsgrundsatz formulieren und an einem System erklären."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft fragt: Was weiß Ihr Betrieb heute über Sie, ohne dass Sie es ihm gesagt haben? Die Klasse sammelt Beispiele."
+            },
+            {
+              "phase": "Datenlandkarte",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare zeichnen eine Datenlandkarte eines Arbeitstags: Welche Systeme erfassen welche Daten, wer sieht sie, wofür werden sie genutzt? Betriebsinterne Angaben werden nur gemacht, wenn sie unbedenklich sind."
+            },
+            {
+              "phase": "Ethische Prüfung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Lehrkraft stellt die Selbstzweckformel vor: Handle so, dass du die Menschheit, sowohl in deiner Person als in der Person eines jeden anderen, jederzeit zugleich als Zweck, niemals bloß als Mittel brauchst. Die Gruppen prüfen drei Fälle: Zeiterfassung, dauerhafte Ortung eines Firmenwagens auch in der Freizeit, Auswertung der Arbeitsgeschwindigkeit durch Software. Sie unterscheiden Zwecke, die Beschäftigten nützen, von solchen, die sie bloß kontrollieren."
+            },
+            {
+              "phase": "Gestaltungsgrundsätze",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Lehrkraft erklärt Ethics by Design (ethische Anforderungen von Beginn an in die Entwicklung einbeziehen) und Ethics by Default (datensparsame Voreinstellungen). Die Gruppen formulieren für ein System drei Grundsätze, zum Beispiel: Ortung nur in der Arbeitszeit, sichtbare Anzeige, Löschfristen, Mitbestimmung des Betriebsrats."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht die Grundsätze und hält die wichtigsten fest. Hinweis: Rechtliche Fragen (Datenschutz, Mitbestimmung) klärt die Lehrkraft nur im Überblick, im Zweifel gilt der aktuelle Rechtsstand."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Ethische Prüfung",
+            "text": "Hat jede Gruppe bei mindestens einem Fall einen Zweck gefunden, der den Beschäftigten selbst nützt?",
+            "dann": "Wenn nicht, nach Sicherheit, korrekter Abrechnung von Überstunden oder Nachweis bei Streitfällen fragen."
+          },
+          "ergebnis": "Datenlandkarte eines Arbeitstags, ethische Prüfung von drei Fällen und Gestaltungsgrundsätze.",
+          "material": {
+            "vorhanden": [
+              "Plakate",
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Vorlage Datenlandkarte",
+              "Kurztext zur Selbstzweckformel",
+              "Fallkarten zu Zeiterfassung, Ortung und Leistungsauswertung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer nichts zu verbergen hat, hat nichts zu befürchten.",
+              "klaerung": "Daten können missverstanden, verknüpft und für Zwecke genutzt werden, die bei der Erhebung nicht absehbar waren. Privatsphäre schützt auch Menschen, die nichts falsch gemacht haben."
+            },
+            {
+              "vorstellung": "Datenerfassung im Betrieb ist immer Überwachung.",
+              "klaerung": "Manche Datenerfassung dient den Beschäftigten, etwa die Zeiterfassung für die korrekte Bezahlung von Überstunden. Entscheidend sind Zweck, Umfang, Transparenz und Mitbestimmung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ihr Betrieb möchte eine Software einführen, die die Arbeitsgeschwindigkeit jeder Person minutengenau misst. Beurteilen Sie das Vorhaben mit der Selbstzweckformel und schlagen Sie zwei Gestaltungsgrundsätze vor.",
+            "erwartung": "Werden die Daten nur genutzt, um Druck auf Einzelne auszuüben, behandelt die Software Beschäftigte bloß als Mittel zur Produktivitätssteigerung. Vertretbar wird sie eher, wenn sie Abläufe verbessert und nicht Einzelne bewertet. Grundsätze zum Beispiel: Auswertung nur zusammengefasst für das Team, keine Einzelbewertung; Einführung nur mit Beteiligung des Betriebsrats und klarer Löschfrist. Bewertet werden zutreffende Anwendung der Formel und zwei passende Grundsätze."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Risiken der Datensammlung und wägen sie ab. Überprüfbar über die Fallprüfung und die Aufgabe."
+            },
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden lernen Mitbestimmung bei der Einführung digitaler Systeme kennen."
+            }
+          ]
+        },
+        {
+          "titel": "Dynamic Pricing und Profiling gerecht gestalten",
+          "beschreibung": "Die Klasse untersucht, wie Online-Shops, Mobilitätsanbieter oder Plattformen Preise und Angebote an Personen anpassen. Die Lernenden prüfen mit der Nutzenethik und mit Gerechtigkeitsmaßstäben, wer davon profitiert und wer benachteiligt wird, und entwerfen Regeln für eine gerechte Gestaltung, auch aus Sicht des eigenen Ausbildungsbetriebs.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.1"
+          ],
+          "sdg": [
+            10
+          ],
+          "zu": [
+            "Gerechte Gestaltung digitaler Anwendungen"
+          ],
+          "leitfrage": "Wann halten die Lernenden es für gerecht, dass verschiedene Menschen für dasselbe Angebot unterschiedlich viel bezahlen?",
+          "ziele": [
+            "Die Lernenden erklären Dynamic Pricing und Profiling an Beispielen.",
+            "Die Lernenden prüfen die Verfahren mit Nutzenethik und Gerechtigkeitsmaßstäben.",
+            "Die Lernenden entwerfen gerechte und verantwortungsvolle Regeln für den Einsatz."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, wie Dynamic Pricing funktioniert.",
+            "Ich kann zeigen, wer von einem Verfahren profitiert und wer benachteiligt wird.",
+            "Ich kann eine Regel vorschlagen, die das Verfahren gerechter macht."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt zwei Preise für dieselbe Fahrt oder dasselbe Produkt zu unterschiedlichen Zeiten (Beispielwerte). Frage: Ist das in Ordnung?"
+            },
+            {
+              "phase": "Verfahren",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft erklärt Dynamic Pricing (Preise nach Nachfrage, Zeit, Lagerbestand) und Profiling (Angebote und Preise nach Merkmalen einer Person, etwa Gerät, Wohnort, Kaufverhalten). Die Klasse sammelt Beispiele aus dem eigenen Alltag."
+            },
+            {
+              "phase": "Prüfung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen je einen Fall: höhere Preise bei Unwetter für Fahrdienste; Rabatte nur für Menschen mit bestimmter App; höhere Preise für Nutzerinnen und Nutzer teurer Geräte; Lebensmittel, die kurz vor Ladenschluss günstiger werden. Sie fragen mit der Nutzenethik: Wer gewinnt, wer verliert? Und mit Gerechtigkeitsmaßstäben: Werden Menschen mit wenig Geld, ohne Smartphone oder mit wenig Wissen benachteiligt?"
+            },
+            {
+              "phase": "Regeln",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen formulieren Regeln für einen gerechten Einsatz (zum Beispiel Transparenz über den Grund des Preises, keine Preisunterschiede nach geschützten Merkmalen, Obergrenzen in Notlagen). Sie prüfen, ob ihr Ausbildungsbetrieb ähnliche Verfahren nutzt oder nutzen könnte."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse stimmt über die Regeln ab. Unterschiedliche Bewertungen, etwa zu Rabatten gegen Lebensmittelverschwendung, bleiben nebeneinander stehen. Die Lehrkraft weist darauf hin, dass sich die Rechtslage weiterentwickelt (aktuell prüfen)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Prüfung",
+            "text": "Hat jede Gruppe eine Personengruppe benannt, die benachteiligt sein kann?",
+            "dann": "Wenn nicht, fragen: Wer kann das günstige Angebot nicht nutzen, und warum?"
+          },
+          "ergebnis": "Prüfung von vier Fällen und Regeln für einen gerechten Einsatz von Dynamic Pricing und Profiling.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang (optional)",
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Fallkarten mit Beispielwerten",
+              "Kurztext zu Dynamic Pricing und Profiling"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Unterschiedliche Preise sind immer unfair.",
+              "klaerung": "Preisunterschiede können sinnvoll sein, etwa günstigere Lebensmittel kurz vor Ladenschluss gegen Verschwendung oder günstigere Zeiten zur Entlastung von Spitzen. Unfair wird es, wenn Menschen ohne nachvollziehbaren Grund oder wegen ihrer Lage benachteiligt werden."
+            },
+            {
+              "vorstellung": "Algorithmen sind neutral, weil sie nur rechnen.",
+              "klaerung": "Algorithmen folgen Zielen und Daten, die Menschen festgelegt haben. Benachteiligungen in den Daten oder einseitige Ziele können sich so verstärken."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Lieferdienst verlangt bei Regen höhere Preise. Beurteilen Sie das Vorgehen mit der Nutzenethik und schlagen Sie eine Regel vor, die es gerechter macht.",
+            "erwartung": "Nutzenethik: Höhere Preise können mehr Fahrerinnen und Fahrer auf die Straße bringen und so vielen nützen; zugleich belasten sie Menschen, die auf die Lieferung angewiesen sind, etwa wegen Krankheit. Zu fragen ist auch, ob der Aufschlag bei den Fahrerinnen und Fahrern ankommt. Regel zum Beispiel: Aufschlag nur mit Hinweis und Obergrenze, Anteil des Aufschlags an die Fahrenden. Bewertet werden Abwägung von Nutzen und Schaden und eine passende Regel."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nutzen Vorstellungen von Gerechtigkeit für die Gestaltung digitaler Angebote."
+            },
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Folgen datengestützter Preisbildung. Überprüfbar über Fallprüfung und Aufgabe."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

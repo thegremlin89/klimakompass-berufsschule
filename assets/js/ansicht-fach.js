@@ -83,7 +83,7 @@ export async function fachAnsicht(main, r) {
         <ul class="punkte">${f.planhinweise.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
       </details>` : ''}
       ${ueb.length ? `<details class="kasten" id="uebergreifend">
-        <summary><span class="sum-t">Modulübergreifende Bezüge</span><span class="sum-s">${ueb.length} ${ueb.length === 1 ? 'Bezug' : 'Bezüge'} aus Einführung und Wertetableau des Lehrplans, gültig für den gesamten Unterricht ${badge(staerkste(ueb))}</span></summary>
+        <summary><span class="sum-t">Modulübergreifende Bezüge</span><span class="sum-s">${ueb.length} ${ueb.length === 1 ? 'Bezug' : 'Bezüge'} aus den einleitenden Kapiteln des Lehrplans, gültig für den gesamten Unterricht ${badge(staerkste(ueb))}</span></summary>
         <ul class="bezuege">${ueb.map((x) => bezugHtml(x)).join('')}</ul>
       </details>` : ''}
     </div>
