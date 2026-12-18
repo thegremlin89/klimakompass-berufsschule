@@ -1,0 +1,495 @@
+#!/usr/bin/env python3
+"""Erzeugt data/berufe/tischler.json (Tischler/-in, in Bayern Schreiner/-in).
+
+Quelle: quellen/tischler_lpr-bayern-2015.txt (Lehrplanrichtlinien Fachklassen Tischler/Tischlerin,
+Jgst. 11 und 12, Juni 2015, gültig ab 2015/16). Seitenangaben sind die gedruckten Seitenzahlen.
+Die Jgst. 10 ist das Berufsgrundschuljahr Holztechnik. Sie kommt als gemeinsame Grundstufe aus
+data/berufsfelder/holztechnik-jgst10.json (erzeugt von tools/neu/bgj-holztechnik.py), Eintrag
+"grundstufe" in data/berufe.json.
+Die LPR ordnet die Leistungen der Lernfelder vier Fächern zu (S. 11), ein Lernfeld gehört nicht zu
+genau einem Fach. Fach "ht" steht deshalb für alle vier Fächer, wie in LF 5 und 6 des BGJ.
+Aufruf im Hauptordner: python3 tools/neu/tischler.py
+"""
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+from hilfen import bz, ph, gk, fv, idee  # noqa: E402
+
+S = lambda seite, wo: f'LPR S. {seite}, {wo}'
+
+# ---------------------------------------------------------------- Ideen Jgst. 11
+
+OBERFLAECHE = idee(
+    'Oberflächenmittel nach Sicherheitsdatenblatt auswählen, lagern und entsorgen',
+    'Die Lernenden vergleichen zwei Oberflächenmittel für ein Einzelmöbel (zum Beispiel lösemittelhaltigen Lack und wasserverdünnbaren Lack oder Öl) anhand der Sicherheitsdatenblätter und technischen Merkblätter. Sie legen Schutzmaßnahmen für das Spritzen und Schleifen fest, prüfen die Lagerung in der Werkstatt und klären die Entsorgung von Resten, Gebinden und ölgetränkten Lappen.',
+    '2 UE', [5], [3, 6, 12], ['Schutz vor Stäuben und lösemittelhaltigen Stoffen', 'Lagerung und Entsorgung von Klebe-, Oberflächen- und Reinigungsmitteln'],
+    'Welches Oberflächenmittel wählen die Lernenden für das Einzelmöbel, und wie schützen sie dabei sich, andere und die Umwelt?',
+    ['Die Lernenden entnehmen Sicherheitsdatenblättern Gefahren, Schutzmaßnahmen und Entsorgungshinweise.',
+     'Die Lernenden vergleichen zwei Oberflächenmittel nach Gesundheitsschutz, Umweltwirkung, Verarbeitung und Gebrauchseigenschaften.',
+     'Die Lernenden legen Lagerung und Entsorgung für Reste und Gebinde fest.'],
+    ['Ich finde im Sicherheitsdatenblatt die Abschnitte zu Gefahren, Schutzausrüstung und Entsorgung.',
+     'Ich begründe die Wahl eines Oberflächenmittels mit mindestens drei Kriterien.',
+     'Ich weiß, wie ölgetränkte Lappen und Lackreste in unserer Werkstatt entsorgt werden.'],
+    [ph('Einstieg', 10, 'Klasse', 'Die Lehrkraft zeigt Gebinde aus dem Lackraum mit den Gefahrenpiktogrammen. Die Lernenden deuten die Piktogramme und vermuten, welche Gefahr beim Spritzen, Schleifen und Lagern besteht.'),
+     ph('Sicherheitsdatenblätter', 25, 'Partner', 'Die Paare werten für zwei Produkte die Abschnitte 2 (Gefahren), 7 (Handhabung und Lagerung), 8 (Schutzausrüstung) und 13 (Entsorgung) aus und tragen die Ergebnisse in eine Vergleichstabelle ein.'),
+     ph('Bewertung', 20, 'Gruppen', 'Die Gruppen bewerten die Produkte für den Auftrag (Beanspruchung der Oberfläche, Trocknungszeit, Geruch beim Kunden, Lösemittelgehalt, Explosions- und Brandgefahr, Preis als Beispielwert) und entscheiden sich begründet.'),
+     ph('Werkstattcheck', 25, 'Gruppen', 'Erkundung des Lackraums und der Absaugung mit Checkliste: Lüftung und Absaugung, Lagerschrank, Kennzeichnung der Gebinde, Sammelbehälter für Reste und Lappen, Zündquellen. Die Gruppen notieren Mängel und Vorschläge.'),
+     ph('Sicherung', 10, 'Klasse', 'Die Klasse fasst eine kurze Regel für Lagerung und Entsorgung im Fachraum zusammen und vergleicht sie mit der Betriebsanweisung.')],
+    ('Sicherheitsdatenblätter', 'Haben alle Paare die Entsorgungshinweise (Abschnitt 13) gefunden?', 'Wenn nicht, gemeinsam an einem Datenblatt zeigen, wo sie stehen.'),
+    'Vergleichstabelle zweier Oberflächenmittel, begründete Produktwahl und eine Mängelliste aus dem Werkstattcheck.',
+    ('Fachlehrkraft oder Ausbildungsbetrieb', 'Die Klasse gibt ihre Mängelliste und Vorschläge zur Lagerung an die Fachlehrkraft weiter. Wer möchte, vergleicht die Regeln mit dem eigenen Betrieb.'),
+    (['Lackraum mit Absaugung', 'Gebinde und Sicherheitsdatenblätter aus dem Fachraum'], ['Vergleichstabelle', 'Checkliste Werkstattcheck', 'Betriebsanweisung Lackraum']),
+    [fv('Wasserverdünnbare Lacke sind ungefährlich.', 'Sie enthalten weniger Lösemittel, können aber andere gefährliche Inhaltsstoffe enthalten. Beim Spritzen entstehen Aerosole, und beim Schleifen entsteht Staub. Schutzmaßnahmen bleiben nötig.'),
+     fv('Ölgetränkte Lappen kann man in den Restmüll werfen.', 'Lappen mit trocknenden Ölen können sich beim Aushärten selbst erhitzen und entzünden. Sie gehören ausgebreitet getrocknet oder in einen dicht schließenden Metallbehälter.')],
+    ('Begründen Sie für einen Esstisch, welches von zwei Oberflächenmitteln Sie wählen, und nennen Sie die Schutzmaßnahmen bei der Verarbeitung sowie den Entsorgungsweg der Reste.',
+     'Gute Antworten vergleichen die Produkte mit Angaben aus dem Sicherheitsdatenblatt, berücksichtigen Beanspruchung und Gesundheit des Kunden, nennen Absaugung, Atemschutz, Schutzhandschuhe und Zündquellen meiden und beschreiben die getrennte Sammlung von Resten und Gebinden.'),
+    [gk(4, 'ueberpruefbar', 'Die Lernenden schätzen Gefahren von Oberflächenmitteln ein.'),
+     gk(8, 'gefoerdert', 'Die Lernenden wägen Gebrauchseigenschaften gegen Gesundheits- und Umweltschutz ab.')])
+
+FURNIER = idee(
+    'Holzeinsatz von Furnier und Massivholz vergleichen',
+    'Die Lernenden berechnen für eine Möbelfront aus Edelholz den Holzbedarf als Massivholz und als furnierte Platte. Sie vergleichen Rohstoffeinsatz, Formstabilität, Reparierbarkeit und Preis und beraten die Kundin oder den Kunden in einem kurzen Rollenspiel.',
+    '2 UE', [1], [12, 15], ['Beschichtungsmaterialien und Materialbedarf'],
+    'Welche Lösung empfehlen die Lernenden für eine Möbelfront aus Edelholz, wenn sie Rohstoffeinsatz, Qualität und Kundenwunsch abwägen?',
+    ['Die Lernenden berechnen den Holzbedarf für Massivholz und Furnier.',
+     'Die Lernenden vergleichen beide Lösungen nach mehreren Kriterien.',
+     'Die Lernenden beraten sachlich und kundengerecht.'],
+    ['Ich berechne das Holzvolumen beider Lösungen nachvollziehbar.',
+     'Ich nenne je zwei Vor- und Nachteile von Massivholz und Furnier.',
+     'Ich begründe meine Empfehlung im Kundengespräch.'],
+    [ph('Einstieg', 10, 'Klasse', 'Die Lehrkraft zeigt ein Furnierblatt und ein Massivholzbrett derselben Holzart. Frage: Wie viele Fronten lassen sich aus einem Stamm gewinnen?'),
+     ph('Berechnung', 30, 'Partner', 'Die Paare berechnen für eine Front von 600 mm mal 400 mm das Holzvolumen bei 19 mm Massivholz (mit Verschnitt) und bei 0,6 mm Furnier beidseitig auf einer Trägerplatte. Sie berechnen den Faktor und schätzen die Kosten mit Beispielpreisen.'),
+     ph('Vergleich', 20, 'Gruppen', 'Gruppen vergleichen nach Rohstoffeinsatz, Formstabilität, Reparierbarkeit (Abschleifen, Ausbessern), Trägermaterial und Klebstoff, Optik und Preis und halten Ergebnisse in einer Tabelle fest.'),
+     ph('Kundengespräch', 20, 'Partner', 'Rollenspiel: Eine Kundin wünscht eine Kommode ganz aus Nussbaum. Die Lernenden stellen beide Lösungen vor und gehen auf Rückfragen ein (aktives Zuhören).'),
+     ph('Abschluss', 10, 'Klasse', 'Auswertung der Gespräche. Die Klasse hält fest, wann Massivholz und wann Furnier die geeignetere Lösung ist.')],
+    ('Berechnung', 'Rechnen alle Paare mit einheitlichen Einheiten (dm³ oder cm³)?', 'Wenn nicht, die Umrechnung an der Tafel wiederholen.'),
+    'Berechnung des Holzbedarfs, Vergleichstabelle und Erfahrungen aus dem Kundengespräch.',
+    None,
+    (['Furnierblätter und Massivholzmuster', 'Taschenrechner'], ['Aufgabenblatt mit Maßen und Beispielpreisen', 'Vergleichstabelle', 'Rollenkarten Kundengespräch']),
+    [fv('Furnier ist eine billige Imitation.', 'Furnier ist echtes Holz. Es nutzt wertvolles Holz sehr sparsam und ist auf einer Trägerplatte oft formstabiler als Massivholz.')],
+    ('Berechnen Sie, wie viel Edelholz Sie für eine Front von 600 mm mal 400 mm als 19 mm Massivholz und als beidseitiges Furnier von 0,6 mm benötigen, und begründen Sie eine Empfehlung.',
+     'Massivholz etwa 4,56 dm³ ohne Verschnitt, Furnier etwa 0,29 dm³, also rund ein Sechzehntel. Die Empfehlung wägt Rohstoffeinsatz, Formstabilität, Reparierbarkeit und Kundenwunsch ab.'),
+    [gk(8, 'ueberpruefbar', 'Die Lernenden wägen Rohstoffeinsatz und Kundenwunsch ab.'),
+     gk(1, 'gefoerdert', 'Die Lernenden verbinden Werkstoffkunde und Rohstofffragen.')])
+
+ZERLEGBAR = idee(
+    'Zerlegbares Systemmöbel für Umzug, Umbau und Wiederverwendung',
+    'Die Lernenden entwickeln für ein Regal- oder Schranksystem eine Konstruktion, die sich mehrfach auf- und abbauen, erweitern und am Ende sortenrein zerlegen lässt. Sie vergleichen Verbindungsbeschläge und Verleimung und prüfen den Zuschnitt auf Verschnitt.',
+    '2 UE', [6], [12], ['Anforderungen an Systemmöbel und Verschnittoptimierung'],
+    'Wie konstruieren die Lernenden ein Systemmöbel, das mehrere Umzüge übersteht und später wiederverwendet oder sortenrein getrennt werden kann?',
+    ['Die Lernenden vergleichen Verbindungen nach Zerlegbarkeit und Stabilität.',
+     'Die Lernenden planen ein erweiterbares Raster.',
+     'Die Lernenden bewerten den Zuschnitt nach Verschnitt.'],
+    ['Ich kann zwei lösbare und eine unlösbare Verbindung nennen und vergleichen.',
+     'Mein Entwurf lässt sich ohne Beschädigung zerlegen und erweitern.',
+     'Ich gebe den Verschnitt meines Zuschnitts in Prozent an.'],
+    [ph('Einstieg', 10, 'Klasse', 'Bilder von Möbeln am Straßenrand nach einem Umzug. Die Lernenden sammeln Gründe, warum Möbel einen Umzug nicht überstehen.'),
+     ph('Verbindungen vergleichen', 25, 'Gruppen', 'Gruppen prüfen Muster von Verbindungsbeschlägen (Exzenter, Schraubverbinder, Dübel mit Leim, Steckverbindungen) nach Haltbarkeit bei mehrfacher Montage, Montageaufwand und Kosten.'),
+     ph('Entwurf', 30, 'Partner', 'Die Paare skizzieren ein Regalsystem im 32-mm-Raster mit Erweiterungsmöglichkeit, wählen Verbindungen und Werkstoffe und kennzeichnen, welche Teile am Ende getrennt werden können.'),
+     ph('Zuschnitt', 15, 'Partner', 'Die Paare legen die Teile auf ein Plattenformat (zum Beispiel 2800 mm mal 2070 mm) und berechnen den Verschnitt in Prozent.'),
+     ph('Abschluss', 10, 'Klasse', 'Zwei Entwürfe werden vorgestellt. Die Klasse diskutiert, wie sich Zerlegbarkeit und Montageanleitung auf die Nutzungsdauer auswirken.')],
+    ('Entwurf', 'Ist bei jedem Entwurf erkennbar, welche Verbindungen lösbar sind?', 'Wenn nicht, die Verbindungen farbig in der Skizze markieren lassen.'),
+    'Vergleich von Verbindungsbeschlägen, Entwurfsskizzen mit Raster und Zuschnittplan mit Verschnitt.',
+    None,
+    (['Muster von Verbindungsbeschlägen', 'Plattenreste'], ['Raster- und Zuschnittvorlage', 'Bewertungsbogen Verbindungen']),
+    [fv('Leimverbindungen sind immer besser als Beschläge.', 'Leimverbindungen sind sehr fest, lassen sich aber nicht lösen. Für Möbel, die umziehen oder erweitert werden sollen, sind lösbare Verbindungen oft die bessere Wahl.')],
+    ('Begründen Sie die Wahl der Verbindungen für ein Regal, das ein Kunde bei Umzügen mitnehmen und später erweitern möchte.',
+     'Gute Antworten wählen lösbare, mehrfach montierbare Verbindungen, begründen mit Stabilität und Montageaufwand, nennen ein durchgehendes Raster für Erweiterungen und erwähnen eine verständliche Aufbauanleitung.'),
+    [gk(2, 'gefoerdert', 'Die Lernenden denken die Nutzung über mehrere Jahre voraus.'),
+     gk(10, 'gefoerdert', 'Die Lernenden entwickeln eine eigene Konstruktion.')])
+
+HEBEN = idee(
+    'Teile mit Hebe- und Transportgeräten ergonomisch bewegen',
+    'Die Lernenden analysieren den Weg großer Platten und Möbelteile durch Fertigung und Montage, schätzen Lasten ab und planen den Einsatz von Hebe- und Transportgeräten (Plattenwagen, Vakuumheber, Sackkarre, Treppensteiger). Sie üben gesundheitsgerechtes Heben und Tragen und sichern Teile für den Transport.',
+    '2 UE', [1], [3, 8], ['Ergonomische Fertigung mit Hebe- und Transportgeräten'],
+    'Wie bewegen die Lernenden schwere Platten und Möbelteile, damit sie ihren Beruf lange gesund ausüben können?',
+    ['Die Lernenden schätzen die Masse von Platten und Teilen ab.',
+     'Die Lernenden wählen passende Hebe- und Transportgeräte aus.',
+     'Die Lernenden heben und tragen Lasten gesundheitsgerecht.'],
+    ['Ich berechne die Masse einer Spanplatte aus Maßen und Rohdichte.',
+     'Ich nenne für drei Situationen ein passendes Hilfsmittel.',
+     'Ich hebe eine Last mit geradem Rücken aus den Beinen.'],
+    [ph('Einstieg', 10, 'Klasse', 'Frage: Wer hatte schon Rückenschmerzen nach einem Arbeitstag? Die Lehrkraft nennt Rückenleiden als häufigen Grund für Arbeitsunfähigkeit im Handwerk (Beispielaussage, Quelle prüfen).'),
+     ph('Lasten berechnen', 20, 'Partner', 'Die Paare berechnen die Masse einer Spanplatte 2800 mm mal 2070 mm mal 19 mm (Rohdichte etwa 650 kg/m³ als Beispielwert) und eines Schrankkorpus.'),
+     ph('Transportweg', 25, 'Gruppen', 'Gruppen zeichnen den Weg von Plattenlager über Formatkreissäge bis zur Montage beim Kunden (Treppenhaus) und ordnen jedem Abschnitt ein Hilfsmittel und eine Personenzahl zu.'),
+     ph('Praxis', 25, 'Gruppen', 'In der Werkstatt üben die Gruppen gesundheitsgerechtes Heben und Tragen und den Umgang mit den vorhandenen Hilfsmitteln. Sie sichern ein Möbelteil mit Kantenschutz und Spanngurt.'),
+     ph('Abschluss', 10, 'Klasse', 'Die Klasse sammelt, welche Hilfsmittel in den Ausbildungsbetrieben vorhanden sind und wo welche fehlen.')],
+    ('Lasten berechnen', 'Ist das Ergebnis für die Platte plausibel (rund 70 kg)?', 'Wenn nicht, Rechenweg mit Volumen in m³ gemeinsam prüfen.'),
+    'Berechnete Lasten, Transportplan mit Hilfsmitteln und geübte Hebetechnik.',
+    ('Ausbildungsbetrieb', 'Wer möchte, spricht im Betrieb an, welches Hilfsmittel die Arbeit erleichtern würde.'),
+    (['Plattenwagen, Sackkarre, Spanngurte, Kantenschutz', 'Taschenrechner'], ['Aufgabenblatt Lasten', 'Grundriss Werkstatt und Treppenhaus']),
+    [fv('Wer kräftig ist, braucht keine Hilfsmittel.', 'Auch kräftige Personen schädigen ihre Bandscheiben, wenn sie häufig schwere oder sperrige Lasten heben. Hilfsmittel und zweite Personen schützen auf Dauer.')],
+    ('Berechnen Sie die Masse einer Spanplatte 2800 mm mal 2070 mm mal 19 mm bei 650 kg/m³ und beschreiben Sie, wie Sie sie sicher zur Formatkreissäge bringen.',
+     'Volumen etwa 0,110 m³, Masse etwa 72 kg. Die Platte wird mit Plattenwagen oder Vakuumheber, mindestens aber zu zweit transportiert und am Maschinentisch aufgelegt, nicht getragen.'),
+    [gk(4, 'ueberpruefbar', 'Die Lernenden erkennen gesundheitliche Risiken und wählen Gegenmaßnahmen.'),
+     gk(5, 'gefoerdert', 'Die Gruppen planen den Transport gemeinsam.')])
+
+TAUWASSER = idee(
+    'Einbauschrank an einer Außenwand ohne Tauwasser planen',
+    'Die Lernenden untersuchen, warum hinter Einbaumöbeln an kalten Außenwänden Schimmel entstehen kann. Sie bestimmen den Taupunkt mit einer Tabelle und planen Hinterlüftung, Abstand und Anschlussdetails, damit die Wand trocken bleibt und das Raumklima gesund ist.',
+    '2 UE', [], [3, 11], ['Bauphysik beim Einbaumöbel'],
+    'Wie planen die Lernenden einen Einbauschrank an einer Außenwand, damit dahinter kein Schimmel entsteht?',
+    ['Die Lernenden erklären den Zusammenhang von Temperatur, Luftfeuchte und Tauwasser.',
+     'Die Lernenden bestimmen den Taupunkt mit einer Tabelle.',
+     'Die Lernenden planen konstruktive Maßnahmen gegen Tauwasser.'],
+    ['Ich erkläre, warum sich Wasser an einer kalten Fläche niederschlägt.',
+     'Ich lese den Taupunkt für 20 °C und 60 Prozent relative Luftfeuchte aus der Tabelle ab.',
+     'Ich zeichne ein Anschlussdetail mit Hinterlüftung.'],
+    [ph('Einstieg', 10, 'Klasse', 'Bild eines abgebauten Schranks mit Schimmel an der Wand. Die Lernenden vermuten Ursachen.'),
+     ph('Versuch', 20, 'Klasse', 'Eine gekühlte Flasche wird im Klassenzimmer beobachtet. Die Lehrkraft misst Raumtemperatur und Luftfeuchte und erklärt den Taupunkt.'),
+     ph('Taupunkt bestimmen', 20, 'Partner', 'Die Paare bestimmen mit einer Taupunkttabelle für verschiedene Raumklimata den Taupunkt und vergleichen mit Beispielwerten der Wandoberflächentemperatur hinter einem Schrank.'),
+     ph('Konstruktion', 30, 'Gruppen', 'Gruppen planen für einen Schrank an der Außenwand Hinterlüftung (Abstand, Lüftungsschlitze an Sockel und Blende), Rückwand und Befestigung und zeichnen ein Anschlussdetail. Sie formulieren einen Hinweis für den Kunden zum Lüften.'),
+     ph('Abschluss', 10, 'Klasse', 'Vorstellung der Details. Die Klasse prüft, ob die Luft hinter dem Schrank zirkulieren kann.')],
+    ('Taupunkt bestimmen', 'Können alle Paare erklären, ob bei ihrem Beispiel Tauwasser entsteht?', 'Wenn nicht, Taupunkt und Oberflächentemperatur gemeinsam auf einer Temperaturskala eintragen.'),
+    'Taupunktbestimmung, gezeichnete Anschlussdetails mit Hinterlüftung und Kundenhinweis zum Lüften.',
+    None,
+    (['Thermometer und Hygrometer', 'gekühlte Flasche'], ['Taupunkttabelle', 'Aufgabenblatt mit Beispielwerten', 'Vorlage Anschlussdetail']),
+    [fv('Schimmel hinter Möbeln kommt nur von falschem Lüften.', 'Lüften ist wichtig. Ein dicht an eine kalte Außenwand gestellter Schrank verhindert aber, dass die Wand erwärmt wird. Die Konstruktion muss Luftaustausch ermöglichen.')],
+    ('Erklären Sie, warum hinter einem Einbauschrank an einer Außenwand Tauwasser entstehen kann, und nennen Sie zwei konstruktive Gegenmaßnahmen.',
+     'Die Wand hinter dem Schrank bleibt kalt, weil warme Raumluft sie nicht erreicht. Liegt ihre Oberflächentemperatur unter dem Taupunkt, fällt Tauwasser aus. Maßnahmen: Abstand zur Wand, Lüftungsöffnungen an Sockel und Blende, eventuell Dämmung der Rückwand.'),
+    [gk(3, 'gefoerdert', 'Die Lernenden verbinden Bauphysik, Gesundheit und Konstruktion.'),
+     gk(2, 'gefoerdert', 'Die Lernenden sehen Schäden voraus und vermeiden sie.')])
+
+MATERIAL10 = idee(
+    'Wand- oder Deckenverkleidung nach Schallschutz, Brandverhalten und Rückbau auswählen',
+    'Die Lernenden wählen für eine Akustikdecke oder Wandverkleidung in einem Besprechungsraum Materialien und Unterkonstruktion aus. Sie vergleichen Varianten nach Schallabsorption, Brandverhalten, Rohstoff, Befestigung und späterer Trennbarkeit und planen die Trennung der Reststoffe bei der Montage.',
+    '2 UE', [4], [3, 12], ['Bauphysikalische Anforderungen und Materialien', 'Reststoffe dem Wertstoffkreislauf zuführen'],
+    'Welche Verkleidung schlagen die Lernenden vor, damit der Raum ruhig und sicher wird und die Materialien später getrennt werden können?',
+    ['Die Lernenden entnehmen Produktdaten Schallabsorption und Brandverhalten.',
+     'Die Lernenden vergleichen Varianten auch nach Rohstoff und Trennbarkeit.',
+     'Die Lernenden planen die Reststofftrennung auf der Baustelle.'],
+    ['Ich lese Schallabsorptionsgrad und Baustoffklasse aus einem Datenblatt ab.',
+     'Ich vergleiche zwei Varianten mit einer Bewertungsmatrix.',
+     'Ich lege für jeden Reststoff einen Sammelbehälter fest.'],
+    [ph('Einstieg', 10, 'Klasse', 'Die Lehrkraft spielt eine Tonaufnahme aus einem halligen Raum vor. Frage: Wie wirkt der Raum, und wie kann man ihn verbessern?'),
+     ph('Datenblätter', 25, 'Partner', 'Die Paare werten Datenblätter von zwei bis drei Produkten aus (zum Beispiel Holzwolle-Akustikplatte, gelochte Holzwerkstoffplatte mit Vlies, Mineralfaserplatte) und notieren Absorption, Brandverhalten, Rohstoff und Befestigung.'),
+     ph('Bewertung', 25, 'Gruppen', 'Die Gruppen bewerten die Varianten in einer Matrix (Akustik, Brandschutz, Optik, Kosten als Beispielwert, Rohstoff, lösbare Befestigung) und entscheiden sich.'),
+     ph('Reststoffe', 20, 'Gruppen', 'Die Gruppen listen die Reststoffe der Montage auf (Verschnitt, Verpackung, Profile, Dämmstoff) und legen Sammelbehälter und Entsorgungswege fest.'),
+     ph('Abschluss', 10, 'Klasse', 'Kurze Präsentation der Entscheidungen. Die Klasse vergleicht, welche Variante sich am besten zurückbauen lässt.')],
+    ('Datenblätter', 'Haben alle Paare die Brandschutzklasse gefunden?', 'Wenn nicht, an einem Datenblatt die Angabe nach DIN EN 13501 zeigen.'),
+    'Ausgewertete Datenblätter, Bewertungsmatrix mit Entscheidung und Reststoffplan.',
+    None,
+    (['Materialmuster'], ['Datenblätter (Beispiele)', 'Bewertungsmatrix', 'Vorlage Reststoffplan']),
+    [fv('Rückbau ist nicht Sache des Tischlers, der Raum bleibt ja.', 'Verkleidungen werden bei Umbau und Sanierung oft nach einigen Jahren entfernt. Wer lösbare Befestigungen und sortenreine Materialien plant, erleichtert Wiederverwendung und Entsorgung.')],
+    ('Vergleichen Sie zwei Deckenverkleidungen für einen Besprechungsraum und begründen Sie Ihre Wahl mit Schallschutz, Brandverhalten und Rückbau.',
+     'Gute Antworten nennen Werte aus den Datenblättern, beachten die Anforderungen an das Brandverhalten, berücksichtigen Rohstoff und lösbare Befestigung und begründen die Wahl nachvollziehbar.'),
+    [gk(8, 'ueberpruefbar', 'Die Lernenden wägen technische, ökologische und wirtschaftliche Kriterien ab.'),
+     gk(2, 'thematisiert', 'Die Lernenden denken an den späteren Rückbau.')])
+
+LEITER = idee(
+    'Arbeiten auf Leitern und Gerüsten sicher planen',
+    'Die Lernenden planen die Montage einer Deckenverkleidung in drei Metern Höhe. Sie wählen zwischen Leiter, Podestleiter und fahrbarem Gerüst, prüfen Leitern auf Mängel und legen fest, wie der Arbeitsbereich gesichert wird.',
+    '1 UE', [], [3, 8], ['Baustellensicherung, Arbeitssicherheit und Gesundheitsschutz bei der Montage'],
+    'Mit welchem Arbeitsmittel und welchen Maßnahmen montieren die Lernenden eine Deckenverkleidung sicher?',
+    ['Die Lernenden wählen ein geeignetes Arbeitsmittel für Arbeiten in der Höhe.',
+     'Die Lernenden prüfen eine Leiter auf Mängel.',
+     'Die Lernenden planen die Sicherung des Arbeitsbereichs.'],
+    ['Ich begründe, wann eine Leiter genügt und wann ein Gerüst nötig ist.',
+     'Ich finde an einer Leiter drei Prüfpunkte.',
+     'Ich sperre den Arbeitsbereich für andere ab.'],
+    [ph('Einstieg', 5, 'Klasse', 'Bild einer Montage auf einer Kiste oder einem Stuhl. Die Lernenden benennen die Gefahr.'),
+     ph('Arbeitsmittel wählen', 15, 'Partner', 'Die Paare entscheiden für drei Situationen (Leuchte setzen, Decke von 30 m² verkleiden, Treppenhaus) zwischen Leiter, Podestleiter und fahrbarem Gerüst und begründen mit Dauer, Kraftaufwand und Standfläche.'),
+     ph('Leitercheck', 15, 'Gruppen', 'Gruppen prüfen Leitern aus der Schule nach einer Checkliste (Holme, Sprossen, Füße, Spreizsicherung, Prüfplakette) und dokumentieren Mängel.'),
+     ph('Abschluss', 10, 'Klasse', 'Die Klasse sammelt Regeln für Arbeiten in der Höhe und für das Absperren des Arbeitsbereichs.')],
+    ('Leitercheck', 'Haben die Gruppen die Spreizsicherung und die Füße geprüft?', 'Wenn nicht, an einer Leiter gemeinsam zeigen.'),
+    'Begründete Auswahl der Arbeitsmittel, Prüfprotokolle und Regeln für Arbeiten in der Höhe.',
+    None,
+    (['Leitern und, falls vorhanden, fahrbares Gerüst'], ['Situationskarten', 'Checkliste Leiterprüfung']),
+    [fv('Für kurze Arbeiten reicht ein Stuhl.', 'Viele Absturzunfälle passieren bei kurzen Arbeiten in geringer Höhe. Ungeeignete Aufstiege kippen oder brechen leicht.')],
+    ('Begründen Sie, welches Arbeitsmittel Sie für die Verkleidung einer Decke von 30 m² in 3 m Höhe wählen, und nennen Sie zwei Sicherheitsmaßnahmen.',
+     'Gute Antworten wählen ein fahrbares Gerüst oder eine Podestleiter wegen Dauer und Kraftaufwand, nennen gesicherte Rollen, Seitenschutz, Prüfung vor Benutzung und Absperrung des Arbeitsbereichs.'),
+    [gk(4, 'ueberpruefbar', 'Die Lernenden erkennen Absturzgefahren und wählen Schutzmaßnahmen.'),
+     gk(10, 'gefoerdert', 'Die Lernenden prüfen Arbeitsmittel eigenständig.')])
+
+# ---------------------------------------------------------------- Ideen Jgst. 12
+
+NACHARBEIT = idee(
+    'Fehlerkosten an Innentüren und Treppen vermeiden',
+    'Die Lernenden berechnen an einem Beispiel, was eine im Baufortschritt beschädigte Innentür kostet (Material, Arbeitszeit, Fahrt, Entsorgung, Ärger beim Kunden). Sie planen Schutzmaßnahmen und eine Prüfung vor der Übergabe, die Nacharbeit vermeiden.',
+    '2 UE', [], [8, 12], ['Schutz vor Beschädigungen und Qualitätssicherung'],
+    'Wie verhindern die Lernenden, dass fertige Türen und Treppen auf der Baustelle beschädigt werden und neu gefertigt werden müssen?',
+    ['Die Lernenden berechnen die Kosten einer Nacharbeit.',
+     'Die Lernenden planen Schutzmaßnahmen für Bauelemente im Baufortschritt.',
+     'Die Lernenden erstellen eine Prüfliste für die Übergabe.'],
+    ['Ich berechne Material-, Lohn- und Fahrtkosten einer Nacharbeit.',
+     'Ich nenne drei Schutzmaßnahmen für eine Treppe auf der Baustelle.',
+     'Meine Prüfliste enthält Funktions- und Sichtprüfung.'],
+    [ph('Einstieg', 10, 'Klasse', 'Fallgeschichte: Eine neue Eichentreppe wird beim Einbau des Estrichs beschädigt. Wer trägt die Kosten?'),
+     ph('Kosten berechnen', 25, 'Partner', 'Die Paare berechnen mit Beispielwerten die Kosten einer neuen Türzarge mit Türblatt (Material, Fertigung, Montage, zwei Anfahrten, Entsorgung) und vergleichen sie mit den Kosten eines Kantenschutzes.'),
+     ph('Schutz planen', 25, 'Gruppen', 'Gruppen planen Schutzmaßnahmen für Türen und Treppen (Abdeckung der Stufen, Kantenschutz, Montage erst nach Nassarbeiten, Absprache mit anderen Gewerken) und ordnen sie dem Bauablauf zu.'),
+     ph('Prüfliste', 20, 'Gruppen', 'Die Gruppen erstellen eine Prüfliste für die Übergabe (Funktion, Spaltmaße, Oberflächen, Beschläge) und ein Vorgehen für Reklamationen.'),
+     ph('Abschluss', 10, 'Klasse', 'Die Klasse stellt dar, dass vermiedene Nacharbeit Material, Energie, Zeit und Kosten spart.')],
+    ('Kosten berechnen', 'Haben alle Paare die Anfahrten und die Entsorgung berücksichtigt?', 'Wenn nicht, die Kostenarten an der Tafel ergänzen.'),
+    'Kostenberechnung, Schutzplan im Bauablauf und Prüfliste für die Übergabe.',
+    None,
+    (['Taschenrechner'], ['Fallbeschreibung mit Beispielwerten', 'Vorlage Bauablauf', 'Vorlage Prüfliste']),
+    [fv('Schäden durch andere Gewerke gehen den Tischler nichts an.', 'Wer seine Bauelemente schützt und Abläufe abspricht, vermeidet Streit, Nacharbeit und Verschwendung von Material.')],
+    ('Berechnen Sie die Kosten für den Ersatz eines beschädigten Türblatts nach den Beispielwerten und nennen Sie zwei Maßnahmen, die den Schaden verhindert hätten.',
+     'Gute Antworten summieren Material, Arbeitszeit, Fahrt und Entsorgung nachvollziehbar und nennen zum Beispiel Kantenschutz, Montage nach Abschluss der Nassarbeiten oder Abstimmung mit der Bauleitung.'),
+    [gk(2, 'gefoerdert', 'Die Lernenden sehen Schäden im Bauablauf voraus.'),
+     gk(5, 'gefoerdert', 'Die Lernenden planen die Abstimmung mit anderen Gewerken.')])
+
+UWERT = idee(
+    'U-Wert und Wandanschluss beim Fenstertausch',
+    'Die Lernenden berechnen für ein altes und ein neues Fenster den Wärmeverlust mit dem U-Wert und schätzen die Einsparung an Heizenergie und CO₂ mit Beispielwerten ab. Sie zeichnen einen RAL-konformen Wandanschluss und erklären, warum eine luftdichte Innenseite und eine schlagregendichte Außenseite nötig sind.',
+    '2 UE', [], [7, 13], ['U-Wert und gesetzliche Anforderungen', 'Bauanschlüsse nach bauphysikalischen Erfordernissen'],
+    'Wie viel Heizenergie spart ein neues Fenster, und wie stellen die Lernenden sicher, dass die Einsparung durch einen fachgerechten Anschluss auch erreicht wird?',
+    ['Die Lernenden berechnen Wärmeverluste mit dem U-Wert.',
+     'Die Lernenden schätzen Energie- und CO₂-Einsparung mit Beispielwerten ab.',
+     'Die Lernenden zeichnen und erläutern einen RAL-konformen Wandanschluss.'],
+    ['Ich berechne den Wärmestrom durch ein Fenster mit Q = U · A · ΔT.',
+     'Ich schätze die jährliche Einsparung mit Gradtagzahl oder Beispielwerten ab.',
+     'Ich erkläre das Prinzip innen dichter als außen.'],
+    [ph('Einstieg', 10, 'Klasse', 'Wärmebild eines Hauses mit alten Fenstern (oder Beschreibung). Die Lernenden zeigen, wo Wärme verloren geht.'),
+     ph('Berechnung', 30, 'Partner', 'Die Paare berechnen den Wärmestrom eines Fensters von 1,2 m mal 1,4 m bei 20 K Temperaturdifferenz mit U = 2,8 W/(m²·K) (altes Fenster) und U = 0,9 W/(m²·K) (neues Fenster) und schätzen die Einsparung pro Jahr mit einem vorgegebenen Faktor ab. Alle Werte sind Beispielwerte.'),
+     ph('Anschluss', 30, 'Gruppen', 'Die Gruppen zeichnen den Wandanschluss eines Fensters mit drei Ebenen (innen luftdicht, Mitte Dämmung, außen schlagregendicht und diffusionsoffen) und ordnen Dichtstoffe und Befestigung zu.'),
+     ph('Abschluss', 20, 'Klasse', 'Gespräch: Was passiert, wenn der Anschluss undicht ist (Tauwasser, Schimmel, Wärmeverlust)? Die Klasse vergleicht mit den Anforderungen des Gebäudeenergiegesetzes in vereinfachter Form.')],
+    ('Berechnung', 'Haben alle Paare die Fläche in m² und die Temperaturdifferenz in K eingesetzt?', 'Wenn nicht, die Einheiten in der Formel gemeinsam prüfen.'),
+    'Berechnung der Wärmeverluste und der Einsparung, gezeichneter Wandanschluss mit drei Ebenen.',
+    ('Kundin oder Kunde', 'Wer möchte, nutzt die Berechnung bei einem Beratungsgespräch im Betrieb, um den Nutzen eines fachgerechten Fenstertauschs darzustellen.'),
+    (['Taschenrechner', 'Fensterschnittmodell, falls vorhanden'], ['Aufgabenblatt mit Beispielwerten', 'Vorlage Anschlussdetail', 'Musterproduktdaten Dichtbänder']),
+    [fv('Ein gutes Fenster spart automatisch Energie.', 'Ein undichter oder schlecht gedämmter Anschluss kann die Einsparung zunichtemachen und Bauschäden verursachen. Fenster und Anschluss wirken zusammen.')],
+    ('Berechnen Sie den Wärmestrom eines Fensters von 1,68 m² bei 20 K für U = 2,8 und U = 0,9 W/(m²·K) und erklären Sie das Prinzip des Wandanschlusses.',
+     'Altes Fenster etwa 94 W, neues etwa 30 W, die Einsparung beträgt rund zwei Drittel. Der Anschluss ist innen luftdicht, in der Mitte gedämmt und außen schlagregendicht und diffusionsoffen, damit Feuchte nach außen entweichen kann.'),
+    [gk(3, 'gefoerdert', 'Die Lernenden verbinden Bauphysik, Rechnen und Klimaschutz.'),
+     gk(2, 'gefoerdert', 'Die Lernenden schätzen Wirkungen über die Nutzungsdauer ab.')])
+
+FENSTERTAUSCH = idee(
+    'Fenstertausch mit schonender Demontage und Trennung der Wertstoffe',
+    'Die Lernenden planen den Ausbau alter Fenster in einem bewohnten Haus: bauwerksschonende Demontage, Absturzsicherung, Schutz der Bewohner und Trennung von Glas, Holz, Metall, Dichtstoffen und Kunststoff. Sie erstellen eine Montagecheckliste und eine Übergabe mit Hinweisen zu Bedienung, Pflege und Wartung.',
+    '2 UE', [4], [3, 12], ['Demontage, Arbeitssicherheit und Wertstoffkreislauf', 'Kundenberatung zu Bedienung, Pflege und Wartung'],
+    'Wie tauschen die Lernenden alte Fenster, damit die Wand unbeschädigt bleibt, niemand gefährdet wird und möglichst viel Material verwertet werden kann?',
+    ['Die Lernenden planen die Demontage in sicheren Arbeitsschritten.',
+     'Die Lernenden ordnen die Bestandteile alter Fenster den Entsorgungswegen zu.',
+     'Die Lernenden formulieren Pflege- und Wartungshinweise für den Kunden.'],
+    ['Meine Montagecheckliste enthält Absturzsicherung und Schutz der Räume.',
+     'Ich ordne Glas, Holz, Metall, Dichtstoff und Kunststoff je einem Entsorgungsweg zu.',
+     'Ich nenne drei Wartungshinweise für Fenster.'],
+    [ph('Einstieg', 10, 'Klasse', 'Bild eines Containers mit unsortierten Altfenstern. Frage: Was davon lässt sich verwerten?'),
+     ph('Demontage planen', 25, 'Gruppen', 'Gruppen planen die Arbeitsschritte (Flügel aushängen, Glas sichern, Rahmen heraustrennen ohne Laibung zu beschädigen) und die Sicherheitsmaßnahmen (Absturzsicherung im Obergeschoss, Transporthilfen, Schutz vor Glasbruch, Staubschutz für Bewohner).'),
+     ph('Wertstoffe trennen', 25, 'Partner', 'Die Paare zerlegen gedanklich oder an einem Altfenster die Bestandteile und ordnen sie Entsorgungswegen zu (Flachglas, Altholz der richtigen Kategorie bei behandeltem Holz, Metall, Kunststoff, Dichtstoffe). Unklarheiten zu Holzschutzmitteln oder Altlasten werden notiert.'),
+     ph('Übergabe', 20, 'Partner', 'Die Paare formulieren Hinweise für den Kunden zu Bedienung, Lüften, Pflege der Oberfläche, Dichtungen und Beschläge und spielen die Übergabe kurz durch.'),
+     ph('Abschluss', 10, 'Klasse', 'Die Klasse fasst eine Montagecheckliste für den Fenstertausch zusammen.')],
+    ('Wertstoffe trennen', 'Haben die Paare behandeltes Altholz gesondert betrachtet?', 'Wenn nicht, auf mögliche Holzschutzmittel in alten Fenstern hinweisen.'),
+    'Montagecheckliste, Zuordnung der Bestandteile zu Entsorgungswegen und Übergabehinweise.',
+    ('Kundin oder Kunde', 'Die Übergabehinweise lassen sich als Vorlage für den Ausbildungsbetrieb nutzen, wenn der Betrieb einverstanden ist.'),
+    (['Altfenster oder Fensterteile, falls vorhanden', 'Schutzhandschuhe, Schutzbrille'], ['Vorlage Montagecheckliste', 'Übersicht Entsorgungswege Altfenster (regional prüfen)', 'Vorlage Übergabeprotokoll']),
+    [fv('Altfenster sind komplett Sondermüll.', 'Glas, Metall und unbehandeltes Holz lassen sich getrennt verwerten. Behandeltes Altholz und manche Dichtstoffe brauchen einen eigenen Entsorgungsweg. Erst die Trennung ermöglicht die Verwertung.')],
+    ('Beschreiben Sie, wie Sie beim Fenstertausch im Obergeschoss eines bewohnten Hauses vorgehen, und ordnen Sie vier Bestandteile des Altfensters Entsorgungswegen zu.',
+     'Gute Antworten nennen Absturzsicherung, Schutz der Räume und Bewohner, schonendes Heraustrennen, Glas sichern sowie die getrennte Sammlung von Flachglas, Metall, Kunststoff und Altholz unter Beachtung möglicher Holzschutzmittel.'),
+    [gk(4, 'ueberpruefbar', 'Die Lernenden erkennen Risiken für Personen und Umwelt.'),
+     gk(5, 'gefoerdert', 'Die Lernenden planen den Ablauf im Team.')])
+
+INSTAND = idee(
+    'Instandsetzen oder ersetzen bei einem alten Möbelstück',
+    'Die Lernenden analysieren ein beschädigtes älteres Möbel oder Bauelement (Fotos oder Objekt aus dem Bestand), ordnen es stilgeschichtlich ein, ermitteln Schadensursachen und vergleichen eine werterhaltende Instandsetzung mit einem Neubau nach Aufwand, Kosten, Rohstoffeinsatz und Wert für den Kunden.',
+    '2 UE', [5], [11, 12], ['Werterhaltende Instandhaltung', 'Schadensanalyse und Pflege- und Wartungsanleitungen'],
+    'Wann empfehlen die Lernenden, ein altes Möbelstück instand zu setzen, und wie begründen sie das gegenüber der Kundin oder dem Kunden?',
+    ['Die Lernenden analysieren Schadensbilder und formulieren Ursachen.',
+     'Die Lernenden ordnen das Objekt einer Stilepoche zu.',
+     'Die Lernenden vergleichen Instandsetzung und Neubau nach mehreren Kriterien.'],
+    ['Ich beschreibe drei Schäden und ihre wahrscheinliche Ursache.',
+     'Ich begründe die Einordnung in eine Stilepoche mit zwei Merkmalen.',
+     'Ich gebe eine begründete Empfehlung mit Kosten, Aufwand und Wert.'],
+    [ph('Einstieg', 10, 'Klasse', 'Die Lehrkraft zeigt ein altes Möbel mit Schäden (Original oder Fotos). Die Lernenden sammeln, was sie sehen und was ihnen das Stück erzählt.'),
+     ph('Schadensanalyse', 25, 'Gruppen', 'Gruppen dokumentieren Schäden (Furnierablösung, lose Verbindungen, Fraßgänge, Wasserflecken, Korrosion an Beschlägen) mit Foto und Skizze und formulieren begründete Annahmen zu den Ursachen.'),
+     ph('Einordnung', 15, 'Partner', 'Die Paare recherchieren in Fachbüchern oder Online-Quellen Merkmale von Bau- und Möbelstilen und ordnen das Stück zu.'),
+     ph('Vergleich', 30, 'Gruppen', 'Die Gruppen planen Maßnahmen (Leim lösen und neu verleimen, Furnier ergänzen, Oberfläche regenerieren, Beschläge einstellen) und vergleichen Aufwand und Kosten (Beispielwerte) mit einem Neubau. Sie berücksichtigen Rohstoffeinsatz und den ideellen und historischen Wert.'),
+     ph('Abschluss', 10, 'Klasse', 'Die Gruppen stellen ihre Empfehlung vor. Die Klasse hält fest, welche Pflegehinweise künftige Schäden vermeiden.')],
+    ('Schadensanalyse', 'Haben alle Gruppen zu jedem Schaden eine begründete Ursache?', 'Wenn nicht, Ursachen nach mechanisch, biologisch und klimatisch sortieren lassen.'),
+    'Schadensdokumentation, stilgeschichtliche Einordnung und begründete Empfehlung Instandsetzung oder Neubau.',
+    ('Kundin oder Kunde oder Einrichtung in der Region', 'Wer möchte, bietet einer gemeinnützigen Einrichtung oder einem Heimatmuseum an, ein beschädigtes Stück im Unterricht zu begutachten.'),
+    (['Altes Möbel oder Fotos', 'Fachbücher zur Stilkunde'], ['Vorlage Schadensdokumentation', 'Kostenvergleich mit Beispielwerten']),
+    [fv('Neu ist immer günstiger als Reparieren.', 'Bei Massenware stimmt das oft. Bei hochwertigen oder historischen Stücken ist die Instandsetzung häufig günstiger als ein gleichwertiger Neubau und erhält Material und Wert.')],
+    ('Ein Kunde bringt eine Kommode aus Großmutters Besitz mit gelöstem Furnier und Fraßgängen. Beschreiben Sie Ihr Vorgehen und begründen Sie, ob Sie instand setzen oder neu bauen würden.',
+     'Gute Antworten dokumentieren Schäden, prüfen den Befall auf Aktivität, planen Bekämpfung und Furnierergänzung, vergleichen Aufwand mit einem Neubau und berücksichtigen den ideellen Wert und den Rohstoffeinsatz.'),
+    [gk(8, 'ueberpruefbar', 'Die Lernenden wägen Aufwand, Kosten, Rohstoff und Wert ab.'),
+     gk(1, 'gefoerdert', 'Die Lernenden bauen Wissen über Stilepochen und alte Techniken auf.')])
+
+SCHAEDLING = idee(
+    'Holzschädlingsbekämpfung mit möglichst geringem Biozideinsatz',
+    'Die Lernenden unterscheiden aktiven und erloschenen Befall durch Holzschädlinge und vergleichen Bekämpfungsverfahren (Wärmebehandlung, Begasung durch Fachbetriebe, chemische Mittel) nach Wirksamkeit, Gesundheit, Umwelt und Aufwand. Sie leiten vorbeugende Maßnahmen ab.',
+    '1 UE', [2], [3, 15], ['Schädlingsbekämpfung'],
+    'Wie bekämpfen die Lernenden einen Holzwurmbefall wirksam und mit möglichst geringer Belastung für Menschen und Umwelt?',
+    ['Die Lernenden erkennen Merkmale eines aktiven Befalls.',
+     'Die Lernenden vergleichen Bekämpfungsverfahren nach mehreren Kriterien.',
+     'Die Lernenden nennen vorbeugende Maßnahmen.'],
+    ['Ich erkenne frisches Bohrmehl als Zeichen für aktiven Befall.',
+     'Ich vergleiche zwei Verfahren nach Gesundheit und Umwelt.',
+     'Ich nenne zwei vorbeugende Maßnahmen.'],
+    [ph('Einstieg', 5, 'Klasse', 'Ein Holzstück mit Fraßgängen wird herumgegeben. Frage: Lebt da noch etwas?'),
+     ph('Befall erkennen', 10, 'Partner', 'Die Paare beschreiben anhand von Bildern Merkmale aktiver und erloschener Befälle (frisches Bohrmehl, helle Ausfluglöcher).'),
+     ph('Verfahren vergleichen', 20, 'Gruppen', 'Gruppen vergleichen Wärmebehandlung, Begasung (nur durch Fachbetriebe) und chemische Holzschutzmittel mit einer Tabelle nach Wirksamkeit, Rückständen, Gesundheit, Umwelt und Aufwand.'),
+     ph('Abschluss', 10, 'Klasse', 'Die Klasse sammelt vorbeugende Maßnahmen (trockenes Raumklima, regelmäßige Kontrolle, konstruktiver Schutz) und hält fest, wann ein Fachbetrieb nötig ist.')],
+    ('Verfahren vergleichen', 'Haben die Gruppen Rückstände im Möbel berücksichtigt?', 'Wenn nicht, nach dem Einsatz des Möbels im Wohnraum fragen.'),
+    'Merkmale aktiver Befälle, Vergleichstabelle der Verfahren und Liste vorbeugender Maßnahmen.',
+    None,
+    (['Holzstück mit Fraßgängen'], ['Bildkarten Befall', 'Vergleichstabelle Bekämpfungsverfahren']),
+    [fv('Gegen Holzwurm hilft nur Gift.', 'Wärmebehandlung über längere Zeit tötet alle Entwicklungsstadien ab und hinterlässt keine Rückstände. Chemische Mittel sind nicht immer nötig.')],
+    ('Vergleichen Sie Wärmebehandlung und chemische Bekämpfung bei einem befallenen Wohnzimmerschrank und begründen Sie Ihre Empfehlung.',
+     'Gute Antworten nennen die Wirksamkeit beider Verfahren, die fehlenden Rückstände der Wärmebehandlung und mögliche Belastungen durch chemische Mittel im Wohnraum und empfehlen begründet.'),
+    [gk(4, 'ueberpruefbar', 'Die Lernenden schätzen Risiken für Gesundheit und Umwelt ab.'),
+     gk(8, 'gefoerdert', 'Die Lernenden wägen Wirksamkeit gegen Belastung ab.')])
+
+VARIANTEN = idee(
+    'Lösungsvarianten eines Kundenauftrags nach ästhetischen, ökologischen und wirtschaftlichen Kriterien bewerten',
+    'Die Lernenden entwickeln für den umfangreichen Arbeitsauftrag zwei bis drei Varianten und bewerten sie mit einer gewichteten Matrix nach Kundenwunsch, Gestaltung, Technik, Ökologie (Rohstoff, Herkunft, Oberfläche, Nutzungsdauer, Reparierbarkeit, Transport) und Wirtschaftlichkeit. Sie bereiten damit das Kundengespräch vor.',
+    '2 UE', [6, 7], [8, 12], ['Wechselbeziehungen von Kundenforderungen, ästhetischen, technologischen, ökologischen und wirtschaftlichen Gesichtspunkten'],
+    'Welche Variante empfehlen die Lernenden dem Kunden, und wie machen sie die ökologischen und wirtschaftlichen Unterschiede verständlich?',
+    ['Die Lernenden entwickeln Bewertungskriterien und gewichten sie.',
+     'Die Lernenden bewerten Varianten nachvollziehbar.',
+     'Die Lernenden stellen die Bewertung im Kundengespräch verständlich dar.'],
+    ['Meine Matrix enthält mindestens zwei ökologische Kriterien.',
+     'Ich begründe jede Bewertung mit einer Angabe aus der Planung.',
+     'Ich erkläre dem Kunden die Unterschiede ohne Fachjargon.'],
+    [ph('Einstieg', 10, 'Klasse', 'Die Lehrkraft zeigt zwei Tische mit gleicher Form, aber unterschiedlichem Material und Preis. Die Lernenden nennen Gründe für den Preisunterschied.'),
+     ph('Kriterien', 20, 'Gruppen', 'Die Gruppen sammeln Kriterien und gewichten sie für ihren Auftrag. Ökologische Kriterien: Holzart und Herkunft (Zertifizierung), Plattenwerkstoff und Bindemittel, Oberfläche, Transportwege, Nutzungsdauer und Reparierbarkeit.'),
+     ph('Bewertung', 30, 'Einzeln', 'Jede Person bewertet ihre eigenen Varianten mit der Matrix und notiert zu jeder Bewertung eine Begründung.'),
+     ph('Kundengespräch', 20, 'Partner', 'Die Paare spielen das Kundengespräch: Präsentation der Varianten, Rückfragen, Optimierungswünsche.'),
+     ph('Abschluss', 10, 'Klasse', 'Rückmeldung mit Feedbackbogen: Wurde die Bewertung verständlich? Wurde die Entscheidung dem Kunden überlassen?')],
+    ('Bewertung', 'Hat jede Bewertung eine Begründung aus der Planung?', 'Wenn nicht, die Begründungsspalte vor dem Kundengespräch ergänzen lassen.'),
+    'Gewichtete Bewertungsmatrix für die Varianten des eigenen Auftrags und Erfahrungen aus dem Kundengespräch.',
+    ('Kundin oder Kunde des eigenen Auftrags', 'Die Matrix kann im echten Kundengespräch des Betriebs verwendet werden, wenn der Betrieb zustimmt.'),
+    ([], ['Vorlage Bewertungsmatrix', 'Feedbackbogen Kundengespräch']),
+    [fv('Ökologische Kriterien interessieren Kunden nicht.', 'Viele Kunden fragen nach Herkunft, Schadstoffen und Haltbarkeit, wenn man sie verständlich darstellt. Die Entscheidung bleibt beim Kunden.')],
+    ('Bewerten Sie zwei Varianten Ihres Auftrags mit einer gewichteten Matrix und begründen Sie Ihre Empfehlung.',
+     'Gute Antworten enthalten eine nachvollziehbare Gewichtung, ökologische und wirtschaftliche Kriterien, Begründungen aus der Planung und eine Empfehlung, die den Kundenwunsch berücksichtigt.'),
+    [gk(8, 'ueberpruefbar', 'Die Lernenden berücksichtigen Zielkonflikte zwischen Kriterien.'),
+     gk(10, 'gefoerdert', 'Die Lernenden planen den Auftrag selbstständig.')])
+
+
+# ---------------------------------------------------------------- Lernfelder
+
+
+def lf(nr, titel, jgst, stunden, fpl, seite, kompetenz, bezuege, ideen):
+    return {'nr': nr, 'titel': titel, 'jgst': jgst, 'fach': 'ht', 'stunden': stunden, 'fpl': fpl,
+            'fundstelle': f'LPR S. {seite}', 'kompetenz': kompetenz, 'bezuege': bezuege, 'ideen': ideen, 'hinweis': ''}
+
+
+LF = [
+    lf(7, 'Einzelmöbel herstellen', '11', 99, 45, '12 f.',
+       'Kundenwünsche erfassen, Gestaltungsvarianten unter ästhetischen, funktionalen und konstruktiven Aspekten entwickeln, Möbelbauart, Konstruktion und Beschläge wählen, im Kundengespräch präsentieren, Beschichtung planen, Einzelteile fertigen, Oberflächen behandeln und dabei Schutzmaßnahmen ergreifen, Oberflächen bewerten, montieren und den Prozess präsentieren.',
+       [
+           bz('direkt', 'Schutz vor Stäuben und lösemittelhaltigen Stoffen', 'Dabei ergreifen sie die nötigen Schutzmaßnahmen (persönliche Schutzausrüstung) gegen die Gefährdung durch Stäube und lösemittelhaltige Stoffe (Absaugung, Explosionsschutz, Entzündungsgefahr).', S(12, 'Absatz 8'), [3, 8], zitat=True),
+           bz('direkt', 'Lagerung und Entsorgung von Klebe-, Oberflächen- und Reinigungsmitteln', 'Sie treffen Vorbereitungen für die Einlagerung und die Entsorgung von Klebe-, Oberflächenbehandlungs- und Reinigungsmitteln (verschließbare, gekennzeichnete Gebinde).', S(13, 'Absatz 9'), [6, 12], zitat=True),
+           bz('indirekt', 'Beschichtungsmaterialien und Materialbedarf', 'Die Schülerinnen und Schüler berechnen den Materialbedarf und verarbeiten Beschichtungsmaterialien (Furnier, Schichtpressstoffe). Furnier nutzt wertvolle Hölzer sehr sparsam, daran lässt sich der Rohstoffeinsatz vergleichen.', S(12, 'Absatz 8'), [12, 15]),
+       ],
+       [OBERFLAECHE, FURNIER]),
+    lf(8, 'Systemmöbel herstellen', '11', 63, 18, 14,
+       'Anforderungen an Systemmöbel (Modularität, Zerlegbarkeit, Raster) und Qualitätskriterien festlegen, Werkstoffe und Systembeschläge auswählen, auf effiziente Produktion und Verschnittoptimierung achten, transport- und montagefreundlich konstruieren, Fertigungsunterlagen und Aufbauanleitungen erstellen, ergonomisch und rationell fertigen, Maschinen warten und die Qualität sichern.',
+       [
+           bz('indirekt', 'Anforderungen an Systemmöbel und Verschnittoptimierung', 'Die Schülerinnen und Schüler definieren die Anforderungen an Systemmöbel (Modularität, Zerlegbarkeit, Vorproduzierbarkeit, Kombinierbarkeit, Raster) und achten auf eine effiziente Produktion und die Wirtschaftlichkeit (Verschnittoptimierung). Zerlegbarkeit und Erweiterbarkeit lassen sich als Beitrag zu einer langen Nutzungsdauer aufgreifen.', S(14, 'Absatz 2 und 3'), [12]),
+           bz('direkt', 'Ergonomische Fertigung mit Hebe- und Transportgeräten', 'Die Schülerinnen und Schüler produzieren unter ergonomischen Gesichtspunkten (Hebe- und Transportgeräte) die Teilerzeugnisse.', S(14, 'Absatz 5'), [3, 8], zitat=True),
+       ],
+       [ZERLEGBAR, HEBEN]),
+    lf(9, 'Einbaumöbel herstellen und montieren', '11', 36, 0, 15,
+       'Örtliche Gegebenheiten mit Aufmaß dokumentieren, Einbaumöbel unter Beachtung bauphysikalischer Zusammenhänge entwerfen, Berechnungen durchführen, Fertigungsunterlagen mit Anschlüssen und Anforderungen anderer Gewerke erstellen, programmierbare Maschinen nutzen, Montage planen und vor Ort montieren.',
+       [
+           bz('indirekt', 'Bauphysik beim Einbaumöbel', 'Die Schülerinnen und Schüler entwerfen Einbaumöbel unter Beachtung der bauphysikalischen Zusammenhänge (Schallentkopplung, Tauwasserbildung). Daran lassen sich Schimmelvermeidung und gesundes Raumklima anschließen.', S(15, 'Absatz 3'), [3, 11]),
+       ],
+       [TAUWASSER]),
+    lf(10, 'Raumbegrenzende Elemente des Innenausbaus herstellen und montieren', '11', 45, 0, 16,
+       'Kundenauftrag für Wand- und Deckenverkleidungen und Fußböden erfassen, bauphysikalische Anforderungen (Schall-, Feuchte-, Wärme- und Brandschutz) berücksichtigen, Entwürfe präsentieren, Unterkonstruktionen, Materialien und Anschlüsse planen, Baustelle einrichten und sichern, unter Arbeitssicherheit und Gesundheitsschutz montieren, Reststoffe trennen und das Ergebnis übergeben.',
+       [
+           bz('indirekt', 'Bauphysikalische Anforderungen und Materialien', 'Die Schülerinnen und Schüler berücksichtigen die bauphysikalischen Anforderungen (Schall-, Feuchte-, Wärme- und Brandschutz) und bestimmen geeignete Materialien (Brandverhalten, Klassifizierungen, Schalldämmung, Schallabsorption). Rohstoff und Trennbarkeit der Materialien lassen sich als weitere Kriterien aufnehmen.', S(16, 'Absatz 2 und 4'), [3, 12]),
+           bz('direkt', 'Baustellensicherung, Arbeitssicherheit und Gesundheitsschutz bei der Montage', 'Die Schülerinnen und Schüler planen die Baustelleneinrichtung und Baustellensicherung (Leitern und Gerüste). Sie montieren die Bauteile unter Berücksichtigung der Arbeitssicherheit und des Gesundheitsschutzes.', S(16, 'Absatz 6'), [3, 8], zitat=True),
+           bz('direkt', 'Reststoffe dem Wertstoffkreislauf zuführen', 'Sie trennen die Reststoffe und führen diese den Sammelstellen zu (Wertstoffkreislauf).', S(16, 'Absatz 7'), [12], zitat=True),
+       ],
+       [MATERIAL10, LEITER]),
+    lf(11, 'Bauelemente des Innenausbaus herstellen und montieren', '12', 54, 9, 17,
+       'Bauliche Situation für Innentüren und Treppen erfassen, Planungsinformationen aus Bauvorschriften und Normen entnehmen, Bauelemente entwerfen und konstruieren, Materialien und Zulieferteile auch wirtschaftlich auswählen, rechnergestützt fertigen, setzen und montieren, vor Beschädigung schützen, prüfen und Reklamationen bearbeiten.',
+       [
+           bz('indirekt', 'Schutz vor Beschädigungen und Qualitätssicherung', 'Die Schülerinnen und Schüler sichern die Bauelemente des Innenausbaus vor Beschädigungen im Baufortschritt, wenden Prüfverfahren an und ergreifen Maßnahmen zur Behebung von Mängeln. Vermiedene Nacharbeit spart Material, Energie und Kosten.', S(17, 'Absatz 5 und 6'), [8, 12]),
+       ],
+       [NACHARBEIT]),
+    lf(12, 'Baukörper abschließende Bauelemente herstellen und montieren', '12', 63, 0, 18,
+       'Anforderungsprofil für Fenster und Außentüren ableiten, Materialien und Systeme mit dem Kunden wählen, Konstruktion und Details nach den Regeln der Technik planen, U-Wert berechnen, Fertigungs- und Montageunterlagen erstellen, fertigen, alte Elemente bauwerksschonend demontieren, sicher montieren, Bauanschlüsse bauphysikalisch herstellen, Reststoffe verwerten und den Kunden zu Pflege und Wartung beraten.',
+       [
+           bz('direkt', 'U-Wert und gesetzliche Anforderungen', 'Zur Überprüfung der Einhaltung der gesetzlichen Anforderungen führen sie Berechnungen durch (U-Wert).', S(18, 'Absatz 3'), [7, 13], zitat=True),
+           bz('direkt', 'Bauanschlüsse nach bauphysikalischen Erfordernissen', 'Die Schülerinnen und Schüler stellen die Bauanschlüsse nach bauphysikalischen Erfordernissen her (RAL-konformer Wandanschluss, Dicht- und Dämmstoffe, Befestigungssysteme).', S(18, 'Absatz 7'), [7, 13], zitat=True),
+           bz('direkt', 'Demontage, Arbeitssicherheit und Wertstoffkreislauf', 'Sie demontieren zu ersetzende Elemente bauwerksschonend, beachten auf der Baustelle Arbeitssicherheit und Gesundheitsschutz (Absturzsicherung, Transporthilfen) und führen anfallende Reststoffe dem Wertstoffkreislauf zu.', S(18, 'Absatz 6 und 7'), [3, 8, 12]),
+           bz('indirekt', 'Kundenberatung zu Bedienung, Pflege und Wartung', 'Die Schülerinnen und Schüler beraten den Kunden über Bedienungs-, Pflege- sowie Wartungsmaßnahmen. Gute Pflege und Wartung verlängern die Nutzungsdauer der Bauelemente.', S(18, 'Absatz 8'), [12]),
+       ],
+       [UWERT, FENSTERTAUSCH]),
+    lf(13, 'Erzeugnisse warten und instand halten', '12', 27, 0, 19,
+       'Schäden und Fehlfunktionen analysieren und Ursachen begründen, Erzeugnisse stilgeschichtlich einordnen, Maßnahmen zur charakter- und werterhaltenden Instandhaltung planen, Arbeiten wie Schädlingsbekämpfung, Furnierergänzung und Oberflächenregenerierung durchführen und dokumentieren und Pflege- und Wartungsanleitungen erstellen.',
+       [
+           bz('direkt', 'Werterhaltende Instandhaltung', 'Die Schülerinnen und Schüler legen Art und Umfang der charakter- und werterhaltenden Instandhaltung fest und erwägen mit Sensibilität gegenüber dem gealterten Zustand die Vor- und Nachteile möglicher Methoden und Materialien. Sie ordnen die Erzeugnisse stilgeschichtlich ein.', S(19, 'Absatz 3 und 4'), [11, 12]),
+           bz('direkt', 'Schadensanalyse und Pflege- und Wartungsanleitungen', 'Um künftige Schäden zu vermeiden, erstellen die Schülerinnen und Schüler Pflege- und Wartungsanleitungen.', S(19, 'Absatz 5'), [12], zitat=True),
+           bz('indirekt', 'Schädlingsbekämpfung', 'Die Schülerinnen und Schüler führen Arbeiten wie die Schädlingsbekämpfung durch und analysieren Schäden durch Holzschädlinge und Pilzbefall. Hier lassen sich Verfahren nach ihrer Belastung für Gesundheit und Umwelt vergleichen.', S(19, 'Absatz 2 und 5'), [3, 15]),
+       ],
+       [INSTAND, SCHAEDLING]),
+    lf(14, 'Einen umfangreichen Arbeitsauftrag aus dem eigenen betrieblichen Tätigkeitsfeld ausführen', '12', 99, 54, 20,
+       'Einen umfangreichen Kundenauftrag aus dem eigenen Betrieb erfassen, Entwürfe und Vorgehensweise festlegen, Lösungsansätze unter Kundenforderungen, ästhetischen, technologischen, ökologischen und wirtschaftlichen Gesichtspunkten konzipieren, im Kundengespräch präsentieren, umsetzen, Zusammenarbeit koordinieren, Qualität sichern und die Abnahme durchführen.',
+       [
+           bz('explizit', 'Wechselbeziehungen von Kundenforderungen, ästhetischen, technologischen, ökologischen und wirtschaftlichen Gesichtspunkten', 'Die Schülerinnen und Schüler konzipieren verschiedene Lösungsansätze, dabei berücksichtigen sie die Wechselbeziehungen und Abhängigkeiten zwischen Kundenforderungen, ästhetischen, technologischen, ökologischen und wirtschaftlichen Gesichtspunkten.', S(20, 'Absatz 3'), [8, 12], zitat=True),
+       ],
+       [VARIANTEN]),
+]
+
+BERUF = {
+    'id': 'tischler',
+    'name': 'Tischler/-in',
+    'berufsfeld': 'holztechnik',
+    'dauer_monate': 36,
+    'stand': '2026-12-19',
+    'quellen': [
+        {'art': 'Lehrplan Bayern', 'titel': 'Lehrplanrichtlinien für die Berufsschule, Fachklassen Tischler/Tischlerin, Jahrgangsstufen 11 und 12', 'herausgeber': 'ISB München im Auftrag des StMUK', 'stand': '2015-06', 'gueltig_ab': 'Schuljahr 2015/16 (Verfügung vom 09.11.2015)', 'url': 'https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Lehrplan/bs_lpr_tischler.pdf', 'kuerzel': 'LPR'},
+        {'art': 'Rahmenlehrplan KMK', 'titel': 'Rahmenlehrplan für den Ausbildungsberuf Tischler/Tischlerin', 'stand': 'Beschluss vom 13.01.2006', 'url': 'https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=12887&type=150', 'kuerzel': 'RLP'},
+        {'art': 'Ausbildungsordnung', 'titel': 'Verordnung über die Berufsausbildung zum Tischler/zur Tischlerin (TischlAusbV 2006)', 'stand': 'vom 25.01.2006, BGBl. I S. 245', 'url': 'https://www.gesetze-im-internet.de/tischlausbv_2006/', 'kuerzel': 'AO'},
+    ],
+    'standardberufsbildposition_nachhaltigkeit': False,
+    'jahrgangsstufen': [
+        {'id': '10', 'name': 'Jahrgangsstufe 10', 'ausbildungsjahr': 'Berufsgrundschuljahr Holztechnik in Vollzeit (1. Ausbildungsjahr)'},
+        {'id': '11', 'name': 'Jahrgangsstufe 11', 'ausbildungsjahr': '2. Ausbildungsjahr', 'hinweis': 'Die Reihenfolge der Lernfelder innerhalb einer Jahrgangsstufe ist nicht verbindlich, die Zeitrichtwerte sind als Anregung gedacht (LPR S. 6). LF 7 und 8 sind vor der Zwischenprüfung zu vermitteln (LPR S. 10).'},
+        {'id': '12', 'name': 'Jahrgangsstufe 12', 'ausbildungsjahr': '3. Ausbildungsjahr'},
+    ],
+    'faecher': [
+        {'id': 'ht', 'name': 'Gestalten und konstruieren, Arbeit vorbereiten, Fertigen, Montieren und Service bieten'},
+    ],
+    'stundentafel': {
+        'fundstelle': 'LPR S. 7 und 8',
+        'teilzeit': {
+            'beschreibung': 'Einzeltagesunterricht, ein Tag je Woche, Wochenstunden. Die Jahrgangsstufe 10 ist das Berufsgrundschuljahr in Vollzeit (eigene Stundentafel oben).',
+            'spalten': ['11', '12'],
+            'zeilen': [
+                {'fach': 'Religionslehre', 'werte': [1, 1]},
+                {'fach': 'Deutsch', 'werte': [1, 1]},
+                {'fach': 'Politik und Gesellschaft', 'werte': [1, 1]},
+                {'fach': 'Gestalten und konstruieren', 'werte': [2, 1.5]},
+                {'fach': 'Arbeit vorbereiten', 'werte': [1.5, 1.5]},
+                {'fach': 'Fertigen', 'werte': [1.5, 1.5]},
+                {'fach': 'Montieren und Service bieten', 'werte': [1, 1.5]},
+            ],
+        },
+        'block': {
+            'beschreibung': 'Blockunterricht, je 9 Blockwochen, Wochenstunden. Dazu Wahlunterricht nach BSO.',
+            'spalten': ['11', '12'],
+            'zeilen': [
+                {'fach': 'Religionslehre', 'werte': [3, 3]},
+                {'fach': 'Deutsch', 'werte': [3, 3]},
+                {'fach': 'Politik und Gesellschaft', 'werte': [4, 4]},
+                {'fach': 'Sport', 'werte': [2, 2]},
+                {'fach': 'Gestalten und konstruieren', 'werte': [8, 7]},
+                {'fach': 'Arbeit vorbereiten', 'werte': [7, 7]},
+                {'fach': 'Fertigen', 'werte': [7, 7]},
+                {'fach': 'Montieren und Service bieten', 'werte': [5, 6]},
+            ],
+        },
+    },
+    'einleitung': 'Tischlerinnen und Tischler (in Bayern Schreinerinnen und Schreiner) gestalten, fertigen und montieren Möbel, Innenausbauten, Türen, Treppen und Fenster und halten sie instand. Die Jahrgangsstufe 10 ist das Berufsgrundschuljahr Holztechnik in Vollzeit, die Jahrgangsstufen 11 und 12 folgen in Fachklassen. Die LPR nennt den Schutz vor Stäuben und lösemittelhaltigen Stoffen und die Entsorgung von Oberflächenmitteln (LF 7), ergonomische Fertigung (LF 8), die Trennung der Reststoffe im Wertstoffkreislauf (LF 10 und 12), den U-Wert und fachgerechte Bauanschlüsse bei Fenstern (LF 12), die werterhaltende Instandhaltung (LF 13) und ökologische Gesichtspunkte beim umfangreichen Arbeitsauftrag (LF 14).',
+    'uebergreifend': [
+        bz('explizit', 'Mitgestaltung in sozialer, ökonomischer und ökologischer Verantwortung', 'Die Schülerinnen und Schüler werden „zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung“ befähigt, insbesondere vor dem Hintergrund sich wandelnder Anforderungen.', 'LPR S. 5, Bildungs- und Erziehungsauftrag der Berufsschule', [4, 8, 12]),
+        bz('direkt', 'Gesunderhaltung und Unfallgefahren', 'Die Berufsschule sensibilisiert für Gesunderhaltung sowie spezifische Unfallgefahren in Beruf, Privatleben und Gesellschaft.', 'LPR S. 5, Bildungs- und Erziehungsauftrag der Berufsschule', [3, 8]),
+        bz('explizit', 'Umweltschutz in der Ausbildungsordnung', 'Umweltschutz ist ein Teil des Ausbildungsberufsbildes. Die Auszubildenden tragen zur Vermeidung betriebsbedingter Umweltbelastungen bei, nutzen Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung, vermeiden Abfälle und führen Stoffe und Materialien einer umweltschonenden Entsorgung zu. In der Gesellenprüfung sind Maßnahmen zum Umweltschutz Prüfungsgegenstand.', 'AO § 4 Nr. 4, § 9 und Anlage, lfd. Nr. 4', [7, 12]),
+        bz('indirekt', 'Innovationen bei Technik und Werkstoffen', 'Innovationen im technischen Bereich und bei den Werkstoffen verlangen die Kooperation zwischen Schule und Betrieb, projektbezogen auch mit Betriebserkundungen. Hier lassen sich neue Werkstoffe und Verfahren auch nach ihrer Umweltwirkung betrachten.', 'LPR S. 10, Berufsbezogene Vorbemerkungen', [9, 12]),
+    ],
+    'lernfelder': LF,
+}
+
+with open('data/berufe/tischler.json', 'w', encoding='utf8') as h:
+    json.dump(BERUF, h, ensure_ascii=False, indent=2)
+    h.write('\n')
+print('geschrieben: tischler,', len(LF), 'Lernfelder,', sum(len(x['bezuege']) for x in LF), 'Bezüge,', sum(len(x['ideen']) for x in LF), 'Ideen')

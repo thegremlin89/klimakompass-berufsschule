@@ -139,8 +139,19 @@
       "bericht": "berichte/bgj-holztechnik.pdf",
       "grundstufe": null,
       "status": "in-arbeit",
-      "hinweis": "Jgst. 10 (Berufsgrundschuljahr in Vollzeit) aus dem Lehrplan 2026 erfasst. Jgst. 11 und 12 stehen in der eigenen LPR für Tischler/-in.",
+      "hinweis": "Jgst. 10 (Berufsgrundschuljahr in Vollzeit) aus dem Lehrplan 2026 erfasst. Jgst. 11 und 12 stehen beim Beruf Tischler/-in.",
       "suchbegriffe": ["BGJ Holztechnik", "BGJ Holz", "BGJ Bau-Holz", "Berufsgrundschuljahr", "Schreiner", "Schreinerin", "Tischler", "Tischlerin", "Holz"]
+    },
+    {
+      "id": "tischler",
+      "name": "Tischler/-in",
+      "berufsfeld": "holztechnik",
+      "datei": "berufe/tischler.json",
+      "bericht": "berichte/tischler.pdf",
+      "grundstufe": "berufsfelder/holztechnik-jgst10.json",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 (Berufsgrundschuljahr Holztechnik) sowie Jgst. 11 und 12 aus der LPR 2015 erfasst.",
+      "suchbegriffe": ["Schreiner", "Schreinerin", "Tischler", "Tischlerin", "Holz", "Möbel", "Fenster", "Treppen"]
     }
   ]
 }

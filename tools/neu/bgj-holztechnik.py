@@ -692,3 +692,25 @@ with open('data/berufe/bgj-holztechnik.json', 'w', encoding='utf8') as h:
     json.dump(BERUF, h, ensure_ascii=False, indent=2)
     h.write('\n')
 print('geschrieben: bgj-holztechnik')
+
+# Gemeinsame Grundstufe für den Beruf Tischler/-in (Jgst. 10 = Berufsgrundschuljahr Holztechnik).
+# Dieselben Lernfelder, ohne den Bezug aus der Ausbildungsordnung (den führt der Beruf selbst).
+VZ = BERUF['stundentafel']['vollzeit']
+GRUNDSTUFE = {
+    'berufsfeld': 'holztechnik',
+    'titel': 'Berufsgrundschuljahr Holztechnik, Jahrgangsstufe 10',
+    'stand': BERUF['stand'],
+    'hinweis': 'Die Jahrgangsstufe 10 ist das Berufsgrundschuljahr Holztechnik in Vollzeit (Lehrplan BGJ Bau-Holz, Juli 2026, gültig ab 2026/27). Die Lehrplanrichtlinien Tischler/Tischlerin bauen darauf auf (LPR Tischler S. 10). ' + BERUF['jahrgangsstufen'][0]['hinweis'].replace('LPR', 'LP BGJ'),
+    'quellen': [dict(BERUF['quellen'][0], kuerzel='LP BGJ')],
+    'faecher': BERUF['faecher'],
+    'stundentafel': {'beschreibung': VZ['beschreibung'], 'spalten': VZ['spalten'], 'zeilen': VZ['zeilen'], 'fundstelle': 'LP BGJ S. 9 und 10'},
+    'uebergreifend': [dict(x, fundstelle=x['fundstelle'].replace('LPR', 'LP BGJ')) for x in BERUF['uebergreifend'] if not x['fundstelle'].startswith('AO')],
+    'lernfelder': [dict(lf, fundstelle=lf['fundstelle'].replace('LPR', 'LP BGJ')) for lf in json.loads(json.dumps(LF))],
+}
+for lf in GRUNDSTUFE['lernfelder']:
+    for x in lf.get('bezuege', []):
+        x['fundstelle'] = x['fundstelle'].replace('LPR', 'LP BGJ')
+with open('data/berufsfelder/holztechnik-jgst10.json', 'w', encoding='utf8') as h:
+    json.dump(GRUNDSTUFE, h, ensure_ascii=False, indent=2)
+    h.write('\n')
+print('geschrieben: berufsfelder/holztechnik-jgst10')

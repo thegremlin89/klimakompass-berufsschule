@@ -1,7 +1,15 @@
 {
   "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
-  "version": "2026-12-19T00:48",
+  "version": "2026-12-19T00:57",
   "eintraege": [
+    {
+      "version": "2026-12-19T00:57",
+      "titel": "Tischler/-in",
+      "punkte": [
+        "Neu: Tischler/-in (in Bayern Schreiner/-in) mit allen 8 Lernfeldern der Jahrgangsstufen 11 und 12 aus der LPR 2015, 18 Bezügen und 13 ausgearbeiteten Unterrichtsideen, unter anderem zu Oberflächenmitteln nach Sicherheitsdatenblatt, zerlegbaren Systemmöbeln, Tauwasser hinter Einbauschränken, U-Wert und Wandanschluss beim Fenstertausch, Instandsetzen oder Ersetzen alter Möbel und der Bewertung von Lösungsvarianten eines Kundenauftrags.",
+        "Die Jahrgangsstufe 10 ist das Berufsgrundschuljahr Holztechnik, es erscheint beim Beruf mit seinen Lernfeldern und Ideen."
+      ]
+    },
     {
       "version": "2026-12-19T00:48",
       "titel": "Berufsvorbereitung (BVJ, BIK)",

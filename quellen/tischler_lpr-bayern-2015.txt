@@ -1,0 +1,753 @@
+BAYERISCHES STAATSMINISTERIUM FÜR BILDUNG UND KULTUS,
+WISSENSCHAFT UND KUNST
+
+
+
+
+Lehrplanrichtlinien für die Berufsschule
+
+
+
+Fachklassen
+Tischler/Tischlerin
+Unterrichtsfächer:    Gestalten und konstruieren
+                      Arbeit vorbereiten
+                      Fertigen
+                      Montieren und Service bieten
+
+
+
+Jahrgangsstufen 11 und 12
+
+
+
+
+Juni 2015
+Die Lehrplanrichtlinien wurden mit Verfügung vom 09.11.2015 (AZ VI.3-BS9414SCH7-1-
+7a.129222) für verbindlich erklärt und gelten mit Beginn des Schuljahrs 2015/16.
+
+Herausgeber:
+Staatsinstitut für Schulqualität und Bildungsforschung, Schellingstr. 155, 80797 München,
+Telefon 089 2170-2211, Telefax 089 2170-2215
+Internet: www.isb.bayern.de
+
+Herstellung und Vertrieb:
+Offsetdruckerei + Verlag Alfred Hintermaier, Inh. Bernhard Hintermaier,
+Nailastr. 5, 81737 München, Telefon 089 6242970, Telefax 089 62429717
+E-Mail: shop@hintermaier-druck.de
+Inhaltsverzeichnis                                     Tischler/Tischlerin
+
+INHALTSVERZEICHNIS
+EINFÜHRUNG                                                       SEITE
+
+1   Bildungs- und Erziehungsauftrag der Berufsschule                 5
+2   Leitgedanken für den Unterricht an Berufsschulen                 6
+3   Verbindlichkeit der Lehrplanrichtlinien                          6
+4   Ordnungsmittel und Stundentafeln                                 7
+5   Übersicht über die Fächer und Lernfelder                         9
+6   Berufsbezogene Vorbemerkungen                                   10
+
+
+
+
+LEHRPLANRICHTLINIEN
+
+Jahrgangsstufe 11                                                   12
+Jahrgangsstufe 12                                                   17
+
+
+
+ANHANG:
+
+Mitglieder der Lehrplankommission                                   21
+Verordnung über die Berufsausbildung
+Einführung                                                           Tischler/Tischlerin
+
+EINFÜHRUNG
+1 Bildungs- und Erziehungsauftrag der Berufsschule
+   Die Berufsschule hat gemäß Art. 11 BayEUG die Aufgabe, den Schülerinnen und
+   Schülern berufliche und allgemeinbildende Lerninhalte unter besonderer Berück-
+   sichtigung der Anforderungen der Berufsausbildung zu vermitteln. Die Berufs-
+   schule und die Ausbildungsbetriebe erfüllen dabei in der dualen Berufsausbildung
+   einen gemeinsamen Bildungsauftrag.
+
+   Zentrales Ziel von Berufsschule ist es, die Entwicklung umfassender berufsbezo-
+   gener und berufsübergreifender Handlungskompetenz zu fördern. Damit werden
+   die Schülerinnen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf
+   sowie zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökono-
+   mischer und ökologischer Verantwortung, insbesondere vor dem Hintergrund sich
+   wandelnder Anforderungen, befähigt.
+
+   Das schließt die Förderung der Kompetenzen der jungen Menschen
+   ­ zur persönlichen und strukturellen Reflexion,
+   ­ zum lebensbegleitenden Lernen,
+   ­ zur beruflichen sowie individuellen Flexibilität und Mobilität im Hinblick auf das
+     Zusammenwachsen Europas
+   ein.
+
+   Um ihren Bildungsauftrag zu erfüllen, muss die Berufsschule ein differenziertes
+   Bildungsangebot gewährleisten, das
+   ­ in didaktischen Planungen für das Schuljahr mit der betrieblichen Ausbildung
+     abgestimmte handlungsorientierte Lernarrangements entwickelt,
+   ­ einen inklusiven Unterricht mit entsprechender individueller Förderung vor
+     dem Hintergrund unterschiedlicher Erfahrungen, Fähigkeiten und Begabungen
+     aller Schüler und Schülerinnen ermöglicht,
+   ­ für Gesunderhaltung sowie spezifische Unfallgefahren in Beruf, Privatleben
+     und Gesellschaft sensibilisiert,
+   ­ Perspektiven unterschiedlicher Formen von Beschäftigung einschließlich un-
+     ternehmerischer Selbständigkeit aufzeigt, um eine selbstverantwortliche Be-
+     rufs- und Lebensplanung zu unterstützen,
+   ­ an den relevanten wissenschaftlichen Erkenntnissen und Ergebnissen im Hin-
+     blick auf Kompetenzentwicklung und Kompetenzfeststellung ausgerichtet ist.
+
+
+
+
+                                                                                Seite 5
+Tischler/Tischlerin                                                        Einführung
+
+2 Leitgedanken für den Unterricht an Berufsschulen
+   Die Umsetzung kompetenz- und lernfeldorientierter Lehrpläne hat zum Ziel, die
+   Handlungskompetenz der Schülerinnen und Schüler zu fördern. Unter Hand-
+   lungskompetenz wird hier die Bereitschaft und Befähigung des Einzelnen, sich in
+   beruflichen, gesellschaftlichen und privaten Situationen sachgerecht durchdacht
+   sowie individuell und sozial verantwortlich zu verhalten, verstanden.
+
+   Ziel eines auf Handlungskompetenz ausgerichteten Unterrichts ist es, dass die
+   Schülerinnen und Schülern die Bereitschaft und Befähigung entwickeln, auf der
+   Grundlage fachlichen Wissens und Könnens, Aufgaben und Probleme zielorien-
+   tiert, sachgerecht, methodengeleitet und selbständig zu lösen und das Ergebnis
+   zu beurteilen. Des Weiteren sind stets die Entwicklung ihrer Persönlichkeit sowie
+   die Entfaltung ihrer individuellen Begabungen und Lebenspläne im Fokus des Un-
+   terrichts. Dabei werden Wertvorstellungen wie Selbständigkeit, Kritikfähigkeit,
+   Selbstvertrauen, Zuverlässigkeit, Verantwortungs- und Pflichtbewusstsein vermit-
+   telt und entsprechende Eigenschaften entwickelt. Die Bereitschaft und Fähigkeit,
+   soziale Beziehungen zu leben und zu gestalten, Zuwendungen und Spannungen
+   zu erfassen und zu verstehen sowie sich mit anderen rational und verantwor-
+   tungsbewusst auseinanderzusetzen und zu verständigen, müssen ebenfalls im
+   Unterricht gefördert und unterstützt werden.
+
+
+
+3 Verbindlichkeit der Lehrplanrichtlinien
+   Die Ziele und Inhalte der Lehrplanrichtlinien bilden zusammen mit den Prinzipien
+   des Grundgesetzes für die Bundesrepublik Deutschland, der Verfassung des
+   Freistaates Bayern und des Bayerischen Gesetzes über das Erziehungs- und Un-
+   terrichtswesen die verbindliche Grundlage für den Unterricht und die Erziehungs-
+   arbeit. Im Rahmen dieser Bindung trifft der Lehrer seine Entscheidungen in päda-
+   gogischer Verantwortung.
+
+   Die Reihenfolge der Lernfelder der Lehrplanrichtlinien innerhalb einer Jahrgangs-
+   stufe ist nicht verbindlich, sie ergibt sich aus der gegenseitigen Absprache der
+   Lehrkräfte zur Unterrichtsplanung. Die Zeitrichtwerte der Lernfelder sind als Anre-
+   gung gedacht.
+
+
+
+
+Seite 6
+Einführung                                                         Tischler/Tischlerin
+
+4 Ordnungsmittel und Stundentafeln
+   Ordnungsmittel
+
+   Den Lehrplanrichtlinien liegen der Rahmenlehrplan für den Ausbildungsberuf
+   Tischler/Tischlerin – Beschluss der Kultusministerkonferenz vom 13.01.2006 –
+   und die Verordnung über die Berufsausbildung zum Tischler/zur Tischlerin vom
+   25. Januar 2006 (BGBl. I, Nr. 5, S. 245 ff.) zugrunde.
+
+   Der Ausbildungsberuf Tischler/Tischlerin ist dem Berufsfeld Holztechnik zugeord-
+   net. Die Ausbildungszeit beträgt 3 Jahre.
+
+
+
+   Stundentafeln
+   Den Lehrplanrichtlinien liegen die folgenden Stundentafeln zugrunde:
+
+   Einzeltagesunterricht                    1 Tag                1 Tag
+
+   Fächer                                   Jgst. 11             Jgst. 12
+   Religionslehre                               1                    1
+   Deutsch                                      1                    1
+   Politik und Gesellschaft                     1                    1
+                                                3                    3
+
+   Gestalten und konstruieren                   2                    1,5
+   Arbeit vorbereiten                           1,5                  1,5
+   Fertigen                                     1,5                  1,5
+   Montieren und Service bieten                 1                    1,5
+                                                6                    6
+
+   Zusammen                                     9                    9
+
+
+
+
+                                                                              Seite 7
+Tischler/Tischlerin                                                            Einführung
+
+      Blockunterricht                           9 Block-            9 Block-
+                                                           wochen
+
+      Fächer                                    Jgst. 11            Jgst. 12
+      Religionslehre                                3                   3
+      Deutsch                                       3                   3
+      Politik und Gesellschaft                      4                   4
+      Sport                                         2                   2
+                                                  12                  12
+
+      Gestalten und konstruieren                   8                   7
+      Arbeit vorbereiten                           7                   7
+      Fertigen                                     7                   7
+      Montieren und Service bieten                 5                   6
+                                                  27                  27
+
+      Zusammen                                    39                  39
+
+      Wahlunterricht1
+
+
+
+
+_______________
+1
+    gemäß BSO in der jeweils gültigen Fassung
+
+
+Seite 8
+Einführung                                                                          Tischler/Tischlerin
+
+5 Übersicht über die Fächer und Lernfelder
+    Die Notenbildung erfolgt im fachlichen Unterricht innerhalb der einzelnen Lern-
+    felder in vier Fächern. Diese werden im Zeugnis als Unterrichtsfächer ausgewie-
+    sen.
+
+                                                                                               Montieren
+                                          Fächer      Gestalten
+                                                                      Arbeit                     und
+                                                         und                      Fertigen
+                                                                    vorbereiten                 Service
+                         Lernfelder                  konstruieren
+                                                                                                bieten
+
+                               Lernfeld 7:
+                          Einzelmöbel herstellen
+     Jahrgangsstufe 11
+
+
+
+
+                               Lernfeld 8:
+                          Systemmöbel herstellen
+
+
+                               Lernfeld 9:
+                          Einbaumöbel herstellen
+                              und montieren
+
+                               Lernfeld 10:
+                         Raumbegrenzende Ele-
+                         mente des Innenausbaus
+                         herstellen und montieren
+
+                              Lernfeld 11:
+                         Bauelemente des Innen-
+                         ausbaus herstellen und
+                               montieren
+
+                               Lernfeld 12:
+     Jahrgangsstufe 12
+
+
+
+
+                         Baukörper abschließende
+                          Bauelemente herstellen
+                              und montieren
+
+                               Lernfeld 13:
+                          Erzeugnisse warten und
+                              instand halten
+
+                               Lernfeld 14:
+                           Einen umfangreichen
+                          Arbeitsauftrag aus dem
+                          Tätigkeitsfeld ausführen
+
+
+
+
+                                                                                               Seite 9
+Tischler/Tischlerin                                                         Einführung
+
+6 Berufsbezogene Vorbemerkungen
+   Die vorliegenden Lehrplanrichtlinien bauen auf dem Lehrplan Berufsgrundschul-
+   jahr Holztechnik auf und erfordert in gleicher Weise eine enge Zusammenarbeit,
+   reibungslose Kommunikation sowie exakte Abstimmung der Lehrkräfte bei der
+   Erstellung der didaktischen Jahresplanung sowie bei der Unterrichtsgestaltung.
+
+   Ausgangspunkt für das Lernen in der Berufsschule sind die konkreten berufs- und
+   betriebsspezifischen Handlungen. Die in den Lernfeldern ausgewiesenen Zielfor-
+   mulierungen werden daher in Handlungen beschrieben, die von den Lernenden
+   im Sinne vollständiger Arbeitsprozesse als tatsächliche und konkrete berufsspezi-
+   fische Arbeitshandlungen selbst, beziehungsweise im Team geplant, durchge-
+   führt, kontrolliert und bewertet werden sollen. Die dabei zu erwerbenden Kompe-
+   tenzen entwickeln sich spiralförmig über die drei Ausbildungsjahre, d. h. sie wer-
+   den ständig erweitert und vertieft.
+
+   In den einzelnen Lernfeldern werden alle Aspekte eines Arbeitsprozesses ver-
+   knüpft. Das Üben und Vertiefen mathematischer Inhalte muss während der ge-
+   samten Ausbildung sichergestellt sein.
+
+   Die Lehrplanrichtlinien enthalten keine methodische Festlegung. Sämtliche Unter-
+   richtsmethoden sind einsetzbar, sollten aber möglichst abwechslungsreich im
+   Sinne von ganzheitlichen Handlungen angewendet werden. Lernfelder zielen zu-
+   dem darauf ab, Aspekte der Persönlichkeitsbildung und gesellschaftlich relevante
+   Kompetenzen wie Teamfähigkeit, Methodenkompetenz und Sozialkompetenz zu
+   fördern.
+
+   In den Lehrplanrichtlinien sind die C-Techniken durchgehend in die Lernfelder in-
+   tegriert. Die Grundausbildung findet in der 10. Jahrgangsstufe statt. In der 11. und
+   12. Jahrgangsstufe werden die Kenntnisse und Fertigkeiten vertieft. Am Ende des
+   dritten Lehrjahrs besteht die Möglichkeit, an einer CNC-Zertifikatsprüfung teilzu-
+   nehmen.
+
+   Sachgerechte Dokumentation, mediale Aufbereitung und rechnergestützte Tech-
+   niken sind Unterrichtsprinzip. In diesem Zusammenhang ist das Unterrichtsfach
+   Deutsch in die Erarbeitung der beruflichen Handlungskompetenz einzubeziehen.
+
+   Die Ziele und Inhalte der Lernfelder 1 - 6 und 7 - 8 sind mit den geforderten Quali-
+   fikationen der Ausbildungsordnung für die Zwischenprüfung abgestimmt und vor
+   dieser zu vermitteln. Die technische und allgemeine Kommunikationsfähigkeit
+   sowie die fachbezogenen Fremdsprachenkenntnisse sind auch im Hinblick auf
+   den internationalen Markt zu fördern.
+
+   Innovationen im technischen Bereich und bei den Werkstoffen verlangen grund-
+   sätzlich die Kooperation zwischen Schule und Betrieb. Projektbezogen können
+   lernortübergreifend Betriebserkundungen und Schulungen mit Klassen durchge-
+   führt werden.
+
+
+
+Seite 10
+Einführung                                                          Tischler/Tischlerin
+
+   Zur Veranschaulichung der fachlichen Kenntnisse sowie zur Einübung von Fertig-
+   keiten sind Stundenanteile in den jeweiligen Lernfeldern ausgewiesen, um
+   exemplarisch fachpraktische Lerninhalte (fpL) vermitteln zu können.
+
+   Die Grundstruktur der einzelnen Lernfelder ist für den Unterricht immer gleich an-
+   gelegt. Sie geht immer von einer vollständigen Handlung aus, die aus folgenden
+   Handlungsbausteinen bestehen kann:
+
+                             Auftrag
+                                                 Arbeits-            Arbeits-
+       Situation          planen, ge-
+                                                 prozess             prozess
+     einschätzen           stalten und
+                                                 planen            durchführen
+                          konstruieren
+
+
+
+
+                             Bewertung der Arbeit (Rückkopplung)
+
+
+
+   Ausschließlich zur Notenbildung werden die Leistungen aus den Lernfeldern fol-
+   genden Fächern zugeordnet:
+      ­ Gestalten und konstruieren
+      ­ Arbeit vorbereiten
+      ­ Fertigen
+      ­ Montieren und Service bieten
+
+   Nachstehende Grafik verdeutlicht den Zusammenhang zwischen Handlungsbau-
+   steinen und Fächern:
+
+
+
+                            Auftrag
+                                                Arbeits-             Arbeits-
+       Situation         planen, ge-
+                                                prozess              prozess
+     einschätzen          stalten und
+                                                planen             durchführen
+                         konstruieren
+
+
+
+
+                            Bewertung der Arbeit (Rückkopplung)
+
+
+
+
+                                                                              Seite 11
+Tischler/Tischlerin                                                 Lehrplanrichtlinien
+
+LEHRPLANRICHTLINIEN
+Jahrgangsstufe 11
+
+Lernfeld 7                                                                  99 Std.
+Einzelmöbel herstellen                                                 fpL 45 Std
+
+Die Schülerinnen und Schüler gestalten, planen und fertigen kundenorientiert
+individuelle Einzelmöbel.
+
+Die Schülerinnen und Schüler erschließen sich aus dem Auftrag die Wünsche und
+Vorstellungen des Kunden und legen die Anforderungen an das Einzelmöbel fest.
+
+Sie entwickeln unter Berücksichtigung ästhetischer, funktionaler und konstruktiver
+Aspekte Gestaltungsvarianten, die den auftragsspezifischen Anforderungen Rech-
+nung tragen. Dabei beachten sie Gestaltungsgrundsätze (Maße von Gegenständen,
+Maße des Menschen, Farbgebung) und wählen geeignete Materialien aus.
+
+Die Schülerinnen und Schüler entscheiden sich mit Blick auf Funktionalität und Ge-
+brauchswert für eine Möbelbauart (Brettbau, Plattenbau, Rahmenbau, Stollenbau), die
+Konstruktion sowie die Funktionsteile (Möbelbänder, Schubkastenführungen) und ent-
+wickeln verschiedene Lösungsvorschläge. Die Schüler wählen unter Verwendung
+digitaler Informationsquellen Beschläge für die beweglichen Möbelteile aus.
+
+Im Kundengespräch (aktives Zuhören, Körpersprache) stellen sie ihre Gestaltungs-
+und Konstruktionsvorschläge vor. Sie erkennen Kundenpräferenzen und Verbesse-
+rungsnotwendigkeiten, integrieren diese in die individualisierte Produktplanung und
+legen den Leistungsumfang fest.
+
+Die Schülerinnen und Schüler erstellen die Ausführungsunterlagen.
+
+Sie planen die Schmal- und Breitflächenbeschichtung, wählen anwendungsbezogen
+ein Verfahren (Klebetechnik, Presstechnik) aus und ermitteln die nötigen Parameter
+für den Pressvorgang.
+
+Sie stellen die Einzelteile her (Tischfräse). Dazu berechnen sie den Materialbedarf
+(Mischungsrechnen) und verarbeiten Beschichtungsmaterialien (Furnier, Schichtpress-
+stoffe). Sie behandeln die Oberfläche mittels maschineller Oberflächentechnik
+(Schleifen, Applikationstechniken). Dabei ergreifen sie die nötigen Schutzmaßnahmen
+(persönliche Schutzausrüstung) gegen die Gefährdung durch Stäube und lösemittelhal-
+tige Stoffe (Absaugung, Explosionsschutz, Entzündungsgefahr).
+
+
+
+
+Seite 12
+Lehrplanrichtlinien                                                  Tischler/Tischlerin
+
+
+Sie treffen Vorbereitungen für die Einlagerung und die Entsorgung von Klebe-,
+Oberflächenbehandlungs- und Reinigungsmitteln (verschließbare, gekennzeichnete
+Gebinde).
+
+Die Schülerinnen und Schüler bewerten die fertigen Oberflächen auf ihre Qualität
+(Beschichtungsfehler, Oberflächengüte), erkennen Mängel und analysieren diese hin-
+sichtlich ihrer Ursachen. Sie ergreifen Korrekturmaßnahmen, um diese zukünftig zu
+vermeiden.
+
+Sie bauen die Einzelteile zusammen, montieren die beweglichen Teile und überprü-
+fen deren Funktion.
+
+Die Schülerinnen und Schüler präsentieren (freies Sprechen) das individuelle Einzel-
+möbel und beurteilen den Entwurfs-, Planungs- und Herstellungsprozess.
+
+
+
+
+                                                                               Seite 13
+Tischler/Tischlerin                                                   Lehrplanrichtlinien
+
+Jahrgangsstufe 11
+
+Lernfeld 8                                                                    63 Std.
+Systemmöbel herstellen                                                   fpL 18 Std.
+
+Die Schülerinnen und Schüler planen, fertigen und montieren Systemmöbel
+unter Berücksichtigung der Besonderheiten rationeller Fertigung.
+
+Die Schülerinnen und Schüler definieren die Anforderungen (Modularität, Zerlegbar-
+keit, Vorproduzierbarkeit, Kombinierbarkeit, Raster), die an Systemmöbel gestellt wer-
+den und legen die Qualitätskriterien für das fertige Produkt fest. Sie entwickeln Ent-
+würfe für Systemmöbel.
+
+Die Schülerinnen und Schüler informieren sich über charakteristische Eigenschaf-
+ten von Werkstoffen, Halbzeuge und Systembeschlägen (Verbindungsbeschläge, Be-
+schläge für Rastersysteme) und wählen diese anforderungsbezogen aus. Sie achten
+hierbei ebenso auf eine effiziente Produktion und die Wirtschaftlichkeit (Verschnittop-
+timierung) der Lösungsidee. Sie entwickeln transport- und montagefreundliche Kon-
+struktionslösungen.
+
+Sie erstellen notwendige Fertigungsunterlagen (Dokumentation, die Reproduzierbarkeit
+sicherstellt, Einzelteilzeichnungen mit Toleranzen, Bohrbilder) für die Produktion des
+Möbels. Hierbei verwenden sie Anwendungsprogramme. Für die Montage erstellen
+die Schülerinnen und Schüler Aufbauanleitungen (Explosionszeichnung, Möbelbe-
+schreibung, Einzelteilzeichnung).
+
+Die Schülerinnen und Schüler produzieren unter ergonomischen Gesichtspunkten
+(Hebe- und Transportgeräte) die Teilerzeugnisse mit geeigneten Werkzeugen und
+Maschinen (rationelle Fertigung). Dabei achten sie auf geeignete spanungstechni-
+sche Parameter (Zahnvorschub, Schnittgeschwindigkeit).
+
+Zur Realisierung eines reibungslosen Arbeitsprozesses ergreifen sie Maßnahmen
+zur Wartung und Instandsetzung von Maschinen und Werkzeugen. Sie bereiten die
+Elemente für den Transport und die Endmontage vor (Transportschutz, Ladungssiche-
+rung).
+
+Sie sichern die Qualität der Arbeitsergebnisse und ziehen Rückschlüsse für künftige
+Produktionen (Soll-Ist-Vergleich, Qualitätsmanagement).
+
+
+
+
+Seite 14
+Lehrplanrichtlinien                                                   Tischler/Tischlerin
+
+Jahrgangsstufe 11
+
+Lernfeld 9                                                                    36 Std.
+Einbaumöbel herstellen und montieren                                      fpL 0 Std.
+
+Die Schülerinnen und Schüler gestalten, planen, fertigen und montieren nach
+Kundenauftrag Einbaumöbel.
+
+Die Schülerinnen und Schüler berücksichtigen die örtlichen Gegebenheiten und
+dokumentieren die bauliche Gesamtsituation. Dazu wählen sie geeignete Erfas-
+sungsmethoden (Aufmaßverfahren, Messgeräte) und stellen die relevanten Informatio-
+nen übersichtlich zusammen (Aufmaßprotokoll, Raumskizzen).
+
+Die Schülerinnen und Schüler entwerfen Einbaumöbel unter Einbeziehung von
+Bauarten (Einzelteile, Korpuselemente) und unter Beachtung der bauphysikalischen
+Zusammenhänge (Schallentkopplung, Tauwasserbildung). Sie verwenden unterschied-
+liche Informationsquellen, um eigene Entscheidungen argumentativ abzusichern.
+
+Die Schülerinnen und Schüler führen auftragsbezogene Berechnungen durch, prü-
+fen die Ausführbarkeit und erstellen Fertigungsunterlagen (Wand-, Boden-, und De-
+ckenanschlüsse). Dabei berücksichtigen sie Erfordernisse anderer Gewerke (Vorberei-
+tung zum Einbau von Elektrogeräten, Leitungen, Objekten und Armaturen). Sie visualisie-
+ren, auch rechnergestützt, die Raumsituation für die Präsentation beim Kunden.
+
+Die Schülerinnen und Schüler nutzen für die rationelle Fertigung programmierbare
+Maschinen.
+
+Sie bereiten die Montage vor (Montageablaufplan), organisieren den Transport der
+Einzelteile auf die Baustelle, richten die Baustelle ein und montieren die Produkte
+unter Beachtung der Bedingungen vor Ort (Montagehilfen, Pass- und Justierarbeiten).
+
+
+
+
+                                                                                Seite 15
+Tischler/Tischlerin                                                    Lehrplanrichtlinien
+
+Jahrgangsstufe 11
+
+Lernfeld 10                                                                    45 Std.
+Raumbegrenzende Elemente des Innenausbaus
+herstellen und montieren                                                   fpL 0 Std.
+
+Die Schülerinnen und Schüler, gestalten, planen, fertigen und montieren
+raumbegrenzende Elemente des Innenausbaus auftragsbezogen.
+
+Die Schülerinnen und Schüler erfassen den Kundenauftrag (Leistungsverzeichnis) für
+die Fertigung einzelner Elemente des Innenausbaus (Wand- und Deckenverkleidun-
+gen, Fußböden). Sie berücksichtigen die baulichen Gegebenheiten und die bauphysi-
+kalischen Anforderungen (Schall-, Feuchte-, Wärme- und Brandschutz).
+
+Die Schülerinnen und Schüler erstellen Entwürfe (Raumwirkung). Sie präsentieren
+ihre Ergebnisse, erörtern im Hinblick auf die Kundenerwartung sowie die Raumsitu-
+ation die Wirkungen von Einflussfaktoren und entscheiden sich gemeinsam für eine
+angemessene Variante.
+
+Die Schülerinnen und Schüler entwickeln konstruktive Lösungen und planen Bau-
+werksanschlüsse (Boden-, Decken-, und Wandanschlüsse) unter Beachtung der ent-
+sprechenden Bauvorschriften und Normen. Sie bestimmen geeignete Unterkon-
+struktionen (Querschnitte, Abstände) und Materialien (Brandverhalten, Klassifizierungen,
+Schalldämmung, Schallabsorption). Dabei berücksichtigen sie die Erfordernisse von
+vor- und nachgelagerten Gewerken.
+
+Die Schülerinnen und Schüler erstellen Ausführungsunterlagen (Montagepläne) und
+legen fest, welche Einzelbauteile und Verbindungen vorgefertigt werden, um die
+Montage zu verkürzen.
+
+Die Schülerinnen und Schüler planen die Baustelleneinrichtung und Baustellensi-
+cherung (Leitern und Gerüste). Sie montieren die Bauteile unter Berücksichtigung der
+Arbeitssicherheit und des Gesundheitsschutzes. Dabei entscheiden sie sich für
+montagetypische Hilfsmittel, Werkzeuge und Maschinen. Sie befestigen die Unter-
+konstruktion mit für den Untergrund geeigneten Befestigungsmitteln (Dübel, Ver-
+bundanker).
+
+Sie trennen die Reststoffe und führen diese den Sammelstellen zu (Wertstoffkreis-
+lauf).
+
+Die Schülerinnen und Schüler überprüfen ihre Arbeitsergebnisse und führen mit
+dem Kunden ein Übergabegespräch (Abnahmeprotokoll).
+
+
+
+Seite 16
+Lehrplanrichtlinien                                                  Tischler/Tischlerin
+
+Jahrgangsstufe 12
+
+Lernfeld 11                                                                  54 Std.
+Bauelemente des Innenausbaus herstellen und
+montieren                                                                 fpL 9 Std.
+
+Die Schülerinnen und Schüler planen, fertigen und montieren Innentüren und
+Treppen.
+
+Die Schülerinnen und Schüler analysieren den Auftrag und erfassen die bauliche
+Situation (Maßordnung im Hochbau, Geschosshöhe, Fußbodenaufbau, Meterriss). Sie
+entnehmen aus Bauvorschriften und Normen erforderliche Planungsinformationen
+(Türenmaße, Treppenmaße, Schallschutz). Sie formulieren auftragsspezifische Quali-
+tätsmerkmale und entwickeln Gestaltungsmöglichkeiten.
+
+Die Schülerinnen und Schüler entwerfen und konstruieren die Bauelemente (Türum-
+rahmungen, Türblätter, einläufige Treppen mit Geländer). Sie wählen Materialien, Halb-
+zeuge, Oberflächen und Zulieferteile (Türrohlinge, Beschläge) auch unter wirtschaftli-
+chen Gesichtspunkten aus. Sie führen konstruktionsbezogene Berechnungen durch
+und erstellen die Fertigungsunterlagen.
+
+Sie fertigen die Bauelemente des Innenausbaus rechnergestützt und behandeln die
+Oberflächen.
+
+Die Schülerinnen und Schüler setzen Innentüren (Arbeitsschritte) und montieren
+Treppen. Sie sichern die Bauelemente des Innenausbaus vor Beschädigungen im
+Baufortschritt.
+
+Zur Qualitätssicherung wenden sie Prüfverfahren (Funktions- und Sichtprüfung) an.
+Sie nehmen Reklamationen entgegen und ergreifen Maßnahmen zur Behebung der
+Mängel.
+
+
+
+
+                                                                               Seite 17
+Tischler/Tischlerin                                                 Lehrplanrichtlinien
+
+Jahrgangsstufe 12
+
+Lernfeld 12                                                                 63 Std.
+Baukörper abschließende Bauelemente herstellen
+und montieren                                                           fpL 0 Std.
+Die Schülerinnen und Schüler planen und gestalten nach Kundenauftrag
+Baukörper abschließende Bauelemente, fertigen und montieren diese.
+Die Schülerinnen und Schüler analysieren den Auftrag und leiten daraus das Anfor-
+derungsprofil (Öffnungs- und Bauarten, Sicherheitstechnik) an Baukörper abschließen-
+de Bauelemente (Fenster, Fenstertüren, Außentüren) ab.
+Die Schülerinnen und Schüler entscheiden sich in Abstimmung mit dem Kunden für
+geeignete Materialien und Systeme (Fensterholz, Verbundkonstruktion, Tür-Rohlinge,
+Verglasungssysteme). Nach den anerkannten Regeln der Technik bestimmen sie die
+Konstruktion und planen konstruktive Details für die Fertigung (Beschlag, Boden-
+schwelle, Wetterschenkel, Verglasungseinbau). Zur Überprüfung der Einhaltung der ge-
+setzlichen Anforderungen führen sie Berechnungen durch (U-Wert).
+Die Schülerinnen und Schüler erstellen Unterlagen für die betriebliche Fertigung
+sowie für die Montage auf der Baustelle (Montagecheckliste).
+Die Schülerinnen und Schüler fertigen die Bauelemente und behandeln die Oberflä-
+chen (chemischer Holzschutz).
+Sie demontieren zu ersetzende Elemente bauwerksschonend. Bei der Arbeit auf
+der Baustelle beachten sie die Arbeitssicherheit und den Gesundheitsschutz (Ab-
+sturzsicherung, Transporthilfen).
+Die Schülerinnen und Schüler stellen die Bauanschlüsse nach bauphysikalischen
+Erfordernissen her (RAL-konformer Wandanschluss, Dicht- und Dämmstoffe, Befesti-
+gungssysteme). Anfallende Reststoffe führen sie dem Wertstoffkreislauf zu.
+Die Schülerinnen und Schüler beraten den Kunden über Bedienungs-, Pflege- so-
+wie Wartungsmaßnahmen. Sie kontrollieren die Arbeitsergebnisse und ergreifen
+notwendige Schritte zur Fehlerbeseitigung (innerbetriebliche Kommunikation).
+
+
+
+
+Seite 18
+Lehrplanrichtlinien                                                 Tischler/Tischlerin
+
+Jahrgangsstufe 12
+
+Lernfeld 13                                                                 27 Std.
+Erzeugnisse warten und instand halten                                   fpL 0 Std.
+
+Die Schülerinnen und Schüler planen die Wartung und Instandhaltung von
+Erzeugnissen und dokumentieren diese.
+
+Die Schülerinnen und Schüler analysieren die Schäden sowie Fehlfunktionen an
+dem Erzeugnis und formulieren anhand der Schadensbilder begründete Annahmen
+hinsichtlich der Ursachen (mechanische Beanspruchungen, Holzschädlinge, Pilzbefall,
+Korrosion).
+
+Die Schülerinnen und Schüler wählen geeignete Quellen und recherchieren die stil-
+geschichtliche Einordnung (Bau- und Möbelstile) und geschichtliche Bedeutung der
+Erzeugnisse. Sie informieren sich über die in der Stilepoche verwendeten Materia-
+lien, Arbeitstechniken und Verbindungsmittel.
+
+Unter Berücksichtigung des Bearbeitungsaufwandes planen sie Maßnahmen zur
+Schadensbegrenzung und Schadensbehebung und legen die Art sowie den Um-
+fang der charakter- und werterhaltenden Instandhaltung fest. Dabei erwägen sie,
+mit Sensibilität gegenüber dem gealterten Zustand, die Vor- und Nachteile mögli-
+cher Methoden und Materialien.
+
+Sie führen die erforderlichen Arbeiten (Schädlingsbekämpfung, Furnierergänzungen,
+Lack- und Oberflächenregenerierung, Einstellen von Beschlägen) durch und dokumentie-
+ren die Arbeitsschritte. Um künftige Schäden zu vermeiden, erstellen die Schülerin-
+nen und Schüler Pflege- und Wartungsanleitungen.
+
+
+
+
+                                                                              Seite 19
+Tischler/Tischlerin                                               Lehrplanrichtlinien
+
+Jahrgangsstufe 12
+
+Lernfeld 14                                                               99 Std.
+Einen umfangreichen Arbeitsauftrag aus dem eigenen
+betrieblichen Tätigkeitsfeld ausführen                               fpL 54 Std.
+
+Die Schülerinnen und Schüler erfassen einen umfangreichen Kundenauftrag
+aus dem eigenen betrieblichen Tätigkeitsfeld vollständig, planen und realisie-
+ren die Ausführung selbständig und führen die Abnahme mit dem Kunden
+durch.
+
+Die Schülerinnen und Schüler informieren sich eingehend über den Auftrag, erstel-
+len unter Berücksichtigung der vielfältigen Rahmenbedingungen Entwürfe und le-
+gen die Vorgehensweise für die Auftragsabwicklung fest.
+
+Die Schülerinnen und Schüler konzipieren verschiedene Lösungsansätze, dabei
+berücksichtigen sie die Wechselbeziehungen und Abhängigkeiten zwischen Kun-
+denforderungen, ästhetischen, technologischen, ökologischen und wirtschaftlichen
+Gesichtspunkten.
+
+Die Schülerinnen und Schüler bereiten ein Kundengespräch mit Präsentation der
+verschiedenen Varianten vor, stellen ihre Lösung zur Diskussion und gehen auf Op-
+timierungsanliegen ein.
+
+Sie setzen die erstellten Planungsunterlagen praktisch um.
+
+Die Schülerinnen und Schüler kommunizieren individuelle Verantwortlichkeiten und
+koordinieren die Zusammenarbeit der am Arbeitsauftrag beteiligten Partner. Sie
+überwachen die Produktionsschritte, ergreifen qualitätssichernde Maßnahmen und
+bringen abweichende Anforderungen, von Arbeitsprozess und Arbeitsergebnis, in
+Einklang.
+
+Die Schülerinnen und Schüler führen ein Abnahmegespräch. Sie beurteilen die In-
+teraktion mit dem Kunden (Feedbackbögen), reflektieren Wechselbeziehungen in be-
+trieblichen Arbeitsprozessen und erläutern Optimierungsmöglichkeiten.
+
+
+
+
+Seite 20
+Anhang                                                           Tischler/Tischlerin
+
+ANHANG
+Mitglieder der Lehrplankommission:
+
+Andreas Häussler         Staatliche Berufsschule Neu-Ulm
+Stephan Kropf            Staatliche Berufsschule Kitzingen-Ochsenfurt
+Thomas Unterhofer        Staatliche Berufsschule Berchtesgadener Land
+Wolfgang Heer            Fachverband Schreinerhandwerk Bayern, München
+Rainer Witt              Staatsinstitut für Schulqualität und Bildungsforschung,
+                         München
+
+
+
+
+                                                                           Seite 21
+
