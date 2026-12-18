@@ -48,6 +48,17 @@
       "suchbegriffe": ["Elektroniker Handwerk", "Automatisierungs- und Systemtechnik"]
     },
     {
+      "id": "mechatroniker",
+      "name": "Mechatroniker/-in",
+      "berufsfeld": "elektrotechnik",
+      "datei": "berufe/mechatroniker.json",
+      "bericht": "berichte/mechatroniker.pdf",
+      "grundstufe": null,
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 13 erfasst (eigene LPR von 2018 mit Jgst. 10).",
+      "suchbegriffe": ["Mechatronik", "Mechatroniker", "Mechatronikerin"]
+    },
+    {
       "id": "anlagenmechaniker-shk",
       "name": "Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik",
       "berufsfeld": "metalltechnik",
