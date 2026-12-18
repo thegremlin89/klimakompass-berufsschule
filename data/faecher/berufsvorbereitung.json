@@ -1,0 +1,2982 @@
+{
+  "id": "berufsvorbereitung",
+  "name": "Berufsvorbereitung",
+  "art": "Klassen zur Berufsvorbereitung",
+  "stufe_bezeichnung": "Klassenformen",
+  "modularten": {
+    "P": "Basismodul",
+    "W": "Wahlmodul"
+  },
+  "bereich_bezeichnung": "Lernbereich",
+  "einleitung": "Der Lehrplan für die Berufsvorbereitung gilt für das Berufsvorbereitungsjahr (BVJ), die Berufsintegrationsvorklassen und Berufsintegrationsklassen (BIK/V, BIK) und als Orientierung für die Deutschklassen an Berufsschulen (DK-BS). Er gliedert sich in Lernbereiche mit verpflichtenden Basismodulen und frei wählbaren Wahlmodulen. Bezüge zur nachhaltigen Entwicklung liegen vor allem in den Modulen Mensch und Umwelt, Nachhaltiges Handeln und Mein Alltag, im nachhaltigen und sicheren Arbeiten in der beruflichen Praxis, im Sozialstaat, in den Rechten bei der Arbeit und in der Gesundheit. Die Bezüge stützen sich vor allem auf die Spalte BIK und BVJ.",
+  "planhinweise": [
+    "Der Lehrplan gilt seit dem Schuljahr 2021/2022 für alle Klassenformen der Berufsvorbereitung an beruflichen Schulen. Die inhaltlichen Schwerpunkte der einzelnen Klassenformen regelt das jeweils gültige Kultusministerielle Schreiben (S. 3).",
+    "Im BVJ werden vor allem Berufsorientierung, Berufsvorbereitung und Persönlichkeitsbildung stärker gewichtet, in den Berufsintegrationsklassen vor allem anfangs Sprachniveau und mathematische Kompetenzen (S. 3).",
+    "Sieben Lernbereiche: Berufliche Handlungsfähigkeit, Politik und Gesellschaft, Lebensgestaltung, Mathematik und Medienwelten sind hier vollständig erfasst. Deutsch folgt dem Basislehrplan des Deutschlehrplans, Religionslehre und Ethik folgen den Fachlehrplänen (S. 4). Beide haben eigene Seiten unter „Für alle Berufe“.",
+    "Basismodule sichern die Mindeststandards für die Berechtigungen des erfolgreichen Abschlusses der Mittelschule. Wahlmodule sind frei bestimmbar und können mit verschiedenen Lernbereichen verknüpft werden (S. 6).",
+    "Die meisten Module sind in zwei Spalten differenziert: BIK/V mit dem Zielniveau A2 sowie BIK und BVJ mit dem Zielniveau B1 und den Berechtigungen des Mittelschulabschlusses (S. 7). Die Fundstellen nennen die Spalte.",
+    "Das Basismodul Berufsvorbereitendes Handeln wird um ausgewählte Kompetenzerwartungen aus den Lehrplanrichtlinien (Jahrgangsstufe 10) geeigneter Ausbildungsberufe erweitert (S. 4 und 19). Die Jahrgangsstufe 10 der Berufe auf dieser Seite kann dafür genutzt werden.",
+    "Der Lehrplan gibt keine Reihenfolge der Module und keine Zeitrichtwerte vor. Der zeitliche Rahmen ergibt sich aus den Lernvoraussetzungen und den Absprachen im Klassenteam (S. 13).",
+    "Der Lehrplan nummeriert die Module nicht. Die Nummern auf dieser Seite (Lernbereich und Position) dienen nur der Orientierung."
+  ],
+  "quellen": [
+    {
+      "kuerzel": "LP Berufsvorbereitung",
+      "titel": "Lehrplan für die Berufsvorbereitung",
+      "stand": "April 2021, gültig ab Schuljahr 2021/2022",
+      "herausgeber": "Staatsinstitut für Schulqualität und Bildungsforschung, München",
+      "url": "https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Fachlehrplan/lehrplan_fuer_die_berufsvorbereitung.pdf"
+    }
+  ],
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Verantwortung für die Umwelt und Verbraucherverhalten",
+      "text": "Sie übernehmen Verantwortung für die Umwelt und treffen Entscheidungen zur Gesundheitsvorsorge, Ernährung, Haushaltsführung und zu ihrem Verbraucherverhalten.",
+      "zitat": true,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 2, Bildungs- und Erziehungsauftrag für die Berufsvorbereitung",
+      "sdg": [
+        3,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Mitgestaltung in sozialer, ökonomischer und ökologischer Verantwortung",
+      "text": "Die Schülerinnen und Schüler werden auf die Erfüllung der Aufgaben im Beruf sowie „zur Mitgestaltung von Arbeitswelt und Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung“ vorbereitet, insbesondere vor dem Hintergrund sich wandelnder Anforderungen.",
+      "zitat": false,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 15, Zielsetzung des Lernbereichs Berufliche Handlungsfähigkeit",
+      "sdg": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Chancen- und Fördergleichheit",
+      "text": "Ziel ist es, für alle Jugendlichen, mit oder ohne Flucht- bzw. Migrationshintergrund, die Chancen- und Fördergleichheit sicherzustellen. Perspektiven für berufliche Existenz und gesellschaftliche Teilhabe werden mit den Jugendlichen gemeinsam eröffnet.",
+      "zitat": false,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 2 und 4, Bildungs- und Erziehungsauftrag, Konzeption des Lehrplans",
+      "sdg": [
+        4,
+        10
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Interkulturelle Bildung und Mehrsprachigkeit",
+      "text": "Mehrsprachigkeit gilt als wertvolle Ressource. Interkulturelle Bildung (Perspektivenwechsel, Kulturvergleiche, Abbau von Stereotypen) und gemeinsames Lernen tragen zu einem wertschätzenden und respektvollen Umgang bei.",
+      "zitat": false,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 9, Unterrichtsprinzip Interkulturelle Bildung",
+      "sdg": [
+        4,
+        10
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Persönlichkeits-, Demokratie- und Wertebildung",
+      "text": "Als Querschnittsaufgabe werden Chancen zur Persönlichkeitsstärkung und gesellschaftlichen Teilhabe eröffnet und ein Bewusstsein der Verantwortungsübernahme für sich und andere weiterentwickelt, um am gesellschaftlichen Leben teilzunehmen und es mitzugestalten.",
+      "zitat": false,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 10, Querschnittsaufgabe Persönlichkeits-, Demokratie- und Wertebildung",
+      "sdg": [
+        16
+      ]
+    }
+  ],
+  "jahrgangsstufen": [
+    {
+      "id": "BVJ, BIK, BIK/V, DK-BS",
+      "name": "Alle Klassenformen der Berufsvorbereitung"
+    }
+  ],
+  "module": [
+    {
+      "nr": "1.1",
+      "titel": "Bildungssystem und Arbeitswelt",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Berufliche Handlungsfähigkeit",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 17",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "1.2",
+      "titel": "Betriebspraktikum und Arbeitsplatzsuche",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Berufliche Handlungsfähigkeit",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 18",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Praktikum vor- und nachbereiten",
+          "text": "Die Schülerinnen und Schüler bereiten Betriebspraktika inhaltlich und organisatorisch vor und nach (zum Beispiel anhand eines Praktikumsberichts) und vergleichen ihre Interessen und Voraussetzungen mit den Anforderungen beruflicher Tätigkeitsbereiche. Das Praktikum bietet Gelegenheit, Arbeitsschutz, Umgang mit Material und Energie und Arbeitsbedingungen im Betrieb zu erkunden.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 18, Betriebspraktikum und Arbeitsplatzsuche, BIK und BVJ (ggf. BIK/V)",
+          "sdg": [
+            8,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Erkundungsauftrag für das Betriebspraktikum",
+          "beschreibung": "Die Lernenden bereiten einen kurzen Erkundungsauftrag für ihr Praktikum vor: Welche Schutzausrüstung wird getragen, wie wird mit Material, Abfall und Energie umgegangen, wer ist für Sicherheit zuständig, wie sind Arbeitszeit und Pausen geregelt? Nach dem Praktikum vergleichen sie die Ergebnisse verschiedener Betriebe.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Praktikum vor- und nachbereiten"
+          ],
+          "leitfrage": "Was finden die Lernenden in ihrem Praktikumsbetrieb über sichere Arbeit und den Umgang mit Material und Energie heraus, und was nehmen sie für ihre Berufswahl mit?",
+          "ziele": [
+            "Die Lernenden formulieren vier bis sechs Beobachtungsfragen für ihr Praktikum.",
+            "Die Lernenden dokumentieren Beobachtungen im Betrieb sachlich und ohne Bewertung von Personen.",
+            "Die Lernenden vergleichen Betriebe und ziehen Schlüsse für ihre Berufswahl."
+          ],
+          "erfolgskriterien": [
+            "Ich habe vier Fragen zu Sicherheit, Material, Abfall und Arbeitszeit für mein Praktikum.",
+            "Ich kann nach dem Praktikum zu jeder Frage eine Beobachtung nennen.",
+            "Ich kann sagen, was mir in einem Betrieb wichtig ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Bilder aus verschiedenen Betrieben (Werkstatt, Küche, Lager, Büro). Die Klasse sammelt, was man in einem Betrieb beobachten kann, außer der eigentlichen Arbeit."
+            },
+            {
+              "phase": "Fragen entwickeln",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Jede Gruppe erhält ein Thema (Sicherheit und Schutzausrüstung, Material und Abfall, Energie und Wasser, Arbeitszeit und Pausen) und formuliert zwei bis drei einfache Beobachtungsfragen. Ein Wortspeicher hilft (Schutzbrille, Gehörschutz, Mülltrennung, Reste, Pause, Ansprechperson)."
+            },
+            {
+              "phase": "Erkundungsbogen",
+              "min": 10,
+              "sozialform": "Einzeln",
+              "text": "Alle stellen aus den Gruppenfragen ihren eigenen Erkundungsbogen zusammen (vier bis sechs Fragen) und klären, wen sie im Betrieb fragen können. Hinweis: Fotos nur mit Erlaubnis des Betriebs."
+            },
+            {
+              "phase": "Nach dem Praktikum: Austausch",
+              "min": 30,
+              "sozialform": "Gruppen",
+              "text": "In der Woche nach dem Praktikum berichten die Lernenden in Gruppen nach dem Bogen. Die Gruppe hält auf einem Plakat fest, was in allen Betrieben ähnlich war und was sich unterschied."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Die Plakate werden vorgestellt. Jede Person schreibt einen Satz in ihr Berufswahlportfolio: „In einem Betrieb ist mir wichtig, dass …“"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erkundungsbogen",
+            "text": "Hat jede Person mindestens eine Frage zu Sicherheit und eine zu Material oder Energie?",
+            "dann": "Wenn nicht, aus dem Wortspeicher ergänzen lassen."
+          },
+          "ergebnis": "Persönliche Erkundungsbögen, Plakate mit dem Vergleich der Betriebe und ein Satz im Berufswahlportfolio.",
+          "wirkung": {
+            "an": "Praktikumsbetrieb",
+            "text": "Wer möchte, bedankt sich nach dem Praktikum mit einer kurzen Rückmeldung beim Betrieb und nennt, was gut gelungen ist."
+          },
+          "material": {
+            "vorhanden": [
+              "Bilder aus Betrieben",
+              "Plakate"
+            ],
+            "vorbereiten": [
+              "Wortspeicher",
+              "Vorlage Erkundungsbogen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Im Praktikum muss man nur zuschauen, Fragen stören.",
+              "klaerung": "Betriebe erwarten Interesse. Passende Fragen zur richtigen Zeit zeigen Motivation und helfen bei der Berufswahl."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie zwei Dinge, die Ihr Praktikumsbetrieb für die Sicherheit tut, und eines, das er für den sparsamen Umgang mit Material oder Energie tut.",
+            "erwartung": "Gute Antworten beschreiben konkrete Beobachtungen, zum Beispiel Schutzbrille an der Bohrmaschine, Unterweisung am ersten Tag, Reste werden sortiert, Licht wird im Lager automatisch geschaltet."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden sammeln Wissen aus der betrieblichen Praxis."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nutzen das Praktikum gezielt für ihre Berufswahl."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "1.3",
+      "titel": "Berufsvorbereitendes Handeln",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Berufliche Handlungsfähigkeit",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 19",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ökonomisch, nachhaltig und effizient arbeiten",
+          "text": "wählen benötigte Materialien, Werkzeuge, Maschinen oder Geräte aus, behandeln diese sorgsam und setzen sie fachgerecht ein, um ökonomisch, nachhaltig und effizient zu arbeiten",
+          "zitat": true,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 19, Berufsvorbereitendes Handeln, BIK/V sowie BIK und BVJ",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Ökologische und ökonomische Kenntnisse in der beruflichen Praxis",
+          "text": "Die Schülerinnen und Schüler erwerben in der beruflichen Praxis mehrerer Fachrichtungen grundlegende berufsspezifische, digitale, „ökologische, ökonomische sowie die Arbeitssicherheit betreffende Kenntnisse und Fertigkeiten“. Das Modul wird um Kompetenzerwartungen der Jahrgangsstufe 10 geeigneter Ausbildungsberufe erweitert.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 19, Berufsvorbereitendes Handeln, Zielsetzung",
+          "sdg": [
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Sicherheits- und Hygienevorschriften",
+          "text": "Die Schülerinnen und Schüler setzen Sicherheits- und Hygienevorschriften am Arbeitsplatz für sich und andere verantwortungsbewusst um und richten ihren Arbeitsplatz (zum Beispiel Werkstatt, Küche) fachgerecht ein.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 19, Berufsvorbereitendes Handeln, BIK/V sowie BIK und BVJ",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Sicherer Arbeitsplatz in Werkstatt oder Küche",
+          "beschreibung": "Die Lernenden erkunden den Fachraum (Werkstatt, Küche oder Labor) wie bei einer Sicherheitsbegehung: Sie finden Gefahren, ordnen Schutzmaßnahmen und Sicherheitszeichen zu und erstellen gemeinsam eine bebilderte Regelkarte für den eigenen Arbeitsplatz.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Sicherheits- und Hygienevorschriften"
+          ],
+          "leitfrage": "Welche Regeln stellen die Lernenden für ihren Fachraum auf, damit niemand verletzt wird?",
+          "ziele": [
+            "Die Lernenden erkennen Gefahren an Arbeitsplätzen im Fachraum.",
+            "Die Lernenden ordnen Sicherheitszeichen und Schutzausrüstung zu.",
+            "Die Lernenden formulieren verständliche Regeln für den eigenen Arbeitsplatz."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Gefahren im Fachraum zeigen und erklären.",
+            "Ich kenne die Bedeutung von Gebots-, Verbots- und Rettungszeichen.",
+            "Ich halte die Regeln unserer Regelkarte ein."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft zeigt Bilder von Arbeitsunfällen ohne Verletzte (umgekippte Leiter, Messer auf dem Tischrand, Kabel im Weg). Die Lernenden beschreiben, was passieren kann."
+            },
+            {
+              "phase": "Sicherheitsbegehung",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Gruppen gehen mit einem Bogen durch den Fachraum: Wo sind Gefahren (Strom, Hitze, scharfe Werkzeuge, Lärm, Staub, nasse Böden)? Wo sind Notaus, Feuerlöscher, Erste-Hilfe-Kasten, Fluchtweg? Sie markieren die Stellen auf einem Raumplan."
+            },
+            {
+              "phase": "Zeichen und Schutzausrüstung",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Zuordnungsspiel: Sicherheitszeichen (Gebot, Verbot, Warnung, Rettung) und Schutzausrüstung (Schutzbrille, Gehörschutz, Handschuhe, Sicherheitsschuhe, Haarnetz) zu Tätigkeiten im Fachraum. Wortspeicher mit Bildern für sprachlich schwächere Lernende."
+            },
+            {
+              "phase": "Regelkarte",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Jede Gruppe formuliert zwei bis drei Regeln für einen Bereich des Raums in einfachen Sätzen mit Bild oder Zeichen. Die Klasse stimmt die Regeln zu einer Regelkarte ab."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Regelkarte wird ausgehängt. Kurze Übung: Die Lehrkraft nennt eine Situation, die Lernenden zeigen auf das passende Zeichen oder die passende Regel."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Sicherheitsbegehung",
+            "text": "Hat jede Gruppe Notaus, Feuerlöscher und Fluchtweg gefunden?",
+            "dann": "Wenn nicht, gemeinsam im Raum zeigen, bevor die Regelkarte entsteht."
+          },
+          "ergebnis": "Raumplan mit Gefahren und Notfalleinrichtungen und eine gemeinsame Regelkarte für den Fachraum.",
+          "wirkung": {
+            "an": "Schule",
+            "text": "Die Klasse übergibt die Regelkarte der Fachlehrkraft oder der Sicherheitsbeauftragten der Schule, damit sie im Fachraum hängen bleibt."
+          },
+          "material": {
+            "vorhanden": [
+              "Fachraum mit Notaus, Feuerlöscher, Erste-Hilfe-Kasten",
+              "Schutzausrüstung zum Anschauen"
+            ],
+            "vorbereiten": [
+              "Raumplan",
+              "Bogen Sicherheitsbegehung",
+              "Karten mit Sicherheitszeichen",
+              "Wortspeicher mit Bildern"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Unfälle passieren nur, wenn man Pech hat.",
+              "klaerung": "Die meisten Unfälle haben erkennbare Ursachen wie Unordnung, fehlende Schutzausrüstung oder Eile. Wer Gefahren kennt, kann sie vermeiden."
+            },
+            {
+              "vorstellung": "Schutzausrüstung braucht man nur bei gefährlichen Maschinen.",
+              "klaerung": "Auch einfache Tätigkeiten wie Schleifen, Schneiden oder Putzen können Augen, Ohren, Haut oder Atemwege schädigen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Sie sollen an der Ständerbohrmaschine ein Loch bohren. Nennen Sie zwei Gefahren und die passende Schutzmaßnahme.",
+            "erwartung": "Gute Antworten nennen zum Beispiel wegfliegende Späne (Schutzbrille), Erfassen von Haaren oder Kleidung (Haare zusammenbinden, enge Kleidung, keine Handschuhe an der drehenden Maschine) oder Mitdrehen des Werkstücks (Werkstück spannen)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefahren und wählen Schutzmaßnahmen."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse stellt die Regeln gemeinsam auf."
+            }
+          ]
+        },
+        {
+          "titel": "Materialeinsatz an einem Werkstück planen",
+          "beschreibung": "Die Lernenden planen ein einfaches Werkstück oder Gericht aus ihrem Berufsfeld so, dass möglichst wenig Material übrig bleibt. Sie vergleichen zwei Zuschnitte oder Mengen, berechnen den Verschnitt und überlegen, was mit Resten geschieht.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Ökonomisch, nachhaltig und effizient arbeiten",
+            "Ökologische und ökonomische Kenntnisse in der beruflichen Praxis"
+          ],
+          "leitfrage": "Wie planen die Lernenden ihre Arbeit, damit sie wenig Material verbrauchen und Reste sinnvoll nutzen?",
+          "ziele": [
+            "Die Lernenden ermitteln den Materialbedarf für ein einfaches Werkstück oder Gericht.",
+            "Die Lernenden vergleichen zwei Lösungen nach Materialverbrauch und Kosten.",
+            "Die Lernenden schlagen eine Verwendung für Reste vor."
+          ],
+          "erfolgskriterien": [
+            "Ich kann berechnen, wie viel Material ich brauche.",
+            "Ich kann zeigen, bei welcher Lösung weniger übrig bleibt.",
+            "Ich kann sagen, was mit den Resten passiert."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft zeigt eine Kiste mit Resten aus dem Fachraum (Holz, Blech, Stoff oder Lebensmittel). Frage: Was hat das gekostet, und was machen wir damit?"
+            },
+            {
+              "phase": "Bedarf ermitteln",
+              "min": 25,
+              "sozialform": "Partner",
+              "text": "Die Paare erhalten eine einfache Aufgabe aus dem Berufsfeld (zum Beispiel Teile aus einer Platte schneiden, Stoff für ein Kissen, Zutaten für ein Rezept für acht Personen) und ermitteln den Bedarf mit Skizze oder Tabelle."
+            },
+            {
+              "phase": "Lösungen vergleichen",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Zwei Paare vergleichen ihre Zuschnitte oder Mengen: Wo bleibt weniger übrig? Sie berechnen Verschnitt oder Überschuss in Prozent und die Kosten mit einem vorgegebenen Preis."
+            },
+            {
+              "phase": "Reste nutzen",
+              "min": 20,
+              "sozialform": "Gruppen",
+              "text": "Die Gruppen sammeln Ideen für die Reste: weiterverwenden (kleinere Teile, Resteessen), sammeln und sortieren, entsorgen. Sie ordnen ihre Ideen nach „zuerst vermeiden, dann verwenden, dann entsorgen“."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die beste Lösung wird im Fachraum umgesetzt. Die Klasse legt fest, wo Reste gesammelt werden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Lösungen vergleichen",
+            "text": "Können alle Paare den Verschnitt in Prozent angeben?",
+            "dann": "Wenn nicht, mit einem Rechenbeispiel an der Tafel (übrig geteilt durch gesamt mal 100) unterstützen."
+          },
+          "ergebnis": "Skizzen oder Tabellen mit Materialbedarf, Vergleich zweier Lösungen und eine Regel für Reste im Fachraum.",
+          "wirkung": {
+            "an": "Fachraum",
+            "text": "Die Klasse richtet eine sortierte Restekiste ein und hält fest, wofür die Reste verwendet werden."
+          },
+          "material": {
+            "vorhanden": [
+              "Fachraum, Material oder Lebensmittel",
+              "Taschenrechner"
+            ],
+            "vorbereiten": [
+              "Aufgabenkarten je Berufsfeld",
+              "Preisliste",
+              "Raster für Skizzen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Reste sind kostenlos, weil sie sowieso übrig sind.",
+              "klaerung": "Reste wurden mit eingekauft und bezahlt. Je mehr übrig bleibt, desto teurer wird das Werkstück, und Entsorgung kostet zusätzlich."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für ein Regal werden vier Bretter von 60 cm aus einer Latte von 2,50 m geschnitten. Berechnen Sie den Rest und den Verschnitt in Prozent und nennen Sie eine Verwendung für den Rest.",
+            "erwartung": "Vier mal 60 cm sind 240 cm, Rest 10 cm (Schnittbreite vernachlässigt), Verschnitt 10 von 250, also 4 Prozent. Verwendung zum Beispiel als Probestück, Keil oder Leiste."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen ihren Materialeinsatz selbst."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Rechnen und Werkstattpraxis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "1.4",
+      "titel": "Digitales Büro, Digitale Werkstatt",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Berufliche Handlungsfähigkeit",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 20",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "1.5",
+      "titel": "Selbstorganisation und Lernstrategien",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Berufliche Handlungsfähigkeit",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 21",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "1.6",
+      "titel": "Bewerbungsworkshop: Fit für die Bewerbung!",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Berufliche Handlungsfähigkeit",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 22",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "1.7",
+      "titel": "(Berufssprache) Englisch",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Berufliche Handlungsfähigkeit",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 23",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "2.1",
+      "titel": "Demokratie leben",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Politik und Gesellschaft",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 26",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Grund- und Menschenrechte",
+          "text": "Die Schülerinnen und Schüler erschließen sich Wesen und Bedeutung der Grund- und Menschenrechte anhand lebensweltlicher Beispiele und identifizieren individuelle, gesellschaftliche und beruflich relevante Rechte und Pflichten (zum Beispiel eines Praktikanten oder Auszubildenden). In der Spalte BIK/V begreifen sie den Gleichheitsgrundsatz (Art. 3 GG) anhand von Alltagsbeispielen.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 26, Demokratie leben, beide Spalten",
+          "sdg": [
+            10,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Grundrechte im Alltag und im Praktikum",
+          "beschreibung": "Die Lernenden ordnen Alltagssituationen aus Schule, Freizeit und Praktikum den Grundrechten zu (Würde, Gleichheit, Meinungsfreiheit, Glaubensfreiheit, Berufsfreiheit) und klären an Fallbeispielen, wann ein Recht verletzt ist und an wen man sich wenden kann.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            10,
+            16
+          ],
+          "zu": [
+            "Grund- und Menschenrechte"
+          ],
+          "leitfrage": "Wie erkennen die Lernenden, ob ihre Rechte oder die Rechte anderer verletzt werden, und was können sie dann tun?",
+          "ziele": [
+            "Die Lernenden nennen ausgewählte Grundrechte und erklären sie mit eigenen Beispielen.",
+            "Die Lernenden prüfen Fallbeispiele auf eine Verletzung des Gleichheitsgrundsatzes.",
+            "Die Lernenden kennen Ansprechpersonen in Schule und Betrieb."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Grundrechte mit einem Beispiel aus meinem Alltag erklären.",
+            "Ich kann bei einem Fall sagen, ob jemand benachteiligt wird, und warum.",
+            "Ich weiß, an wen ich mich in der Schule und im Praktikum wenden kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Satzanfang an der Tafel: „Ich finde es ungerecht, wenn …“. Die Lernenden ergänzen auf Karten. Die Karten werden gesammelt."
+            },
+            {
+              "phase": "Grundrechte kennenlernen",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Die Paare erhalten Karten mit Grundrechten in einfacher Sprache (Art. 1, 3, 4, 5, 12 GG) und ordnen die Karten vom Einstieg zu."
+            },
+            {
+              "phase": "Fallbeispiele",
+              "min": 30,
+              "sozialform": "Gruppen",
+              "text": "Gruppen bearbeiten je ein Fallbeispiel (zum Beispiel: Bewerberin wird wegen Kopftuch abgelehnt; Praktikant darf keine Pause machen; Schüler wird wegen seines Akzents ausgelacht). Leitfragen: Welches Recht ist betroffen? Ist es verletzt? Was kann die Person tun?"
+            },
+            {
+              "phase": "Ansprechpersonen",
+              "min": 20,
+              "sozialform": "Klasse",
+              "text": "Die Gruppen stellen ihre Fälle vor. Die Klasse sammelt Ansprechpersonen: Klassenleitung, Schulsozialarbeit, Betreuung im Praktikum, Betriebsrat, Beratungsstellen."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Einzeln",
+              "text": "Jede Person notiert ein Grundrecht, das ihr besonders wichtig ist, und begründet das in einem Satz."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Fallbeispiele",
+            "text": "Hat jede Gruppe ein passendes Grundrecht benannt?",
+            "dann": "Wenn nicht, mit den Karten aus der Partnerphase vergleichen lassen."
+          },
+          "ergebnis": "Zuordnung von Alltagssituationen zu Grundrechten, bearbeitete Fallbeispiele und eine Liste mit Ansprechpersonen.",
+          "material": {
+            "vorhanden": [
+              "Grundgesetz oder Auszug"
+            ],
+            "vorbereiten": [
+              "Grundrechtekarten in einfacher Sprache",
+              "Fallbeispiele",
+              "Karten für den Einstieg"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Grundrechte gelten nur für deutsche Staatsangehörige.",
+              "klaerung": "Die meisten Grundrechte gelten für alle Menschen in Deutschland, zum Beispiel Würde, Gleichheit vor dem Gesetz und Glaubensfreiheit. Einige, wie die Berufsfreiheit nach Art. 12 GG, sind als Rechte aller Deutschen formuliert."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Mitschülerin erhält im Praktikum schlechtere Aufgaben als die anderen, weil sie eine Frau ist. Nennen Sie das betroffene Grundrecht und zwei Möglichkeiten, wie sie reagieren kann.",
+            "erwartung": "Betroffen ist der Gleichheitsgrundsatz (Art. 3 GG, Männer und Frauen sind gleichberechtigt). Möglichkeiten: Betreuungsperson im Betrieb ansprechen, Lehrkraft oder Schulsozialarbeit informieren, Betriebsrat ansprechen, Vorfälle notieren."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden beurteilen Situationen nach Gerechtigkeit."
+            },
+            {
+              "nr": 11,
+              "stufe": "thematisiert",
+              "lern": "Die Lernenden versetzen sich in benachteiligte Personen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "2.2",
+      "titel": "Teilhabe in Politik und Gesellschaft",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Politik und Gesellschaft",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 27",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Soziales Sicherungssystem und Sozialstaat",
+          "text": "Die Schülerinnen und Schüler erfassen das soziale Sicherungssystem Deutschlands, erkennen die Herausforderungen für den Sozialstaat und beurteilen aktuelle Herausforderungen für den Sozial- und Rechtsstaat. In der Spalte BIK/V bewerten sie Rolle und Notwendigkeit gemeinnütziger Einrichtungen in ihrem Umfeld (zum Beispiel Tafel, Verein).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 27, Teilhabe in Politik und Gesellschaft, beide Spalten",
+          "sdg": [
+            1,
+            10
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Interessen und Mitbestimmung im Betrieb",
+          "text": "Die Schülerinnen und Schüler analysieren unterschiedliche Interessen im Betrieb aus persönlicher, betrieblicher und gesellschaftlicher Perspektive, um die eigenen Teilhabemöglichkeiten zu reflektieren (zum Beispiel Betriebsrat, Gewerkschaft).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 27, Teilhabe in Politik und Gesellschaft, Spalte BIK und BVJ",
+          "sdg": [
+            8,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Sozialstaat und gemeinnützige Einrichtungen in der Region",
+          "beschreibung": "Die Lernenden stellen die fünf Säulen der Sozialversicherung an Lebenssituationen dar (Krankheit, Unfall bei der Arbeit, Arbeitslosigkeit, Pflege, Alter) und erkunden eine gemeinnützige Einrichtung in der Region, zum Beispiel eine Tafel, einen Sportverein oder eine Jugendhilfe. Sie klären, was der Staat übernimmt und wo Ehrenamt und Spenden helfen.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            1,
+            10
+          ],
+          "zu": [
+            "Soziales Sicherungssystem und Sozialstaat"
+          ],
+          "leitfrage": "Wer hilft, wenn Menschen in Not geraten, und welchen Beitrag können die Lernenden selbst leisten?",
+          "ziele": [
+            "Die Lernenden ordnen Lebenssituationen den Zweigen der Sozialversicherung zu.",
+            "Die Lernenden beschreiben Aufgaben einer gemeinnützigen Einrichtung in der Region.",
+            "Die Lernenden unterscheiden staatliche Leistungen und ehrenamtliche Hilfe."
+          ],
+          "erfolgskriterien": [
+            "Ich kann fünf Zweige der Sozialversicherung nennen und je eine Situation zuordnen.",
+            "Ich kann erklären, was eine gemeinnützige Einrichtung in unserer Region tut.",
+            "Ich kann sagen, warum es neben dem Staat auch Ehrenamt braucht."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Fallgeschichte: Ein junger Mann verletzt sich im Praktikum an der Hand. Wer bezahlt Arzt, Krankenhaus und die Zeit ohne Arbeit? Die Klasse sammelt Vermutungen."
+            },
+            {
+              "phase": "Sozialversicherung",
+              "min": 25,
+              "sozialform": "Partner",
+              "text": "Die Paare ordnen Situationskarten den fünf Zweigen zu (Kranken-, Unfall-, Arbeitslosen-, Pflege-, Rentenversicherung) und notieren, wer die Beiträge zahlt. Hilfe: Schaubild mit Bildern."
+            },
+            {
+              "phase": "Gemeinnützige Einrichtung",
+              "min": 30,
+              "sozialform": "Gruppen",
+              "text": "Gruppen recherchieren je eine Einrichtung der Region auf ihrer Internetseite (Tafel, Verein, Jugendhilfe, Kleiderkammer): Wem hilft sie? Wer arbeitet dort? Woher kommt das Geld? Alternativ besucht eine Person aus einer Einrichtung die Klasse."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Die Klasse ordnet an der Tafel: Was übernimmt der Sozialstaat, was übernehmen Ehrenamt und Spenden? Wo gibt es Lücken?"
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Einzeln",
+              "text": "Jede Person schreibt, ob und wie sie sich vorstellen kann, sich selbst zu engagieren (Zeit, Spende, Mitgliedschaft). Freiwillig, ohne Bewertung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Sozialversicherung",
+            "text": "Wurde die Unfallversicherung (Berufsgenossenschaft) für den Arbeitsunfall erkannt?",
+            "dann": "Wenn nicht, die Fallgeschichte vom Einstieg gemeinsam auflösen."
+          },
+          "ergebnis": "Zuordnung der Lebenssituationen zur Sozialversicherung, Steckbriefe regionaler Einrichtungen und eine Übersicht Sozialstaat und Ehrenamt.",
+          "wirkung": {
+            "an": "Gemeinnützige Einrichtung in der Region",
+            "text": "Wer möchte, fragt bei der Einrichtung nach einem Schnuppertag oder einer Mithilfe, zum Beispiel bei einer Sammelaktion."
+          },
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Situationskarten",
+              "Schaubild Sozialversicherung",
+              "Vorlage Steckbrief Einrichtung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Sozialversicherung ist nur für Menschen, die nicht arbeiten.",
+              "klaerung": "Wer arbeitet, zahlt Beiträge und ist dadurch selbst abgesichert, zum Beispiel bei Krankheit oder einem Arbeitsunfall."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie für einen Arbeitsunfall und für eine längere Krankheit die zuständige Versicherung und erklären Sie, warum es außerdem Einrichtungen wie die Tafel gibt.",
+            "erwartung": "Arbeitsunfall: gesetzliche Unfallversicherung (Berufsgenossenschaft). Krankheit: Krankenversicherung. Tafeln und andere Einrichtungen helfen, wenn das Geld trotz staatlicher Leistungen knapp ist, und arbeiten mit Ehrenamt und Spenden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden setzen sich mit der Lage von Menschen in Not auseinander."
+            },
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden bauen Wissen über den Sozialstaat auf."
+            }
+          ]
+        },
+        {
+          "titel": "Interessen im Betrieb und Betriebsrat",
+          "beschreibung": "Die Lernenden spielen eine Betriebsversammlung zu einem einfachen Konflikt nach (zum Beispiel Pausenregelung, neue Arbeitszeiten, Anschaffung von Schutzkleidung). Sie vertreten Rollen mit unterschiedlichen Interessen und erfahren, welche Aufgaben ein Betriebsrat und eine Jugend- und Auszubildendenvertretung haben.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "2.1"
+          ],
+          "sdg": [
+            8,
+            16
+          ],
+          "zu": [
+            "Interessen und Mitbestimmung im Betrieb"
+          ],
+          "leitfrage": "Wie können die Lernenden ihre Interessen im Betrieb vertreten und gemeinsam mit anderen eine Lösung finden?",
+          "ziele": [
+            "Die Lernenden beschreiben Interessen von Beschäftigten und Betriebsleitung.",
+            "Die Lernenden nennen Aufgaben von Betriebsrat und Jugend- und Auszubildendenvertretung.",
+            "Die Lernenden vertreten in einem Rollenspiel eine Position sachlich."
+          ],
+          "erfolgskriterien": [
+            "Ich kann ein Interesse der Beschäftigten und eines der Leitung nennen.",
+            "Ich kann sagen, wofür ein Betriebsrat da ist.",
+            "Ich habe meine Rolle sachlich und höflich vertreten."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Situation: Im Praktikumsbetrieb sollen die Pausen gekürzt werden, damit früher Feierabend ist. Die Lernenden positionieren sich im Raum (dafür, dagegen, unentschieden) und begründen kurz."
+            },
+            {
+              "phase": "Rollen vorbereiten",
+              "min": 20,
+              "sozialform": "Gruppen",
+              "text": "Gruppen erhalten Rollenkarten (Betriebsleitung, ältere Beschäftigte, Auszubildende, Betriebsrat) mit Interessen in einfacher Sprache und bereiten zwei bis drei Argumente vor."
+            },
+            {
+              "phase": "Betriebsversammlung",
+              "min": 25,
+              "sozialform": "Klasse",
+              "text": "Rollenspiel mit Moderation durch den Betriebsrat. Die übrigen Lernenden beobachten mit einem Bogen: Welche Interessen werden genannt? Wird eine Lösung gefunden?"
+            },
+            {
+              "phase": "Information",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Die Paare lesen einen kurzen Text zu Betriebsrat, Jugend- und Auszubildendenvertretung und Gewerkschaft und beantworten drei Fragen."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Die Klasse bespricht das Rollenspiel und hält fest, wie Beschäftigte und Auszubildende mitreden können."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Rollen vorbereiten",
+            "text": "Hat jede Gruppe mindestens zwei Argumente für ihre Rolle?",
+            "dann": "Wenn nicht, Argumentkarten zur Auswahl geben."
+          },
+          "ergebnis": "Beobachtungsbögen zum Rollenspiel und eine Übersicht zu den Mitbestimmungsmöglichkeiten im Betrieb.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Rollenkarten",
+              "Beobachtungsbogen",
+              "Infotext Betriebsrat und JAV"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Betriebsrat ist gegen den Chef.",
+              "klaerung": "Der Betriebsrat vertritt die Interessen der Beschäftigten und arbeitet mit der Betriebsleitung zusammen, um Lösungen zu finden, die für beide Seiten tragbar sind."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie, wie eine Auszubildende vorgehen kann, wenn sie mit ihren Arbeitszeiten nicht einverstanden ist.",
+            "erwartung": "Gute Antworten nennen das Gespräch mit der Ausbilderin oder dem Ausbilder, die Jugend- und Auszubildendenvertretung oder den Betriebsrat, die Gewerkschaft und bei Bedarf die zuständige Kammer."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erfahren Mitbestimmung im Rollenspiel."
+            },
+            {
+              "nr": 8,
+              "stufe": "thematisiert",
+              "lern": "Die Lernenden wägen unterschiedliche Interessen ab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "2.3",
+      "titel": "Geschichte und Verantwortung Deutschlands",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Politik und Gesellschaft",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 28",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "2.4",
+      "titel": "Mensch und Umwelt",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Politik und Gesellschaft",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 29",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Verantwortungsbewusstsein und ökologische Mitgestaltung",
+          "text": "Die Schülerinnen und Schüler entwickeln „Verantwortungsbewusstsein für Umwelt, Gesellschaft, Arbeitswelt sowie die eigene Gesundheit“ und sind sich ihrer Rolle als ökologischer Mitgestalter in Gegenwart und Zukunft bewusst.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 29, Mensch und Umwelt, Zielsetzung",
+          "sdg": [
+            12,
+            13,
+            15
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltiger Lebensstil",
+          "text": "hinterfragen ihr Verhältnis zu Natur und Umwelt und leiten einen ökologisch, ökonomisch und sozial nachhaltigen Lebensstil ab",
+          "zitat": true,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 29, Mensch und Umwelt, Spalte BIK und BVJ",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschutz mit einfachen Mitteln",
+          "text": "Die Schülerinnen und Schüler erfahren, dass Umweltschutz auch mit einfachen Mitteln umsetzbar ist (zum Beispiel Mehrweg- statt Einwegflaschen). In der Spalte BIK/V erkennen sie den Zusammenhang zwischen eigenem Verhalten und Auswirkungen auf die Umwelt (zum Beispiel Müllentsorgung, Zersetzungstabelle des Mülls) und zeigen Bereitschaft zum nachhaltigen Umgang mit Natur und Umwelt (zum Beispiel Mülltrennung im Klassenzimmer).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 29, Mensch und Umwelt, beide Spalten",
+          "sdg": [
+            12,
+            14
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Mensch, Umwelt, Wirtschaft und Technik am Beispiel Mobilität",
+          "text": "Die Schülerinnen und Schüler erfassen die komplexen und wechselseitigen Beziehungen zwischen Mensch, Umwelt, Wirtschaft und Technik (zum Beispiel Mobilität), um sich deren positiver und negativer Folgen in einer globalisierten Welt bewusst zu werden.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 29, Mensch und Umwelt, Spalte BIK und BVJ",
+          "sdg": [
+            11,
+            13
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschutz in Grundgesetz und Bayerischer Verfassung",
+          "text": "Die Schülerinnen und Schüler setzen sich mit Normen (zum Beispiel Art. 20a GG, Art. 131 Abs. 2 BV) und Werten auseinander, um sich der weitreichenden Tragweite des eigenen Handelns bewusst zu werden (zum Beispiel irreversible Umweltschäden).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 29, Mensch und Umwelt, Spalte BIK und BVJ",
+          "sdg": [
+            15,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Mehrweg und Einweg im Schulalltag",
+          "beschreibung": "Die Lernenden vergleichen Verpackungen aus ihrem Schulalltag (Getränkeflaschen, Coffee-to-go-Becher, Brotdosen, Plastiktüten) nach Abfall, Zersetzungsdauer und Kosten. Sie prüfen die Mülltrennung im Klassenzimmer und vereinbaren eine einfache Maßnahme für die Klasse.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            12,
+            14
+          ],
+          "zu": [
+            "Umweltschutz mit einfachen Mitteln",
+            "Verantwortungsbewusstsein und ökologische Mitgestaltung"
+          ],
+          "leitfrage": "Mit welchen einfachen Mitteln verringern die Lernenden den Abfall in ihrem Schulalltag?",
+          "ziele": [
+            "Die Lernenden unterscheiden Mehrweg- und Einwegverpackungen.",
+            "Die Lernenden beschreiben mit einer Zersetzungstabelle, wie lange Abfälle in der Natur bleiben.",
+            "Die Lernenden trennen Abfälle richtig und vereinbaren eine Maßnahme für die Klasse."
+          ],
+          "erfolgskriterien": [
+            "Ich erkenne am Pfandzeichen, ob eine Flasche Mehrweg oder Einweg ist.",
+            "Ich kann sagen, welcher Abfall am längsten in der Natur bleibt.",
+            "Ich werfe Abfälle in die richtige Tonne."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft leert den Papierkorb der Klasse (vorher geprüft, ohne Hygienemüll) auf eine Plane. Was liegt da? Was gehört wohin?"
+            },
+            {
+              "phase": "Zersetzungstabelle",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Die Paare schätzen, wie lange Bananenschale, Papier, Kaugummi, Getränkedose, Plastikflasche und Glas in der Natur bleiben, und vergleichen mit einer Tabelle. Hinweis: Angaben sind Richtwerte und schwanken je nach Quelle."
+            },
+            {
+              "phase": "Mehrweg oder Einweg",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Gruppen untersuchen mitgebrachte Flaschen und Becher: Pfandzeichen erkennen, Mehrweg und Einweg unterscheiden, Preise vergleichen (Getränk in Einwegflasche, Mehrwegflasche, Leitungswasser in eigener Flasche)."
+            },
+            {
+              "phase": "Mülltrennung",
+              "min": 20,
+              "sozialform": "Klasse",
+              "text": "Die Klasse sortiert den Abfall vom Einstieg nach dem System der Schule und der Gemeinde (Restmüll, Papier, Wertstoffe, Bioabfall). Strittige Fälle werden geklärt."
+            },
+            {
+              "phase": "Vereinbarung",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Die Klasse wählt eine Maßnahme für die nächsten vier Wochen (zum Beispiel Trennbehälter im Klassenzimmer, eigene Trinkflasche, Brotdose statt Tüte) und legt fest, wer sich kümmert."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Mehrweg oder Einweg",
+            "text": "Können alle Gruppen Mehrweg- und Einwegpfand unterscheiden?",
+            "dann": "Wenn nicht, die Zeichen an echten Flaschen nebeneinander zeigen."
+          },
+          "ergebnis": "Ausgefüllte Zersetzungstabelle, Vergleich von Verpackungen und eine Vereinbarung der Klasse.",
+          "wirkung": {
+            "an": "Klasse und Hausmeister",
+            "text": "Die Klasse bittet den Hausmeister um Trennbehälter für das Klassenzimmer und prüft nach vier Wochen, ob die Vereinbarung funktioniert."
+          },
+          "material": {
+            "vorhanden": [
+              "Plane, Handschuhe",
+              "Papierkorb der Klasse"
+            ],
+            "vorbereiten": [
+              "Mitgebrachte Flaschen und Becher",
+              "Zersetzungstabelle",
+              "Übersicht Mülltrennung der Gemeinde"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Einweg ist mit Pfand genauso gut wie Mehrweg.",
+              "klaerung": "Einwegflaschen werden nach der Rückgabe zerkleinert und recycelt. Mehrwegflaschen werden gereinigt und viele Male neu befüllt, das spart Material."
+            },
+            {
+              "vorstellung": "Mülltrennung bringt nichts, am Ende kommt alles zusammen.",
+              "klaerung": "Getrennte Wertstoffe, Papier und Bioabfall werden unterschiedlich verwertet. Falsch einsortierte Abfälle erschweren das Recycling."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie den Unterschied zwischen einer Mehrweg- und einer Einwegflasche und nennen Sie zwei einfache Maßnahmen gegen Abfall im Schulalltag.",
+            "erwartung": "Mehrwegflaschen werden gereinigt und wieder befüllt, Einwegflaschen werden nach der Rückgabe recycelt. Maßnahmen zum Beispiel eigene Trinkflasche, Brotdose, Abfälle trennen, Mehrwegbecher."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse motiviert sich zu einer gemeinsamen Maßnahme."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden ändern ein eigenes Alltagsverhalten."
+            }
+          ]
+        },
+        {
+          "titel": "Mobilität auf dem Weg zu Schule und Praktikum",
+          "beschreibung": "Die Lernenden erfassen ihre Wege zur Schule und zum Praktikumsbetrieb und vergleichen Verkehrsmittel nach Zeit, Kosten, Umweltwirkung und Sicherheit. Sie diskutieren, warum nicht alle dieselbe Wahl haben (Wohnort, Busverbindungen, Arbeitszeiten).",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            11,
+            13
+          ],
+          "zu": [
+            "Mensch, Umwelt, Wirtschaft und Technik am Beispiel Mobilität",
+            "Nachhaltiger Lebensstil"
+          ],
+          "leitfrage": "Welches Verkehrsmittel wählen die Lernenden für ihre Wege, und was müsste sich ändern, damit eine umweltfreundliche Wahl leichter fällt?",
+          "ziele": [
+            "Die Lernenden vergleichen Verkehrsmittel nach mehreren Kriterien.",
+            "Die Lernenden schätzen die CO₂-Emissionen ihres Weges mit Beispielwerten ab.",
+            "Die Lernenden erkennen, dass Mobilität von Wohnort und Angebot abhängt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für meinen Weg zwei Verkehrsmittel nach Zeit und Kosten vergleichen.",
+            "Ich kann mit einer Tabelle die CO₂-Emissionen meines Weges ungefähr berechnen.",
+            "Ich kann einen Grund nennen, warum andere ein anderes Verkehrsmittel wählen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lernenden stellen sich nach ihrem Verkehrsmittel zur Schule auf (zu Fuß, Fahrrad, Bus oder Bahn, Mofa oder Roller, Auto als Mitfahrt). Kurzer Austausch über Gründe."
+            },
+            {
+              "phase": "Weg erfassen",
+              "min": 20,
+              "sozialform": "Einzeln",
+              "text": "Jede Person ermittelt mit einem Routenplaner Entfernung und Dauer ihres Weges zur Schule oder zum Praktikum für zwei Verkehrsmittel und notiert die Kosten (Fahrkarte, Sprit als Beispielwert)."
+            },
+            {
+              "phase": "CO₂ abschätzen",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Mit einer Tabelle mit Beispielwerten in Gramm CO₂ je Personenkilometer berechnen die Paare die Emissionen ihrer Wege pro Woche. Die Lehrkraft weist darauf hin, dass die Werte Richtwerte sind."
+            },
+            {
+              "phase": "Vergleich und Hindernisse",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Gruppen vergleichen Zeit, Kosten, CO₂ und Sicherheit und sammeln Hindernisse (keine Busverbindung, Schichtbeginn, fehlender Radweg). Sie notieren, was Gemeinde, Betrieb oder Schule ändern könnten."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Die Gruppen stellen je einen Vorschlag vor. Jede Person notiert für sich, ob sie etwas ausprobieren möchte, ohne Bewertung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "CO₂ abschätzen",
+            "text": "Rechnen die Paare mit Kilometern hin und zurück und mit der Anzahl der Tage?",
+            "dann": "Wenn nicht, ein Rechenbeispiel an der Tafel vorrechnen."
+          },
+          "ergebnis": "Vergleichstabellen der Wege, Abschätzung der CO₂-Emissionen und eine Liste mit Vorschlägen an Gemeinde, Betrieb oder Schule.",
+          "wirkung": {
+            "an": "Gemeinde oder Schule",
+            "text": "Wer möchte, schickt einen Vorschlag zur Verbesserung des Schulwegs (zum Beispiel Abstellplatz für Fahrräder, Busanbindung) an die Schulleitung oder an die Gemeinde."
+          },
+          "material": {
+            "vorhanden": [
+              "Internetzugang, Routenplaner",
+              "Taschenrechner"
+            ],
+            "vorbereiten": [
+              "Tabelle mit Beispielwerten in g CO₂ je Personenkilometer",
+              "Vergleichstabelle"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mit dem Bus fahren ist immer umweltfreundlicher als mit dem Auto.",
+              "klaerung": "Pro Person ist ein gut besetzter Bus meist günstiger für die Umwelt. Ein fast leerer Bus oder eine Fahrgemeinschaft kann aber anders abschneiden. Es kommt auf die Auslastung an."
+            }
+          ],
+          "aufgabe": {
+            "text": "Vergleichen Sie für einen Weg von 12 km zwei Verkehrsmittel nach Zeit, Kosten und CO₂ und begründen Sie Ihre Wahl.",
+            "erwartung": "Gute Antworten rechnen mit den Beispielwerten der Tabelle, berücksichtigen Hin- und Rückweg und begründen die Wahl mit mehreren Kriterien, zum Beispiel Bus wegen geringerer Kosten und Emissionen trotz längerer Fahrzeit."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Zeit, Kosten und Umweltwirkung ab."
+            },
+            {
+              "nr": 12,
+              "stufe": "thematisiert",
+              "lern": "Die Lernenden erkennen, dass nicht alle dieselben Möglichkeiten haben."
+            }
+          ]
+        },
+        {
+          "titel": "Umweltschutz in Grundgesetz und Bayerischer Verfassung",
+          "beschreibung": "Die Lernenden lesen Art. 20a GG und Art. 131 Abs. 2 sowie Art. 141 Abs. 1 der Bayerischen Verfassung in vereinfachter Fassung und ordnen Beispiele für irreversible Umweltschäden zu. Sie diskutieren, was die Verantwortung für künftige Generationen für ihr eigenes Handeln bedeutet.",
+          "dauer": "1 UE",
+          "baut_auf": [
+            "2.1"
+          ],
+          "sdg": [
+            15,
+            16
+          ],
+          "zu": [
+            "Umweltschutz in Grundgesetz und Bayerischer Verfassung",
+            "Verantwortungsbewusstsein und ökologische Mitgestaltung"
+          ],
+          "leitfrage": "Was verlangen Grundgesetz und Bayerische Verfassung beim Schutz der Umwelt, und was folgt daraus für die Lernenden selbst?",
+          "ziele": [
+            "Die Lernenden geben den Inhalt von Art. 20a GG und Art. 141 BV in eigenen Worten wieder.",
+            "Die Lernenden erklären den Begriff irreversibler Umweltschaden an Beispielen.",
+            "Die Lernenden leiten eine Folgerung für das eigene Handeln ab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, was Art. 20a GG verlangt.",
+            "Ich kann zwei Umweltschäden nennen, die man nicht rückgängig machen kann.",
+            "Ich kann eine Sache nennen, die ich selbst beitragen kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Klasse",
+              "text": "Frage an die Klasse: Steht im Grundgesetz etwas über die Umwelt? Kurze Vermutungen."
+            },
+            {
+              "phase": "Texte erschließen",
+              "min": 15,
+              "sozialform": "Partner",
+              "text": "Die Paare lesen Art. 20a GG und Art. 141 Abs. 1 BV in vereinfachter Fassung mit Worterklärungen (natürliche Lebensgrundlagen, künftige Generationen, schonend, sparsam) und formulieren den Kern in einem Satz."
+            },
+            {
+              "phase": "Irreversible Schäden",
+              "min": 15,
+              "sozialform": "Gruppen",
+              "text": "Gruppen sortieren Beispielkarten: Was lässt sich reparieren, was nicht oder nur in sehr langer Zeit (ausgestorbene Art, versiegelter Boden, verschmutzter Fluss, gefällter alter Baum, Müll im Wald)?"
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Gespräch: Die Verfassung richtet sich an den Staat und nach Art. 141 BV auch an jeden Einzelnen. Jede Person schreibt einen Satz: „Für die Umwelt kann ich … beitragen.“"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Texte erschließen",
+            "text": "Haben die Paare den Begriff künftige Generationen verstanden?",
+            "dann": "Wenn nicht, mit der Frage klären: Wer lebt in 50 Jahren hier?"
+          },
+          "ergebnis": "Kernsätze zu Art. 20a GG und Art. 141 BV, sortierte Beispielkarten und persönliche Sätze.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Art. 20a GG und Art. 131 Abs. 2, Art. 141 Abs. 1 BV in vereinfachter Fassung mit Worterklärungen",
+              "Beispielkarten Umweltschäden"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Umweltschutz ist nur Aufgabe des Staates.",
+              "klaerung": "Art. 141 Abs. 1 BV vertraut den Schutz der natürlichen Lebensgrundlagen ausdrücklich auch der Fürsorge jedes Einzelnen an."
+            }
+          ],
+          "aufgabe": {
+            "text": "Geben Sie Art. 20a GG in eigenen Worten wieder und nennen Sie ein Beispiel für einen Umweltschaden, der nicht rückgängig gemacht werden kann.",
+            "erwartung": "Der Staat schützt die natürlichen Lebensgrundlagen und die Tiere, auch für künftige Generationen. Beispiele: ausgestorbene Tierart, über Jahrhunderte gewachsener Boden, der versiegelt oder abgetragen wird."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "thematisiert",
+              "lern": "Die Lernenden denken an Folgen für künftige Generationen."
+            },
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren ihr eigenes Verhältnis zur Umwelt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "2.5",
+      "titel": "Herausforderungen der Demokratie",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Politik und Gesellschaft",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 30",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "2.6",
+      "titel": "Recht in Alltag und Beruf",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Politik und Gesellschaft",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 31",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Arbeitsschutz und Schutzbestimmungen im Arbeitsrecht",
+          "text": "Die Schülerinnen und Schüler halten Regeln und gesetzliche Vorgaben im Privatleben und in der Arbeitswelt ein (zum Beispiel Jugendarbeits- und Arbeitsschutzgesetz, Rechte und Pflichten des Praktikumsvertrags) und erfassen Schutzbestimmungen im Arbeitsrecht (zum Beispiel Kündigungsschutz, Mutterschutz, Arbeitszeit, Elternzeit).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 31, Recht in Alltag und Beruf, Spalte BIK und BVJ",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Rechte der Arbeitnehmervertretung",
+          "text": "Die Schülerinnen und Schüler informieren sich über die Rechte der Arbeitnehmervertretung, um die eigene Partizipation zu gestalten (zum Beispiel Gewerkschaft, Personalrat, Betriebsrat).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 31, Recht in Alltag und Beruf, Spalte BIK und BVJ",
+          "sdg": [
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Jugendarbeitsschutz im Praktikum und in der Ausbildung",
+          "beschreibung": "Die Lernenden prüfen an Fallbeispielen aus Praktikum, Ferienjob und Ausbildung, ob die Regeln des Jugendarbeitsschutzgesetzes eingehalten werden (Arbeitszeit, Pausen, Ruhezeit, Urlaub, Nachtarbeit, gefährliche Arbeiten), und erstellen eine Merkkarte für den eigenen Geldbeutel.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "2.2"
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Arbeitsschutz und Schutzbestimmungen im Arbeitsrecht",
+            "Rechte der Arbeitnehmervertretung"
+          ],
+          "leitfrage": "Welche Schutzregeln gelten für die Lernenden bei der Arbeit, und wie setzen sie diese im Betrieb durch?",
+          "ziele": [
+            "Die Lernenden nennen zentrale Regeln des Jugendarbeitsschutzgesetzes.",
+            "Die Lernenden prüfen Fälle auf Verstöße.",
+            "Die Lernenden kennen Stellen, die bei Problemen helfen."
+          ],
+          "erfolgskriterien": [
+            "Ich weiß, wie lange ich als Jugendliche oder Jugendlicher täglich arbeiten darf und wann ich Pause habe.",
+            "Ich kann bei einem Fall sagen, ob eine Regel verletzt wird.",
+            "Ich kenne zwei Stellen, an die ich mich wenden kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Quiz mit fünf Fragen zum Ferienjob (Wie viele Stunden am Tag? Wann Pause? Darf ich am Wochenende arbeiten?). Die Antworten werden zunächst nur gesammelt."
+            },
+            {
+              "phase": "Regeln erarbeiten",
+              "min": 25,
+              "sozialform": "Partner",
+              "text": "Die Paare erarbeiten mit einer vereinfachten Übersicht die wichtigsten Regeln für Jugendliche unter 18 Jahren: höchstens 8 Stunden täglich und 40 Stunden wöchentlich, Pausen, 12 Stunden Freizeit zwischen zwei Arbeitstagen, 5-Tage-Woche, Urlaub, keine gefährlichen Arbeiten. Danach wird das Quiz aufgelöst."
+            },
+            {
+              "phase": "Fallbeispiele",
+              "min": 30,
+              "sozialform": "Gruppen",
+              "text": "Gruppen prüfen je zwei Fälle (zum Beispiel 16-jähriger Praktikant soll bis 22 Uhr bleiben; Auszubildende arbeitet sechs Stunden ohne Pause; Azubi soll ohne Schutzbrille schleifen). Welche Regel gilt? Was kann die Person tun?"
+            },
+            {
+              "phase": "Merkkarte",
+              "min": 15,
+              "sozialform": "Einzeln",
+              "text": "Jede Person gestaltet eine Merkkarte im Scheckkartenformat mit den fünf wichtigsten Regeln und zwei Ansprechstellen (Betriebsrat oder Jugend- und Auszubildendenvertretung, Gewerbeaufsichtsamt, Kammer, Gewerkschaft)."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Kurze Diskussion: Warum gibt es besondere Regeln für Jugendliche? Hinweis, dass auch die Pflichten zählen, zum Beispiel Pünktlichkeit und Sorgfalt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Fallbeispiele",
+            "text": "Haben die Gruppen bei jedem Fall die passende Regel gefunden?",
+            "dann": "Wenn nicht, mit der Übersicht aus der Partnerphase abgleichen lassen."
+          },
+          "ergebnis": "Gelöste Fallbeispiele und eine persönliche Merkkarte mit Regeln und Ansprechstellen.",
+          "material": {
+            "vorhanden": [
+              "Jugendarbeitsschutzgesetz oder vereinfachte Übersicht"
+            ],
+            "vorbereiten": [
+              "Quizfragen",
+              "Fallbeispiele",
+              "Vorlage Merkkarte"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Im Praktikum gelten die Regeln nicht, weil man kein Geld bekommt.",
+              "klaerung": "Das Jugendarbeitsschutzgesetz gilt auch für Praktika von Jugendlichen. Arbeitszeit, Pausen und Schutz vor gefährlichen Arbeiten müssen eingehalten werden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein 16-jähriger Praktikant soll an einem Tag von 7 bis 18 Uhr arbeiten und erhält eine Pause von 15 Minuten. Prüfen Sie den Fall und nennen Sie zwei Verstöße.",
+            "erwartung": "Die Arbeitszeit von über 10 Stunden ohne ausreichende Pause überschreitet die erlaubten 8 Stunden täglich. Bei mehr als sechs Stunden Arbeit stehen Jugendlichen mindestens 60 Minuten Pause zu. Ansprechstellen: Schule, Betreuung im Betrieb, Gewerbeaufsichtsamt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erkennen Gefahren für Gesundheit und Rechte bei der Arbeit."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wissen, wie sie ihre Rechte selbst vertreten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "2.7",
+      "titel": "Interkulturelle Landeskunde",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Politik und Gesellschaft",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 32",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "2.8",
+      "titel": "Nachhaltiges Handeln",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Politik und Gesellschaft",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 33",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Wechselbeziehung von Umwelt, Gesellschaft und Wirtschaft",
+          "text": "Die Schülerinnen und Schüler gestalten die Zukunft in einer globalisierten Welt „aktiv, eigenverantwortlich und umweltbewusst auch im beruflichen Kontext“ mit, sind sich der gegenseitigen Abhängigkeit von Umwelt, Gesellschaft und Wirtschaft bewusst und erkennen, wie durch überlegte Ressourcenverwendung und geeignete Technologien Nachhaltigkeit umsetzbar ist. Sie schätzen Bedrohungen für die natürlichen Lebensgrundlagen und soziale Auswirkungen von Umweltbelastungen ein (zum Beispiel anhand eines Zukunftsszenarios).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 33, Nachhaltiges Handeln, BIK/V sowie BIK und BVJ",
+          "sdg": [
+            10,
+            12,
+            13
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Materialkreisläufe und nachhaltiges Verbraucherverhalten",
+          "text": "begreifen die Bedeutung von Materialkreisläufen, indem sie zwischen zeitwertgerechter Wiederverwendung, Überarbeitung und Austausch (z. B. Entsorgung, Recycling, Austauschteile) abwägen",
+          "zitat": true,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 33, Nachhaltiges Handeln, BIK/V sowie BIK und BVJ",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Umsetzungskonzept für ein nachhaltiges Miteinander",
+          "text": "Die Schülerinnen und Schüler untersuchen Möglichkeiten des Umweltschutzes im Klassenzimmer, in der Schule, in Alltag und Betrieb, entwickeln ein Umsetzungskonzept für ein nachhaltiges Miteinander im Klassenzimmer bzw. in der Schule und beteiligen sich aktiv am Umweltschutz in Alltag und Betrieb (zum Beispiel Mobilität, Ressourcen). Sie nutzen regionale, nationale und globale Anregungen (zum Beispiel NGOs).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 33, Nachhaltiges Handeln, BIK/V sowie BIK und BVJ",
+          "sdg": [
+            12,
+            13,
+            17
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Meinungsrede als ökologischer Mitgestalter",
+          "text": "formulieren eine Meinungsrede als ökologischer Mitgestalter, um auch andere vom nachhaltigen Handeln zu überzeugen",
+          "zitat": true,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 33, Nachhaltiges Handeln, BIK/V sowie BIK und BVJ",
+          "sdg": [
+            4,
+            13
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Reparieren, wiederverwenden oder ersetzen",
+          "beschreibung": "Die Lernenden untersuchen mitgebrachte defekte Alltagsgegenstände (Handyhülle, Kopfhörer, Jacke mit kaputtem Reißverschluss, Fahrradlicht, Stuhl) und entscheiden nach Kosten, Zeitwert und Aufwand, ob sich Reparatur, Wiederverwendung, Austausch eines Teils oder Entsorgung lohnt. Einfache Reparaturen führen sie selbst aus.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "1.3"
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Materialkreisläufe und nachhaltiges Verbraucherverhalten"
+          ],
+          "leitfrage": "Wann reparieren die Lernenden einen Gegenstand, wann verwenden sie ihn weiter, und wann ersetzen sie ihn?",
+          "ziele": [
+            "Die Lernenden unterscheiden Reparatur, Wiederverwendung, Austausch von Teilen, Recycling und Entsorgung.",
+            "Die Lernenden wägen nach Zeitwert, Kosten und Aufwand ab.",
+            "Die Lernenden führen eine einfache Reparatur durch."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für einen Gegenstand begründen, ob sich eine Reparatur lohnt.",
+            "Ich kann die Begriffe Zeitwert, Austauschteil und Recycling erklären.",
+            "Ich habe einen Gegenstand repariert oder ein Teil getauscht."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lernenden zeigen mitgebrachte defekte Gegenstände. Frage: Was würdet ihr normalerweise damit machen?"
+            },
+            {
+              "phase": "Begriffe klären",
+              "min": 15,
+              "sozialform": "Partner",
+              "text": "Die Paare ordnen Begriffskarten mit Bild zu (reparieren, wiederverwenden, Teil austauschen, recyceln, entsorgen) und bringen sie in eine Reihenfolge, was der Umwelt am meisten nützt."
+            },
+            {
+              "phase": "Entscheiden",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Jede Gruppe untersucht zwei Gegenstände mit einem Entscheidungsbogen: Was ist kaputt? Was kostet ein neuer Gegenstand? Was kostet ein Ersatzteil oder eine Reparatur? Wie viel ist der Gegenstand noch wert? Ergebnis mit Begründung."
+            },
+            {
+              "phase": "Reparieren",
+              "min": 30,
+              "sozialform": "Gruppen",
+              "text": "An Stationen führen die Gruppen einfache Reparaturen aus (Knopf annähen, Fahrradschlauch flicken, Schraube nachziehen, Kabelbruch mit Anleitung prüfen nur bei Kleinspannung). Die Lehrkraft achtet auf Sicherheit, keine Arbeiten an Netzspannung."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Klasse zählt, wie viele Gegenstände weiter genutzt werden können. Hinweis auf Repair-Cafés und Reparaturangebote in der Region."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Entscheiden",
+            "text": "Haben die Gruppen Kosten und Zeitwert verglichen und nicht nur nach Gefühl entschieden?",
+            "dann": "Wenn nicht, mit einem Beispiel aus dem Bogen gemeinsam durchrechnen."
+          },
+          "ergebnis": "Entscheidungsbögen zu den Gegenständen, reparierte Gegenstände und eine Liste regionaler Reparaturangebote.",
+          "wirkung": {
+            "an": "Schule oder Region",
+            "text": "Die Klasse bietet an einem Elternabend oder Schulfest eine kleine Reparaturstation an oder verweist auf ein Repair-Café in der Region."
+          },
+          "material": {
+            "vorhanden": [
+              "Nähzeug, Flickzeug, Schraubendreher, einfaches Werkzeug"
+            ],
+            "vorbereiten": [
+              "Defekte Gegenstände der Lernenden",
+              "Begriffskarten mit Bildern",
+              "Entscheidungsbogen",
+              "Stationskarten mit Anleitung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Reparieren lohnt sich nie, neu ist billiger.",
+              "klaerung": "Bei manchen Produkten stimmt das. Oft ist ein Ersatzteil aber günstig oder die Reparatur einfach, und der Gegenstand kann noch lange genutzt werden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ihr Fahrradlicht leuchtet nicht mehr. Beschreiben Sie, wie Sie vorgehen, um zu entscheiden, ob Sie es reparieren, ein Teil tauschen oder ein neues kaufen.",
+            "erwartung": "Gute Antworten prüfen zuerst einfache Ursachen (Batterie oder Akku, Kontakt, Kabel), vergleichen Kosten von Ersatzteil und neuem Licht und begründen die Entscheidung. Ein altes Licht gehört als Elektroschrott zur Sammelstelle."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Kosten, Aufwand und Umweltnutzen ab."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reparieren selbst."
+            }
+          ]
+        },
+        {
+          "titel": "Klassenvereinbarung für ein nachhaltiges Miteinander",
+          "beschreibung": "Die Lernenden untersuchen ihr Klassenzimmer und die Schule nach Möglichkeiten für Umweltschutz und ein gutes Miteinander (Lüften und Heizen, Licht, Abfall, Wasser, Pausenverpflegung, Umgang miteinander) und entwickeln ein Umsetzungskonzept mit Zuständigkeiten. Nach einigen Wochen überprüfen sie es.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "2.4"
+          ],
+          "sdg": [
+            12,
+            13
+          ],
+          "zu": [
+            "Umsetzungskonzept für ein nachhaltiges Miteinander",
+            "Wechselbeziehung von Umwelt, Gesellschaft und Wirtschaft"
+          ],
+          "leitfrage": "Welches Konzept entwickeln die Lernenden, damit ihre Klasse umweltbewusst und fair miteinander lebt und arbeitet?",
+          "ziele": [
+            "Die Lernenden erheben den Ist-Zustand in Klassenzimmer und Schule.",
+            "Die Lernenden entwickeln Maßnahmen mit Zuständigkeiten und Zeitplan.",
+            "Die Lernenden überprüfen ihr Konzept nach einigen Wochen."
+          ],
+          "erfolgskriterien": [
+            "Ich habe in der Erkundung mindestens zwei Verbesserungen gefunden.",
+            "Ich übernehme eine Aufgabe im Konzept.",
+            "Ich kann sagen, ob unsere Maßnahme funktioniert hat."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Bild eines Klassenzimmers nach Schulschluss (Licht an, Fenster gekippt, Heizung auf, Müll auf dem Boden). Was fällt auf?"
+            },
+            {
+              "phase": "Erkundung",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Gruppen erkunden je einen Bereich mit einem Bogen: Energie (Licht, Lüften, Heizen, Geräte), Abfall, Wasser und Pausenverpflegung, Miteinander (Ordnung, Lautstärke, Umgang). Sie notieren, was gut ist und was besser werden kann."
+            },
+            {
+              "phase": "Maßnahmen entwickeln",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Jede Gruppe formuliert zwei Maßnahmen nach dem Muster: Was? Wer? Ab wann? Woran sehen wir, dass es klappt? Anregungen aus Kampagnen von Umweltverbänden oder der Gemeinde können genutzt werden."
+            },
+            {
+              "phase": "Konzept beschließen",
+              "min": 20,
+              "sozialform": "Klasse",
+              "text": "Die Klasse stellt die Maßnahmen vor und wählt durch Punktabfrage vier bis sechs aus. Die Aufgaben werden verteilt (zum Beispiel Lichtdienst, Lüftungsdienst, Mülldienst)."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Das Konzept wird als Plakat ausgehängt. Ein Termin für die Überprüfung in vier Wochen wird festgelegt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Maßnahmen entwickeln",
+            "text": "Hat jede Maßnahme eine zuständige Person und ein Erkennungsmerkmal?",
+            "dann": "Wenn nicht, das Muster an einem Beispiel gemeinsam ausfüllen."
+          },
+          "ergebnis": "Erkundungsbögen, ein Umsetzungskonzept als Plakat mit Zuständigkeiten und ein Termin zur Überprüfung.",
+          "wirkung": {
+            "an": "Schulleitung oder Schülermitverantwortung",
+            "text": "Die Klasse stellt ihr Konzept der Schülermitverantwortung oder der Schulleitung vor und schlägt vor, gute Maßnahmen auf andere Klassen zu übertragen."
+          },
+          "material": {
+            "vorhanden": [
+              "Klassenzimmer, Schulgebäude"
+            ],
+            "vorbereiten": [
+              "Erkundungsbogen",
+              "Muster für Maßnahmen",
+              "Klebepunkte, Plakat"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine einzelne Klasse kann nichts bewirken.",
+              "klaerung": "Eine Klasse kann ihren eigenen Energie- und Abfallverbrauch messbar verringern und mit einem guten Beispiel andere Klassen und die Schule anregen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie eine Maßnahme aus Ihrem Konzept mit Ziel, Zuständigkeit und Überprüfung und begründen Sie, warum sie der Umwelt oder dem Miteinander nützt.",
+            "erwartung": "Gute Antworten nennen eine konkrete Maßnahme (zum Beispiel Stoßlüften statt gekipptem Fenster), eine zuständige Person, eine Überprüfung (zum Beispiel Strichliste) und eine nachvollziehbare Begründung (weniger Heizenergie)."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse plant und setzt gemeinsam um."
+            },
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse entscheidet gemeinsam über die Maßnahmen."
+            }
+          ]
+        },
+        {
+          "titel": "Meinungsrede für nachhaltiges Handeln",
+          "beschreibung": "Die Lernenden wählen ein Thema aus ihrem Alltag oder Berufsfeld (zum Beispiel Reparieren statt wegwerfen, Mehrweg in der Kantine, mit dem Fahrrad zur Arbeit, Lebensmittel retten) und halten eine kurze Meinungsrede von ein bis zwei Minuten nach einem einfachen Aufbau. Ausgangspunkt ist ein Zukunftsszenario für ihre Region.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "2.4"
+          ],
+          "sdg": [
+            4,
+            13
+          ],
+          "zu": [
+            "Meinungsrede als ökologischer Mitgestalter",
+            "Wechselbeziehung von Umwelt, Gesellschaft und Wirtschaft"
+          ],
+          "leitfrage": "Wie überzeugen die Lernenden andere mit einer kurzen Rede davon, etwas für die Umwelt zu tun?",
+          "ziele": [
+            "Die Lernenden beschreiben ein Zukunftsszenario für ihre Region in wenigen Sätzen.",
+            "Die Lernenden bauen eine Meinungsrede mit Meinung, Begründung, Beispiel und Aufforderung auf.",
+            "Die Lernenden tragen die Rede frei vor und geben Rückmeldung nach Kriterien."
+          ],
+          "erfolgskriterien": [
+            "Meine Rede hat eine klare Meinung, zwei Gründe, ein Beispiel und eine Aufforderung.",
+            "Ich spreche laut, deutlich und schaue ins Publikum.",
+            "Ich gebe eine freundliche und hilfreiche Rückmeldung."
+          ],
+          "ablauf": [
+            {
+              "phase": "Zukunftsszenario",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft beschreibt zwei Bilder der eigenen Stadt im Jahr 2050 (viel Hitze und Müll oder viel Grün und gute Busse). Die Lernenden sagen, in welcher Stadt sie leben wollen und was dafür heute passieren müsste."
+            },
+            {
+              "phase": "Thema und Aufbau",
+              "min": 20,
+              "sozialform": "Einzeln",
+              "text": "Jede Person wählt ein Thema und füllt ein Redegerüst aus (Einstieg, Meinung, zwei Gründe, Beispiel, Aufforderung). Satzbausteine helfen: „Ich bin der Meinung, dass …“, „Ein Grund ist …“, „Deshalb fordere ich …“."
+            },
+            {
+              "phase": "Üben",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Die Paare tragen sich die Reden gegenseitig vor und geben Rückmeldung mit einer Checkliste. Die Rede wird überarbeitet."
+            },
+            {
+              "phase": "Vortrag",
+              "min": 30,
+              "sozialform": "Klasse",
+              "text": "Freiwillige oder alle tragen vor, je nach Klassengröße in Kleingruppen. Das Publikum gibt mit Karten Rückmeldung (Aufbau, Überzeugungskraft, Sprechen)."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 5,
+              "sozialform": "Klasse",
+              "text": "Die Klasse wählt zwei Reden für einen öffentlichen Rahmen aus."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Thema und Aufbau",
+            "text": "Enthält jedes Redegerüst eine Aufforderung am Schluss?",
+            "dann": "Wenn nicht, Satzbausteine für den Schluss anbieten."
+          },
+          "ergebnis": "Redegerüste, gehaltene Meinungsreden und Rückmeldekarten.",
+          "wirkung": {
+            "an": "Schulgemeinschaft",
+            "text": "Ausgewählte Reden werden bei einer Schulversammlung, im Schulradio oder als kurzer Beitrag in den Schulnachrichten veröffentlicht, wenn die Rednerinnen und Redner einverstanden sind."
+          },
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Bilder Zukunftsszenario",
+              "Redegerüst mit Satzbausteinen",
+              "Checkliste Rückmeldung",
+              "Rückmeldekarten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer überzeugen will, muss möglichst viele Zahlen nennen.",
+              "klaerung": "Ein konkretes Beispiel aus dem Alltag und eine klare Aufforderung überzeugen oft mehr als viele Zahlen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Schreiben Sie ein Redegerüst für eine Meinungsrede zum Thema „Reparieren statt wegwerfen“ mit Meinung, zwei Gründen, einem Beispiel und einer Aufforderung.",
+            "erwartung": "Gute Antworten enthalten alle Bausteine, zum Beispiel Meinung: Wir sollten mehr reparieren. Gründe: spart Geld, spart Rohstoffe. Beispiel: Fahrradschlauch flicken statt neues Rad. Aufforderung: Bringt eure kaputten Sachen zum Repair-Café."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden motivieren andere zum Handeln."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden denken in Zukunftsbildern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "3.1",
+      "titel": "Mein Alltag",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Lebensgestaltung",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 36",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Verantwortungsvoll, ökonomisch und nachhaltig leben",
+          "text": "Die Schülerinnen und Schüler entwickeln ein Bewusstsein für die Herausforderungen des Alltags, „um verantwortungsvoll, ökonomisch, nachhaltig und wertorientiert zu leben“, ihren Haushalt zu führen, Vorsorge zu treffen und ihren Konsum zu reflektieren. Sie führen ihren Haushalt verantwortungsbewusst, effizient und nachhaltig.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 36, Mein Alltag, Zielsetzung und Spalte BIK und BVJ",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltiges Kaufverhalten",
+          "text": "identifizieren Einflussfaktoren bei Konsumentscheidungen (z. B. Werbung, Informationsquellen, Produktbewertungen, Werte) im Hinblick auf verantwortungsvolles und nachhaltiges Kaufverhalten (z. B. Fair Trade, regionaler Einkauf) sowie Möglichkeiten des Konsumverzichts",
+          "zitat": true,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 36, Mein Alltag, Spalte BIK und BVJ",
+          "sdg": [
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Lebensmittelkonsum nach Qualität und Nachhaltigkeit",
+          "text": "Die Schülerinnen und Schüler gewährleisten eine ausgewogene und abwechslungsreiche Versorgung für sich und andere, indem sie ihren Lebensmittelkonsum untersuchen (zum Beispiel Qualität, Nachhaltigkeit) und gegebenenfalls anpassen.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 36, Mein Alltag, Spalte BIK und BVJ",
+          "sdg": [
+            2,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Einkommen sowie soziale und private Absicherung",
+          "text": "Die Schülerinnen und Schüler orientieren sich auf Grundlage ihrer Berufsvorstellungen in den Themen Einkommen (zum Beispiel Brutto- und Nettolohn) sowie soziale und private Absicherung (zum Beispiel Sozialversicherungen, Haftpflicht, Berufsunfähigkeit).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 36, Mein Alltag, Spalte BIK und BVJ",
+          "sdg": [
+            1,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Einkaufskorb nach Preis, Herkunft und Siegeln vergleichen",
+          "beschreibung": "Die Lernenden stellen für ein einfaches Frühstück oder eine Pausenverpflegung zwei Einkaufskörbe zusammen und vergleichen Preis, Herkunft, Verpackung und Siegel (zum Beispiel Fair Trade, Bio, regional). Sie untersuchen, wie Werbung und Produktbewertungen ihre Wahl beeinflussen, und begründen eine eigene Kaufentscheidung.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Nachhaltiges Kaufverhalten",
+            "Lebensmittelkonsum nach Qualität und Nachhaltigkeit",
+            "Verantwortungsvoll, ökonomisch und nachhaltig leben"
+          ],
+          "leitfrage": "Nach welchen Kriterien kaufen die Lernenden ein, und welche Entscheidung können sie gut begründen?",
+          "ziele": [
+            "Die Lernenden erkennen gängige Siegel und erklären ihre Bedeutung in einfachen Worten.",
+            "Die Lernenden vergleichen Produkte nach Preis, Herkunft und Verpackung.",
+            "Die Lernenden begründen eine Kaufentscheidung mit mindestens zwei Kriterien."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Siegel erkennen und sagen, wofür sie stehen.",
+            "Ich kann zwei Produkte nach Preis und Herkunft vergleichen.",
+            "Ich kann meine Kaufentscheidung begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft zeigt Werbung für ein Getränk oder einen Snack. Frage: Warum soll man das kaufen? Was erfährt man nicht?"
+            },
+            {
+              "phase": "Siegel kennenlernen",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Die Paare ordnen Siegelkarten (Fair Trade, EU-Bio, regionale Herkunftszeichen, Pfand) kurzen Erklärungen in einfacher Sprache zu."
+            },
+            {
+              "phase": "Einkaufskörbe vergleichen",
+              "min": 35,
+              "sozialform": "Gruppen",
+              "text": "Gruppen vergleichen mit Prospekten oder Online-Angeboten zwei Einkaufskörbe für dasselbe Frühstück (günstigste Variante und Variante mit Siegeln oder regionaler Herkunft) nach Preis, Herkunft, Verpackung und Siegel. Sie berechnen den Preisunterschied."
+            },
+            {
+              "phase": "Entscheiden",
+              "min": 15,
+              "sozialform": "Einzeln",
+              "text": "Jede Person stellt ihren eigenen Einkaufskorb zusammen und begründet die Wahl mit zwei Kriterien. Wer wenig Geld hat, darf sparen: Die Begründung zählt, nicht der Preis."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Gespräch: Was können wir uns leisten? Wo ist Verzicht eine Möglichkeit, zum Beispiel Leitungswasser statt gekauftes Wasser?"
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Einkaufskörbe vergleichen",
+            "text": "Haben alle Gruppen den Preisunterschied berechnet?",
+            "dann": "Wenn nicht, den Vergleich an einem Produkt gemeinsam vorrechnen."
+          },
+          "ergebnis": "Siegelzuordnung, Vergleichstabelle zweier Einkaufskörbe und begründete persönliche Einkaufskörbe.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang oder Prospekte von Supermärkten"
+            ],
+            "vorbereiten": [
+              "Siegelkarten mit Erklärungen in einfacher Sprache",
+              "Vergleichstabelle",
+              "Beispielwerbung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Nachhaltig einkaufen ist immer teurer.",
+              "klaerung": "Manche Produkte mit Siegel kosten mehr. Leitungswasser, saisonales Gemüse, Reste verwerten und weniger kaufen sparen aber Geld."
+            }
+          ],
+          "aufgabe": {
+            "text": "Vergleichen Sie zwei Bananen-Angebote (ohne Siegel und mit Fair-Trade-Siegel) und begründen Sie, welches Sie kaufen würden.",
+            "erwartung": "Gute Antworten nennen den Preisunterschied, erklären das Fair-Trade-Siegel (Mindestpreise und Prämie für Produzentinnen und Produzenten, Regeln gegen ausbeuterische Kinderarbeit) und begründen die Entscheidung nachvollziehbar, auch wenn sie aus Kostengründen für das günstige Angebot ausfällt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden beziehen faire Bedingungen für Produzierende in ihre Entscheidung ein."
+            },
+            {
+              "nr": 8,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Preis und Nachhaltigkeit ab."
+            }
+          ]
+        },
+        {
+          "titel": "Erster Lohn: Brutto, Netto und Absicherung",
+          "beschreibung": "Die Lernenden lesen eine einfache Lohn- oder Ausbildungsvergütungsabrechnung, berechnen den Unterschied zwischen Brutto und Netto und ordnen die Abzüge der Sozialversicherung zu. Sie erstellen einen Monatsplan mit festen Ausgaben und prüfen, welche private Absicherung (zum Beispiel Haftpflicht) sinnvoll ist.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "2.2"
+          ],
+          "sdg": [
+            1,
+            8
+          ],
+          "zu": [
+            "Einkommen sowie soziale und private Absicherung",
+            "Verantwortungsvoll, ökonomisch und nachhaltig leben"
+          ],
+          "leitfrage": "Wie planen die Lernenden mit ihrem ersten Lohn, damit das Geld reicht und sie abgesichert sind?",
+          "ziele": [
+            "Die Lernenden unterscheiden Brutto und Netto und nennen die Abzüge.",
+            "Die Lernenden erstellen einen einfachen Monatsplan mit Einnahmen und Ausgaben.",
+            "Die Lernenden begründen, welche Versicherung für sie wichtig ist."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum mein Netto kleiner ist als mein Brutto.",
+            "Ich habe einen Monatsplan, bei dem die Ausgaben nicht größer sind als die Einnahmen.",
+            "Ich kann sagen, wofür eine Haftpflichtversicherung da ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Frage: Wie viel verdient man im ersten Ausbildungsjahr in eurem Wunschberuf? Die Lernenden schätzen, die Lehrkraft nennt Beispielwerte aus Tarifverträgen oder der Mindestausbildungsvergütung."
+            },
+            {
+              "phase": "Abrechnung lesen",
+              "min": 25,
+              "sozialform": "Partner",
+              "text": "Die Paare lesen eine vereinfachte Abrechnung einer Ausbildungsvergütung, markieren Brutto, Netto und die Abzüge und ordnen sie den Zweigen der Sozialversicherung zu."
+            },
+            {
+              "phase": "Monatsplan",
+              "min": 30,
+              "sozialform": "Einzeln",
+              "text": "Jede Person erstellt mit dem Netto einen Monatsplan (Handy, Fahrkarte, Essen, Kleidung, Freizeit, Sparen). Hilfe: Tabelle mit Beispielkosten. Ziel: Ausgaben dürfen die Einnahmen nicht übersteigen."
+            },
+            {
+              "phase": "Absicherung",
+              "min": 15,
+              "sozialform": "Gruppen",
+              "text": "Gruppen sortieren Versicherungskarten in nötig (Krankenversicherung über den Betrieb, private Haftpflicht, oft über die Familie), sinnvoll und überflüssig für Auszubildende und begründen kurz."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Gespräch: Was hilft, wenn das Geld nicht reicht? Hinweis auf Berufsausbildungsbeihilfe und Schuldnerberatung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Monatsplan",
+            "text": "Gehen die Monatspläne auf?",
+            "dann": "Wenn nicht, gemeinsam überlegen, wo gespart werden kann, ohne zu werten."
+          },
+          "ergebnis": "Markierte Abrechnungen, persönliche Monatspläne und eine sortierte Übersicht zu Versicherungen.",
+          "material": {
+            "vorhanden": [
+              "Taschenrechner"
+            ],
+            "vorbereiten": [
+              "Vereinfachte Abrechnung einer Ausbildungsvergütung",
+              "Tabelle mit Beispielkosten",
+              "Versicherungskarten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Sozialabgaben sind verlorenes Geld.",
+              "klaerung": "Die Beiträge sichern bei Krankheit, Arbeitsunfall, Arbeitslosigkeit, Pflege und im Alter ab. Ohne sie müssten diese Kosten selbst getragen werden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ihre Ausbildungsvergütung beträgt 950 Euro brutto. Erklären Sie, warum weniger ausgezahlt wird, und nennen Sie drei Abzüge.",
+            "erwartung": "Vom Brutto werden Beiträge zur Sozialversicherung abgezogen, zum Beispiel Kranken-, Renten-, Arbeitslosen- und Pflegeversicherung (Lohnsteuer fällt bei dieser Höhe meist nicht an). Ausgezahlt wird das Netto."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen ihre Finanzen selbstständig."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erkennen finanzielle Risiken und Absicherung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "3.2",
+      "titel": "Ich-Design: Wer bin ich? Was brauche ich? Was kann und will ich?",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Lebensgestaltung",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 37",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Kurzfristige Glücksversprechen und Konsumverhalten",
+          "text": "Die Schülerinnen und Schüler schätzen die individuellen Folgen verfehlter Sinnangebote und kurzfristiger Glücksversprechen ein (zum Beispiel Drogen, virtuelle Realität, Werbung, überzogenes Konsumverhalten), um ihre Resilienz zu stärken. In der Spalte BIK/V formulieren sie Lebensziele, unter anderem in Bezug auf ihren Konsum.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 37, Ich-Design, beide Spalten",
+          "sdg": [
+            3,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Bedürfnisse und Konsumversprechen unterscheiden",
+          "beschreibung": "Die Lernenden unterscheiden, was sie für ein zufriedenes Leben brauchen (Beziehungen, Gesundheit, Anerkennung, Sicherheit, sinnvolle Arbeit) und was Werbung und soziale Medien versprechen. Sie prüfen an eigenen Käufen, ob das Versprechen gehalten hat, und formulieren ein persönliches Ziel.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "3.1"
+          ],
+          "sdg": [
+            3,
+            12
+          ],
+          "zu": [
+            "Kurzfristige Glücksversprechen und Konsumverhalten"
+          ],
+          "leitfrage": "Was macht die Lernenden wirklich zufrieden, und wie gehen sie mit den Versprechen von Werbung und sozialen Medien um?",
+          "ziele": [
+            "Die Lernenden unterscheiden Grundbedürfnisse und Wünsche.",
+            "Die Lernenden analysieren Werbeversprechen an Beispielen.",
+            "Die Lernenden formulieren ein persönliches Ziel für ihren Konsum oder ihre Freizeit."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Dinge nennen, die mich zufrieden machen und nichts kosten.",
+            "Ich kann bei einer Werbung sagen, was sie verspricht.",
+            "Ich habe ein persönliches Ziel aufgeschrieben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Einzeln",
+              "text": "Jede Person notiert auf Karten drei Momente, in denen sie glücklich war. Freiwillige stellen eine Karte vor. Die Klasse sortiert: Hatte das mit Kaufen zu tun?"
+            },
+            {
+              "phase": "Bedürfnisse und Wünsche",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Die Paare sortieren Bildkarten in eine Pyramide (Grundbedürfnisse, Sicherheit, Zugehörigkeit, Anerkennung, Selbstverwirklichung) und ordnen Beispiele zu (Essen, Freunde, neue Sneaker, Ausbildungsplatz)."
+            },
+            {
+              "phase": "Werbung prüfen",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Gruppen untersuchen Werbung und Beiträge von Influencerinnen und Influencern: Welches Gefühl wird versprochen? Hält das Produkt das? Was kostet es?"
+            },
+            {
+              "phase": "Eigener Kauf",
+              "min": 15,
+              "sozialform": "Einzeln",
+              "text": "Jede Person denkt an einen Kauf der letzten Monate: Hat er zufrieden gemacht? Wie lange? Die Antworten bleiben privat."
+            },
+            {
+              "phase": "Persönliches Ziel",
+              "min": 15,
+              "sozialform": "Einzeln",
+              "text": "Jede Person formuliert ein Ziel nach dem Muster: Ich will … , weil … (zum Beispiel vor einem Kauf eine Nacht warten, mehr Zeit mit Freunden, für etwas sparen). Freiwillige stellen vor."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Werbung prüfen",
+            "text": "Erkennen die Gruppen das versprochene Gefühl hinter dem Produkt?",
+            "dann": "Wenn nicht, an einem Beispiel gemeinsam fragen: Wie soll ich mich fühlen, wenn ich das habe?"
+          },
+          "ergebnis": "Glückskarten, sortierte Bedürfnispyramide, Analyse von Werbebeispielen und persönliche Ziele.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Bildkarten Bedürfnisse",
+              "Werbebeispiele und Beiträge aus sozialen Medien",
+              "Karten für Glücksmomente"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer viel besitzt, ist glücklicher.",
+              "klaerung": "Mehr Besitz macht oft nur kurz zufrieden. Beziehungen, Gesundheit und Anerkennung tragen dauerhaft mehr zur Zufriedenheit bei."
+            }
+          ],
+          "aufgabe": {
+            "text": "Wählen Sie ein Werbebeispiel und beschreiben Sie, welches Bedürfnis angesprochen wird und ob das Produkt es erfüllen kann.",
+            "erwartung": "Gute Antworten benennen das Bedürfnis (zum Beispiel Anerkennung oder Zugehörigkeit), beschreiben, wie die Werbung es anspricht, und beurteilen begründet, ob ein Produkt es dauerhaft erfüllen kann."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren ihre eigenen Leitbilder von Glück und Konsum."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden setzen sich ein persönliches Ziel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "3.3",
+      "titel": "Verantwortung übernehmen: ich, du, wir",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Lebensgestaltung",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 38",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Vielfalt achten und Zusammenhalt schützen",
+          "text": "Die Schülerinnen und Schüler nehmen die kulturelle, religiöse und geschlechtliche Vielfalt der Gesellschaft als Bereicherungspotenzial wahr, reflektieren ihr Handeln unter dem Gesichtspunkt der Verantwortungsübernahme in der Gesellschaft (zum Beispiel soziales Engagement) und ergreifen Strategien der Deeskalation, auch zum Schutz des Zusammenhalts in der Gesellschaft (zum Beispiel Minderheitenschutz).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 38 und 39, Verantwortung übernehmen, Spalte BIK und BVJ",
+          "sdg": [
+            10,
+            16
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Entscheiden in Dilemmasituationen",
+          "text": "Die Schülerinnen und Schüler entscheiden in einer Dilemmasituation orientiert an ihren persönlichen und beruflichen Lebenszielen, indem sie Handlungsoptionen abwägen. Dilemmata aus Alltag und Arbeitswelt bieten Anlass, ökologische, soziale und ökonomische Ziele gegeneinander abzuwägen.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 39, Verantwortung übernehmen, Spalte BIK und BVJ",
+          "sdg": [
+            12,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Dilemmasituationen aus Alltag und Praktikum",
+          "beschreibung": "Die Lernenden bearbeiten kurze Dilemmata aus Alltag und Praktikum, in denen Werte gegeneinander stehen (zum Beispiel Kollege wird wegen seiner Herkunft beleidigt, Chef verlangt Entsorgung von Farbresten im Abfluss, Freundin kauft billig gefälschte Ware). Sie sammeln Handlungsmöglichkeiten, wägen ab und entscheiden begründet.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "2.1"
+          ],
+          "sdg": [
+            10,
+            12,
+            16
+          ],
+          "zu": [
+            "Entscheiden in Dilemmasituationen",
+            "Vielfalt achten und Zusammenhalt schützen"
+          ],
+          "leitfrage": "Wie entscheiden die Lernenden, wenn zwei wichtige Dinge gegeneinander stehen, und wie können sie dabei andere schützen?",
+          "ziele": [
+            "Die Lernenden erkennen, welche Werte in einer Situation gegeneinander stehen.",
+            "Die Lernenden sammeln mehrere Handlungsmöglichkeiten und schätzen Folgen ab.",
+            "Die Lernenden treffen und begründen eine Entscheidung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, welche zwei Werte im Dilemma gegeneinander stehen.",
+            "Ich kann drei Möglichkeiten nennen, wie man handeln kann.",
+            "Ich kann meine Entscheidung begründen und die Meinung anderer respektieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft erzählt ein kurzes Dilemma. Die Lernenden stellen sich auf eine Linie zwischen „würde ich tun“ und „würde ich nicht tun“ und begründen."
+            },
+            {
+              "phase": "Dilemma analysieren",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Gruppen erhalten je ein Dilemma mit Leitfragen: Was ist das Problem? Wer ist betroffen? Welche Werte stehen gegeneinander (zum Beispiel Freundschaft und Gerechtigkeit, Job und Umweltschutz, Sparen und faire Produktion)?"
+            },
+            {
+              "phase": "Möglichkeiten und Folgen",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Die Gruppen sammeln mindestens drei Handlungsmöglichkeiten, auch Zwischenwege (zum Beispiel nachfragen, Hilfe holen, Grenze ziehen), und schätzen die Folgen für alle Beteiligten ab."
+            },
+            {
+              "phase": "Vorstellen",
+              "min": 20,
+              "sozialform": "Klasse",
+              "text": "Jede Gruppe stellt ihr Dilemma und ihre Entscheidung vor. Die Klasse darf nachfragen, nicht bewerten. Die Lehrkraft achtet auf respektvolle Gesprächsregeln."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Einzeln",
+              "text": "Jede Person notiert eine Strategie, die ihr in schwierigen Situationen helfen kann (zum Beispiel ruhig bleiben, Hilfe holen, Ich-Botschaft)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Dilemma analysieren",
+            "text": "Haben die Gruppen die gegensätzlichen Werte benannt?",
+            "dann": "Wenn nicht, mit einer Wertekarte (Gerechtigkeit, Freundschaft, Sicherheit, Umwelt, Geld, Ehrlichkeit) unterstützen."
+          },
+          "ergebnis": "Analysierte Dilemmata mit Handlungsmöglichkeiten und begründeten Entscheidungen sowie persönliche Strategien.",
+          "material": {
+            "vorhanden": [],
+            "vorbereiten": [
+              "Dilemmakarten",
+              "Wertekarten",
+              "Leitfragen",
+              "Gesprächsregeln"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Bei einem Dilemma gibt es eine richtige Lösung.",
+              "klaerung": "In einem Dilemma hat jede Entscheidung Nachteile. Wichtig ist, die Folgen abzuwägen und die eigene Entscheidung begründen zu können."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ihr Chef sagt Ihnen, Sie sollen Farbreste in den Ausguss schütten, weil die Entsorgung teuer ist. Beschreiben Sie das Dilemma und zwei Handlungsmöglichkeiten mit ihren Folgen.",
+            "erwartung": "Das Dilemma: Gehorsam gegenüber dem Chef und Sorge um den Praktikums- oder Ausbildungsplatz gegen Umweltschutz und Gesetz. Möglichkeiten: nachfragen und auf die Vorschrift hinweisen, Betreuungslehrkraft oder Ausbildungsberatung um Rat fragen. Folgen werden für alle Beteiligten abgeschätzt."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Zielkonflikte ab und begründen."
+            },
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden denken an den Schutz Betroffener."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "3.4",
+      "titel": "Meine Ernährung und meine Gesundheit",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Lebensgestaltung",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 40",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Gesunde Lebensweise und Umgang mit Belastungen",
+          "text": "Die Schülerinnen und Schüler analysieren ihr psychisches und physisches Wohlbefinden in Bezug auf Belastungen (zum Beispiel schulische und berufliche Stresssituationen, Lärm), wenden Strategien zur Steigerung des Wohlbefindens an und analysieren die Wirkungsweisen von Alltagsdrogen (zum Beispiel Tabak, Steroide, Energiegetränke).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 40, Meine Ernährung und meine Gesundheit, beide Spalten",
+          "sdg": [
+            3
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Ausgeglichene Ernährung und Angebote der Lebensmittelindustrie",
+          "text": "Die Schülerinnen und Schüler prüfen Lebensmittel kriteriengeleitet im Sinne einer ausgeglichenen Ernährungsweise und bewerten auf dieser Grundlage aktuelle Angebote der Lebensmittelindustrie.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 40, Meine Ernährung und meine Gesundheit, beide Spalten",
+          "sdg": [
+            2,
+            3,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Pausenverpflegung für einen Arbeitstag",
+          "beschreibung": "Die Lernenden planen die Verpflegung für einen langen Arbeits- oder Praktikumstag. Sie vergleichen Fertigprodukte und Energiegetränke mit selbst zubereiteten Speisen nach Nährwerten, Zucker, Preis und Verpackung und bereiten wenn möglich eine einfache Pausenmahlzeit zu.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "3.1"
+          ],
+          "sdg": [
+            2,
+            3,
+            12
+          ],
+          "zu": [
+            "Ausgeglichene Ernährung und Angebote der Lebensmittelindustrie",
+            "Gesunde Lebensweise und Umgang mit Belastungen"
+          ],
+          "leitfrage": "Wie versorgen sich die Lernenden an einem langen Arbeitstag gesund, günstig und mit wenig Abfall?",
+          "ziele": [
+            "Die Lernenden lesen Nährwertangaben und vergleichen Produkte nach Zucker und Fett.",
+            "Die Lernenden beurteilen Energiegetränke und Fertigsnacks kritisch.",
+            "Die Lernenden planen eine ausgewogene Pausenverpflegung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann auf einer Verpackung den Zuckergehalt finden.",
+            "Ich kann erklären, warum Energiegetränke für Jugendliche problematisch sein können.",
+            "Ich habe einen Plan für meine Pausenverpflegung."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft zeigt eine typische Tankstellen- oder Bäckereipause (Energiegetränk, Schokoriegel, belegtes Brötchen). Wie fühlt man sich zwei Stunden danach?"
+            },
+            {
+              "phase": "Nährwerte lesen",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Die Paare vergleichen Verpackungen (Energiegetränk, Limonade, Wasser, Müsliriegel, Vollkornbrot) und rechnen Zucker in Würfelzucker um (ein Stück etwa 3 g, Beispielwert)."
+            },
+            {
+              "phase": "Energiegetränke",
+              "min": 20,
+              "sozialform": "Gruppen",
+              "text": "Gruppen lesen einen kurzen Text zu Koffein und Zucker in Energiegetränken und zu Hinweisen auf der Dose (nicht empfohlen für Kinder, Schwangere, Stillende). Sie sammeln mögliche Folgen."
+            },
+            {
+              "phase": "Pause planen",
+              "min": 30,
+              "sozialform": "Gruppen",
+              "text": "Gruppen planen eine Verpflegung für einen Arbeitstag von 7 bis 16 Uhr mit Frühstück, Pause und Getränken nach der Ernährungspyramide, berechnen die Kosten und vergleichen sie mit dem Kauf unterwegs. Wo möglich, bereiten sie einen Teil in der Schulküche zu."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Vergleich der Pläne. Jede Person wählt eine Sache, die sie in der nächsten Woche ausprobiert."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Nährwerte lesen",
+            "text": "Finden alle Paare den Zuckergehalt pro 100 g und pro Packung?",
+            "dann": "Wenn nicht, an einer Verpackung gemeinsam zeigen."
+          },
+          "ergebnis": "Vergleich von Produkten nach Zucker und Preis, Pläne für die Pausenverpflegung und ein persönliches Vorhaben.",
+          "material": {
+            "vorhanden": [
+              "Schulküche, falls vorhanden",
+              "Taschenrechner"
+            ],
+            "vorbereiten": [
+              "Leere Verpackungen",
+              "Würfelzucker zur Anschauung",
+              "Kurztext Energiegetränke",
+              "Ernährungspyramide"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Energiegetränke machen leistungsfähiger.",
+              "klaerung": "Koffein und Zucker wirken kurz anregend. Danach folgen oft Müdigkeit und Konzentrationsprobleme. Hohe Mengen können Herz und Kreislauf belasten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Vergleichen Sie eine Dose Energiegetränk (250 ml) mit einer Flasche Wasser nach Zucker, Koffein und Preis und begründen Sie, was Sie für einen langen Arbeitstag empfehlen.",
+            "erwartung": "Gute Antworten nennen die Werte der Verpackung (zum Beispiel etwa 27 g Zucker und 80 mg Koffein je Dose als Beispielwerte), rechnen in Würfelzucker um, vergleichen den Preis und empfehlen begründet Wasser oder ungesüßten Tee."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen ihre eigene Verpflegung."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden schätzen gesundheitliche Risiken ab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "3.5",
+      "titel": "Geschlechtliche Identität und Vielfalt",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Lebensgestaltung",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 41",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Selbstbestimmung und Schutz vor Belästigung",
+          "text": "Die Schülerinnen und Schüler begreifen das sexuelle Selbstbestimmungsrecht als Teil der Würde des Menschen und der Menschenrechte, akzeptieren Vielfalt in einer pluralen Gesellschaft und erkennen Gefahrensituationen, sexuelle Belästigung und Gewalt. Sie erlernen präventive Verhaltensweisen und Handlungsstrategien.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 41, Geschlechtliche Identität und Vielfalt, beide Spalten",
+          "sdg": [
+            5,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Belästigung am Arbeitsplatz erkennen und handeln",
+          "beschreibung": "Die Lernenden klären an Fallbeispielen aus Schule, Praktikum und Freizeit, wo Grenzen überschritten werden (Bemerkungen, Bilder in Chatgruppen, Berührungen), und erarbeiten Handlungsstrategien für Betroffene und Zeuginnen und Zeugen. Sie lernen Anlaufstellen in Schule, Betrieb und Region kennen.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "2.1"
+          ],
+          "sdg": [
+            5,
+            16
+          ],
+          "zu": [
+            "Selbstbestimmung und Schutz vor Belästigung"
+          ],
+          "leitfrage": "Wie erkennen die Lernenden Grenzüberschreitungen, und wie können sie sich und andere schützen?",
+          "ziele": [
+            "Die Lernenden unterscheiden angemessenes Verhalten und Belästigung an Beispielen.",
+            "Die Lernenden nennen Handlungsmöglichkeiten für Betroffene und Beobachtende.",
+            "Die Lernenden kennen Anlaufstellen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann an einem Beispiel sagen, wo eine Grenze überschritten wird.",
+            "Ich kenne zwei Dinge, die ich tun kann, wenn ich so etwas beobachte.",
+            "Ich weiß, an wen ich mich wenden kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft vereinbart Gesprächsregeln (niemand muss Persönliches erzählen, kein Auslachen, Vertraulichkeit). Hinweis, dass Gespräche mit der Schulsozialarbeit jederzeit möglich sind."
+            },
+            {
+              "phase": "Ampel",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Gruppen ordnen Situationskarten einer Ampel zu (in Ordnung, unsicher, Grenze überschritten), zum Beispiel ein Kompliment, ein anzüglicher Witz in der Werkstatt, ein weitergeleitetes Foto, eine ungewollte Berührung. Sie begründen ihre Einordnung."
+            },
+            {
+              "phase": "Handlungsstrategien",
+              "min": 25,
+              "sozialform": "Gruppen",
+              "text": "Zu zwei Fällen erarbeiten die Gruppen Strategien: deutlich Nein sagen, Abstand schaffen, Vorfall notieren, Vertrauensperson ansprechen, als Zeugin oder Zeuge eingreifen ohne sich zu gefährden (ansprechen, ablenken, Hilfe holen)."
+            },
+            {
+              "phase": "Anlaufstellen",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Die Paare recherchieren Anlaufstellen: Schulsozialarbeit, Vertrauenslehrkraft, Betreuung im Betrieb, Betriebsrat, Hilfetelefone und Beratungsstellen der Region. Ergebnis: eine Karte für den Geldbeutel."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Zusammenfassung: Belästigung ist nie die Schuld der betroffenen Person. Arbeitgeber müssen Beschäftigte schützen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Ampel",
+            "text": "Ist die Klasse sich bei den eindeutigen Fällen einig?",
+            "dann": "Wenn nicht, die Grenze am Maßstab des Einverständnisses der betroffenen Person klären."
+          },
+          "ergebnis": "Ampel mit eingeordneten Situationen, Handlungsstrategien und eine Karte mit Anlaufstellen.",
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Gesprächsregeln",
+              "Situationskarten",
+              "Vorlage Karte Anlaufstellen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer sich nicht sofort wehrt, ist selbst schuld.",
+              "klaerung": "Viele Betroffene sind überrascht oder haben Angst um ihren Platz. Verantwortlich ist immer die Person, die die Grenze überschreitet."
+            }
+          ],
+          "aufgabe": {
+            "text": "Im Praktikum werden in einer Chatgruppe anzügliche Bilder einer Mitschülerin geteilt. Beschreiben Sie, was Sie tun können.",
+            "erwartung": "Gute Antworten nennen, die Bilder nicht weiterzuleiten, sich in der Gruppe deutlich zu distanzieren, die Betroffene zu unterstützen und eine Vertrauensperson in Schule oder Betrieb einzubeziehen. Das Verbreiten solcher Bilder kann strafbar sein."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden stellen sich an die Seite Betroffener."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erkennen Gefahrensituationen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "3.6",
+      "titel": "Sport: Fit bleiben und den Teamgeist spüren!",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Lebensgestaltung",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 42",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "3.7",
+      "titel": "Mit Emotionen umgehen: Bleib cool!",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Lebensgestaltung",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 43",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "3.8",
+      "titel": "Im Scheinwerfer: Kulturelles und künstlerisches Handeln",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Lebensgestaltung",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 44",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "4.1",
+      "titel": "Mathematische Grundstrukturen und Verfahren",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Mathematik",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 47",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "4.2",
+      "titel": "Maßeinheiten",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Mathematik",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 49",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "4.3",
+      "titel": "Geometrische Grundlagen",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Mathematik",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 50",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "4.4",
+      "titel": "Gleichungen und Formeln",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Mathematik",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 52",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "4.5",
+      "titel": "Berufsorientierte Mathematik",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Mathematik",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 53",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Energie- und Materialverwendung umweltschonend berechnen",
+          "text": "berechnen unter Berücksichtigung wirtschaftlicher und umweltschonender Aspekte die Energie- und Materialverwendung",
+          "zitat": true,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 53, Berufsorientierte Mathematik, Spalte BIK/V",
+          "sdg": [
+            7,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Prozentrechnung zur Energieeinsparung",
+          "text": "Die Schülerinnen und Schüler lösen Grundaufgaben der Prozentrechnung aus berufsfeldbezogenen Zusammenhängen (zum Beispiel Kostenberechnung, Brutto-Netto-Berechnung, Energieeinsparung).",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 53, Berufsorientierte Mathematik, Spalte BIK und BVJ",
+          "sdg": [
+            7
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Energiekosten von Geräten in Haushalt und Werkstatt",
+          "beschreibung": "Die Lernenden messen oder lesen die Leistung von Geräten aus Haushalt und Fachraum ab (Wasserkocher, Föhn, Ladegerät, Spielkonsole im Bereitschaftsbetrieb, Werkstattmaschine), berechnen Energie und Kosten pro Jahr und die Einsparung in Prozent durch einfache Maßnahmen.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "1.3"
+          ],
+          "sdg": [
+            7,
+            12
+          ],
+          "zu": [
+            "Energie- und Materialverwendung umweltschonend berechnen",
+            "Prozentrechnung zur Energieeinsparung"
+          ],
+          "leitfrage": "Wie viel kosten die Geräte der Lernenden im Jahr, und wie viel Prozent sparen sie mit einfachen Maßnahmen?",
+          "ziele": [
+            "Die Lernenden berechnen die elektrische Energie aus Leistung und Zeit.",
+            "Die Lernenden berechnen Kosten mit einem Beispielpreis.",
+            "Die Lernenden berechnen eine Einsparung in Prozent."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Watt in Kilowatt umrechnen.",
+            "Ich kann die Kosten eines Geräts für ein Jahr berechnen.",
+            "Ich kann eine Einsparung in Prozent angeben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft zeigt ein Energiemessgerät an einer Steckdosenleiste mit Ladegerät und Spielkonsole im Bereitschaftsbetrieb. Frage: Verbraucht das etwas, obwohl es aus ist?"
+            },
+            {
+              "phase": "Formel klären",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Gemeinsam: Energie in Kilowattstunden gleich Leistung in Kilowatt mal Zeit in Stunden. Kosten gleich Energie mal Preis je Kilowattstunde (Beispielwert, den die Lehrkraft aktuell prüft)."
+            },
+            {
+              "phase": "Messen und rechnen",
+              "min": 35,
+              "sozialform": "Partner",
+              "text": "Die Paare messen an Stationen oder lesen vom Typenschild ab und berechnen Energie und Kosten pro Jahr mit einer angenommenen Nutzungsdauer. Tabellenvorlage mit Rechenweg."
+            },
+            {
+              "phase": "Einsparung",
+              "min": 20,
+              "sozialform": "Gruppen",
+              "text": "Gruppen berechnen eine Einsparung in Prozent, zum Beispiel schaltbare Steckdosenleiste statt Bereitschaftsbetrieb, Wasser nur in benötigter Menge kochen, Maschine bei Pausen abschalten."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Vergleich: Welche Maßnahme spart am meisten? Jede Person notiert eine Maßnahme für zu Hause oder für den Fachraum."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Messen und rechnen",
+            "text": "Rechnen alle Paare mit Kilowatt statt Watt?",
+            "dann": "Wenn nicht, die Umrechnung an einem Beispiel wiederholen (1000 W gleich 1 kW)."
+          },
+          "ergebnis": "Tabellen mit Energie und Kosten der Geräte und berechnete Einsparungen in Prozent.",
+          "wirkung": {
+            "an": "Fachraum oder Zuhause",
+            "text": "Die Klasse bringt am Fachraum einen Hinweis zur Bereitschaftsabschaltung an oder schlägt der Schule schaltbare Steckdosenleisten vor."
+          },
+          "material": {
+            "vorhanden": [
+              "Energiemessgerät",
+              "Geräte mit Typenschild",
+              "Taschenrechner"
+            ],
+            "vorbereiten": [
+              "Tabellenvorlage mit Rechenweg",
+              "Beispielpreis je kWh"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Geräte im Bereitschaftsbetrieb verbrauchen nichts.",
+              "klaerung": "Viele Geräte nehmen auch im Bereitschaftsbetrieb Leistung auf. Über ein ganzes Jahr summiert sich das zu messbaren Kosten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Spielkonsole nimmt im Bereitschaftsbetrieb 10 W auf und steht 20 Stunden am Tag bereit. Berechnen Sie Energie und Kosten pro Jahr bei einem Beispielpreis von 0,35 Euro je kWh.",
+            "erwartung": "10 W gleich 0,01 kW. 0,01 kW mal 20 h mal 365 Tage ergibt 73 kWh. 73 kWh mal 0,35 Euro ergibt etwa 25,55 Euro im Jahr."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Mathematik mit Energiefragen."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wählen eine eigene Maßnahme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "4.6",
+      "titel": "Daten und Zufall",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Mathematik",
+      "art": "W",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 54",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Daten aus Lebens- und Arbeitswelt erheben und beurteilen",
+          "text": "Die Schülerinnen und Schüler erheben Daten aus ihrer Lebens- und Arbeitswelt, entwickeln Darstellungsformen (zum Beispiel Tabelle, Diagramm) und beurteilen die Qualität von Datenerhebungen und Darstellungen hinsichtlich ihrer Aussagekraft. Eine eigene Erhebung, etwa zum Abfall der Klasse, verbindet das mit Umweltthemen.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 54, Daten und Zufall, beide Spalten",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Abfall der Klasse erheben und darstellen",
+          "beschreibung": "Die Lernenden erheben eine Woche lang den Abfall ihrer Klasse nach Sorten (Zählung oder Wiegen), stellen die Daten in Tabelle und Diagramm dar und vergleichen die Werte vor und nach einer vereinbarten Maßnahme. Sie prüfen, wie aussagekräftig ihre Erhebung ist.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "2.4"
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Daten aus Lebens- und Arbeitswelt erheben und beurteilen"
+          ],
+          "leitfrage": "Was zeigen die Daten der Lernenden über den Abfall ihrer Klasse, und wie gut können sie damit eine Veränderung belegen?",
+          "ziele": [
+            "Die Lernenden planen eine einfache Datenerhebung und führen sie durch.",
+            "Die Lernenden stellen Daten in Tabelle und Säulendiagramm dar.",
+            "Die Lernenden beurteilen die Aussagekraft ihrer Daten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Daten in eine Tabelle eintragen.",
+            "Ich kann ein Säulendiagramm mit Beschriftung zeichnen.",
+            "Ich kann einen Grund nennen, warum unsere Daten ungenau sein können."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Frage: Wie viel Abfall macht unsere Klasse in einer Woche? Die Lernenden schätzen und notieren ihre Schätzung."
+            },
+            {
+              "phase": "Erhebung planen",
+              "min": 15,
+              "sozialform": "Gruppen",
+              "text": "Die Klasse legt fest, was erhoben wird (Anzahl der Flaschen und Becher, Gewicht der Abfallsorten), wer wann zählt oder wiegt und wie notiert wird. Erhebungsbogen für eine Woche."
+            },
+            {
+              "phase": "Daten darstellen",
+              "min": 30,
+              "sozialform": "Partner",
+              "text": "Nach der Erhebungswoche: Die Paare tragen die Daten in eine Tabelle ein, berechnen Summen und Anteile in Prozent und zeichnen ein beschriftetes Säulendiagramm, auf Papier oder mit einer Tabellenkalkulation."
+            },
+            {
+              "phase": "Aussagekraft prüfen",
+              "min": 20,
+              "sozialform": "Gruppen",
+              "text": "Gruppen prüfen: Wurde jeden Tag gezählt? War die Woche typisch? Ist die Skala des Diagramms sinnvoll gewählt? Sie vergleichen zwei Diagramme mit unterschiedlicher Skalierung derselben Daten."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Vergleich mit den Schätzungen. Wenn die Klasse eine Maßnahme vereinbart hat (Modul 2.4), wird eine zweite Erhebungswoche geplant und später verglichen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Daten darstellen",
+            "text": "Sind die Diagrammachsen beschriftet und mit Einheiten versehen?",
+            "dann": "Wenn nicht, eine Checkliste für Diagramme austeilen."
+          },
+          "ergebnis": "Erhebungsbögen, Tabellen und Diagramme zum Abfall der Klasse und eine Einschätzung der Aussagekraft.",
+          "wirkung": {
+            "an": "Schule",
+            "text": "Die Klasse zeigt ihre Diagramme im Schulhaus oder schickt sie an den Hausmeister und die Schülermitverantwortung als Anregung für andere Klassen."
+          },
+          "material": {
+            "vorhanden": [
+              "Küchenwaage oder Kofferwaage",
+              "Computer mit Tabellenkalkulation, falls vorhanden"
+            ],
+            "vorbereiten": [
+              "Erhebungsbogen",
+              "Diagrammvorlage",
+              "Checkliste für Diagramme"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Diagramm zeigt immer die Wahrheit.",
+              "klaerung": "Die Wahl der Skala, fehlende Tage oder eine untypische Woche können ein Diagramm verzerren. Deshalb gehört zur Darstellung immer die Beschreibung der Erhebung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Die Klasse hat montags 12, dienstags 9, mittwochs 15, donnerstags 6 und freitags 8 Einwegflaschen gezählt. Stellen Sie die Daten in einem Säulendiagramm dar und berechnen Sie den Durchschnitt pro Tag.",
+            "erwartung": "Summe 50, Durchschnitt 10 Flaschen pro Tag. Das Diagramm hat beschriftete Achsen (Wochentag, Anzahl) und eine passende Skala ab null."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse erhebt die Daten gemeinsam."
+            },
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden gewinnen Wissen aus eigenen Daten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "5.1",
+      "titel": "Medien in Alltag und Beruf",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Medienwelten",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 57",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "5.2",
+      "titel": "Social Media",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Medienwelten",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 58",
+      "bezuege": [],
+      "ideen": []
+    },
+    {
+      "nr": "5.3",
+      "titel": "Desinformationen: Verantwortungsvoll unterwegs im Netz!",
+      "jgst": "BVJ, BIK, BIK/V, DK-BS",
+      "bereich": "Medienwelten",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP Berufsvorbereitung (2021) S. 59",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Desinformation erkennen und Quellen prüfen",
+          "text": "Die Schülerinnen und Schüler überprüfen Nachrichten mit Quellenkritik (zum Beispiel Zeit, Ort, Verfasser, Adressat), hinterfragen ihr Verhalten beim Weiterleiten, entwickeln einen kritischen Umgang mit Verschwörungserzählungen und erkennen, dass Algorithmen den Informationsfluss lenken (zum Beispiel Filterblasen). Falschmeldungen zu Klima, Umwelt oder Gesundheit sind ein naheliegendes Übungsfeld.",
+          "zitat": false,
+          "fundstelle": "LP Berufsvorbereitung (2021) S. 59, Desinformationen, Spalte BIK und BVJ",
+          "sdg": [
+            4,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Falschmeldungen zu Umwelt und Gesundheit prüfen",
+          "beschreibung": "Die Lernenden prüfen kurze Beiträge aus sozialen Medien zu Umwelt-, Klima- und Gesundheitsthemen mit einer Checkliste zur Quellenkritik. Sie unterscheiden Tatsachen, Meinungen und Falschmeldungen und vereinbaren Regeln für das Weiterleiten in Chatgruppen.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            4,
+            16
+          ],
+          "zu": [
+            "Desinformation erkennen und Quellen prüfen"
+          ],
+          "leitfrage": "Wie prüfen die Lernenden, ob eine Nachricht stimmt, bevor sie sie weiterleiten?",
+          "ziele": [
+            "Die Lernenden wenden eine Checkliste zur Quellenkritik an.",
+            "Die Lernenden unterscheiden Tatsache, Meinung und Falschmeldung.",
+            "Die Lernenden vereinbaren Regeln für das Weiterleiten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann bei einem Beitrag Absender, Datum und Quelle prüfen.",
+            "Ich kann an einem Beispiel zeigen, woran ich eine Falschmeldung erkenne.",
+            "Ich leite Nachrichten erst weiter, wenn ich sie geprüft habe."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Klasse",
+              "text": "Die Lehrkraft zeigt drei kurze Beiträge (eine echte Meldung, eine Meinung, eine Falschmeldung zu einem Umwelt- oder Gesundheitsthema). Die Lernenden stimmen ab: wahr oder falsch?"
+            },
+            {
+              "phase": "Checkliste",
+              "min": 20,
+              "sozialform": "Partner",
+              "text": "Die Paare erarbeiten eine Checkliste: Wer hat es veröffentlicht? Wann? Gibt es eine Quelle? Berichten seriöse Medien auch darüber? Ist das Bild echt (Bilderrückwärtssuche)? Will der Beitrag Angst machen oder etwas verkaufen?"
+            },
+            {
+              "phase": "Beiträge prüfen",
+              "min": 30,
+              "sozialform": "Gruppen",
+              "text": "Gruppen prüfen je zwei Beiträge mit der Checkliste und mit Faktencheck-Seiten seriöser Medien. Sie ordnen ein: Tatsache, Meinung oder Falschmeldung."
+            },
+            {
+              "phase": "Algorithmen",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Kurzer Impuls zu Filterblasen: Warum sehen verschiedene Personen unterschiedliche Beiträge? Die Lernenden vergleichen die Startseiten ihrer Apps zu einem Suchbegriff."
+            },
+            {
+              "phase": "Regeln vereinbaren",
+              "min": 15,
+              "sozialform": "Klasse",
+              "text": "Die Klasse vereinbart drei Regeln für ihre Chatgruppe, zum Beispiel erst prüfen, dann teilen; bei Zweifel nachfragen; Falschmeldungen freundlich korrigieren."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Beiträge prüfen",
+            "text": "Hat jede Gruppe mindestens drei Punkte der Checkliste angewendet?",
+            "dann": "Wenn nicht, einen Beitrag gemeinsam Schritt für Schritt prüfen."
+          },
+          "ergebnis": "Checkliste zur Quellenkritik, eingeordnete Beiträge und Regeln für die Chatgruppe der Klasse.",
+          "wirkung": {
+            "an": "Chatgruppe der Klasse",
+            "text": "Die Klasse hängt ihre Regeln in der eigenen Chatgruppe an und erinnert sich gegenseitig daran."
+          },
+          "material": {
+            "vorhanden": [
+              "Internetzugang, Smartphones oder Computer"
+            ],
+            "vorbereiten": [
+              "Beispielbeiträge (echte Meldung, Meinung, Falschmeldung)",
+              "Vorlage Checkliste",
+              "Liste seriöser Faktencheck-Angebote"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Was viele teilen, wird schon stimmen.",
+              "klaerung": "Falschmeldungen verbreiten sich oft schneller als richtige Meldungen, weil sie Gefühle ansprechen. Die Zahl der Weiterleitungen sagt nichts über die Wahrheit."
+            }
+          ],
+          "aufgabe": {
+            "text": "Sie erhalten in Ihrer Chatgruppe die Nachricht, dass Leitungswasser in Ihrer Stadt ab morgen giftig sei. Beschreiben Sie, wie Sie die Nachricht prüfen.",
+            "erwartung": "Gute Antworten nennen die Prüfung des Absenders und Datums, die Suche nach einer Meldung der Stadtwerke oder der Gemeinde, den Vergleich mit seriösen Medien und das Nicht-Weiterleiten bis zur Klärung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden schätzen die Verlässlichkeit von Informationen ein."
+            },
+            {
+              "nr": 6,
+              "stufe": "thematisiert",
+              "lern": "Die Lernenden erkennen den Wert verlässlicher Information für die Demokratie."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

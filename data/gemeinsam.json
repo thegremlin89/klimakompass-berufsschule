@@ -111,6 +111,16 @@
       "bezuege": [],
       "ideen": [],
       "hinweis": "Lehrplan vom Juli 2019 eingearbeitet."
+    },
+    {
+      "fach": "Berufsvorbereitung (BVJ, BIK)",
+      "id": "berufsvorbereitung",
+      "datei": "faecher/berufsvorbereitung.json",
+      "art": "Klassen zur Berufsvorbereitung",
+      "gruppe": "berufsvorbereitung",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan vom April 2021 eingearbeitet, für BVJ, BIK/V, BIK und DK-BS."
     }
   ]
 }

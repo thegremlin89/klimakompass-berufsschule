@@ -11,6 +11,8 @@ const ART = { P: 'Pflichtmodul', W: 'Wahlmodul' };
 // Ein Fach kann eigene Bezeichnungen mitbringen (zum Beispiel Deutsch: Regellehrplan und Wahlpflichtmodul).
 const artName = (f, a) => f.modularten?.[a] || ART[a] || '';
 const bereichName = (f) => f.bereich_bezeichnung || 'Lebensbereich';
+// Statt Jahrgangsstufen kann ein Plan Klassenformen nennen (Berufsvorbereitung).
+const stufeName = (f, mehrzahl) => f.stufe_bezeichnung || (mehrzahl ? 'Jahrgangsstufen' : 'Jahrgangsstufe');
 // Zeitrichtwert eines Moduls, fehlt er im Lehrplan, ist stunden null.
 const hatStunden = (m) => typeof m.stunden === 'number';
 // Alle SDGs der Bezüge eines Eintrags (für den Filter).
@@ -70,7 +72,7 @@ export async function fachAnsicht(main, r) {
   if (!f) return nichtGefunden(main, `Zum Fach „${r.fach}“ gibt es noch keine Daten.`);
   const ueb = f.uebergreifend || [];
   main.innerHTML = `<div class="wrap beruf-seite fach-seite">
-    <p class="kicker">${esc(f.art || 'Unterrichtsfach')} · Jahrgangsstufen ${esc(f.jahrgangsstufen.map((j) => j.id).join(', '))}</p>
+    <p class="kicker">${esc(f.art || 'Unterrichtsfach')} · ${esc(stufeName(f, true))} ${esc(f.jahrgangsstufen.map((j) => j.id).join(', '))}</p>
     <h1>${esc(f.name)}</h1>
     ${f.einleitung ? `<p class="lead">${esc(f.einleitung)}</p>` : ''}
     <div class="aktionen noprint">
@@ -89,7 +91,7 @@ export async function fachAnsicht(main, r) {
     </div>
 
     <section class="verlauf" aria-labelledby="h-verlauf">
-      <h2 id="h-verlauf">Module nach Jahrgangsstufe</h2>
+      <h2 id="h-verlauf">Module nach ${esc(f.stufe_bezeichnung ? bereichName(f) : 'Jahrgangsstufe')}</h2>
       ${filterPanel('Modulen')}
       <div class="spalten" style="--n:${f.jahrgangsstufen.length}">
         ${f.jahrgangsstufen.map((j) => spalte(f, j)).join('')}
@@ -109,6 +111,7 @@ function ideePrompt(f, m, i) {
   return musterprompt({
     beruf: '',
     lernfeld: false,
+    stufe: stufeName(f),
     jgst: m.jgst,
     fach: f.name,
     einheit: `Modul ${m.nr} ${m.titel} (${artName(f, m.art)}${m.bereich ? `, ${bereichName(f)} ${m.bereich}` : ''})`,
@@ -146,7 +149,7 @@ export function ideeBlatt(f, m, i) {
   const zugeordnet = m.bezuege.filter((x) => (i.zu || []).includes(x.thema));
   const bz = zugeordnet.length ? zugeordnet : m.bezuege;
   const vorher = (i.baut_auf || []).map((nr) => `<li><b>Modul ${esc(nr)}</b> ${esc(modulTitel(f, nr))}</li>`);
-  const meta = [`Jahrgangsstufe ${m.jgst}`, artName(f, m.art), hatStunden(m) ? `Zeitrichtwert ${m.stunden} Std.` : '', i.dauer ? `Zeitansatz: ${zeitansatz(i.dauer)}` : ''].filter(Boolean);
+  const meta = [`${stufeName(f)} ${m.jgst}`, artName(f, m.art), hatStunden(m) ? `Zeitrichtwert ${m.stunden} Std.` : '', i.dauer ? `Zeitansatz: ${zeitansatz(i.dauer)}` : ''].filter(Boolean);
   return `<article class="blatt${ausgearbeitet(i) ? ' lang' : ''}">
     ${druckKopf('Unterrichtsidee')}
     <header class="bl-kopf">
@@ -186,7 +189,7 @@ export async function modulAnsicht(main, r) {
   const nach = f.module[pos + 1];
   const st = staerkste(m.bezuege);
   const meta = [
-    ['Jahrgangsstufe', m.jgst],
+    [stufeName(f), m.jgst],
     [bereichName(f), m.bereich],
     ['Art', artName(f, m.art) || m.art],
     hatStunden(m) ? ['Zeitrichtwert', `${m.stunden} ${m.stunden === 1 ? 'Stunde' : 'Stunden'}`] : null,

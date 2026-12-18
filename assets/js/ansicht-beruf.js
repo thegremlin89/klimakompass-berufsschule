@@ -142,16 +142,22 @@ function stundentafel(t, gs) {
 export function gemeinsamHtml(g) {
   const recht = g.rechtsgrundlagen || [];
   const karte = (f) => {
-    const inhalt = `<span class="bk-feld">Allgemeinbildendes Fach</span>
+    const inhalt = `<span class="bk-feld">${esc(f.art || 'Allgemeinbildendes Fach')}</span>
       <strong>${esc(f.fach)}</strong>
       ${f.datei ? (f.hinweis ? `<span class="bk-hinweis">${esc(f.hinweis)}</span>` : '') : '<span class="status status-geplant">Lehrplan folgt</span>'}`;
     return f.datei
       ? `<li class="bkarte"><a href="#/fach/${esc(f.id)}">${inhalt}<span class="pfeil" aria-hidden="true">→</span></a></li>`
       : `<li class="bkarte aus"><div>${inhalt}</div></li>`;
   };
-  return `<section class="gemeinsam" id="alle-berufe" aria-labelledby="h-gem">
+  // Einträge mit "gruppe": "berufsvorbereitung" (BVJ, BIK) stehen in einem eigenen Abschnitt.
+  const alle = g.allgemeinbildung || [];
+  const bv = alle.filter((f) => f.gruppe === 'berufsvorbereitung');
+  return `${bv.length ? `<section class="gemeinsam" id="berufsvorbereitung" aria-labelledby="h-bv">
+    <h2 id="h-bv">Berufsvorbereitung</h2>
+    <ul class="bliste">${bv.map(karte).join('')}</ul>
+  </section>` : ''}<section class="gemeinsam" id="alle-berufe" aria-labelledby="h-gem">
     <h2 id="h-gem">Für alle Berufe</h2>
-    <ul class="bliste">${(g.allgemeinbildung || []).map(karte).join('')}</ul>
+    <ul class="bliste">${alle.filter((f) => !f.gruppe).map(karte).join('')}</ul>
     ${recht.length ? `<div class="gem-recht">
       <h3>Rechtsgrundlagen in Bayern</h3>
       <details class="kasten">

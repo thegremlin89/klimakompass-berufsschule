@@ -170,6 +170,9 @@ Für Fächer mit eigenem Lehrplan über alle Berufe (zuerst Politik und Gesellsc
 | `module[]` | `nr` (Text, zum Beispiel „12.2.1“), `titel`, `jgst`, `bereich` (Lebensbereich), `art` (`P` oder `W`), `stunden` (`null`, wenn der Plan keine nennt), `fundstelle`, `bezuege[]`, `ideen[]`, optional `hinweis` |
 | `modularten` | optional, eigene Bezeichnungen für `P` und `W` (Deutsch: Regellehrplan, Wahlpflichtmodul), Standard Pflichtmodul und Wahlmodul |
 | `bereich_bezeichnung` | optional, Bezeichnung für `bereich` in der Anzeige, Standard Lebensbereich |
+| `stufe_bezeichnung` | optional, Bezeichnung für `jgst` in der Anzeige, Standard Jahrgangsstufe (Berufsvorbereitung: Klassenformen). Ist sie gesetzt, heißt die Übersicht „Module nach“ und der `bereich_bezeichnung` |
+
+Im Eintrag in `gemeinsam.json` (`allgemeinbildung[]`) sind außerdem optional: `art` (Zeile über dem Namen auf der Karte, Standard Allgemeinbildendes Fach) und `gruppe` (`"berufsvorbereitung"`: Die Karte steht auf der Startseite im eigenen Abschnitt Berufsvorbereitung statt unter „Für alle Berufe“).
 
 Ideen wie beim Lernfeld; `baut_auf` nennt Modulnummern als Text. Adressen: `#/fach/<id>` und `#/fach/<id>/modul/<nr>`.
 

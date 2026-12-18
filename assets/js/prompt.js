@@ -11,8 +11,8 @@ export function musterprompt(k) {
   z.push('Du bist eine erfahrene Lehrkraft an einer bayerischen Berufsschule und unterstützt mich bei der Planung einer Unterrichtssequenz zu Bildung für nachhaltige Entwicklung (BNE).');
   z.push('');
   z.push('KONTEXT AUS DEM LEHRPLAN (aus „Nachhaltig unterrichten“)');
-  z.push(`Ausbildungsberuf: ${k.beruf || '[Ausbildungsberuf der Klasse]'}`);
-  z.push(`Jahrgangsstufe: ${k.jgst}${k.fach ? `, Unterrichtsfach: ${k.fach}` : ''}`);
+  z.push(k.stufe && k.stufe !== 'Jahrgangsstufe' ? 'Klasse: [Klassenform und Berufsfeld der Klasse]' : `Ausbildungsberuf: ${k.beruf || '[Ausbildungsberuf der Klasse]'}`);
+  z.push(`${k.stufe || 'Jahrgangsstufe'}: ${k.jgst}${k.fach ? `, Unterrichtsfach: ${k.fach}` : ''}`);
   z.push(`${k.einheit}${k.stunden ? ` (Zeitrichtwert ${k.stunden} Stunden)` : ''}`);
   if (k.kompetenz) z.push(`Kompetenzbeschreibung (sinngemäß): ${k.kompetenz}`);
   if (k.bezuege.length) {

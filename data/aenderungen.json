@@ -1,7 +1,15 @@
 {
   "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
-  "version": "2026-12-18T23:49",
+  "version": "2026-12-19T00:48",
   "eintraege": [
+    {
+      "version": "2026-12-19T00:48",
+      "titel": "Berufsvorbereitung (BVJ, BIK)",
+      "punkte": [
+        "Neu: Lehrplan für die Berufsvorbereitung (April 2021) für das Berufsvorbereitungsjahr, die Berufsintegrationsklassen und die Deutschklassen an Berufsschulen als eigene Seite mit allen 32 Basis- und Wahlmodulen aus fünf Lernbereichen, 32 Bezügen und 22 ausgearbeiteten Unterrichtsideen, unter anderem zu Mehrweg und Einweg im Schulalltag, Reparieren statt Ersetzen, einer Klassenvereinbarung für ein nachhaltiges Miteinander, einer Meinungsrede für nachhaltiges Handeln, nachhaltigem Einkaufen, Jugendarbeitsschutz im Praktikum, Energiekosten von Geräten und dem Prüfen von Falschmeldungen.",
+        "Auf der Startseite steht die Berufsvorbereitung in einem eigenen Abschnitt."
+      ]
+    },
     {
       "version": "2026-12-18T23:49",
       "titel": "Berufsgrundschuljahr Holztechnik",
