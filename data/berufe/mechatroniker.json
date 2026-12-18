@@ -13,6 +13,20 @@
       "gueltig_ab": "Schuljahr 2018/19, beginnend mit Jgst. 10 (Verfügung vom 22.10.2018)",
       "url": "https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Lehrplan/bs_lpr_mechatroniker.pdf",
       "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für den Ausbildungsberuf Mechatroniker/Mechatronikerin",
+      "stand": "Beschluss vom 30.01.1998 in der Fassung vom 23.02.2018",
+      "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=41210&type=150",
+      "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung zum Mechatroniker und zur Mechatronikerin (Mechatroniker-Ausbildungsverordnung, MechatronikerAusbV)",
+      "stand": "in der Fassung der Bekanntmachung vom 28.06.2018, BGBl. I S. 1057",
+      "url": "https://www.gesetze-im-internet.de/mechatronikerausbv/",
+      "kuerzel": "AO"
     }
   ],
   "standardberufsbildposition_nachhaltigkeit": false,
@@ -306,6 +320,17 @@
       "zitat": true,
       "fundstelle": "LPR S. 8, Berufsbezogene Vorbemerkungen",
       "sdg": [
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Umweltschutz in der Ausbildungsordnung",
+      "text": "Umweltschutz ist ein Teil des Ausbildungsberufsbildes. Die Auszubildenden tragen zur Vermeidung betriebsbedingter Umweltbelastungen bei, nutzen Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung, vermeiden Abfälle und führen Stoffe und Materialien einer umweltschonenden Entsorgung zu.",
+      "zitat": false,
+      "fundstelle": "AO § 3 Abs. 2 Nr. 4 und Anlage 1, lfd. Nr. 4",
+      "sdg": [
+        7,
         12
       ]
     },
