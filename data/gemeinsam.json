@@ -90,9 +90,11 @@
     },
     {
       "fach": "Evangelische Religionslehre",
+      "id": "evangelische-religionslehre",
+      "datei": "faecher/evangelische-religionslehre.json",
       "bezuege": [],
       "ideen": [],
-      "hinweis": "Lehrplan noch nicht eingearbeitet."
+      "hinweis": "Lehrplan vom Oktober 2013 eingearbeitet."
     },
     {
       "fach": "Ethik",
