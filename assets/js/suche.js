@@ -130,3 +130,86 @@ export async function suchen(q) {
   if (voll.length || v.length === 1) return { treffer: ordnen(voll), verwandt, teilweise: false };
   return { treffer: ordnen(bewertet.filter((x) => x.gefunden > 0)), verwandt, teilweise: true };
 }
+
+// Vorschläge beim Tippen: Wörter aus allen erfassten Texten (Lernfelder, Module, Bezüge,
+// Unterrichtsideen, Berufe), die mit dem Getippten beginnen oder es enthalten.
+let woerter = null;
+const NICHT = new Set(['zwischen', 'beispielsweise', 'insbesondere', 'gegebenenfalls', 'mindestens', 'beziehungsweise', 'verschiedene', 'verschiedenen', 'unterschiedliche', 'unterschiedlichen', 'außerdem', 'gemeinsam', 'gemeinsame', 'gemeinsamen', 'anschließend', 'jeweiligen', 'entsprechend', 'entsprechende', 'entsprechenden']);
+
+async function woerterAufbauen() {
+  const [alle, vz] = await Promise.all([index, verzeichnis()]);
+  const zaehl = new Map();
+  const texte = [...alle.flatMap((e) => [e.titel, e.text]), ...vz.berufe.map((b) => b.name)];
+  for (const t of texte) {
+    for (const w of String(t || '').match(/[\p{L}][\p{L}\p{N}]*(?:-[\p{L}\p{N}]+)*/gu) || []) {
+      if (w.length < 4) continue;
+      const k = norm(w);
+      let x = zaehl.get(k);
+      if (!x) zaehl.set(k, (x = { k, n: 0, formen: new Map() }));
+      x.n++;
+      x.formen.set(w, (x.formen.get(w) || 0) + 1);
+    }
+  }
+  // Gebeugte Formen (Pumpen, Abfälle, Antriebs) zur Grundform zählen, wenn es diese gibt.
+  // Nur bei gleicher Wortart (Groß- oder Kleinschreibung), damit Wärme nicht unter warm verschwindet.
+  const ENDUNGEN = ['ern', 'ens', 'en', 'er', 'es', 'ns', 'e', 'n', 's'];
+  const gross = (x) => {
+    x.form ||= [...x.formen].sort((a, b) => b[1] - a[1])[0][0];
+    return x.form[0] !== x.form[0].toLowerCase();
+  };
+  for (const x of [...zaehl.values()].sort((a, b) => a.k.length - b.k.length)) {
+    const basis = ENDUNGEN.map((e) => (x.k.endsWith(e) && x.k.length - e.length >= 4 ? zaehl.get(x.k.slice(0, -e.length)) : null))
+      .find((b) => b && gross(b) === gross(x));
+    if (basis) {
+      basis.n += x.n;
+      zaehl.delete(x.k);
+    }
+  }
+  const liste = [];
+  for (const x of zaehl.values()) {
+    // Häufigste Schreibweise anzeigen. Großgeschrieben heißt in der Regel Substantiv (Fachbegriff).
+    const istGross = gross(x);
+    const form = x.form;
+    // Kleingeschriebene Wörter nur, wenn sie lang sind (Funktionswörter wie „werden“ fallen so heraus).
+    if (!istGross && (x.k.length < 8 || NICHT.has(form))) continue;
+    if (NICHT.has(x.k)) continue;
+    liste.push({ k: x.k, zeige: form, n: x.n, gross: istGross });
+  }
+  return liste;
+}
+
+// Gibt bis zu `max` Vorschläge für das letzte Wort der Eingabe zurück: [{ zeige, von, bis }]
+// (von und bis markieren den getippten Teil im angezeigten Wort).
+export async function vorschlaege(eingabe, max = 8) {
+  const roh = String(eingabe).split(/[\s,;]+/).pop().toLowerCase();
+  const teil = norm(roh);
+  if (teil.length < 2) return [];
+  if (!index) index = aufbauen().catch((e) => ((index = null), Promise.reject(e)));
+  if (!woerter) woerter = woerterAufbauen().catch((e) => ((woerter = null), Promise.reject(e)));
+  const liste = await woerter;
+  const anfang = [];
+  const innen = [];
+  for (const w of liste) {
+    if (w.k === teil) continue;
+    const p = w.k.indexOf(teil);
+    if (p === 0) anfang.push(w);
+    else if (p > 0 && teil.length >= 3) innen.push({ ...w, p });
+  }
+  // Wörter, die genau so beginnen wie getippt (mit Umlaut: „Wär“ zuerst Wärme, dann Ware), stehen vorn.
+  const genau = (w) => (w.zeige.toLowerCase().startsWith(roh) ? 1 : 0);
+  const ord = (a, b) => (genau(b) - genau(a)) || (b.gross - a.gross) || (b.n - a.n) || a.zeige.localeCompare(b.zeige, 'de');
+  anfang.sort(ord);
+  innen.sort(ord);
+  // Die Position im normierten Wort entspricht der im angezeigten Wort, solange keine ß vorkommen.
+  const markiere = (w, p) => {
+    const vor = norm(w.zeige.slice(0, p)).length === p && !/ß/.test(w.zeige);
+    return { zeige: w.zeige, von: vor ? p : -1, bis: vor ? p + teil.length : -1 };
+  };
+  return [...anfang.map((w) => markiere(w, 0)), ...innen.map((w) => markiere(w, w.p))].slice(0, max);
+}
+
+// Daten im Voraus laden (zum Beispiel, sobald das Suchfeld den Fokus erhält).
+export function vorladen() {
+  if (!index) index = aufbauen().catch((e) => ((index = null), Promise.reject(e)));
+  return index.catch(() => null);
+}

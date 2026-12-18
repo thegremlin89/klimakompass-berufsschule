@@ -3,9 +3,12 @@
 import { verzeichnis, gemeinsam } from './daten.js';
 import { gemeinsamHtml } from './ansicht-beruf.js';
 import { esc, STUFE_INFO } from './hilfen.js';
-import { suchen, norm } from './suche.js';
+import { suchen, norm, vorschlaege, vorladen } from './suche.js';
 
-const zustand = { q: '', feld: '' };
+const zustand = { q: '', feld: '', alleBerufe: false };
+
+// Ohne Suche zeigt die Startseite nur die ersten Berufe, damit „Für alle Berufe“ darunter sichtbar bleibt.
+const BERUFE_ZU = 6;
 
 const STATUS = {
   fertig: '',
@@ -55,8 +58,9 @@ export async function startAnsicht(main) {
         <div class="f-suche">
           <label for="q">Suche nach Beruf oder Thema</label>
           <span class="q-feld">
-            <input type="search" id="q" autocomplete="off" placeholder="zum Beispiel Elektroniker oder Wärmepumpe" value="${esc(zustand.q)}" aria-describedby="q-hinw">
+            <input type="search" id="q" autocomplete="off" placeholder="zum Beispiel Elektroniker oder Wärmepumpe" value="${esc(zustand.q)}" aria-describedby="q-hinw" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="q-vorschlaege">
             <button type="button" class="q-weg" id="q-weg" title="Suche löschen" aria-label="Suche löschen"${zustand.q ? '' : ' hidden'}>×</button>
+            <ul class="q-vorschlaege" id="q-vorschlaege" role="listbox" aria-label="Vorschläge" hidden></ul>
           </span>
         </div>
         <label class="f-feld"${mitFeld ? '' : ' hidden'}>Berufsfeld
@@ -69,6 +73,7 @@ export async function startAnsicht(main) {
       <p class="klein" id="q-hinw">Die Suche findet Berufe sowie Lernfelder, Bezüge im Lehrplan und Unterrichtsideen aller Berufe und Fächer, auch mit verwandten Begriffen.</p>
       <p class="treffer" id="treffer" aria-live="polite"></p>
       <ul class="bliste" id="bliste">${sichtbar.map((b) => karte(b, felder.get(b.berufsfeld) || '')).join('')}</ul>
+      <button type="button" class="knopf mehr-berufe" id="mehr-berufe" aria-controls="bliste" hidden></button>
       <p class="leer" id="leer" hidden>Kein Beruf mit diesem Namen. Bisher ${erfasst === 1 ? 'ist ein Beruf' : `sind ${erfasst} Berufe`} erfasst, weitere folgen nach und nach.</p>
       <section class="suchtreffer" id="themen" aria-labelledby="h-themen" hidden>
         <h3 id="h-themen">Treffer in Lehrplänen und Unterrichtsideen</h3>
@@ -90,11 +95,18 @@ export async function startAnsicht(main) {
     zustand.feld = feld.value;
     const nq = norm(q.value.trim());
     let n = 0;
+    // Ohne Suche und Filter nur die ersten Berufe, der Rest über den Knopf „Alle … Berufe anzeigen“.
+    const gefiltert = Boolean(nq || feld.value);
+    const zu = !gefiltert && !zustand.alleBerufe;
     for (const li of main.querySelectorAll('#bliste > li')) {
       const ok = (!nq || li.dataset.name.includes(nq)) && (!feld.value || li.dataset.feld === feld.value);
-      li.hidden = !ok;
+      li.hidden = !ok || (zu && n >= BERUFE_ZU);
       if (ok) n++;
     }
+    const mehr = main.querySelector('#mehr-berufe');
+    mehr.hidden = gefiltert || n <= BERUFE_ZU;
+    mehr.textContent = zustand.alleBerufe ? 'Weniger Berufe anzeigen' : `Alle ${n} Berufe anzeigen`;
+    mehr.setAttribute('aria-expanded', String(zustand.alleBerufe));
     main.querySelector('#leer').hidden = n > 0;
     main.querySelector('#treffer').textContent = nq || feld.value ? `${n} ${n === 1 ? 'Beruf' : 'Berufe'} gefunden` : '';
   };
@@ -159,8 +171,84 @@ export async function startAnsicht(main) {
   };
   q.addEventListener('input', knopfZeigen);
   weg.addEventListener('click', loeschen);
-  q.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && q.value) { ev.preventDefault(); loeschen(); } });
   feld.addEventListener('change', filtern);
+  main.querySelector('#mehr-berufe').addEventListener('click', () => {
+    zustand.alleBerufe = !zustand.alleBerufe;
+    filtern();
+  });
+
+  // Vorschläge beim Tippen (Combobox): Pfeiltasten wählen, Eingabe übernimmt, Escape schließt.
+  const vListe = main.querySelector('#q-vorschlaege');
+  let vor = [];
+  let aktiv = -1;
+  let vLauf = 0;
+  const vZu = () => {
+    vListe.hidden = true;
+    vListe.innerHTML = '';
+    q.setAttribute('aria-expanded', 'false');
+    q.removeAttribute('aria-activedescendant');
+    vor = [];
+    aktiv = -1;
+  };
+  const wortHtml = (v) => (v.von < 0 ? esc(v.zeige)
+    : `${esc(v.zeige.slice(0, v.von))}<mark>${esc(v.zeige.slice(v.von, v.bis))}</mark>${esc(v.zeige.slice(v.bis))}`);
+  const vZeigen = () => {
+    vListe.innerHTML = vor.map((v, i) => `<li role="option" id="qv-${i}" aria-selected="${i === aktiv}">${wortHtml(v)}</li>`).join('');
+    vListe.hidden = !vor.length;
+    q.setAttribute('aria-expanded', String(vor.length > 0));
+    if (aktiv >= 0) q.setAttribute('aria-activedescendant', `qv-${aktiv}`);
+    else q.removeAttribute('aria-activedescendant');
+  };
+  const vHolen = async () => {
+    const nr = ++vLauf;
+    let liste = [];
+    try {
+      liste = await vorschlaege(q.value);
+    } catch {
+      /* keine Vorschläge */
+    }
+    if (nr !== vLauf || document.activeElement !== q) return;
+    vor = liste;
+    aktiv = -1;
+    vZeigen();
+  };
+  // Übernimmt den Vorschlag für das zuletzt getippte Wort und sucht sofort.
+  const vWaehlen = (i) => {
+    const v = vor[i];
+    if (!v) return;
+    q.value = q.value.replace(/[^\s,;]*$/, v.zeige);
+    vZu();
+    vLauf++;
+    clearTimeout(zeit);
+    filtern();
+    knopfZeigen();
+    themenSuchen();
+  };
+  q.addEventListener('input', vHolen);
+  q.addEventListener('focus', () => { vorladen(); });
+  q.addEventListener('blur', () => { vLauf++; vZu(); });
+  vListe.addEventListener('mousedown', (ev) => ev.preventDefault());
+  vListe.addEventListener('click', (ev) => {
+    const li = ev.target.closest('li[role=option]');
+    if (li) vWaehlen(Number(li.id.slice(3)));
+  });
+  q.addEventListener('keydown', (ev) => {
+    const offen = !vListe.hidden && vor.length > 0;
+    if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+      if (!offen) return;
+      ev.preventDefault();
+      const d = ev.key === 'ArrowDown' ? 1 : -1;
+      aktiv = (aktiv + d + vor.length + 1) % (vor.length + 1);
+      if (aktiv === vor.length) aktiv = -1;
+      vZeigen();
+    } else if (ev.key === 'Enter' && offen && aktiv >= 0) {
+      ev.preventDefault();
+      vWaehlen(aktiv);
+    } else if (ev.key === 'Escape') {
+      if (offen) { ev.preventDefault(); vLauf++; vZu(); }
+      else if (q.value) { ev.preventDefault(); loeschen(); }
+    }
+  });
   filtern();
   themenSuchen();
 }

@@ -3,6 +3,14 @@
   "version": "2026-12-16T15:28",
   "eintraege": [
     {
+      "version": "offen",
+      "titel": "Vorschläge in der Suche",
+      "punkte": [
+        "Beim Tippen schlägt die Suche auf der Startseite passende Begriffe aus allen erfassten Lehrplänen und Unterrichtsideen vor, zum Beispiel Wärmepumpe und Wärmerückgewinnung nach „Wär“. Pfeiltasten wählen, die Eingabetaste übernimmt.",
+        "Die Startseite zeigt zunächst sechs Berufe, die übrigen über „Alle Berufe anzeigen“. So bleiben die allgemeinbildenden Fächer darunter im Blick."
+      ]
+    },
+    {
       "version": "2026-12-16T15:28",
       "titel": "Lehrplan Deutsch",
       "punkte": [
