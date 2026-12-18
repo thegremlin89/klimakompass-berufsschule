@@ -156,6 +156,6 @@ Geprüft gegen `quellen/elektroniker-betriebstechnik_lpr-bayern-2018.txt` und de
 ## Elektroniker/-in, Fachrichtung Automatisierungs- und Systemtechnik (18.12.2026)
 
 - [ ] **Übernahme LF 1 bis 8:** Die Lernfelder 1 bis 8 sind wortgleich mit der Fachrichtung Energie- und Gebäudetechnik und von dort übernommen. In LF 6 kommt die Idee „Schutzeinrichtungen einer automatisierten Anlage prüfen“ hinzu, in LF 7 „Leerlaufabschaltung in einer Steuerung“ (beides aus dem Elektroniker für Automatisierungstechnik).
-- [ ] **Ideen:** Alle Ideen sind mit gleichem Titel aus den anderen Elektroberufen übernommen, es gibt keine neue Idee. Passt das, oder sollen für LF 9 bis 13 eigene Ideen entstehen?
+- [x] **Ideen:** Alle Ideen sind mit gleichem Titel aus den anderen Elektroberufen übernommen, es gibt keine neue Idee. Simon (18.12.2026): bei sehr ähnlichem Plantext in Ordnung.
 - [ ] **fpL:** LF 9 und LF 12 haben in der LPR keinen fpL-Anteil.
 - [ ] **Einstufungen:** In LF 11 sind die vorbeugende Instandhaltung sowie Optimierung und Kundenberatung als indirekt eingestuft, die Entsorgung ist explizit (Umweltschutz wörtlich genannt).
