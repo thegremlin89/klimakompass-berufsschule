@@ -158,9 +158,17 @@ window.addEventListener('hashchange', render);
 // Menü auf dem Handy: öffnen und schließen, Escape und Klick daneben schließen es.
 const hauptnav = document.getElementById('hauptnav');
 // Höhe des stehenden Kopfs für scroll-padding-top (Sprungziele, Suche, Ideen)
+// Die Kontextleiste (Beruf, Verlauf, Jahresplanung) steht nur auf größeren Bildschirmen mit.
 const kopf = document.querySelector('.top');
-const kopfHoehe = () => document.documentElement.style.setProperty('--kopf-h', `${kopf.offsetHeight}px`);
-if ('ResizeObserver' in window) new ResizeObserver(kopfHoehe).observe(kopf);
+const kontext = document.getElementById('kontext');
+const kopfHoehe = () => {
+  const st = document.documentElement.style;
+  st.setProperty('--kopf-h', `${kopf.offsetHeight}px`);
+  const steht = !kontext.hidden && getComputedStyle(kontext).position === 'sticky';
+  st.setProperty('--kontext-h', `${steht ? kontext.offsetHeight : 0}px`);
+};
+if ('ResizeObserver' in window) { const ro = new ResizeObserver(kopfHoehe); ro.observe(kopf); ro.observe(kontext); }
+window.addEventListener('resize', kopfHoehe);
 kopfHoehe();
 const menue = (auf) => {
   hauptnav.classList.toggle('offen', auf);

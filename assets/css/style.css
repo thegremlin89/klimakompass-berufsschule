@@ -41,7 +41,7 @@
 }
 
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-padding-top: calc(var(--kopf-h, 0px) + 16px); -webkit-text-size-adjust: 100%; }
+html { scroll-padding-top: calc(var(--kopf-h, 0px) + var(--kontext-h, 0px) + 16px); -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--bg);
@@ -85,7 +85,7 @@ abbr { text-decoration: none; }
 /* Kopf und Fuß */
 /* Kopf bleibt beim Scrollen stehen (Simon, 18.12.2026). Höhe setzt app.js in --kopf-h, damit Sprungziele nicht darunter verschwinden. */
 .top { position: sticky; top: 0; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--line); }
-@media screen and (max-height: 500px) { .top { position: relative; } html { scroll-padding-top: 16px; } }
+@media screen and (max-height: 500px) { .top, .kontext { position: relative; } html { scroll-padding-top: 16px; } }
 .top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; min-height: 60px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; padding: 10px 0; }
 .brand .erde { width: 36px; height: 36px; flex: none; }
@@ -95,7 +95,9 @@ abbr { text-decoration: none; }
 @media (max-width: 480px) { .brand-name { font-size: 19px; } .brand-sub { font-size: 12.5px; } .brand .erde { width: 32px; height: 32px; } }
 .filter label[hidden], .fi-status:empty, .bezug[hidden], .filter-leiste[hidden], .fi-weg[hidden] { display: none; }
 /* Kontextleiste: gewählter Beruf oder Fach mit seinen Seiten */
-.kontext { background: var(--soft); border-top: 1px solid var(--line); }
+.kontext { position: sticky; top: var(--kopf-h, 0px); z-index: 29; background: var(--soft); border-bottom: 1px solid var(--line); }
+/* Auf dem Handy bleibt nur der Kopf stehen, die Leiste des Berufs scrollt mit (Platz). */
+@media screen and (max-width: 700px) { .kontext { position: static; } }
 .kontext[hidden] { display: none; }
 .kx-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; min-height: 52px; }
 .kx-name { font-weight: 700; font-size: 16px; color: var(--ink); text-decoration: none; padding: 8px 0; }
