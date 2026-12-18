@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Erzeugt data/berufe/elektroniker-energie-gebaeudetechnik.json.
+"""Erzeugt data/berufe/elektroniker-energie-gebaeudetechnik.json und
+data/berufe/elektroniker-automatisierung-systemtechnik.json.
 
 Quelle: quellen/elektroniker_lpr-bayern-2022.txt (LPR Elektroniker/Elektronikerin, Februar 2022,
 Jgst. 10 bis 13, Fachrichtungen Energie- und Gebäudetechnik sowie Automatisierungs- und Systemtechnik).
-Erfasst ist die Fachrichtung Energie- und Gebäudetechnik: LF 1 bis 8 (für beide Fachrichtungen gleich)
-und LF 9 bis 13 EG. Die Jgst. 10 steht in dieser LPR selbst, deshalb keine gemeinsame Grundstufe.
+Beide Fachrichtungen sind erfasst: LF 1 bis 8 (für beide gleich), LF 9 bis 13 EG und LF 9 bis 13 AT. Die Jgst. 10 steht in dieser LPR selbst, deshalb keine gemeinsame Grundstufe.
 Seitenangaben sind die gedruckten Seitenzahlen der LPR.
 Ideen, deren Inhalt zum Plan passt, werden mit gleichem Titel aus der Grundstufe Elektrotechnik,
 dem Elektroniker für Betriebstechnik und dem Elektroniker für Automatisierungstechnik übernommen.
@@ -530,16 +530,25 @@ LF = [
 
 # ---------------------------------------------------------------- Beruf
 
+QUELLEN_GEMEINSAM = [
+    {'art': 'Lehrplanrichtlinien Bayern', 'titel': 'Lehrplanrichtlinien für die Berufsschule, Fachklassen Elektroniker/Elektronikerin, Jahrgangsstufen 10 bis 13', 'herausgeber': 'ISB München im Auftrag des StMUK', 'stand': '2022-02', 'gueltig_ab': 'Schuljahr 2022/23', 'url': 'https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Lehrplan/bs_lpr_elektroniker_2022.pdf', 'kuerzel': 'LPR'},
+    {'art': 'Rahmenlehrplan KMK', 'titel': 'Rahmenlehrplan für den Ausbildungsberuf Elektroniker und Elektronikerin', 'stand': 'Beschluss vom 18.12.2020', 'url': 'https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=46658&type=150', 'kuerzel': 'RLP'},
+    {'art': 'Ausbildungsordnung', 'titel': 'Verordnung über die Berufsausbildung zum Elektroniker und zur Elektronikerin (Elektronikerausbildungsverordnung, ElekAusbV)', 'stand': 'vom 30.03.2021, BGBl. I S. 662, 699, in Kraft seit 01.08.2021', 'url': 'https://www.gesetze-im-internet.de/elekausbv_2021/', 'kuerzel': 'AO'},
+]
+
+UEBER_GEMEINSAM = [
+    bz('explizit', 'Dimensionen der Nachhaltigkeit im Rahmenlehrplan', 'Die Lernfelder berücksichtigen die Dimensionen der Nachhaltigkeit (Ökonomie, Ökologie und Soziales), interkulturelle Unterschiede und Inklusion.', 'RLP S. 9, Teil IV Berufsbezogene Vorbemerkungen', [4, 10, 12]),
+    bz('explizit', 'Umweltschutz und Nachhaltigkeit in der Ausbildungsordnung', 'Umweltschutz und Nachhaltigkeit ist eine der fachrichtungsübergreifenden Berufsbildpositionen, die während der gesamten Ausbildung integrativ vermittelt werden. Dazu gehört, Materialien und Energie unter wirtschaftlichen, umweltverträglichen und sozialen Gesichtspunkten der Nachhaltigkeit zu nutzen und Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich zu entwickeln.', 'AO § 4 Abs. 5 Nr. 3 und Anlage, lfd. Nr. 3', [4, 12]),
+]
+
 BERUF = {
     'id': 'elektroniker-energie-gebaeudetechnik',
     'name': 'Elektroniker/-in, Fachrichtung Energie- und Gebäudetechnik',
     'berufsfeld': 'elektrotechnik',
     'dauer_monate': 42,
     'stand': '2026-12-18',
-    'quellen': [
-        {'art': 'Lehrplanrichtlinien Bayern', 'titel': 'Lehrplanrichtlinien für die Berufsschule, Fachklassen Elektroniker/Elektronikerin, Jahrgangsstufen 10 bis 13', 'herausgeber': 'ISB München im Auftrag des StMUK', 'stand': '2022-02', 'gueltig_ab': 'Schuljahr 2022/23', 'url': 'https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Lehrplan/bs_lpr_elektroniker_2022.pdf', 'kuerzel': 'LPR'},
-    ],
-    'standardberufsbildposition_nachhaltigkeit': False,
+    'quellen': QUELLEN_GEMEINSAM,
+    'standardberufsbildposition_nachhaltigkeit': True,
     'jahrgangsstufen': [
         {'id': '10', 'name': 'Jahrgangsstufe 10', 'ausbildungsjahr': '1. Ausbildungsjahr', 'hinweis': 'Lernfelder 1 bis 4 entsprechen inhaltlich denen aller handwerklichen und industriellen Elektroberufe (LPR S. 11).'},
         {'id': '11', 'name': 'Jahrgangsstufe 11', 'ausbildungsjahr': '2. Ausbildungsjahr', 'hinweis': 'Lernfelder 5 bis 8 sind für beide Fachrichtungen gleich.'},
@@ -593,12 +602,131 @@ BERUF = {
     'uebergreifend': [
         bz('explizit', 'Kundenberatung nach ökonomischen, ökologischen und funktionalen Aspekten', 'Elektroniker und Elektronikerinnen planen elektrische Installationen, Komponenten und Geräte und bauen diese auf. Dazu beraten sie Kunden hinsichtlich ökonomischer, ökologischer und funktionaler Aspekte.', 'LPR S. 10, Berufsbezogene Vorbemerkungen', [7, 12], zitat=True),
         bz('explizit', 'Arbeitssicherheit, Gesundheits- und Umweltschutz in allen Lernfeldern', 'Die Förderung und Anwendung von Kompetenzen in den Bereichen Arbeitssicherheit, Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder.', 'LPR S. 10, Berufsbezogene Vorbemerkungen', [3, 8, 12], zitat=True),
+    ] + copy.deepcopy(UEBER_GEMEINSAM) + [
         bz('indirekt', 'Zusammenarbeit mit Gewerken und Auftraggebern', 'Die Zusammenarbeit mit verschiedenen Gewerken und Auftraggebern erfordert ein hohes Maß an kommunikativen Kompetenzen und Teamfähigkeit. Daran lässt sich die Abstimmung energetischer Lösungen zwischen den Gewerken eines Gebäudes anschließen.', 'LPR S. 10, Berufsbezogene Vorbemerkungen', [11, 17]),
     ],
     'lernfelder': LF,
 }
 
-with open('data/berufe/elektroniker-energie-gebaeudetechnik.json', 'w', encoding='utf8') as h:
-    json.dump(BERUF, h, ensure_ascii=False, indent=2)
-    h.write('\n')
-print('geschrieben')
+
+# ---------------------------------------------------------------- Fachrichtung Automatisierungs- und Systemtechnik
+# LF 1 bis 8 wie oben. LF 9 bis 13 AT mit Ideen aus dem Elektroniker für Automatisierungstechnik
+# und dem Elektroniker für Betriebstechnik (Plantext sehr ähnlich, gleiche Titel und PDFs).
+
+LF_AS = [copy.deepcopy(x) for x in LF if x['nr'] <= 8]
+lf6, lf7 = LF_AS[5], LF_AS[6]
+assert lf6['nr'] == 6 and lf7['nr'] == 7
+lf6['ideen'].append(alt('Schutzeinrichtungen einer automatisierten Anlage prüfen', ['Arbeits- und Gesundheitsschutz bei Prüfungen']))
+lf7['ideen'].insert(0, alt('Leerlaufabschaltung in einer Steuerung', ['Ökonomisch und ökologisch optimierte Lösung']))
+lf7['ideen'][1]['zu'] = ['Bussysteme und Gebäudesystemtechnik']
+lf7['bezuege'][1]['text'] = 'Bussysteme und Gebäudesystemtechnik bieten einen Anknüpfungspunkt, um Verbraucher in Anlagen und Gebäuden bedarfsgerecht zu steuern.'
+
+LF_AS += [
+    lf(9, 'Steuerungs- und Kommunikationssysteme planen und einbinden', '12/13', 'ks', 84, None, 25,
+       'Techniken zum Datenaustausch analysieren, Kommunikations- und Steuerungssysteme mit den Beteiligten planen, Kommunikationssysteme und Schnittstellen nach Prozessanforderungen auswählen, dezentrale Steuerungen mit übergeordneten Systemen vernetzen, Anwendersoftware unter Berücksichtigung der Datensicherheit konfigurieren, prüfen und dokumentieren.',
+       [
+           bz('indirekt', 'Messdatenpräsentation und Mensch-Maschine-Schnittstelle', 'Tabellarische und grafische Messdatenpräsentation sowie die Mensch-Maschine-Schnittstelle sind Anknüpfungspunkte, um Energiedaten einer Anlage zu erfassen und für Bedienende darzustellen.', S(25, 'Zielformulierung Absatz 2 und 6, Inhalte'), [9, 12]),
+       ],
+       [alt('Energiemonitoring über ein Kommunikationssystem', ['Messdatenpräsentation und Mensch-Maschine-Schnittstelle'])],
+       'Die LPR weist für dieses Lernfeld keinen Stundenanteil für fachpraktische Lerninhalte aus. Die informationstechnischen Schutzziele (Verfügbarkeit, Integrität, Vertraulichkeit, Authentizität) sind nicht als eigener Bezug erfasst.'),
+    lf(10, 'Systeme der Automatisierungstechnik installieren, in Betrieb nehmen und übergeben', '12/13', 'kat', 98, 28, 26,
+       'Installation und Inbetriebnahme im Team planen, Komponenten zu Automatisierungssystemen verknüpfen, Umrichter und Regler parametrieren, Diagnosesysteme nutzen, Funktionen und Sicherheitseinrichtungen prüfen, Anlagen dokumentieren und an Kunden übergeben.',
+       [
+           bz('direkt', 'Sicherheitseinrichtungen und Arbeitsschutz bei der Inbetriebnahme', 'Sie überprüfen die Funktion der Sicherheitseinrichtungen. Dabei beachten sie die Betriebssicherheit sowie die Vorschriften des Gesundheits- und Arbeitsschutzes.', S(26, 'Zielformulierung Absatz 5'), [3, 8], zitat=True),
+           bz('indirekt', 'Umrichter- und Reglerparametrierung', 'Die Parametrierung von Umrichtern und Reglern bei der Inbetriebnahme ist ein Anknüpfungspunkt, um Energiesparfunktionen einzustellen und Betreiber in einen sparsamen Betrieb einzuweisen.', S(26, 'Zielformulierung Absatz 4, Inhalte'), [7]),
+       ],
+       [alt('Inbetriebnahme mit Prüfung der Sicherheits- und Energiefunktionen', ['Sicherheitseinrichtungen und Arbeitsschutz bei der Inbetriebnahme', 'Umrichter- und Reglerparametrierung'])]),
+    lf(11, 'Systeme der Automatisierungstechnik instand halten, dokumentieren und optimieren', '12/13', 'kat', 70, 28, 27,
+       'Aufträge zu Wartung, Optimierung und Reparatur annehmen, Optimierungspotentiale im Kundengespräch ermitteln, Wartung und Fehlersuche unter Berücksichtigung des Umweltschutzes planen und durchführen, Ergebnisse statistisch aufbereiten und Kunden zu ökonomisch zweckdienlichen Veränderungen beraten.',
+       [
+           bz('explizit', 'Umweltschutz und umweltgerechte Entsorgung defekter Komponenten', 'Die Schülerinnen und Schüler entscheiden sich unter Berücksichtigung der Bestimmungen des Umweltschutzes sowie der sicherheitstechnischen Vorschriften (Nachhaltigkeit, umweltgerechte Entsorgung defekter Komponenten) für ein Vorgehen.', S(27, 'Zielformulierung Absatz 3'), [12], zitat=True),
+           bz('indirekt', 'Vorbeugende Instandhaltung', 'Vorbeugende Instandhaltung, Wartung und Diagnosesysteme sind Anknüpfungspunkte, um Komponenten so lange wie sicher möglich zu nutzen und Ersatzteile und Abfall zu sparen.', S(27, 'Zielformulierung Absatz 1, Inhalte'), [9, 12]),
+           bz('indirekt', 'Optimierung und Kundenberatung', 'Die Schülerinnen und Schüler ermitteln Optimierungspotentiale und beraten Kunden bezüglich ökonomisch zweckdienlicher Veränderungen. Daran lässt sich die Senkung des Energieeinsatzes einer Anlage anschließen.', S(27, 'Zielformulierung Absatz 1 und 6'), [9, 12]),
+       ],
+       [alt('Entsorgungskonzept für eine Schaltanlage', ['Umweltschutz und umweltgerechte Entsorgung defekter Komponenten']),
+        alt('Vorausschauende Instandhaltung mit Zustandsdaten', ['Vorbeugende Instandhaltung']),
+        alt('Kontinuierliche Verbesserung mit Energiekennzahl', ['Optimierung und Kundenberatung'])]),
+    lf(12, 'Systeme der Automatisierungstechnik planen und realisieren', '12/13', 'aut', 56, None, 28,
+       'Betriebliche Aufträge auswerten, Projekte zur Errichtung und Änderung von Automatisierungssystemen mit Pflichtenheft und Qualitätsmanagement planen, Lösungen abwägen, Anlagen errichten, in Betrieb nehmen, Kosten kalkulieren und mit Hinweisen zu Umweltverträglichkeit und Recycling übergeben.',
+       [
+           bz('explizit', 'Umweltverträglichkeit und Recyclingmöglichkeiten bei der Übergabe', 'Dabei weisen sie auf Umweltverträglichkeit und spätere Recyclingmöglichkeiten hin (Entsorgungsprotokolle und -nachweise).', S(28, 'Zielformulierung Absatz 5'), [12], zitat=True),
+           bz('indirekt', 'Anlagen- und Produktgestaltung, Wirtschaftlichkeit', 'Anlagen- und Produktgestaltung sowie Wirtschaftlichkeit sind Anknüpfungspunkte, um Energiebedarf und Lebensweg einer Anlage schon bei der Planung zu berücksichtigen.', S(28, 'Zielformulierung Absatz 2 und 4, Inhalte'), [9, 12]),
+       ],
+       [alt('Pflichtenheft mit Anforderungen an Energie und Recycling', ['Umweltverträglichkeit und Recyclingmöglichkeiten bei der Übergabe', 'Anlagen- und Produktgestaltung, Wirtschaftlichkeit'])],
+       'Die LPR weist für dieses Lernfeld keinen Stundenanteil für fachpraktische Lerninhalte aus.'),
+    lf(13, 'Systeme der Automatisierungstechnik anpassen und dokumentieren', '12/13', 'aut', 70, 28, 29,
+       'Arbeitsaufträge zur Anpassung von Automatisierungsanlagen analysieren, Änderungen planen, eine Lösung unter technischen, ökonomischen und ökologischen Aspekten auswählen, Anpassungen durchführen, Störungen systematisch beseitigen, übergeben und den Prozess bewerten.',
+       [
+           bz('explizit', 'Lösung unter technischen, ökonomischen und ökologischen Aspekten auswählen', 'Die Schülerinnen und Schüler wählen unter technischen, ökonomischen und ökologischen Aspekten eine Lösung zur Anpassung der Automatisierungssysteme aus.', S(29, 'Zielformulierung Absatz 3 und 6'), [9, 12], zitat=True),
+       ],
+       [alt('Energie- und Ressourcenbilanz eines Automatisierungsprojekts', ['Lösung unter technischen, ökonomischen und ökologischen Aspekten auswählen'])]),
+]
+
+BERUF_AS = copy.deepcopy(BERUF)
+BERUF_AS.update({
+    'id': 'elektroniker-automatisierung-systemtechnik',
+    'name': 'Elektroniker/-in, Fachrichtung Automatisierungs- und Systemtechnik',
+    'faecher': [
+        {'id': 'sgt', 'name': 'System- und Gerätetechnik'},
+        {'id': 'iet', 'name': 'Installations- und Energietechnik'},
+        {'id': 'st', 'name': 'Steuerungstechnik'},
+        {'id': 'its', 'name': 'IT-Systeme'},
+        {'id': 'ks', 'name': 'Kommunikationssysteme'},
+        {'id': 'kat', 'name': 'Komponenten der Automatisierungstechnik'},
+        {'id': 'aut', 'name': 'Automation'},
+    ],
+    'stundentafel': {
+        'fundstelle': 'LPR S. 6 und 7',
+        'teilzeit': {
+            'beschreibung': 'Einzeltagesunterricht, Wochenstunden (Jgst. 10 und 11: 1,5 Tage, Jgst. 12 und 13: 1 Tag)',
+            'spalten': ['10', '11', '12', '13'],
+            'zeilen': [
+                {'fach': 'Religionslehre', 'werte': [1, 1, 1, 1]},
+                {'fach': 'Deutsch', 'werte': [1, 1, 1, 1]},
+                {'fach': 'Politik und Gesellschaft', 'werte': [1, 1, 1, 1]},
+                {'fach': 'Englisch', 'werte': [1, 1, 0, 0]},
+                {'fach': 'System- und Gerätetechnik', 'werte': [2.5, 2, 0, 0]},
+                {'fach': 'Installations- und Energietechnik', 'werte': [2.5, 2.5, 0, 0]},
+                {'fach': 'Steuerungstechnik', 'werte': [2, 4.5, 0, 0]},
+                {'fach': 'IT-Systeme', 'werte': [2, 0, 0, 0]},
+                {'fach': 'Kommunikationssysteme', 'werte': [0, 0, 1.5, 1.5]},
+                {'fach': 'Komponenten der Automatisierungstechnik', 'werte': [0, 0, 2.5, 2.5]},
+                {'fach': 'Automation', 'werte': [0, 0, 2, 2]},
+            ],
+        },
+        'block': {
+            'beschreibung': 'Blockunterricht, Wochenstunden (Jgst. 10 bis 12: je 12 Blockwochen, Jgst. 13: 2 Blockwochen)',
+            'spalten': ['10', '11', '12', '13'],
+            'zeilen': [
+                {'fach': 'Religionslehre', 'werte': [3, 3, 3, 3]},
+                {'fach': 'Deutsch', 'werte': [3, 3, 3, 3]},
+                {'fach': 'Politik und Gesellschaft', 'werte': [3, 3, 3, 3]},
+                {'fach': 'Sport', 'werte': [2, 2, 2, 2]},
+                {'fach': 'Englisch', 'werte': [2, 3, 1, 1]},
+                {'fach': 'System- und Gerätetechnik', 'werte': [7, 5, 0, 0]},
+                {'fach': 'Installations- und Energietechnik', 'werte': [7, 7, 0, 0]},
+                {'fach': 'Steuerungstechnik', 'werte': [6, 13, 0, 0]},
+                {'fach': 'IT-Systeme', 'werte': [6, 0, 0, 0]},
+                {'fach': 'Kommunikationssysteme', 'werte': [0, 0, 6, 6]},
+                {'fach': 'Komponenten der Automatisierungstechnik', 'werte': [0, 0, 12, 12]},
+                {'fach': 'Automation', 'werte': [0, 0, 9, 9]},
+            ],
+        },
+    },
+    'einleitung': 'Elektronikerinnen und Elektroniker der Fachrichtung Automatisierungs- und Systemtechnik haben ihren Schwerpunkt in der Arbeit mit Steuerungstechnik, Sensorik und Programmierung. Sie beraten Kunden laut Lehrplan hinsichtlich ökonomischer, ökologischer und funktionaler Aspekte und beeinflussen damit, wie viel Energie und Material eine Anlage über ihre Nutzungsdauer benötigt und wie sicher Menschen an ihr arbeiten. Der Plan nennt Nachhaltigkeit ausdrücklich bei der Instandhaltung mit umweltgerechter Entsorgung (LF 11), verlangt Hinweise zu Umweltverträglichkeit und Recycling bei der Übergabe (LF 12) und eine Auswahl und Bewertung unter ökologischen Aspekten (LF 13). Weitere Ansatzpunkte sind Energiewandlungssysteme mit Energieeffizienzklassen (LF 8) und die Darstellung von Messdaten (LF 9).',
+    'uebergreifend': [
+        copy.deepcopy(BERUF['uebergreifend'][0]),
+        copy.deepcopy(BERUF['uebergreifend'][1]),
+    ] + copy.deepcopy(UEBER_GEMEINSAM) + [
+        bz('indirekt', 'Zusammenarbeit mit Gewerken und Auftraggebern', 'Die Zusammenarbeit mit verschiedenen Gewerken und Auftraggebern erfordert ein hohes Maß an kommunikativen Kompetenzen und Teamfähigkeit. Daran lässt sich die gemeinsame Planung energiesparender Anlagen mit Betreibern und anderen Gewerken anschließen.', 'LPR S. 10, Berufsbezogene Vorbemerkungen', [9, 17]),
+    ],
+    'lernfelder': LF_AS,
+})
+BERUF_AS['jahrgangsstufen'] = copy.deepcopy(BERUF['jahrgangsstufen'])
+BERUF_AS['jahrgangsstufen'][2]['hinweis'] = 'Lernfelder 9 bis 13 der Fachrichtung Automatisierungs- und Systemtechnik (AT).'
+
+for b in (BERUF, BERUF_AS):
+    with open(f"data/berufe/{b['id']}.json", 'w', encoding='utf8') as h:
+        json.dump(b, h, ensure_ascii=False, indent=2)
+        h.write('\n')
+    print('geschrieben:', b['id'])

@@ -33,8 +33,19 @@
       "bericht": "berichte/elektroniker-energie-gebaeudetechnik.pdf",
       "grundstufe": null,
       "status": "in-arbeit",
-      "hinweis": "Jgst. 10 bis 13 erfasst (eigene LPR von 2022 mit Jgst. 10). Die Fachrichtung Automatisierungs- und Systemtechnik derselben LPR ist noch nicht erfasst.",
+      "hinweis": "Jgst. 10 bis 13 erfasst (eigene LPR von 2022 mit Jgst. 10). Gemeinsame LPR mit der Fachrichtung Automatisierungs- und Systemtechnik.",
       "suchbegriffe": ["Elektroniker Handwerk", "Elektroinstallateur", "Gebäudetechnik"]
+    },
+    {
+      "id": "elektroniker-automatisierung-systemtechnik",
+      "name": "Elektroniker/-in, Fachrichtung Automatisierungs- und Systemtechnik",
+      "berufsfeld": "elektrotechnik",
+      "datei": "berufe/elektroniker-automatisierung-systemtechnik.json",
+      "bericht": "berichte/elektroniker-automatisierung-systemtechnik.pdf",
+      "grundstufe": null,
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 13 erfasst (eigene LPR von 2022 mit Jgst. 10). Gemeinsame LPR mit der Fachrichtung Energie- und Gebäudetechnik.",
+      "suchbegriffe": ["Elektroniker Handwerk", "Automatisierungs- und Systemtechnik"]
     },
     {
       "id": "anlagenmechaniker-shk",

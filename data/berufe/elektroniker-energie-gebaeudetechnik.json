@@ -13,9 +13,23 @@
       "gueltig_ab": "Schuljahr 2022/23",
       "url": "https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Lehrplan/bs_lpr_elektroniker_2022.pdf",
       "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für den Ausbildungsberuf Elektroniker und Elektronikerin",
+      "stand": "Beschluss vom 18.12.2020",
+      "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=46658&type=150",
+      "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung zum Elektroniker und zur Elektronikerin (Elektronikerausbildungsverordnung, ElekAusbV)",
+      "stand": "vom 30.03.2021, BGBl. I S. 662, 699, in Kraft seit 01.08.2021",
+      "url": "https://www.gesetze-im-internet.de/elekausbv_2021/",
+      "kuerzel": "AO"
     }
   ],
-  "standardberufsbildposition_nachhaltigkeit": false,
+  "standardberufsbildposition_nachhaltigkeit": true,
   "jahrgangsstufen": [
     {
       "id": "10",
@@ -298,6 +312,29 @@
       "sdg": [
         3,
         8,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Dimensionen der Nachhaltigkeit im Rahmenlehrplan",
+      "text": "Die Lernfelder berücksichtigen die Dimensionen der Nachhaltigkeit (Ökonomie, Ökologie und Soziales), interkulturelle Unterschiede und Inklusion.",
+      "zitat": false,
+      "fundstelle": "RLP S. 9, Teil IV Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        4,
+        10,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Umweltschutz und Nachhaltigkeit in der Ausbildungsordnung",
+      "text": "Umweltschutz und Nachhaltigkeit ist eine der fachrichtungsübergreifenden Berufsbildpositionen, die während der gesamten Ausbildung integrativ vermittelt werden. Dazu gehört, Materialien und Energie unter wirtschaftlichen, umweltverträglichen und sozialen Gesichtspunkten der Nachhaltigkeit zu nutzen und Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich zu entwickeln.",
+      "zitat": false,
+      "fundstelle": "AO § 4 Abs. 5 Nr. 3 und Anlage, lfd. Nr. 3",
+      "sdg": [
+        4,
         12
       ]
     },

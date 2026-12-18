@@ -147,8 +147,15 @@ Geprüft gegen `quellen/elektroniker-betriebstechnik_lpr-bayern-2018.txt` und de
 ## Elektroniker/-in, Fachrichtung Energie- und Gebäudetechnik (18.12.2026)
 
 - [ ] **Quelle:** Eingearbeitet ist die LPR „Elektroniker/Elektronikerin“ vom Februar 2022 (ISB), die beide handwerklichen Fachrichtungen enthält. Die Jgst. 10 steht in dieser LPR selbst, deshalb wird hier nicht die gemeinsame Jgst. 10 von 2003 verwendet (`"grundstufe": null`). Passt das?
-- [ ] **Rahmenlehrplan und Ausbildungsordnung:** Grundlage sind laut LPR der KMK-Rahmenlehrplan vom 18.12.2020 und die AO vom 30.03.2021. Beide sind noch nicht verlinkt. Dürfen sie wie bei den anderen Berufen verlinkt werden? Die AO von 2021 enthält vermutlich die Standardberufsbildposition „Umweltschutz und Nachhaltigkeit“, das ist noch nicht geprüft (`standardberufsbildposition_nachhaltigkeit` steht deshalb auf `false`).
-- [ ] **Fachrichtung Automatisierungs- und Systemtechnik:** Steht in derselben LPR (LF 9 bis 13 AT, LF 1 bis 8 gleich). Soll sie als eigener Beruf folgen? Der Aufwand ist gering, weil LF 1 bis 8 übernommen werden können.
+- [x] **Rahmenlehrplan und Ausbildungsordnung:** Mit Freigabe von Simon verlinkt (KMK-Rahmenlehrplan vom 18.12.2020, ElekAusbV vom 30.03.2021, Textauszüge in `quellen/`). Die AO enthält die Standardberufsbildposition „Umweltschutz und Nachhaltigkeit“ (§ 4 Abs. 5 Nr. 3), `standardberufsbildposition_nachhaltigkeit` steht jetzt auf `true`. Neu bei beiden Fachrichtungen unter „Für den gesamten Unterricht“: Dimensionen der Nachhaltigkeit (RLP S. 9) und die Standardberufsbildposition (AO), beide explizit.
+- [x] **Fachrichtung Automatisierungs- und Systemtechnik:** Als eigener Beruf ergänzt (siehe unten).
 - [ ] **Übernommene Ideen:** 16 Ideen sind mit gleichem Titel aus der Jgst. 10 von 2003, dem Elektroniker für Betriebstechnik und dem Elektroniker für Automatisierungstechnik übernommen, weil der Plantext gleich oder sehr ähnlich ist. In „Spannungsebenen und Einspeisung erneuerbarer Energien“ ist dafür ein Satz allgemein formuliert worden (vorher nur Betriebstechnik).
 - [ ] **Einstufungen:** LF 6 (Kundenberatung nur nach ökonomischen Aspekten) ist indirekt eingestuft. LF 9 nennt Personenruf- und Gefahrenmeldeanlagen nur als Inhalte, eingestuft als direkt (Schutz und Teilhabe der Bewohner). LF 13 hat in der LPR keinen fpL-Anteil.
 - [ ] **Rechtliche Angaben in den neuen Ideen:** Rauchwarnmelderpflicht (Bayerische Bauordnung), Gefahrstoffverordnung (Asbest), Elektro- und Elektronikgerätegesetz und Normen zu Ladepunkten sind als „Stand prüfen“ gekennzeichnet. Preise, Erträge und Emissionsfaktoren sind Beispielwerte.
+
+## Elektroniker/-in, Fachrichtung Automatisierungs- und Systemtechnik (18.12.2026)
+
+- [ ] **Übernahme LF 1 bis 8:** Die Lernfelder 1 bis 8 sind wortgleich mit der Fachrichtung Energie- und Gebäudetechnik und von dort übernommen. In LF 6 kommt die Idee „Schutzeinrichtungen einer automatisierten Anlage prüfen“ hinzu, in LF 7 „Leerlaufabschaltung in einer Steuerung“ (beides aus dem Elektroniker für Automatisierungstechnik).
+- [ ] **Ideen:** Alle Ideen sind mit gleichem Titel aus den anderen Elektroberufen übernommen, es gibt keine neue Idee. Passt das, oder sollen für LF 9 bis 13 eigene Ideen entstehen?
+- [ ] **fpL:** LF 9 und LF 12 haben in der LPR keinen fpL-Anteil.
+- [ ] **Einstufungen:** In LF 11 sind die vorbeugende Instandhaltung sowie Optimierung und Kundenberatung als indirekt eingestuft, die Entsorgung ist explizit (Umweltschutz wörtlich genannt).
