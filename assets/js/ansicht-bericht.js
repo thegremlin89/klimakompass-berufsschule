@@ -1,7 +1,7 @@
 // Bericht "Nachhaltige Entwicklung im Lehrplan" eines Berufs: alle Bezüge mit Fundstellen und die SDG-Abdeckung.
 // Die Seite ist für den Druck auf A4 gestaltet. tools/bericht.cjs erzeugt daraus die PDF-Datei in berichte/.
 import { beruf } from './daten.js';
-import { esc, SDG, DIMENSIONEN, STUFEN, STUFE_INFO, badge, lfStufe, heute, druckKopf } from './hilfen.js';
+import { esc, SDG, DIMENSIONEN, STUFEN, STUFE_INFO, badge, lfStufe, heute, druckKopf, SEITE } from './hilfen.js';
 import { nichtGefunden } from './ansicht-beruf.js';
 
 const quelleKurz = (q) => `${q.titel}${q.stand ? `, Stand ${q.stand}` : ''}`;
@@ -95,7 +95,7 @@ export async function berichtAnsicht(main, r) {
     <section class="br-abschnitt">
       <h2>Quellen</h2>
       <ul class="br-quellen">${b.quellen.map((q) => `<li>${q.url ? `<a href="${esc(q.url)}">${esc(quelleKurz(q))}</a>` : esc(quelleKurz(q))}</li>`).join('')}</ul>
-      <p class="br-klein">Erstellt mit „Nachhaltig unterrichten“ (thegremlin89.github.io/klimakompass-berufsschule), ein Projekt von Simon Dümig. Kein offizielles Angebot des ISB. Maßgeblich sind immer die Lehrpläne selbst. Stand ${heute()}.</p>
+      <p class="br-klein">Erstellt mit „Nachhaltig unterrichten“ (${SEITE}), ein Projekt von Simon Dümig. Kein offizielles Angebot des ISB. Maßgeblich sind immer die Lehrpläne selbst. Stand ${heute()}.</p>
     </section>
   </div>`;
 }

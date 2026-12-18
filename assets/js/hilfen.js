@@ -137,6 +137,7 @@ export const heute = () => new Date().toLocaleDateString('de-DE');
 
 // Klimastreifen (Ed Hawkins) für den Kopf der Seite und der Ausdrucke.
 export const STREIFEN = ['#08306b', '#08519c', '#2171b5', '#4292c6', '#6baed6', '#9ecae1', '#c6dbef', '#deebf7', '#fee0d2', '#fcbba1', '#fc9272', '#fb6a4a', '#ef3b2c', '#cb181d', '#a50f15', '#67000d'];
+// Adresse der Seite für Druckkopf und Berichte. Beim Umzug auf nachhaltig-unterrichten.de nur hier ändern und alle PDFs neu erzeugen.
 export const SEITE = 'thegremlin89.github.io/klimakompass-berufsschule';
 
 // Kopf für Druckblätter, PDFs und Bericht wie auf der Website: Klimastreifen, Erdkugel, Name, Untertitel.

@@ -17,15 +17,15 @@
     {
       "art": "Rahmenlehrplan KMK",
       "titel": "Rahmenlehrplan für den Ausbildungsberuf Anlagenmechaniker für Sanitär-, Heizungs- und Klimatechnik/Anlagenmechanikerin für Sanitär-, Heizungs- und Klimatechnik",
-      "stand": "Beschluss vom 29.01.2016 (in der LPR genannt, nicht beigefügt)",
-      "url": "",
+      "stand": "Beschluss vom 29.01.2016",
+      "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=39683&type=150",
       "kuerzel": "RLP"
     },
     {
       "art": "Ausbildungsordnung",
       "titel": "Verordnung über die Berufsausbildung zum Anlagenmechaniker für Sanitär-, Heizungs- und Klimatechnik/zur Anlagenmechanikerin für Sanitär-, Heizungs- und Klimatechnik",
-      "stand": "vom 28.04.2016, BGBl. I Nr. 20, S. 1025 (in der LPR genannt, nicht beigefügt)",
-      "url": "",
+      "stand": "vom 28.04.2016, BGBl. I S. 1025",
+      "url": "https://www.gesetze-im-internet.de/shkamausbv/",
       "kuerzel": "AO"
     }
   ],

@@ -17,15 +17,15 @@
     {
       "art": "Rahmenlehrplan KMK",
       "titel": "Rahmenlehrplan für die Ausbildungsberufe Fachkraft Küche sowie Koch und Köchin",
-      "stand": "Beschluss vom 17.12.2021 (in der LPR genannt, nicht beigefügt)",
-      "url": "",
+      "stand": "Beschluss vom 17.12.2021",
+      "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=48169&type=150",
       "kuerzel": "RLP"
     },
     {
       "art": "Ausbildungsordnung",
-      "titel": "Verordnung über die Berufsausbildung zur Fachkraft Küche sowie zum Koch und zur Köchin",
-      "stand": "vom 14.03.2022, BGBl. I 2022 S. 398 (in der LPR genannt, nicht beigefügt)",
-      "url": "",
+      "titel": "Verordnung über die Berufsausbildung zur Fachkraft Küche",
+      "stand": "vom 09.03.2022, BGBl. I S. 389, befristet bis 31.07.2029 (die LPR nennt eine gemeinsame Verordnung zur Fachkraft Küche sowie zum Koch und zur Köchin vom 14.03.2022, BGBl. I S. 398)",
+      "url": "https://www.gesetze-im-internet.de/fk_ausbv/",
       "kuerzel": "AO"
     }
   ],

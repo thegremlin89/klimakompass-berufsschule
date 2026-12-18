@@ -17,15 +17,15 @@
     {
       "art": "Rahmenlehrplan KMK",
       "titel": "Rahmenlehrplan für den Ausbildungsberuf Kaufmann für Groß- und Außenhandelsmanagement und Kauffrau für Groß- und Außenhandelsmanagement",
-      "stand": "Beschluss vom 13.12.2019 (in der LPR genannt, nicht beigefügt)",
-      "url": "",
+      "stand": "Beschluss vom 13.12.2019",
+      "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=45053&type=150",
       "kuerzel": "RLP"
     },
     {
       "art": "Ausbildungsordnung",
       "titel": "Verordnung über die Berufsausbildung zum Kaufmann für Groß- und Außenhandelsmanagement und zur Kauffrau für Groß- und Außenhandelsmanagement",
-      "stand": "vom 19.03.2020, BGBl. I S. 715 (in der LPR genannt, nicht beigefügt)",
-      "url": "",
+      "stand": "vom 19.03.2020, BGBl. I S. 715",
+      "url": "https://www.gesetze-im-internet.de/guamkflausbv/",
       "kuerzel": "AO"
     }
   ],

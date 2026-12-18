@@ -707,8 +707,13 @@ h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-l
   /* Merkliste: nur die Blätter, jedes auf eigener Seite */
   body[data-ansicht="merkliste"] .merk-seite > *:not(.merk-blaetter) { display: none !important; }
   body[data-ansicht="merkliste"] main, body[data-ansicht="merkliste"] .merk-seite { padding: 0 !important; margin: 0 !important; }
-  .merk-blaetter .blatt { break-after: page; }
-  .merk-blaetter .blatt:last-child { break-after: auto; }
+  /* Safari (iPad, iPhone) beachtet beim Druck teils nur die alten Umbruchangaben und schneidet bei
+     overflow am body nach der ersten Seite ab. Daher beide Schreibweisen und kein overflow. */
+  body[data-ansicht="merkliste"], body.druck-blatt { overflow: visible !important; }
+  body[data-ansicht="merkliste"] main { min-height: 0 !important; }
+  .merk-blaetter { display: block; }
+  .merk-blaetter .blatt { break-after: page; page-break-after: always; }
+  .merk-blaetter .blatt:last-child { break-after: auto; page-break-after: auto; }
   /* Blatt füllt genau eine A4-Seite, das Notizfeld nimmt den übrigen Platz ein. */
   .blatt { font-size: 11pt; line-height: 1.45; color: #000; display: flex; flex-direction: column; height: 264mm; }
   .blatt h1 { font-size: 20pt; font-weight: 600; margin: 8px 0 10px; color: #000; }

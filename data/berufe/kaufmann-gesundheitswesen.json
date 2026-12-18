@@ -17,15 +17,15 @@
     {
       "art": "Rahmenlehrplan KMK",
       "titel": "Rahmenlehrplan für den Ausbildungsberuf Kaufmann im Gesundheitswesen/Kauffrau im Gesundheitswesen",
-      "stand": "Beschluss vom 11.05.2001 (in der LPR genannt, nicht beigefügt)",
-      "url": "",
+      "stand": "Beschluss vom 11.05.2001",
+      "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=12772&type=150",
       "kuerzel": "RLP"
     },
     {
       "art": "Ausbildungsordnung",
-      "titel": "Verordnung über die Berufsausbildung zum Kaufmann im Gesundheitswesen/zur Kauffrau im Gesundheitswesen",
-      "stand": "vom 25.06.2001, BGBl. I S. 1262 (in der LPR genannt, nicht beigefügt)",
-      "url": "",
+      "titel": "Verordnung über die Berufsausbildung für Kaufleute in den Dienstleistungsbereichen Gesundheitswesen sowie Veranstaltungswirtschaft",
+      "stand": "vom 25.06.2001, BGBl. I S. 1262 (in der LPR als Verordnung über die Berufsausbildung zum Kaufmann im Gesundheitswesen/zur Kauffrau im Gesundheitswesen bezeichnet)",
+      "url": "https://www.gesetze-im-internet.de/kfldiausbv/",
       "kuerzel": "AO"
     }
   ],
