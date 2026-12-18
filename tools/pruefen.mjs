@@ -238,7 +238,8 @@ function lernfelder(lfs, ort0, { jgstIds, fachIds, nrsAlle }) {
 
 function stundentafel(t, ort) {
   if (!t) return W(ort, 'keine Stundentafel erfasst.');
-  for (const form of ['teilzeit', 'block']) {
+  // Berufsgrundschuljahre haben nur Vollzeitunterricht, sonst Teilzeit und Block.
+  for (const form of t.vollzeit ? ['vollzeit'] : ['teilzeit', 'block']) {
     const d = t[form];
     if (!d) { W(ort, `Stundentafel "${form}" fehlt.`); continue; }
     const sp = liste(d, 'spalten', `${ort}.${form}`);

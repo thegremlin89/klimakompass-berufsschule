@@ -4,8 +4,8 @@ Fragen und Unsicherheiten, die Simon klären muss. Erledigtes mit Datum abhaken.
 
 ## Als Nächstes (Todo)
 
-- [ ] **BGJ Holztechnik** einarbeiten (Wunsch von Simon, 18.12.2026). Lehrplan beim ISB suchen.
-- [ ] **Zimmerer/Zimmerin** einarbeiten (Wunsch von Simon, 18.12.2026). Lehrplan beim ISB suchen, Rahmenlehrplan und Ausbildungsordnung vor der Verwendung mit Simon abstimmen.
+- [x] **BGJ Holztechnik** eingearbeitet (18.12.2026) aus dem neuen Lehrplan BGJ Bau-Holz vom Juli 2026 (gültig ab 2026/27), `data/berufe/bgj-holztechnik.json`. Offen: (1) Sollen der KMK-Rahmenlehrplan für das Berufsgrundschuljahr Holztechnik (2006) und die Tischler-Ausbildungsverordnung (2006), auf denen der Plan beruht (LPR S. 7), herausgesucht und verlinkt werden? (2) Die Karte heißt „Berufsgrundschuljahr Holztechnik (Tischler/-in)“. Kommt später der Beruf Tischler/-in (Jgst. 11 und 12, eigene LPR) dazu, wäre das BGJ dessen Jgst. 10; dann ließe es sich als gemeinsame Grundstufe führen. (3) Im Plan steht beim KMS zur Organisation der Berufsgrundschuljahre noch „zuletzt aktualisiert durch KMS vom XXX, AZ XXX“ (LPR S. 7), das ist ein Platzhalter des ISB.
+- [ ] **Zimmerer/Zimmerin** einarbeiten (Wunsch von Simon, 18.12.2026). Lehrplan beim ISB suchen, Rahmenlehrplan und Ausbildungsordnung vor der Verwendung mit Simon abstimmen. Die Jgst. 10 (BGJ Zimmerer, LF 1 bis 4 gemeinsam mit Holztechnik, LF 5 bis 9 eigen) steht bereits in `quellen/bgj-bau-holz_lp-bayern-2026.txt`, die LF 1 bis 4 samt Ideen lassen sich aus `tools/neu/bgj-holztechnik.py` übernehmen.
 - [ ] **Berufsvorbereitung** (Lehrplan für die Berufsvorbereitung) einarbeiten (Wunsch von Simon, 18.12.2026).
 - [ ] **Maler und Lackierer/Malerin und Lackiererin, Fachrichtungen Gestaltung und Instandhaltung** einarbeiten (Wunsch von Simon, 18.12.2026).
 - [ ] **Bauten- und Objektbeschichter/Bauten- und Objektbeschichterin** einarbeiten (Wunsch von Simon, 18.12.2026).

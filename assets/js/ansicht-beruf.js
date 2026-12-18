@@ -105,17 +105,21 @@ function stundentafelGrundstufe(gs) {
   </div>`;
 }
 
+// Unterrichtsformen der Stundentafel. Vollzeit für Berufsgrundschuljahre (BGJ/s).
+const FORMEN = { teilzeit: 'Teilzeitunterricht', block: 'Blockunterricht', vollzeit: 'Vollzeitunterricht' };
+
 function stundentafel(t, gs) {
   if (!t) return '';
   const g = stundentafelGrundstufe(gs);
-  const nur = t.teilzeit && t.block ? null : t.teilzeit ? 'teilzeit' : 'block';
+  const formen = Object.keys(FORMEN).filter((f) => t[f]);
+  const nur = formen.length === 1 ? formen[0] : null;
   const tab = (form) => {
     const d = t[form];
     if (!d) return '';
     return `<div class="st-form" data-form="${form}"${nur || stundentafelForm.wert === form ? '' : ' hidden'}>
       <p class="klein">${esc(d.beschreibung || '')}</p>
       <div class="tabwrap"><table class="stafel">
-        <caption class="sr">Stundentafel ${form === 'teilzeit' ? 'Teilzeitunterricht' : 'Blockunterricht'}</caption>
+        <caption class="sr">Stundentafel ${FORMEN[form]}</caption>
         <thead><tr><th scope="col">Fach</th>${d.spalten.map((s) => `<th scope="col">Jgst. ${esc(s)}</th>`).join('')}</tr></thead>
         <tbody>${d.zeilen.map((z) => `<tr><th scope="row">${esc(z.fach)}</th>${z.werte.map((w) => `<td>${zahl(w)}</td>`).join('')}</tr>`).join('')}</tbody>
       </table></div>
@@ -124,12 +128,12 @@ function stundentafel(t, gs) {
   return `<details class="kasten" id="stundentafel">
     <summary><span class="sum-t">Stundentafel</span><span class="sum-s">Wochenstunden je Fach${nur ? '' : ', Teilzeit oder Block'}</span></summary>
     ${g}
-    ${g ? `<h3 class="st-titel">Jahrgangsstufen ${esc(t.teilzeit?.spalten?.[0] || t.block?.spalten?.[0] || '')} bis ${esc((t.teilzeit || t.block).spalten.at(-1))}</h3>` : ''}
-    ${nur ? `<p class="klein">Nur ${nur === 'block' ? 'Blockunterricht' : 'Teilzeitunterricht'} vorgesehen.</p>` : `<div class="umschalter" role="group" aria-label="Unterrichtsform">
+    ${g && formen.length ? `<h3 class="st-titel">Jahrgangsstufen ${esc(t[formen[0]].spalten[0])} bis ${esc(t[formen[0]].spalten.at(-1))}</h3>` : ''}
+    ${nur ? `<p class="klein">Nur ${FORMEN[nur]} vorgesehen.</p>` : `<div class="umschalter" role="group" aria-label="Unterrichtsform">
       <button type="button" data-form="teilzeit" aria-pressed="${stundentafelForm.wert === 'teilzeit'}">Teilzeit</button>
       <button type="button" data-form="block" aria-pressed="${stundentafelForm.wert === 'block'}">Block</button>
     </div>`}
-    ${tab('teilzeit')}${tab('block')}
+    ${formen.map(tab).join('')}
     ${t.fundstelle ? `<p class="fund">Fundstelle: ${esc(t.fundstelle)}</p>` : ''}
   </details>`;
 }

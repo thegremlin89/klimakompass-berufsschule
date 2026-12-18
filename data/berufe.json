@@ -4,7 +4,8 @@
     { "id": "elektrotechnik", "name": "Elektrotechnik", "grundstufe": "berufsfelder/elektrotechnik-jgst10.json" },
     { "id": "metalltechnik", "name": "Metalltechnik" },
     { "id": "wirtschaft", "name": "Wirtschaft und Verwaltung" },
-    { "id": "gastgewerbe", "name": "Gastgewerbe" }
+    { "id": "gastgewerbe", "name": "Gastgewerbe" },
+    { "id": "holztechnik", "name": "Holztechnik" }
   ],
   "berufe": [
     {
@@ -129,6 +130,17 @@
       "bericht": "berichte/fachkraft-kueche.pdf",
       "status": "in-arbeit",
       "hinweis": "Jgst. 10 und 11 erfasst. Gemeinsame LPR mit Koch/Köchin, Lernfeldnummern des Rahmenlehrplans."
+    },
+    {
+      "id": "bgj-holztechnik",
+      "name": "Berufsgrundschuljahr Holztechnik (Tischler/-in)",
+      "berufsfeld": "holztechnik",
+      "datei": "berufe/bgj-holztechnik.json",
+      "bericht": "berichte/bgj-holztechnik.pdf",
+      "grundstufe": null,
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 (Berufsgrundschuljahr in Vollzeit) aus dem Lehrplan 2026 erfasst. Jgst. 11 und 12 stehen in der eigenen LPR für Tischler/-in.",
+      "suchbegriffe": ["BGJ Holztechnik", "BGJ Holz", "BGJ Bau-Holz", "Berufsgrundschuljahr", "Schreiner", "Schreinerin", "Tischler", "Tischlerin", "Holz"]
     }
   ]
 }

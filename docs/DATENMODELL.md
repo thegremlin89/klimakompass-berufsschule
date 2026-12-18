@@ -45,7 +45,7 @@ Optional:
 | `standardberufsbildposition_nachhaltigkeit` | `true`, wenn die Ausbildungsordnung die Position "Umweltschutz und Nachhaltigkeit" (ab 2021) enthält |
 | `jahrgangsstufen[]` | `id` ("10", "11", "12/13"), `name`, `ausbildungsjahr`, optional `hinweis` |
 | `faecher[]` | `id`, `name` der Unterrichtsfächer laut LPR |
-| `stundentafel` | `teilzeit` und `block`, jeweils `spalten` und `zeilen` mit `fach` und `werte` (Wochenstunden) |
+| `stundentafel` | `teilzeit` und `block`, jeweils `spalten` und `zeilen` mit `fach` und `werte` (Wochenstunden). Für ein Berufsgrundschuljahr (BGJ/s) stattdessen nur `vollzeit` mit demselben Aufbau. |
 | `einleitung` | zwei bis vier Sätze, wo Klima im Beruf steckt |
 | `uebergreifend[]` | Bezüge, die für alle Lernfelder gelten (Vorbemerkungen, Ausbildungsordnung), Aufbau wie `bezuege` |
 | `lernfelder[]` | siehe unten |
