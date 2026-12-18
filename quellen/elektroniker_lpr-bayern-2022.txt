@@ -1,0 +1,1340 @@
+Bayerisches Staatsministerium
+für Unterricht und Kultus
+
+
+
+
+                                Lehrplanrichtlinien für die
+                                Berufsschule
+
+                                Fachklassen
+                                Elektroniker/
+                                Elektronikerin
+
+
+
+
+                                Jahrgangsstufen 10 bis 13
+
+
+
+
+Februar 2022
+BAYERISCHES STAATSMINISTERIUM FÜR UNTERRICHT UND KULTUS
+
+
+
+
+Lehrplanrichtlinien für die Berufsschule
+
+
+Fachklassen
+Elektroniker und Elektronikerin
+
+
+Unterrichtsfächer:   System- und Gerätetechnik
+                     Installations- und Energietechnik
+                     Steuerungstechnik
+                     IT-Systeme
+                     Kommunikationssysteme
+                     Gebäudesystemtechnik
+                     Komponenten der Automatisierungstechnik
+                     Automation
+
+
+
+
+Jahrgangsstufen 10 bis 13
+
+
+
+
+Februar 2022
+Die Lehrplanrichtlinien wurden mit Verfügung vom 08.02.2022 (AZ VI.3-BS9410.0-1/11/36) für verbindlich er-
+klärt und gelten mit Beginn des Schuljahres 2022/23.
+
+Herausgeber:
+Staatsinstitut für Schulqualität und Bildungsforschung (ISB), Schellingstr. 155, 80797 München
+Telefon 089 2170-2211, Telefax 089 2170-2215
+www.isb.bayern.de
+Inhaltsverzeichnis                                                                                           Elektroniker/-in
+
+
+INHALTSVERZEICHNIS
+
+                                                                                                                         SEITE
+
+
+
+EINFÜHRUNG                                                                                                                     2
+
+1 Bildungs- und Erziehungsauftrag der Berufsschule ................................................... 2
+2 Leitgedanken für den Unterricht an Berufsschulen .................................................... 3
+3 Verbindlichkeit der Lehrplanrichtlinien ....................................................................... 3
+4 Ordnungsmittel und Stundentafeln ............................................................................ 4
+5 Übersicht über die Fächer und Lernfelder ................................................................. 8
+6 Berufsbezogene Vorbemerkungen .......................................................................... 10
+
+
+
+LEHRPLANRICHTLINIEN                                                                                                          12
+
+Jahrgangsstufe 10
+System- und Gerätetechnik .......................................................................................... 12
+Installations- und Energietechnik ................................................................................. 13
+Steuerungstechnik ....................................................................................................... 14
+IT-Systeme ................................................................................................................... 15
+Jahrgangsstufe 11
+System- und Gerätetechnik .......................................................................................... 16
+Installations- und Energietechnik ................................................................................. 17
+Steuerungstechnik ....................................................................................................... 18
+Jahrgangsstufen 12/13 FR Energie- und Gebäudetechnik
+System- und Gerätetechnik .......................................................................................... 20
+Installations- und Energietechnik ................................................................................. 21
+Kommunikationssysteme ............................................................................................. 22
+Gebäudesystemtechnik ................................................................................................ 23
+Jahrgangsstufen 12/13 FR Automatisierungs- und Systemtechnik
+Kommunikationssysteme ............................................................................................. 25
+Komponenten der Automatisierungstechnik ................................................................. 26
+Automation ................................................................................................................... 28
+Inhaltsverzeichnis                                                                                             Elektroniker/-in
+
+
+
+
+ANHANG                                                                                                                          30
+
+Mitglieder der Lehrplankommission.............................................................................. 30
+Berater ......................................................................................................................... 30
+Verordnung über die Berufsausbildung ........................................................................ 31
+Einführung                                                                  Elektroniker/-in
+
+
+EINFÜHRUNG
+1 Bildungs- und Erziehungsauftrag der Berufsschule
+  Die Berufsschule hat gemäß Art. 11 des Bayerischen Gesetzes über das Erziehungs-
+  und Unterrichtswesen (BayEUG) die Aufgabe, den Schülerinnen und Schülern berufliche
+  und allgemeinbildende Lerninhalte unter besonderer Berücksichtigung der Anforderun-
+  gen der Berufsausbildung zu vermitteln. Die Berufsschule und die Ausbildungsbetriebe
+  erfüllen dabei in der dualen Berufsausbildung einen gemeinsamen Bildungsauftrag.
+
+  Zentrales Ziel von Berufsschule ist es, die Entwicklung umfassender berufsbezogener
+  und berufsübergreifender Handlungskompetenz zu fördern. Damit werden die Schülerin-
+  nen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf sowie zur Mitgestal-
+  tung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer
+  Verantwortung, insbesondere vor dem Hintergrund sich wandelnder Anforderungen, be-
+  fähigt.
+
+  Das schließt die Förderung der Kompetenzen der jungen Menschen
+  - zur persönlichen und strukturellen Reflexion,
+  - zum lebensbegleitenden Lernen,
+  - zur beruflichen sowie individuellen Flexibilität und Mobilität im Hinblick auf das Zusam-
+    menwachsen Europas
+  ein.
+
+  Um ihren Bildungsauftrag zu erfüllen, muss die Berufsschule ein differenziertes Bildungs-
+  angebot gewährleisten, das
+  - in didaktischen Planungen für das Schuljahr mit der betrieblichen Ausbildung abge-
+    stimmte handlungsorientierte Lernarrangements entwickelt,
+  - einen inklusiven Unterricht mit entsprechender individueller Förderung vor dem Hinter-
+    grund unterschiedlicher Erfahrungen, Fähigkeiten und Begabungen aller Schülerinnen
+    und Schüler ermöglicht,
+  - für Gesunderhaltung sowie spezifische Unfallgefahren in Beruf, für Privatleben und
+    Gesellschaft sensibilisiert,
+  - Perspektiven unterschiedlicher Formen von Beschäftigung einschließlich unternehme-
+    rischer Selbstständigkeit aufzeigt, um eine selbstverantwortliche Berufs- und Lebens-
+    planung zu unterstützen,
+  - an den relevanten wissenschaftlichen Erkenntnissen und Ergebnissen im Hinblick auf
+    Kompetenzentwicklung und Kompetenzfeststellung ausgerichtet ist.
+
+
+
+
+                                                                                     Seite 2
+Einführung                                                                  Elektroniker/-in
+
+
+2 Leitgedanken für den Unterricht an Berufsschulen
+  Die Umsetzung kompetenz- und lernfeldorientierter Lehrpläne hat zum Ziel, die Hand-
+  lungskompetenz der Schülerinnen und Schüler zu fördern. Unter Handlungskompetenz
+  wird hier die Bereitschaft und Befähigung des Einzelnen, sich in beruflichen, gesellschaft-
+  lichen und privaten Situationen sachgerecht durchdacht, sowie individuell und sozial ver-
+  antwortlich zu verhalten, verstanden.
+
+  Ziel eines auf Handlungskompetenz ausgerichteten Unterrichts ist es, dass die Schüle-
+  rinnen und Schüler die Bereitschaft und Befähigung entwickeln, auf der Grundlage fach-
+  lichen Wissens und Könnens, Aufgaben und Probleme zielorientiert, sachgerecht, me-
+  thodengeleitet und selbstständig zu lösen und das Ergebnis zu beurteilen (Fachkompe-
+  tenz).
+
+  Des Weiteren sind stets die Entwicklung ihrer Persönlichkeit sowie die Entfaltung ihrer
+  individuellen Begabungen und Lebenspläne im Fokus des Unterrichts. Dabei werden
+  Wertvorstellungen wie Selbstständigkeit, Kritikfähigkeit, Selbstvertrauen, Zuverlässigkeit,
+  Verantwortungs- und Pflichtbewusstsein vermittelt und entsprechende Eigenschaften
+  entwickelt (Selbstkompetenz).
+
+  Die Bereitschaft und Fähigkeit, soziale Beziehungen zu leben und zu gestalten, Zuwen-
+  dung und Spannungen zu erfassen und zu verstehen sowie sich mit anderen rational und
+  verantwortungsbewusst auseinanderzusetzen und zu verständigen, müssen ebenfalls im
+  Unterricht gefördert und unterstützt werden (Sozialkompetenz).
+
+  Der Erwerb beruflicher Handlungskompetenz als maßgebende Zielsetzung beruflicher
+  Bildung bedingt auch, die mittelbaren Auswirkungen der weiter voranschreitenden Digi-
+  talisierung im Unterricht zu berücksichtigen. Dabei sind die Kompetenzen im Umgang mit
+  digitalen Medien als Querschnittskompetenzen zu betrachten, die an Berufsschulen als
+  integraler Bestandteil einer umfassenden Handlungskompetenz erworben werden.
+
+
+3 Verbindlichkeit der Lehrplanrichtlinien
+  Die Ziele und Inhalte der Lehrplanrichtlinien bilden zusammen mit den Prinzipien des
+  Grundgesetzes für die Bundesrepublik Deutschland, der Verfassung des Freistaates
+  Bayern und des Bayerischen Gesetzes über das Erziehungs- und Unterrichtswesen die
+  verbindliche Grundlage für den Unterricht und die Erziehungsarbeit. Im Rahmen dieser
+  Bindung trifft die Lehrkraft ihre Entscheidungen in pädagogischer Verantwortung.
+
+  Die in den Lernfeldern formulierten Kompetenzen beschreiben den Qualifikationsstand
+  am Ende des Lernprozesses und stellen den Mindestumfang dar. Inhalte sind in Kursiv-
+  schrift nur dann aufgeführt, wenn die in den Zielformulierungen beschriebenen Kompe-
+  tenzen konkretisiert oder eingeschränkt werden sollen.
+
+  Die Reihenfolge der Lernfelder der Lehrplanrichtlinien innerhalb einer Jahrgangsstufe ist
+  nicht verbindlich, sie ergibt sich aus der gegenseitigen Absprache der Lehrkräfte zur Un-
+  terrichtsplanung. Die Zeitrichtwerte der Lernfelder sind als Orientierungshilfe gedacht.
+
+
+
+                                                                                     Seite 3
+Einführung                                                                                  Elektroniker/-in
+
+
+4 Ordnungsmittel und Stundentafeln
+   Ordnungsmittel
+
+   Den Lehrplanrichtlinien1 liegen der Rahmenlehrplan für den Ausbildungsberuf Elektroni-
+   ker und Elektronikerin – Beschluss der Kultusministerkonferenz vom 18.12.2020 – und
+   die Verordnung über die Berufsausbildung zum Elektroniker und zur Elektronikerin vom
+   30.03.2021 (BGBl. I S. 699 ff.) zugrunde.
+
+   Die Ausbildungszeit beträgt 3,5 Jahre.
+
+   Stundentafeln
+
+   Den Lehrplanrichtlinien liegen die folgenden Stundentafeln zugrunde:
+
+     Ausbildungsberuf                                                  Elektroniker/-in
+                                                               FR Energie- und Gebäudetechnik
+     Unterrichtsform                                                Einzeltagesunterricht
+                                                      1,5 Tage       1,5 Tage        1 Tag          1 Tag
+     Fach                                             10. Jgst.      11. Jgst.     12. Jgst.      13. Jgst.
+     Allgemeinbildender Unterricht
+     Religionslehre                                        1             1              1             1
+     Deutsch                                               1             1              1             1
+     Politik und Gesellschaft                              1             1              1             1
+     Fachlicher Unterricht
+     Englisch2                                             1             1              -              -
+     System- und Gerätetechnik                            2,5            2             1,5           1,5
+     Installations- und Energietechnik                    2,5           2,5             1             1
+     Steuerungstechnik                                     2            4,5             -              -
+     IT-Systeme                                            2             -              -              -
+     Kommunikationssysteme                                 -             -             1,5           1,5
+     Gebäudesystemtechnik                                  -             -              2             2
+     Summe                                                13            13              9             9
+
+
+   Ggf. wird die Stundentafel durch Wahlunterricht gemäß BSO in der jeweiligen Fassung
+   ergänzt.
+
+
+_______________
+1 Lehrplanrichtlinien unterscheiden sich von Lehrplänen darin, dass die Lernfelder aus den KMK-
+
+ Rahmenlehrplänen unverändert übernommen werden.
+2 Für das Fach Englisch gilt der Lehrplan für die Berufsschule „Englisch für gewerblich-technische Berufe“.
+
+
+                                                                                                     Seite 4
+Einführung                                                                                  Elektroniker/-in
+
+
+     Ausbildungsberuf                                                  Elektroniker/-in
+                                                               FR Energie- und Gebäudetechnik
+     Unterrichtsform                                                   Blockunterricht
+                                                      12 Block-     12 Block-      12 Block-      2 Block-
+                                                       wochen        wochen         wochen        wochen
+     Fach                                             10. Jgst.      11. Jgst.     12. Jgst.      13. Jgst.
+     Allgemeinbildender Unterricht
+     Religionslehre                                        3             3              3             3
+     Deutsch                                               3             3              3             3
+     Politik und Gesellschaft                              3             3              3             3
+     Sport                                                 2             2              2             2
+     Fachlicher Unterricht
+     Englisch3                                             2             3              1             1
+     System- und Gerätetechnik                             7             5              6             6
+     Installations- und Energietechnik                     7             7              5             5
+     Steuerungstechnik                                     6            13              -              -
+     IT-Systeme                                            6             -              -              -
+     Kommunikationssysteme                                 -             -              7             7
+     Gebäudesystemtechnik                                  -             -              9             9
+     Summe                                                39            39             39            39
+
+
+
+
+   Ggf. wird die Stundentafel durch Wahlunterricht gemäß BSO in der jeweiligen Fassung
+   ergänzt.
+
+
+
+
+_______________
+3 Für das Fach Englisch gilt der Lehrplan für die Berufsschule „Englisch für gewerblich-technische Berufe“.
+
+
+                                                                                                     Seite 5
+Einführung                                                                                  Elektroniker/-in
+
+
+     Ausbildungsberuf                                              Elektroniker/-in
+                                                       FR Automatisierungs- und Systemtechnik
+     Unterrichtsform                                               Einzeltagesunterricht
+                                                      1,5 Tage       1,5 Tage        1 Tag          1 Tag
+     Fach                                             10. Jgst.      11. Jgst.     12. Jgst.      13. Jgst.
+     Allgemeinbildender Unterricht
+     Religionslehre                                        1             1              1             1
+     Deutsch                                               1             1              1             1
+     Politik und Gesellschaft                              1             1              1             1
+     Fachlicher Unterricht
+     Englisch4                                             1             1              -              -
+     System- und Gerätetechnik                            2,5            2              -              -
+     Installations- und Energietechnik                    2,5           2,5             -              -
+     Steuerungstechnik                                     2            4,5             -              -
+     IT-Systeme                                            2             -              -              -
+     Kommunikationssysteme                                 -             -             1,5           1,5
+     Komponenten der
+                                                           -             -             2,5           2,5
+     Automatisierungstechnik
+     Automation                                            -             -              2             2
+     Summe                                                13            13              9             9
+
+
+
+   Ggf. wird die Stundentafel durch Wahlunterricht gemäß BSO in der jeweiligen Fassung
+   ergänzt.
+
+
+
+
+_______________
+4 Für das Fach Englisch gilt der Lehrplan für die Berufsschule „Englisch für gewerblich-technische Berufe“.
+
+
+                                                                                                     Seite 6
+Einführung                                                                                  Elektroniker/-in
+
+
+     Ausbildungsberuf                                              Elektroniker/-in
+                                                       FR Automatisierungs- und Systemtechnik
+     Unterrichtsform                                                   Blockunterricht
+                                                      12 Block-     12 Block-      12 Block-      2 Block-
+                                                       wochen        wochen         wochen        wochen
+     Fach                                             10. Jgst.      11. Jgst.     12. Jgst.      13. Jgst.
+     Allgemeinbildender Unterricht
+     Religionslehre                                        3             3              3             3
+     Deutsch                                               3             3              3             3
+     Politik und Gesellschaft                              3             3              3             3
+     Sport                                                 2             2              2             2
+     Fachlicher Unterricht
+     Englisch5                                             2             3              1             1
+     System- und Gerätetechnik                             7             5              -              -
+     Installations- und Energietechnik                     7             7              -              -
+     Steuerungstechnik                                     6            13              -              -
+     IT-Systeme                                            6             -              -              -
+     Kommunikationssysteme                                 -             -              6             6
+     Komponenten der
+                                                           -             -             12            12
+     Automatisierungstechnik
+     Automation                                            -             -              9             9
+     Summe                                                39            39             39            39
+
+
+
+   Ggf. wird die Stundentafel durch Wahlunterricht gemäß BSO in der jeweiligen Fassung
+   ergänzt.
+
+
+
+
+_______________
+5 Für das Fach Englisch gilt der Lehrplan für die Berufsschule „Englisch für gewerblich-technische Berufe“.
+
+
+                                                                                                     Seite 7
+Einführung                                                            Elektroniker/-in
+
+
+5 Übersicht über die Fächer und Lernfelder
+
+   Jahrgangsstufe 10
+
+   Fächer und Lernfelder                                            Zeitrichtwerte
+                                                                     in Stunden
+   Nr.
+   System- und Gerätetechnik                                                   84
+   1     Elektrotechnische Systeme analysieren, Funktionen prüfen   84
+         und Fehler beheben
+   Installations- und Energietechnik                                           84
+   2     Elektrische Systeme planen und installieren                84
+   Steuerungstechnik                                                           72
+   3     Steuerungen und Regelungen analysieren und realisieren     72
+   IT-Systeme                                                                  72
+   4     Informationstechnische Systeme bereitstellen               72
+
+
+
+   Jahrgangsstufe 11
+
+   Fächer und Lernfelder                                            Zeitrichtwerte
+                                                                     in Stunden
+   Nr.
+   System- und Gerätetechnik                                                   60
+   6     Elektrotechnische Systeme analysieren und prüfen           60
+   Installations- und Energietechnik                                           84
+   5     Elektroenergieversorgung und Sicherheit von Anlagen und    84
+         Geräten konzipieren
+   Steuerungstechnik                                                           156
+   7     Steuerungen und Regelungen für Systeme programmieren       84
+         und realisieren
+   8     Energiewandlungssysteme auswählen und integrieren          72
+
+
+
+
+                                                                               Seite 8
+Einführung                                                         Elektroniker/-in
+
+
+   Jahrgangsstufe 12/13 FR Energie- und Gebäudetechnik
+
+   Fächer und Lernfelder                                         Zeitrichtwerte
+                                                                  in Stunden
+   Nr.
+   System- und Gerätetechnik                                                84
+   10 Elektrische Geräte und Anlagen der Haustechnik planen,     84
+   EG in Betrieb nehmen und übergeben
+   Installations- und Energietechnik                                        70
+   11 Energietechnische Systeme errichten, in Betrieb nehmen     70
+   EG und instand halten
+   Kommunikationssysteme                                                    98
+   9  Kommunikation von Systemen in Wohn- und Zweckbauten        98
+   EG planen und realisieren
+   Gebäudesystemtechnik                                                     126
+   12 Energie- und gebäudetechnische Anlagen planen und rea-     70
+   EG lisieren
+   13 Energie- und gebäudetechnische Systeme anpassen und        56
+   EG dokumentieren
+
+
+
+   Jahrgangsstufe 12/13 FR Automatisierungs- und Systemtechnik
+
+   Fächer und Lernfelder                                         Zeitrichtwerte
+                                                                  in Stunden
+   Nr.
+   Kommunikationssysteme                                                    84
+   9     Steuerungs- und Kommunikationssysteme planen und ein-   84
+   AT    binden
+   Komponenten der Automatisierungstechnik                                  168
+   10    Systeme der Automatisierungstechnik installieren, in    98
+   AT    Betrieb nehmen und übergeben
+   11    Systeme der Automatisierungstechnik instand halten,     70
+   AT    dokumentieren und optimieren
+   Automation                                                               126
+   12    Systeme der Automatisierungstechnik planen und          56
+   AT    realisieren
+   13    Systeme der Automatisierungstechnik anpassen und        70
+   AT    dokumentieren
+
+
+
+                                                                            Seite 9
+Einführung                                                               Elektroniker/-in
+
+
+6 Berufsbezogene Vorbemerkungen
+ Elektroniker und Elektronikerinnen planen elektrische Installationen, Komponenten und
+ Geräte und bauen diese auf. Dazu beraten sie Kunden hinsichtlich ökonomischer, ökolo-
+ gischer und funktionaler Aspekte. Die Zusammenarbeit mit verschiedenen Gewerken und
+ Auftraggebern erfordert ein hohes Maß an kommunikativen Kompetenzen und Teamfä-
+ higkeit.
+
+ Elektroniker und Elektronikerinnen in der Fachrichtung Automatisierungs- und System-
+ technik haben ihren Schwerpunkt in der Arbeit mit Steuerungstechnik, Sensorik und Pro-
+ grammierung.
+
+ Elektroniker und Elektronikerinnen in der Fachrichtung Energie- und Gebäudetechnik ar-
+ beiten insbesondere mit Kommunikationstechnik, Hausgeräten, Hausenergietechnik und
+ Beleuchtungstechnik.
+
+ Die Lernfelder orientieren sich an den Arbeits- und Geschäftsprozessen in der betriebli-
+ chen Realität, insbesondere in den beruflichen Handlungsfeldern System- und Geräte-
+ technik, Installations- und Energietechnik, Steuerungstechnik, IT-Systeme, Komponen-
+ ten der Automatisierungstechnik sowie Automation.
+
+ Sie sind methodisch-didaktisch so umzusetzen, dass sie zu einer umfassenden berufli-
+ chen Handlungskompetenz führen. Diese umfasst insbesondere fundiertes Fachwissen,
+ kommunikative Fähigkeiten, vernetztes und analytisches Denken, Eigeninitiative, Empa-
+ thie und Teamfähigkeit. Angesichts der kurzen technologischen Innovationszyklen benö-
+ tigen die Auszubildenden ein hohes Maß an Selbstorganisation und Lernkompetenz.
+
+ Die Ableitung von Inhalten zur Konkretisierung der einzelnen Kompetenzen liegt im Er-
+ messen der Lehrkraft bzw. des Lehrerteams und orientiert sich an den jeweils gewählten
+ exemplarischen Lern- und Handlungssituationen. Regionale Aspekte sowie aktuelle Ent-
+ wicklungen und Einsatzschwerpunkte des Berufs sollten dabei angemessen Berücksich-
+ tigung finden.
+
+ Die Förderung und Anwendung von Kompetenzen in den Bereichen Arbeitssicherheit,
+ Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder.
+
+ Das Üben und Vertiefen von mathematischen, zeichnerischen und naturwissenschaftli-
+ chen Grundkenntnissen und -fertigkeiten müssen während der gesamten Ausbildung in
+ ausreichendem Maße sichergestellt sein. SI-Einheiten, gesetzliches Regelwerk, Normen
+ bzw. technische Vorschriften sind durchgehend anzuwenden.
+
+ Auf sachgerechte Dokumentation sowie eine mediale Aufbereitung und Präsentation der
+ Arbeits- und Lernergebnisse durch die Schülerinnen und Schüler, auch unter Zuhilfen-
+ ahme zeitgemäßer Informations- und Kommunikationstechnologien, ist besonders zu
+ achten. In diesem Zusammenhang sollte das Unterrichtsfach Deutsch an geeigneter
+ Stelle einbezogen werden.
+
+ Der Kompetenzerwerb in den Lernfeldern sollte durch fächerübergreifenden Unterricht
+ unterstützt werden.
+
+ Die fremdsprachlichen Kompetenzen und Inhalte sind sowohl in die Lernfelder integriert
+                                                                              Seite 10
+Einführung                                                               Elektroniker/-in
+
+
+ als auch im Fach Englisch enthalten.
+
+ Zur Veranschaulichung der fachlichen Kenntnisse sowie zur Einübung von Fertigkeiten
+ sind Stundenanteile in den jeweiligen Lernfeldern ausgewiesen, um exemplarisch fach-
+ praktische Lerninhalte (fpL) vermitteln zu können.
+
+ Die Lernfelder 1 bis 4 im ersten Ausbildungsjahr entsprechen inhaltlich den Lernfeldern
+ 1 bis 4 der Rahmenlehrpläne für alle handwerklichen und industriellen Elektroberufe und
+ sind mit berufsspezifischen Lernsituationen zu gestalten. Eine gemeinsame Beschulung
+ ist im ersten Ausbildungsjahr möglich. In diesem Fall sollten die jeweiligen berufstypi-
+ schen Anforderungen durch Binnendifferenzierung berücksichtigt werden.
+
+ In den Lernfeldern 5 bis 8 haben die Elektroniker und Elektronikerinnen der Fachrichtung
+ Energie- und Gebäudetechnik und die Elektroniker und Elektronikerinnen der Fachrich-
+ tung Automatisierungs- und Systemtechnik identische Lernfelder.
+
+ Zudem ist bei den Elektronikern und Elektronikerinnen sowie den Informationselektroni-
+ kern und Informationselektronikerinnen das Lernfeld 5 auf den gleichen Kompetenzen
+ aufgebaut.
+
+ Die Ausbildungsstruktur gliedert sich in zwei Ausbildungsabschnitte jeweils vor und nach
+ Teil 1 der gestreckten Abschlussprüfung. Aufgrund der Prüfungsrelevanz für den Teil 1
+ der Abschlussprüfung sind die Lernfelder 1 bis 6 des Rahmenlehrplans in den ersten drei
+ Ausbildungshalbjahren zu unterrichten.
+
+
+
+
+                                                                                Seite 11
+Lehrplanrichtlinien                                                     Elektroniker/-in
+
+
+LEHRPLANRICHTLINIEN
+
+Jahrgangsstufe 10
+SYSTEM- UND GERÄTETECHNIK
+
+Lernfeld                                                                      84 Std.
+Elektrotechnische Systeme analysieren, Funktionen prüfen fpL 24 Std.
+und Fehler beheben
+
+Zielformulierung
+Die Schülerinnen und Schüler verfügen über die Kompetenz, auftragsbezogen
+elektrotechnische Systeme zu analysieren, Funktionen zu prüfen und Fehler zu be-
+heben.
+Die Schülerinnen und Schüler analysieren betriebliche Arbeitsaufträge und informieren
+sich auch über zugehörige Aufgaben, Arbeitsanforderungen, Tätigkeiten und Arbeitspro-
+zesse in ihrem betrieblichen Umfeld (Betriebliche Strukturen, Arbeitsorganisation, be-
+triebliche Kommunikation, Produkte, Dienstleistungen). Sie analysieren elektrotechni-
+sche Systeme auf der Anlagen-, Geräte-, Baugruppen- und Bauelementeebene sowie
+Wirkungszusammenhänge zwischen den einzelnen Ebenen. Die Schülerinnen und
+Schüler beschaffen sich dazu, auch unter Einsatz digitaler Medien, Informationen und
+werten diese hinsichtlich der Vorgaben der Arbeitsaufträge aus (Verhalten und Kenn-
+werte exemplarischer Bauelemente und Funktionseinheiten). Fremdsprachige techni-
+sche Dokumentationen werten sie unter Zuhilfenahme von Hilfsmitteln aus.
+Die Schülerinnen und Schüler planen die Umsetzung der Arbeitsaufträge unter Beach-
+tung des Sicherheits- und Gesundheitsschutzes (DGUV) mit Methoden der Arbeits-, Zeit-
+und Lernplanung. Dazu lesen und erstellen sie technische Unterlagen (Schaltpläne,
+Schaltzeichen).
+Sie entscheiden sich auf Grundlage der Planungen für einen Umsetzungsansatz.
+Im Team bestimmen sie Funktionen und Betriebsverhalten, Bauelemente und Baugrup-
+pen sowie deren Aufgaben in elektrotechnischen Systemen und ermitteln auftragsbezo-
+gen elektrische Größen messtechnisch sowie rechnerisch zur Analyse und Prüfung von
+Grundschaltungen (Grundschaltungen, elektrische Grundgrößen, allgemeine Gesetzmä-
+ßigkeiten der Elektrotechnik). Sie tauschen sich unter Anwendung von Fachsprache über
+ihre Erkenntnisse aus.
+Die Schülerinnen und Schüler prüfen die Funktion elektrischer Schaltungen und Be-
+triebsmittel. Sie analysieren und beheben Fehler (Messverfahren, Funktionsprüfung,
+Fehlersuche). Dabei handeln sie verantwortungsbewusst unter Berücksichtigung sicher-
+heitstechnischer Aspekte (Gefahren des elektrischen Stromes, Sicherheitsregeln, Ar-
+beitsschutz).
+Sie dokumentieren und bewerten die gewonnenen Erkenntnisse.
+
+
+
+
+                                                                               Seite 12
+Lehrplanrichtlinien                                                      Elektroniker/-in
+
+
+Jahrgangsstufe 10
+INSTALLATIONS- UND ENERGIETECHNIK
+
+Lernfeld                                                                       84 Std.
+Elektrische Systeme planen und installieren                                fpL 24 Std.
+
+Zielformulierung
+Die Schülerinnen und Schüler verfügen über die Kompetenz, elektrische Systeme
+auftragsbezogen zu planen und zu installieren.
+Die Schülerinnen und Schüler analysieren Kundenaufträge zur Installation der Energie-
+versorgung von Anlagen und Geräten. Dazu werten sie Informationen, auch in fremder
+Sprache, aus (Sicherheitsbestimmungen, Energiebedarf, Betriebsmittelkenndaten). Sie
+informieren sich über die Gefahren des elektrischen Stromes, gesundheitsgefährdender
+Baustoffe (Asbest) sowie des baulichen und vorbeugenden Brandschutzes.
+Die Schülerinnen und Schüler planen unter Berücksichtigung typischer Netzsysteme
+und der erforderlichen Schutzmaßnahmen auftragsbezogene Installationen (Schalt- und
+Installationspläne), auch unter Nutzung digitaler Medien. Dazu beachten sie typische Ab-
+läufe und bestimmen die Vorgehensweise zur Auftragserfüllung, Materialdisposition und
+Abstimmung mit anderen Beteiligten (Auftragsplanung, Arbeitsorganisation). Sie ermit-
+teln die für die Errichtung der Anlagen entstehenden Kosten, erstellen Angebote und er-
+läutern diese den Kunden (Kostenberechnung, Angebotserstellung). In der Kommunika-
+tion mit allen Auftragsbeteiligten wenden sie elektrotechnische Fachbegriffe an.
+Die Schülerinnen und Schüler wählen die Arbeitsmittel aus und koordinieren den Ar-
+beitsablauf. Sie bemessen die Komponenten und wählen diese unter funktionalen, öko-
+nomischen und ökologischen Aspekten aus (Installationstechnik, Leitungsdimensionie-
+rung).
+Sie errichten Anlagen, nehmen diese in Betrieb, protokollieren Betriebswerte und erstel-
+len Dokumentationen (Auftragsrealisierung, Schaltplanarten). Sie wenden die gesetzli-
+chen Unfallverhütungsvorschriften (DGUV) und Sicherheitsregeln (DIN, VDE) zum
+Schutz vor den Gefahren des elektrischen Stromes an.
+Die Schülerinnen und Schüler prüfen die Funktionsfähigkeit der Anlagen. Sie suchen
+und beseitigen Fehler. Sie demonstrieren die Funktion der Anlagen, übergeben diese an
+die Kunden und weisen in deren Nutzung ein. Sie erstellen ein Aufmaß als Grundlage für
+eine Rechnungsstellung (Kostenberechnung).
+Sie bewerten ihre Arbeitsergebnisse zur Optimierung der Arbeitsorganisation.
+
+
+
+
+                                                                                Seite 13
+Lehrplanrichtlinien                                                     Elektroniker/-in
+
+
+Jahrgangsstufe 10
+STEUERUNGSTECHNIK
+
+Lernfeld                                                                      72 Std.
+Steuerungen und Regelungen analysieren und realisieren                    fpL 24 Std.
+
+Zielformulierung
+Die Schülerinnen und Schüler verfügen über die Kompetenz, Steuerungen und Re-
+gelungen zu analysieren und zu realisieren.
+Die Schülerinnen und Schüler analysieren Anlagen und Geräte gemäß Kundenaufträ-
+gen und visualisieren deren strukturellen Aufbau sowie die funktionalen Zusammen-
+hänge (Blockschaltbild, EVA-Prinzip, Sensoren, Aktoren, Schnittstellen, logische Grund-
+verknüpfungen). Dazu werten sie Dokumentationen aus, bei fremdsprachigen auch unter
+Nutzung von Hilfsmitteln.
+Die Schülerinnen und Schüler planen Steuerungen und Regelungen nach Kundenvorga-
+ben (Wirkungskette, Funktionsbeschreibungen, Speicherfunktionen).
+Die Schülerinnen und Schüler unterscheiden zwischen Steuerungs- und Regelungspro-
+zessen (verbindungs- und speicherprogrammierte Signalverarbeitung). Sie vergleichen
+Techniken zur Realisierung von Steuerungen und Regelungen, bewerten deren Vor- und
+Nachteile auch unter ökonomischen, ökologischen und sicherheitstechnischen Aspekten
+und entscheiden sich auftragsbasiert, auch im Team, für eine der Varianten.
+Die Schülerinnen und Schüler realisieren Steuerungen sowie Regelungen und führen
+Änderungen und Anpassungen unter Beachtung geltender Normen, Vorschriften und Re-
+geln durch. Dazu wählen sie Baugruppen und deren Komponenten nach Kundenanfor-
+derungen aus. Sie nehmen die Systeme in Betrieb und erfassen messtechnisch deren
+Betriebswerte. Sie dokumentieren die technische Umsetzung unter Nutzung von Stan-
+dardsoftware und anwendungsspezifischer Software (Technische Dokumentationen),
+auch in fremder Sprache.
+Die Schülerinnen und Schüler prüfen die Funktionsfähigkeit der Steuerungen und Rege-
+lungen und nehmen notwendige Einstellungen vor.
+Sie analysieren, reflektieren und bewerten, auch im Team, die im Arbeitsprozess ge-
+wonnenen Erkenntnisse hinsichtlich einer Optimierung zukünftiger Vorgehensweisen.
+
+
+
+
+                                                                               Seite 14
+Lehrplanrichtlinien                                                      Elektroniker/-in
+
+
+Jahrgangsstufe 10
+IT-SYSTEME
+
+Lernfeld                                                                        72 Std.
+Informationstechnische Systeme bereitstellen                               fpL 12 Std.
+
+Zielformulierung
+Die Schülerinnen und Schüler verfügen über die Kompetenz, informationstechni-
+sche Systeme zu analysieren, zu konfigurieren und bereitzustellen.
+Die Schülerinnen und Schüler analysieren informationstechnische Systeme in Bezug zu
+betrieblichen Aufträgen (Funktion und Struktur des Pflichten- und Lastenheftes). Dazu
+recherchieren sie in analogen und digitalen Medien, auch in fremder Sprache.
+Die Schülerinnen und Schüler planen die Bereitstellung und die Erweiterung informati-
+onstechnischer Systeme gemäß auftragsbasierter Pflichtenhefte (Hardware, Betriebssys-
+teme, ergonomische Arbeitsplatzgestaltung, lokale und globale Netzwerke, Datenüber-
+tragungsprotokolle). Sie prüfen die technische und wirtschaftliche Durchführbarkeit von
+betrieblichen Aufträgen und bieten Lösungen an.
+Die Schülerinnen und Schüler wählen auftragsbezogen Hard- und Softwarekomponen-
+ten unter Berücksichtigung von Funktion, Leistung, Einsatzgebiet, Kompatibilität, Ökono-
+mie und Umweltverträglichkeit aus und beschaffen diese.
+Die Schülerinnen und Schüler installieren und konfigurieren informationstechnische
+Systeme. Dabei wenden sie auftragsbezogene Standardsoftware sowie anwendungs-
+spezifische Software an. Sie integrieren informationstechnische Systeme in bestehende
+Netzwerke und führen die dazu notwendigen Konfigurationen durch. Sie setzen Maßnah-
+men zur Datensicherung, Datensicherheit und zum Datenschutz um und berücksichtigen
+gesetzliche Bestimmungen zum Datenschutz und zum Urheber- und Medienrecht.
+Sie kontrollieren die Funktionsfähigkeit der informationstechnischen Systeme und be-
+heben Fehler (Werkzeuge und Methoden zur Diagnose und Fehlerbehebung).
+Die Schülerinnen und Schüler dokumentieren die Arbeitsabläufe und präsentieren ihre
+Arbeitsergebnisse, auch unter Einsatz von Standardsoftware. Sie beurteilen die Präsen-
+tationen in wertschätzender Weise, reflektieren ihr Auftreten und gehen konstruktiv mit
+Kritik um.
+
+
+
+
+                                                                                 Seite 15
+Lehrplanrichtlinien                                                     Elektroniker/-in
+
+
+Jahrgangsstufe 11
+SYSTEM- UND GERÄTETECHNIK
+
+Lernfeld                                                                       60 Std.
+Elektrotechnische Systeme analysieren und prüfen                          fpL 12 Std.
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, elektrotechnische Systeme
+zu analysieren und zu prüfen.
+Die Schülerinnen und Schüler informieren sich auftragsbezogen und im Gespräch mit
+den Kunden über Fehlersymptome in elektrischen Anlagen und Geräten. Sie nutzen da-
+bei Betriebsanleitungen, auch in fremder Sprache.
+Die Schülerinnen und Schüler planen und organisieren die Auftragsrealisierung. Sie
+werten Gesprächsprotokolle aus, analysieren die Symptome und grenzen die Fehler ein
+(Fehlersuchstrategien).
+Die Schülerinnen und Schüler wählen Prüf- und Messmittel zur Fehlerdiagnose aus
+(Mess- und Prüfmittel). Dabei unterscheiden sie Signale nach Form, Bandbreite und
+Übertragungsgeschwindigkeit.
+Die Schülerinnen und Schüler führen Sichtprüfungen, Erprobungen und Messungen an
+Komponenten von Anlagen durch (Vorschriften des Arbeits- und Gesundheitsschutzes).
+Sie nutzen Stromlauf- und Signalflusspläne sowie Gerätedokumentationen und wenden
+Fehlersuchstrategien an (Sensoren, Aktoren). Sie führen Reparatur-, Einstellungs- und
+Justierarbeiten an fehlerhaften Anlagen und Geräten durch. Sie nehmen Messwerte und
+Signalverläufe auf und beurteilen diese im Hinblick auf eine ordnungsgemäße und be-
+triebssichere Funktion (Fehler in Energie- und Informationsflüssen, Verfahren zur Mes-
+sung elektrischer und nichtelektrischer Größen).
+Die Schülerinnen und Schüler überprüfen Teilfunktionen, kontrollieren die instand ge-
+setzten Anlagen und Geräte und dokumentieren die Messergebnisse mit Hilfe von Infor-
+mationssystemen (Schnittstellen für analoge und digitale Signale). Sie beschreiben Auf-
+fälligkeiten an Komponenten und beurteilen den Einfluss auf das Gesamtsystem (Ge-
+räte- und Anlagenprüfung). Sie bereiten die Unterlagen (Aufmaß analog und digital) zur
+Erstellung von Rechnungen vor und übergeben die instand gesetzten Anlagen. Sie de-
+monstrieren die Funktionsfähigkeit der Anlagen und weisen die Kunden auf die Fehlerur-
+sachen hin. Sie beraten die Kunden nach ökonomischen Aspekten über die Art der
+Fehlerbehebung, erstellen Materiallisten und schätzen den Arbeitsaufwand für Repara-
+turaufträge ein.
+Die Schülerinnen und Schüler reflektieren ihre Analysen und Prüfungen elektrotechni-
+scher Systeme und leiten daraus Verbesserungsmöglichkeiten für zukünftige Aufträge
+ab.
+
+
+
+
+                                                                               Seite 16
+Lehrplanrichtlinien                                                     Elektroniker/-in
+
+
+Jahrgangsstufe 11
+INSTALLATIONS- UND ENERGIETECHNIK
+
+Lernfeld                                                                       84 Std.
+Elektroenergieversorgung und Sicherheit von Anlagen und fpL 24 Std.
+Geräten konzipieren
+
+Zielformulierung
+Die Schülerinnen und Schüler verfügen über die Kompetenz, die Elektroenergie-
+versorgung und Sicherheit von Anlagen und Geräten zu konzipieren und zu prü-
+fen.
+Die Schülerinnen und Schüler analysieren Kundenaufträge zur Elektroenergieversor-
+gung (Wechsel- und Drehstromsysteme) unter Beachtung der sicherheitstechnischen
+Anforderungen und klassifizieren diese nach funktionalen, ökonomischen und ökologi-
+schen Aspekten (Umweltverträglichkeit).
+Die Schülerinnen und Schüler planen die Elektroenergieversorgung und Sicherheit von
+Anlagen und Geräten (Schalt- und Verteilungsanlagen, Netzsysteme, Spannungsebe-
+nen).
+Die Schülerinnen und Schüler dimensionieren Anlagen unter Berücksichtigung von Netz-
+systemen und Schutzmaßnahmen (Schutzeinrichtungen, Schutzklassen). Dazu wählen
+sie Komponenten der Anlagen aus, bemessen diese und erstellen Schaltpläne unter
+Nutzung von Fachliteratur, Datenblättern und Gerätebeschreibungen, auch in fremder
+Sprache.
+Die Schülerinnen und Schüler prüfen ortsfeste und ortsveränderliche elektrische Be-
+triebsmittel und nehmen diese in Betrieb. Sie protokollieren Betriebswerte und Prüfer-
+gebnisse und ordnen diese in eine Dokumentation ein (Mess- und Prüfmittel, Prüfproto-
+kolle).
+Die Schülerinnen und Schüler kontrollieren bei Errichtung, Inbetriebnahme und Instand-
+haltung von Anlagen der Elektroenergieversorgung und bei Betriebsmitteln die Einhal-
+tung von Normen, Vorschriften und Regeln zum Schutz gegen elektrischen Schlag, zum
+Arbeitsschutz und zur Unfallverhütung (Isolationsklassen, Schutzarten). Sie weisen den
+Kunden in den Betrieb der Anlagen ein (Nutzereinweisung).
+Sie bewerten die Vorgehensweise bei Bearbeitung der Kundenaufträge im Hinblick auf
+die Optimierung der Arbeitsabläufe zukünftiger Aufträge.
+
+
+
+
+                                                                                Seite 17
+Lehrplanrichtlinien                                                   Elektroniker/-in
+
+
+Jahrgangsstufe 11
+STEUERUNGSTECHNIK
+
+Lernfeld                                                                    84 Std.
+Steuerungen und Regelungen für Systeme programmieren fpL 24 Std.
+und realisieren
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, Steuerungen und Regelun-
+gen für Systeme auftragsbezogen zu programmieren und zu realisieren.
+Die Schülerinnen und Schüler analysieren Kundenaufträge zur Steuerung und Regelung
+von Geräten und Anlagen. Sie informieren sich über Möglichkeiten zur Umsetzung der
+Kundenanforderungen. Dazu nutzen sie verschiedene Informationsquellen, auch in frem-
+der Sprache (Komponenten der Steuerungs- und Regelungstechnik, Sensoren und Akto-
+ren, Signal- und Datenübertragungssysteme). Sie formulieren und dokumentieren die
+wesentlichen zu erbringenden Leistungen (Lasten- und Pflichtenheft).
+Die Schülerinnen und Schüler planen, auch in Teamarbeit, Steuerungen und Regelun-
+gen und wägen verschiedene Lösungsansätze unter Beachtung von Kundenvorgaben
+und Randbedingungen gegeneinander ab.
+Die Schülerinnen und Schüler wählen eine unter ökonomischen und ökologischen As-
+pekten optimierte Lösung aus. Dabei berücksichtigen sie Normen und Sicherheitsvor-
+schriften.
+Die Schülerinnen und Schüler realisieren Steuerungen und Regelungen. Sie program-
+mieren und parametrieren die Komponenten der Anlagen. Sie konfigurieren die Anlagen
+und passen die Funktion von Komponenten und Teilsystemen den Nutzungsbedingun-
+gen an (Bussysteme und deren spezifische Einsatzgebiete, Gebäudesystemtechnik).
+Die Schülerinnen und Schüler prüfen die Programmabläufe, die Einhaltung der Sicher-
+heitsvorschriften und die Funktion der Steuerungen und Regelungen auf Grundlage des
+Auftrages. Sie analysieren unter Einbeziehung von Diagnosesystemen Fehler und behe-
+ben diese (Programmieralgorithmen, Diagnosesysteme). Die Schülerinnen und Schüler
+übergeben die Steuerungen und Regelungen sowie die dazu erstellten Dokumentationen
+und weisen in die Nutzung ein.
+Die Schülerinnen und Schüler vergleichen und bewerten, auch im Team, die verschie-
+denen Lösungswege. Sie geben Feedback und leiten daraus Verbesserungsmöglichkei-
+ten für zukünftige Aufträge ab.
+
+
+
+
+                                                                             Seite 18
+Lehrplanrichtlinien                                                    Elektroniker/-in
+
+
+Jahrgangsstufe 11
+STEUERUNGSTECHNIK
+
+Lernfeld                                                                     72 Std.
+Energiewandlungssysteme auswählen und integrieren                       fpL 24 Std.
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, Energiewandlungssysteme
+auszuwählen und zu integrieren.
+Die Schülerinnen und Schüler analysieren Aufträge hinsichtlich kundenspezifischer An-
+forderungen an Energiewandlungssysteme. Dazu informieren sich über die Eigenschaf-
+ten verschiedener Energiewandlungssysteme (Drehfrequenzsteuerung, Stromrichter).
+Die Schülerinnen und Schüler planen Energiewandlungssysteme unter Berücksichtigung
+sicherheitstechnischer Anforderungen, Normen und Vorschriften (Schutzeinrichtungen,
+Anlass- und Bremsverfahren).
+Die Schülerinnen und Schüler wählen die Geräte, Baugruppen und Schutzeinrichtungen
+(elektromechanische Komponenten, Arten von Motoren, Bauformen, Betriebsarten,
+Schutzarten) unter Berücksichtigung der Kundenvorgaben sowie nach funktionalen, wirt-
+schaftlichen und nachhaltigen Aspekten (Energieeffizienzklassen) aus und dimensionie-
+ren diese.
+Die Schülerinnen und Schüler installieren und erweitern Energiewandlungssysteme. Sie
+nehmen die Systeme in Betrieb und stellen Parameter ein.
+Die Schülerinnen und Schüler überprüfen die Funktion der Energiewandlungssysteme,
+nehmen eine systematische Fehlersuche vor und beseitigen Fehler. Sie erstellen Doku-
+mentationen zu den Energiewandlungssystemen, erläutern den Kunden deren Leis-
+tungsmerkmale und weisen in die Nutzung ein (Elektromagnetische Verträglichkeit).
+Die Schülerinnen und Schüler bewerten ihr Vorgehen bei der Auswahl und der Integra-
+tion von Energiewandlungssystemen und leiten daraus Verbesserungen für zukünftige
+Aufträge ab.
+
+
+
+
+                                                                              Seite 19
+Lehrplanrichtlinien                                                     Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Energie- und Gebäudetechnik
+SYSTEM- UND GERÄTETECHNIK
+
+Lernfeld                                                                      84 Std.
+Elektrische Geräte und Anlagen der Haustechnik planen, in fpL 14 Std.
+Betrieb nehmen und übergeben
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, elektrische Geräte und An-
+lagen der Haustechnik zu planen, in Betrieb zu nehmen und zu übergeben.
+Die Schülerinnen und Schüler ermitteln in Kundengesprächen Anforderungen an die
+Haustechnik. Sie informieren sich über Auswahlkriterien und Anwendungsmöglichkeiten
+von elektrischen Anlagen (Wärmepumpen, Klimaanlagen, Beleuchtungsanlagen) und
+Geräten der Haustechnik (Elektrohausgeräte, Warmwassergeräte). Sie berücksichtigen
+dabei energietechnische, ökologische und ökonomische Aspekte (Nachhaltigkeit, EU-
+Energieverbrauchskennzeichnung).
+Die Schülerinnen und Schüler planen die Anlagen und Systeme der Haustechnik sowie
+des inneren und äußeren Blitzschutzes. Dabei berücksichtigen sie entsprechende Nor-
+men und Bestimmungen.
+Die Schülerinnen und Schüler wählen die für die Kunden geeigneten Geräte und Anla-
+gen aus.
+Die Schülerinnen und Schüler führen die Elektroinstallation von Geräten und Anlagen
+der Haustechnik durch und nehmen diese in Betrieb. Sie schließen die erforderlichen
+Teilkomponenten an wasser-, abwasser- und luftführende Rohrleitungssysteme an. Sie
+wenden die Normen und Vorschriften zum Anschluss von elektrischen Geräten an Rohr-
+systeme an und beachten die Sicherheitsbestimmungen. Sie richten Anlagen nach Kun-
+denwünschen ein und stellen Hausgeräte auf. Sie errichten und prüfen den inneren Blitz-
+schutz. Sie wechseln defekte Komponenten und Geräte aus und entsorgen diese sowie
+Restmaterialien fachgerecht. Schadstoffhaltige Komponenten und Geräte entsorgen sie
+umweltgerecht.
+Die Schülerinnen und Schüler kontrollieren die ordnungsgemäßen Funktionen ihrer In-
+stallationen anhand der vorgeschriebenen Prüfungen sowie der Kundenanforderungen.
+Sie erläutern den Kunden die Bedienung und beraten bezüglich notwendiger Instandhal-
+tungsarbeiten (Wartungsverträge). Sie dokumentieren und bewerten die Messergebnisse
+(Prüfprotokolle).
+Die Schülerinnen und Schüler bewerten ihre Planung, Inbetriebnahme und Übergabe
+elektrischer Geräte sowie Anlagen und leiten Verbesserungen hinsichtlich zukünftiger
+Aufträge ab.
+
+
+
+
+                                                                               Seite 20
+Lehrplanrichtlinien                                                     Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Energie- und Gebäudetechnik
+INSTALLATIONS- UND ENERGIETECHNIK
+
+Lernfeld                                                                       70 Std.
+Energietechnische Systeme errichten, in Betrieb nehmen                    fpL 14 Std.
+und instand halten
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, energietechnische Sys-
+teme zu errichten, in Betrieb zu nehmen und instand zu halten.
+Die Schülerinnen und Schüler analysieren Kundenaufträge hinsichtlich ihrer Anforderun-
+gen an energietechnische Systeme. Dazu informieren sie sich über Möglichkeiten zur
+Bereitstellung von elektrischer Energie unter den Aspekten Versorgungssicherheit und
+Zukunftsorientierung. Sie analysieren Netze und dezentrale sowie regenerative Energie-
+versorgungssysteme und beraten Kunden über die Möglichkeiten der Nutzung unter öko-
+nomischen und ökologischen Aspekten (Netzformen, Aufbau und Schaltgruppen von
+Drehstromtransformatoren, Wechselrichter, unterbrechungs- und störungsfreie Stromver-
+sorgung, Kompensation).
+Die Schülerinnen und Schüler planen energietechnische Systeme unter Berücksichti-
+gung der zur Errichtung erforderlichen Vorschriften, Regeln und Normen.
+Die Schülerinnen und Schüler wählen die Geräte, Baugruppen und Schutzeinrichtungen
+unter funktionalen sowie wirtschaftlichen Aspekten aus und dimensionieren diese (öf-
+fentliche und private Ladestationen sowie Ladepunkte für Elektromobilität, Fotovoltaik,
+Speichertechniken für regenerative Energien).
+Die Schülerinnen und Schüler errichten Energieversorgungssysteme und nehmen diese
+unter Beachtung von sicherheitstechnischen Vorschriften in Betrieb. Sie führen Schalt-
+handlungen sowie Wartungs- und Instandsetzungsmaßnahmen in Energieeinspeisungs-
+systemen unter Berücksichtigung von Sicherheitsvorschriften durch (Vorschriften für
+Schalthandlungen und das Errichten von Energieeinspeisungssystemen, Schaltgeräte).
+Die Schülerinnen und Schüler kontrollieren die Funktion der energietechnischen Sys-
+teme. Sie erstellen eine Dokumentation, übergeben die Anlage den Kunden und weisen
+diese in die Nutzung ein. Sie erläutern die Leistungsmerkmale und weisen auf Gewähr-
+leistungsansprüche hin.
+Die Schülerinnen und Schüler bewerten ihre Vorgehensweise bei Bearbeitung der Kun-
+denaufträge im Hinblick auf die Optimierung des Arbeitsablaufes zukünftiger Aufträge.
+
+
+
+
+                                                                                Seite 21
+Lehrplanrichtlinien                                                     Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Energie- und Gebäudetechnik
+KOMMUNIKATIONSSYSTEME
+
+Lernfeld                                                                      98 Std.
+Kommunikation von Systemen in Wohn- und Zweckbauten fpL 28 Std.
+planen und realisieren
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, die Kommunikation von
+Systemen in Wohn- und Zweckbauten zu planen und zu realisieren.
+Die Schülerinnen und Schüler analysieren Kundenaufträge zu Kommunikationssyste-
+men. Sie stimmen die Kundenwünsche mit den betrieblichen, wirtschaftlichen und rechtli-
+chen Anforderungen ab. Sie informieren sich über die Möglichkeiten verschiedener
+Kommunikationssysteme, auch in fremder Sprache und unter Zuhilfenahme digitaler Me-
+dien.
+Die Schülerinnen und Schüler vergleichen die Komponenten von Kommunikations- und
+Bussystemen für Wohn- und Zweckbauten unter den Aspekten Leistungsfähigkeit, Kom-
+fort sowie Zukunftsorientierung und entwerfen Lösungsvorschläge. Dazu stimmen sie
+mit den Kunden ein ressourcenschonendes Energiemanagement (Nachhaltigkeit) und
+eine Visualisierung zur Darstellung der Daten und Anlagezustände ab.
+Sie entscheiden sich in Absprache mit den Kunden für einen Vorschlag und wählen
+Komponenten unter Berücksichtigung ihrer Schnittstellen aus.
+Die Schülerinnen und Schüler installieren, parametrieren und programmieren die Kom-
+munikationssysteme (Personenrufanlagen, Telekommunikationsendgeräte und -anlagen,
+Gefahrenmeldeanlagen, Gebäudesystemtechnik, Antennen- und Breitbandkommunikati-
+onsanlage).
+Die Schülerinnen und Schüler prüfen die Kommunikationssysteme auf ihre Funktionen,
+führen eine systematische Fehlersuche durch und beheben Fehler. Sie erstellen Doku-
+mentationen auf der Grundlage von Messprotokollen und technischen Prüfungen.
+Die Schülerinnen und Schüler erläutern den Kunden die Bedienung der Systeme und
+weisen auf Serviceleistungen hin (Kundenberatung und -einweisung). Sie bewerten ihre
+Lösung im Hinblick auf zukünftige Aufträge.
+
+
+
+
+                                                                               Seite 22
+Lehrplanrichtlinien                                                      Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Energie- und Gebäudetechnik
+GEBÄUDESYSTEMTECHNIK
+
+Lernfeld                                                                       70 Std.
+Energie- und gebäudetechnische Anlagen planen und reali- fpL 28 Std.
+sieren
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, energie- und gebäudetech-
+nische Anlagen auftragsbezogen zu planen, zu realisieren und zu übergeben.
+Die Schülerinnen und Schüler werten Kundenaufträge zu energie- und gebäudetechni-
+schen Anlagen hinsichtlich ihrer Anforderungen aus. Sie informieren sich über fachliche
+Vorgaben (Projektauswertung, Normen, Vorschriften und Regeln), auch in fremder Spra-
+che. Sie leiten wesentliche Projektziele aus den Aufträgen ab und benennen diese in
+Fachsprache.
+Die Schülerinnen und Schüler planen die Auftragsdurchführung und entwickeln Lö-
+sungsansätze. Dabei übernehmen sie Verantwortung für die Projektorganisation sowie
+die Abstimmung der Arbeitsprozesse. Sie definieren Ziele, analysieren und strukturieren
+Aufgaben im Hinblick auf ihre Durchführbarkeit und berücksichtigen die Einsatzgebiete
+(Zeit- und Arbeitsplanung, Projektmanagement, Bauwerksdatenmodellierung).
+Die Schülerinnen und Schüler wählen Komponenten für energie- und gebäudetechni-
+sche Anlagen aus (Energie- und Gebäudeanlagen, Antennen- und Breitbandkommuni-
+kationsanlagen).
+Die Schülerinnen und Schüler errichten energie- und gebäudetechnische Anlagen, neh-
+men diese in Betrieb und prüfen Teil- und Gesamtfunktionen. Sie erstellen und modifizie-
+ren Projektdokumentationen und nutzen dazu auch fremdsprachige Unterlagen sowie
+aktuelle Informations- und Kommunikationsmedien. Sie dokumentieren fortlaufend den
+Projektfortschritt (Projektdokumentation).
+Die Schülerinnen und Schüler kontrollieren und übergeben die Anlagen an die Kunden
+und demonstrieren Aufbau und Funktion. Dabei weisen sie auf Umweltverträglichkeit und
+spätere Recyclingmöglichkeiten hin (Entsorgungsprotokolle und -nachweise).
+Die Schülerinnen und Schüler bewerten die Projektergebnisse und Handlungsprozesse
+unter arbeitsorganisatorischen, technischen, ökonomischen und ökologischen Aspekten.
+Sie analysieren und beurteilen den Projektverlauf (Projektbeurteilung, Qualitätssiche-
+rung).
+
+
+
+
+                                                                                Seite 23
+Lehrplanrichtlinien                                                    Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Energie- und Gebäudetechnik
+GEBÄUDESYSTEMTECHNIK
+
+Lernfeld                                                                     56 Std.
+Energie- und gebäudetechnische Systeme anpassen und
+dokumentieren
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, energie- und gebäudetech-
+nische Systeme auftragsbezogen anzupassen und zu dokumentieren.
+Die Schülerinnen und Schüler analysieren Kundenaufträge zur Anpassung energie- und
+gebäudetechnischer Systeme. Dazu informieren sie sich, auch unter Einsatz digitaler
+Medien, über die erforderlichen Komponenten und Schnittstellen (Betriebsanleitungen,
+Schaltpläne und technische Schnittstellen von Funktionseinheiten). Fremdsprachige
+technische Dokumentationen werten sie unter Zuhilfenahme von Hilfsmitteln aus.
+Die Schülerinnen und Schüler planen die Änderung der energie- und gebäudetechni-
+schen Systeme gemäß Kundenvorgaben. Dazu erfassen und erstellen sie technische
+Unterlagen (Bauwerksdatenmodellierung).
+Die Schülerinnen und Schüler wählen unter technischen, ökonomischen und ökologi-
+schen Aspekten eine Lösung zur Anpassung energie- und gebäudetechnischer Systeme
+aus.
+Die Schülerinnen und Schüler führen Anpassungen in energie- und gebäudetechni-
+schen Anlagenkomponenten und Systemen durch. Dabei prüfen sie Teil- und Gesamt-
+funktionen der bestehenden Anlagen, analysieren Störungen und wenden Methoden und
+Strategien zur systematischen Fehlersuche und Fehlerbeseitigung (Fehlerbaum) an. Sie
+analysieren und bewerten in Intervallen den Projektfortschritt.
+ Die Schülerinnen und Schüler überprüfen die Funktionen der geänderten Kundenanla-
+gen (Funktionsprüfung), bereiten Einweisung und Übergabe vor (Informations- und Kom-
+munikationsmedien) und führen diese durch.
+Die Schülerinnen und Schüler diskutieren und bewerten den Prozessablauf und ihre Ar-
+beitsergebnisse unter arbeitsorganisatorischen, technischen, ökonomischen und ökologi-
+schen Aspekten (Projektauswertung) und erörtern mögliche Optimierungspotentiale
+(Wissensmanagement).
+
+
+
+
+                                                                              Seite 24
+Lehrplanrichtlinien                                                      Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Automatisierungs- und Systemtechnik
+KOMMUNIKATIONSSYSTEME
+
+Lernfeld                                                                       84 Std.
+Steuerungs- und Kommunikationssysteme planen und ein-
+binden
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, Steuerungs- und Kommu-
+nikationssysteme zu planen und einzubinden.
+Die Schülerinnen und Schüler analysieren betriebliche Aufträge zu Steuerungs- und
+Kommunikationssystemen. Dazu informieren sie sich über Techniken zum Datenaus-
+tausch zwischen einzelnen Systemkomponenten, auch unter Einbeziehung fremdspra-
+chiger Informationsquellen (Netzwerksysteme, -komponenten und -topologien, Übertra-
+gungsmedien).
+Die Schülerinnen und Schüler planen Kommunikations- und Steuerungssysteme. Sie
+kommunizieren dazu mit den am Prozess Beteiligten und treffen Absprachen und Verein-
+barungen (Produktionsplanung und -steuerung zu übergeordneten Datenbanksystemen,
+serviceorientierte Architektur, Mensch-Maschine-Schnittstelle).
+Sie wählen entsprechend den Prozessanforderungen Kommunikationssysteme und
+Schnittstellenkomponenten aus (Echtzeitfähigkeit, Zugriffsverfahren und Protokolle,
+Netz- und Stationsadressen).
+Die Schülerinnen und Schüler vernetzen dezentrale Steuerungssysteme mit übergeord-
+neten Systemen (Monomaster- und Multimastersysteme). Unter Berücksichtigung der
+Betriebs- und Anlagensicherheit installieren, konfigurieren und parametrieren sie Anwen-
+dersoftware für übergeordnete Systeme sowie für Maschinen- und Prozesssteuerungen
+(Zugriffsrechte, Datensicherheit). Dazu setzen sie Instrumente zur Programmentwick-
+lung, Datenverwaltung und Visualisierung ein.
+Die Schülerinnen und Schüler prüfen die installierten Systeme, stellen mögliche Fehler
+bei der Datenübertragung fest, wählen Maßnahmen zur Fehlerlokalisierung aus und be-
+heben Fehler (Verfügbarkeit, Integrität, Vertraulichkeit und Authentizität).
+Die Schülerinnen und Schüler erläutern den Kunden die Bedienung der Steuerungs- und
+Kommunikationssysteme und weisen auf Serviceleistungen hin. Sie dokumentieren die
+Arbeitsergebnisse (tabellarische und grafische Messdatenpräsentation). Sie bewerten
+ihren Lösungsweg im Hinblick auf zukünftige Aufträge.
+
+
+
+
+                                                                                Seite 25
+Lehrplanrichtlinien                                                      Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Automatisierungs- und Systemtechnik
+KOMPONENTEN DER AUTOMATISIERUNGSTECHNIK
+
+Lernfeld                                                                        98 Std.
+Systeme der Automatisierungstechnik installieren, in                       fpL 28 Std.
+Betrieb nehmen und übergeben
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, Systeme der Automatisie-
+rungstechnik zu installieren, in Betrieb zu nehmen und zu übergeben.
+Die Schülerinnen und Schüler informieren sich im Rahmen von betrieblichen Aufträgen
+über die Installation von Automatisierungskomponenten und analysieren Verfahren zur
+Inbetriebnahme von automatisierten Systemen.
+Die Schülerinnen und Schüler planen im Team die Arbeitsschritte zur Installation von
+Automatisierungskomponenten sowie der Inbetriebnahme von automatisierten Systemen
+(Zeit-, Ressourcen- und Personalmanagement).
+Die Schülerinnen und Schüler legen sich auf eine Vorgehensweise zur Installation und
+Inbetriebnahme fest.
+Die Schülerinnen und Schüler verknüpfen Komponenten zu funktionsfähigen Automati-
+sierungssystemen (Umrichter- und Reglerparametrierung) und führen die Inbetrieb-
+nahme durch (Prozessvisualisierung, Prozesssteuerung über Mensch-Maschine-Schnitt-
+stellen). Sie setzen prozessbedingte Änderungen an Steuerungen und Regelungen um
+(analoge, digitale und programmierbare Sensoren), nutzen die Möglichkeiten von analo-
+gen und digitalen Diagnosesystemen (Diagnoseverfahren) und interpretieren Funktions-
+und Fehlerprotokolle (systematische Fehlersuche, Fehlermöglichkeitsanalyse).
+Die Schülerinnen und Schüler kontrollieren arbeitsteilig die Funktionen der in Betrieb zu
+nehmenden Systemkomponenten (Hard- und Softwarekomponenten) mit Hilfe der tech-
+nischen Unterlagen (Onlinehilfe), auch in fremder Sprache. Sie überprüfen Anlagen nach
+Qualitätsmerkmalen, erstellen Inbetriebnahmeprotokolle sowie Betriebsanleitungen
+(technische Dokumentationen). Sie überprüfen die Funktion der Sicherheitseinrichtun-
+gen. Dabei beachten sie die Betriebssicherheit sowie die Vorschriften des Gesundheits-
+und Arbeitsschutzes. Sie übergeben die Anlagen an die Kunden (Nutzereinweisung, Ge-
+währleistung, Kunden-Lieferanten-Beziehung).
+Die Schülerinnen und Schüler reflektieren und bewerten ihren Arbeitsprozess im Hin-
+blick auf die Optimierung des Arbeitsablaufes zukünftiger Projekte.
+
+
+
+
+                                                                                 Seite 26
+Lehrplanrichtlinien                                                      Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Automatisierungs- und Systemtechnik
+KOMPONENTEN DER AUTOMATISIERUNGSTECHNIK
+
+Lernfeld                                                                        70 Std.
+Systeme der Automatisierungstechnik instand halten,                        fpL 28 Std.
+dokumentieren und optimieren
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, Systeme der Automatisie-
+rungstechnik instand zu halten, zu dokumentieren und zu optimieren.
+Die Schülerinnen und Schüler nehmen betriebliche Aufträge zur Wartung, Optimierung
+und Reparatur an (Ein- und Ausgabekomponenten). In Kundengesprächen ermitteln sie
+Optimierungspotentiale, erkundigen sich über bereits bekannte Fehler und grenzen mög-
+liche Fehlerursachen ein (vorbeugende Instandhaltung, Wartung, Fehlersuchalgorith-
+men, Diagnosesysteme). Sie informieren sich anhand von Schaltplänen und techni-
+schen Unterlagen über die Funktionen und Komponenten der Automatisierungssysteme
+(Anlagendokumentation) sowie über die gesetzlichen Auflagen der Instandhaltung.
+Die Schülerinnen und Schüler planen die notwendigen Wartungs- und Inspektionstätig-
+keiten sowie eine systematische Fehlersuche und -analyse.
+Die Schülerinnen und Schüler entscheiden sich unter Berücksichtigung der Bestimmun-
+gen des Umweltschutzes sowie der sicherheitstechnischen Vorschriften (Nachhaltigkeit,
+umweltgerechte Entsorgung defekter Komponenten) für ein Vorgehen.
+Die Schülerinnen und Schüler führen Wartungen sowie Fehlersuche durch und behe-
+ben Fehler. Sie dokumentieren die Ergebnisse anhand eines Prüfprotokolls und erstellen
+Fehleranalysen.
+Die Schülerinnen und Schüler kontrollieren die Funktionen der Automatisierungssys-
+teme. Die Ergebnisse bereiten sie mit Hilfe informationstechnischer Systeme statistisch
+auf (technische Dokumentationen, Inbetriebnahmeprotokoll, Instandsetzungsprotokoll).
+Die Schülerinnen und Schüler beraten die Kunden basierend auf ihrer Fehleranalyse be-
+züglich ökonomisch zweckdienlicher Veränderungen (Qualitätssicherungsverfahren, In-
+standhaltungskosten, Ausfallkosten, Gewährleistung). Sie bewerten ihr Vorgehen hin-
+sichtlich zukünftiger Instandhaltungsaufträge.
+
+
+
+
+                                                                                 Seite 27
+Lehrplanrichtlinien                                                       Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Automatisierungs- und Systemtechnik
+AUTOMATION
+
+Lernfeld                                                                         56 Std.
+Systeme der Automatisierungstechnik planen und
+realisieren
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, Systeme der Automatisie-
+rungstechnik zu planen und zu realisieren.
+Die Schülerinnen und Schüler werten betriebliche Aufträge hinsichtlich ihrer Anforderun-
+gen an Systeme der Automatisierungstechnik aus. Sie informieren sich über fachliche
+Vorgaben (Projektauswertung, Normen, Vorschriften und Regeln), auch in fremder Spra-
+che. Sie leiten wesentliche Projektziele aus den Aufträgen ab und benennen diese in
+Fachsprache.
+Die Schülerinnen und Schüler planen Projekte für die Errichtung und Änderung von Au-
+tomatisierungssystemen nach Kundenvorgaben. Sie strukturieren ihre Planungsschritte
+und analysieren diese in Hinblick auf die Durchführbarkeit (Pflichtenheft, Projektmanage-
+ment, Handbücher, Applikationen, Regelwerke, Anlagen- und Produktgestaltung) und
+das Qualitätsmanagement.
+Die Schülerinnen und Schüler wägen verschiedene Lösungsansätze gegeneinander ab
+und wählen anhand fachlicher Kriterien eine Lösung aus.
+Die Schülerinnen und Schüler errichten Automatisierungsanlagen, nehmen diese in Be-
+trieb und prüfen Teil- und Gesamtfunktionen. Dazu erstellen sie technische Unterlagen
+sowie Arbeitsorganisations- und Zeitmodelle und kalkulieren die Kosten. Sie wenden In-
+strumente des Qualitätsmanagements an (Normen, Bestimmungen und Vorschriften,
+Programmerstellung, Wirtschaftlichkeit).
+Die Schülerinnen und Schüler kontrollieren in Intervallen den Projektfortschritt und pas-
+sen das weitere Vorgehen an. Sie übergeben die Anlagen an die Kunden und demonst-
+rieren deren Aufbau und Funktion. Dabei weisen sie auf Umweltverträglichkeit und spä-
+tere Recyclingmöglichkeiten hin (Entsorgungsprotokolle und -nachweise).
+Die Schülerinnen und Schüler reflektieren den Projektablauf und bewerten diesen hin-
+sichtlich zukünftiger Projekte.
+
+
+
+
+                                                                                 Seite 28
+Lehrplanrichtlinien                                                      Elektroniker/-in
+
+
+Jahrgangsstufen 12/13 FR Automatisierungs- und Systemtechnik
+AUTOMATION
+
+Lernfeld                                                                       70 Std.
+Systeme der Automatisierungstechnik anpassen und                          fpL 28 Std.
+dokumentieren
+
+Zielformulierung
+Die Schülerinnen und Schüler besitzen die Kompetenz, Systeme der Automatisie-
+rungstechnik auftragsbezogen anzupassen und zu dokumentieren.
+Die Schülerinnen und Schüler analysieren betriebliche Arbeitsaufträge zur Anpassung
+von Automatisierungsanlagen. Dazu informieren sie sich, auch unter Einsatz digitaler
+Medien, über die erforderlichen Komponenten und Schnittstellen der Automatisierungs-
+technik (Betriebsanleitungen, Schaltpläne und technische Schnittstellen von Funktions-
+einheiten), auch in fremder Sprache.
+Die Schülerinnen und Schüler planen auftragsbezogene Änderungen von Automatisie-
+rungsanlagen. Dazu erfassen und erstellen sie technische Unterlagen.
+Die Schülerinnen und Schüler wählen unter technischen, ökonomischen und ökologi-
+schen Aspekten eine Lösung zur Anpassung der Automatisierungssysteme aus.
+Die Schülerinnen und Schüler führen Anpassungen in Automatisierungssystemen und
+an Anlagenkomponenten durch. Dabei prüfen sie Teil- und Gesamtfunktionen, analysie-
+ren Störungen und wenden Methoden und Strategien zur systematischen Fehlersuche
+und Fehlerbeseitigung (Fehlerbaum) an. Sie analysieren und bewerten in Intervallen den
+Projektfortschritt.
+Die Schülerinnen und Schüler überprüfen die Funktionen der geänderten Automatisie-
+rungsanlagen (Funktionsprüfung), bereiten Einweisung und Übergabe vor (Informations-
+und Kommunikationsmedien) und führen diese durch.
+Die Schülerinnen und Schüler diskutieren und bewerten den Prozessablauf und ihre Ar-
+beitsergebnisse unter arbeitsorganisatorischen, technischen, ökonomischen und ökologi-
+schen Aspekten (Projektauswertung) und erörtern mögliche Optimierungspotentiale
+(Wissensmanagement).
+
+
+
+
+                                                                                Seite 29
+Anhang                                                     Elektroniker/-in
+
+
+ANHANG
+
+MITGLIEDER DER LEHRPLANKOMMISSION
+Ferdinand Hagn          Europa-Berufsschule Weiden
+Christian Höhne         Staatliche Berufsschule I Schweinfurt
+Marcus Eckstein         Staatliche Berufsschule Weiden
+Günter Steer            Staatliche Berufsschule VII Augsburg
+Florian Zucker          Berufliches Schulzentrum Nürnberger Land
+
+
+Andreas Arnold          Staatsinstitut für Schulqualität und Bildungs-
+                        forschung (ISB) München
+
+BERATER
+Ferdinand Weinbacher    Landesinnungsverband für das Bayerische
+                        Elektrohandwerk
+
+
+
+
+                                                                   Seite 30
+Anhang                                                                  Elektroniker/-in
+
+
+VERORDNUNG ÜBER DIE BERUFSAUSBILDUNG
+Die Verordnung über die Berufsausbildung zum Elektroniker und Elektronikerin ist auf der
+Homepage des Bundesgesetzblattes (www.bgbl.de) einsehbar.
+
+
+
+
+                                                                               Seite 31
+

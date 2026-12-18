@@ -26,6 +26,17 @@
       "hinweis": "Jgst. 10 (Berufsfeld Elektrotechnik) und Jgst. 11 bis 13 erfasst."
     },
     {
+      "id": "elektroniker-energie-gebaeudetechnik",
+      "name": "Elektroniker/-in, Fachrichtung Energie- und Gebäudetechnik",
+      "berufsfeld": "elektrotechnik",
+      "datei": "berufe/elektroniker-energie-gebaeudetechnik.json",
+      "bericht": "berichte/elektroniker-energie-gebaeudetechnik.pdf",
+      "grundstufe": null,
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 13 erfasst (eigene LPR von 2022 mit Jgst. 10). Die Fachrichtung Automatisierungs- und Systemtechnik derselben LPR ist noch nicht erfasst.",
+      "suchbegriffe": ["Elektroniker Handwerk", "Elektroinstallateur", "Gebäudetechnik"]
+    },
+    {
       "id": "anlagenmechaniker-shk",
       "name": "Anlagenmechaniker/-in für Sanitär-, Heizungs- und Klimatechnik",
       "berufsfeld": "metalltechnik",
