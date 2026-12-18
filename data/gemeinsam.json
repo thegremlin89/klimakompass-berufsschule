@@ -81,22 +81,34 @@
       "hinweis": "Lehrplan vom Juli 2016 (Aktualisierung Juni 2020) eingearbeitet."
     },
     {
-      "fach": "Religionslehre",
+      "fach": "Katholische Religionslehre",
+      "id": "katholische-religionslehre",
+      "datei": "faecher/katholische-religionslehre.json",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Lehrplan vom Oktober 2013 eingearbeitet."
+    },
+    {
+      "fach": "Evangelische Religionslehre",
       "bezuege": [],
       "ideen": [],
       "hinweis": "Lehrplan noch nicht eingearbeitet."
     },
     {
       "fach": "Ethik",
+      "id": "ethik",
+      "datei": "faecher/ethik.json",
       "bezuege": [],
       "ideen": [],
-      "hinweis": "Lehrplan noch nicht eingearbeitet."
+      "hinweis": "Lehrplan vom Mai 2021 eingearbeitet."
     },
     {
       "fach": "Sport",
+      "id": "sport",
+      "datei": "faecher/sport.json",
       "bezuege": [],
       "ideen": [],
-      "hinweis": "Lehrplan noch nicht eingearbeitet."
+      "hinweis": "Lehrplan vom Juli 2019 eingearbeitet."
     }
   ]
 }

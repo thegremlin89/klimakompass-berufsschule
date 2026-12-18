@@ -190,6 +190,18 @@ main:focus, h1:focus { outline: none; }
 .q-weg:hover { background: var(--soft); }
 .q-weg:focus-visible { outline: 3px solid var(--ex); outline-offset: -3px; }
 .q-weg[hidden] { display: none; }
+.q-vorschlaege {
+  position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 20; list-style: none; margin: 0; padding: 6px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgb(0 0 0 / .12); font-weight: 400; font-size: 16px; max-height: 60vh; overflow-y: auto;
+}
+.q-vorschlaege[hidden] { display: none; }
+.q-vorschlaege li { padding: 10px 12px; border-radius: 8px; color: var(--text); cursor: pointer; }
+.q-vorschlaege li:hover, .q-vorschlaege li[aria-selected="true"] { background: var(--soft); color: var(--ink); }
+.q-vorschlaege li[aria-selected="true"] { outline: 2px solid var(--ex); outline-offset: -2px; }
+.q-vorschlaege mark { background: none; color: var(--ink); font-weight: 700; }
+.mehr-berufe { margin-top: 12px; }
+@media print { .q-vorschlaege, .mehr-berufe { display: none !important; } }
 @media screen and (max-width: 640px) { .filter { grid-template-columns: 1fr; } }
 .treffer { font-size: 14px; color: var(--mute); margin: 14px 0 8px; min-height: 1em; }
 .filter:has(> label[hidden]) { grid-template-columns: minmax(0, 1fr); max-width: 600px; }

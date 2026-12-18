@@ -1,13 +1,30 @@
 {
   "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
-  "version": "2026-12-16T15:28",
+  "version": "2026-12-18T14:07",
   "eintraege": [
     {
-      "version": "offen",
+      "version": "2026-12-18T14:07",
       "titel": "Neue Seite „Was ist BNE?“",
       "punkte": [
         "Neue Seite „Was ist BNE?“ im Menü: Nachhaltigkeit und BNE, die drei Dimensionen als interaktive Grafik nach dem SDG-Wedding-Cake, die Gestaltungskompetenz nach de Haan als interaktive Grafik mit kurzer Erläuterung je Teilkompetenz und den passenden ausgearbeiteten Unterrichtsideen, Fußabdruck und Handabdruck. Die Seite Grundlagen beschreibt nun, wie die Unterrichtsideen aufgebaut sind und worauf sie beruhen.",
         "Unterrichtsidee „Leistungsaufnahme von Geräten messen“ (Elektroberufe, Jgst. 10, LF 1) erweitert, angeregt durch die Energiescouts der BNE-Box der LMU: Größenordnung der Kilowattstunde, Messung im ganzen Schulgebäude mit Hochrechnung, Klasse als Energiescouts mit Bericht an die Schulleitung."
+      ]
+    },
+    {
+      "version": "2026-12-18T10:23",
+      "titel": "Lehrpläne Katholische Religionslehre und Sport",
+      "punkte": [
+        "Katholische Religionslehre als viertes allgemeinbildendes Fach mit eigener Seite: je fünf Lernbereiche für die Jahrgangsstufen 10, 11 und 12/13, mit 15 ausgearbeiteten Unterrichtsideen, etwa zu Rollenerwartungen im Betrieb, Schöpfungsverantwortung, Menschenwürde, Würde der Arbeit, Inklusion, fairem Handel, Asyl und Hoffnung angesichts der Klimakrise.",
+        "Sport als fünftes allgemeinbildendes Fach mit eigener Seite: die sieben Sportlichen Handlungsfelder, mit 8 ausgearbeiteten Unterrichtsideen, etwa zu berufsspezifischem Ausgleich, Entspannung, Rettungsschwimmen, Fair Play, Folkloretanz, Umweltregeln beim Sport in der Natur und Fahrradcheck."
+      ]
+    },
+    {
+      "version": "2026-12-18T10:01",
+      "titel": "Lehrplan Ethik und Vorschläge in der Suche",
+      "punkte": [
+        "Ethik als drittes allgemeinbildendes Fach mit eigener Seite: je Jahrgangsstufe ein Pflichtmodul und zwei Wahlmodule (Technik-, Umwelt-, Wirtschafts-, Medizin-, Friedens- und digitale Ethik), mit 18 ausgearbeiteten Unterrichtsideen, etwa zu Technikfolgenabschätzung, Umweltethik am Eingriff in die Natur, Barrierefreiheit nach Rawls, Zivilcourage, Lohngerechtigkeit und Datenschutz im Arbeitsalltag.",
+        "Beim Tippen schlägt die Suche auf der Startseite passende Begriffe aus allen erfassten Lehrplänen und Unterrichtsideen vor, zum Beispiel Wärmepumpe und Wärmerückgewinnung nach „Wär“. Pfeiltasten wählen, die Eingabetaste übernimmt.",
+        "Die Startseite zeigt zunächst sechs Berufe, die übrigen über „Alle Berufe anzeigen“. So bleiben die allgemeinbildenden Fächer darunter im Blick."
       ]
     },
     {

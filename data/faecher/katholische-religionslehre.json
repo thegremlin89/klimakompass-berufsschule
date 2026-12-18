@@ -1,0 +1,1943 @@
+{
+  "id": "katholische-religionslehre",
+  "name": "Katholische Religionslehre",
+  "art": "Allgemeinbildendes Fach",
+  "modularten": {
+    "P": "Lernbereich"
+  },
+  "bereich_bezeichnung": "Teil des Plans",
+  "einleitung": "Katholische Religionslehre ist an der Berufsschule ordentliches Lehrfach (Art. 7 Abs. 3 GG, Art. 136 Abs. 2 BV). Der Lehrplan gliedert sich in je fünf Lernbereiche für die Jahrgangsstufen 10, 11 und 12/13. Bezüge zur nachhaltigen Entwicklung liegen vor allem in der sozialen Dimension: Geschlechterrollen, Gewissen und Gewalt, Umgang mit Fremden, Menschenwürde und Menschenrechte, gerechtes Wirtschaften, Inklusion, Asyl, Frieden zwischen den Religionen und soziales Engagement der Kirche. In der Jahrgangsstufe 12/13 nennt der Lehrplan ausdrücklich Nachhaltigkeit, die Erhaltung der Lebensgrundlagen und die Bewahrung der Schöpfung.",
+  "planhinweise": [
+    "Je Jahrgangsstufe fünf Lernbereiche (S. 13). Die Inhalte werden von der Katholischen Kirche bestimmt (Art. 112 Abs. 1 Satz 1 BayEUG, S. 13).",
+    "Zeitrichtwerte nennt der Plan nicht, die Reihenfolge innerhalb einer Jahrgangsstufe ist nicht verbindlich (S. 8).",
+    "Der Plan ist für dreieinhalbjährige Ausbildungsgänge angelegt. Bei kürzerer Ausbildung wählt die Lehrkraft Lernbereiche und Schwerpunkte (S. 14).",
+    "Den Inhalten sind Themenvorschläge beispielhaft zugeordnet. Verweise auf Evangelische Religionslehre (Ev), Sozialkunde (SK) und Deutsch (D) zeigen Möglichkeiten der Zusammenarbeit (S. 13 und 15)."
+  ],
+  "quellen": [
+    {
+      "kuerzel": "LP KR",
+      "titel": "Lehrplan für die Berufsschule und Berufsfachschule, Katholische Religionslehre, Jahrgangsstufen 10 bis 12/13",
+      "stand": "Oktober 2013",
+      "herausgeber": "Staatsinstitut für Schulqualität und Bildungsforschung, München"
+    }
+  ],
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Erhaltung der natürlichen Lebensgrundlagen als Kernfrage",
+      "text": "Der allgemeinbildende Unterricht soll auf Kernfragen der Zeit eingehen, unter anderem „Arbeit und Arbeitslosigkeit“, „friedliches Zusammenleben von Menschen, Völkern und Kulturen“, „Erhaltung der natürlichen Lebensgrundlagen“ und „Gewährleistung der Menschenrechte“.",
+      "zitat": false,
+      "fundstelle": "LP KR (2013) S. 5, Bildungs- und Erziehungsauftrag",
+      "sdg": [
+        8,
+        13,
+        16
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Umweltbedrohungen und Unfallgefahren",
+      "text": "Die Berufsschule soll „auf die mit Berufsausübung und privater Lebensführung verbundenen Umweltbedrohungen und Unfallgefahren hinweisen und Möglichkeiten zu ihrer Vermeidung bzw. Verminderung aufzeigen“.",
+      "zitat": true,
+      "fundstelle": "LP KR (2013) S. 5, Bildungs- und Erziehungsauftrag",
+      "sdg": [
+        3,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Vernetzt denken und nachhaltig handeln",
+      "text": "Als grundlegende Kompetenz der Jahrgangsstufe 12/13 nennt der Lehrplan: Die Schülerinnen und Schüler „berücksichtigen mögliche Folgen ihres Tuns für das Ganze, indem sie vernetzt denken und nachhaltig handeln“.",
+      "zitat": true,
+      "fundstelle": "LP KR (2013) S. 17, Grundlegende Kompetenzen der Jahrgangsstufe 12/13",
+      "sdg": [
+        12
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Teilhabe und Gerechtigkeit",
+      "text": "Zur prozessbezogenen Kompetenz Teilhaben heißt es: „Bedingung für das Ermöglichen von Teilhabe ist Gerechtigkeit im Sinne von gleichberechtigter und verantwortlicher Mitwirkung und Mitgestaltung.“ Die Schülerinnen und Schüler sollen Verantwortung in Kirche und Gesellschaft übernehmen.",
+      "zitat": false,
+      "fundstelle": "LP KR (2013) S. 10 und 13, Fachprofil",
+      "sdg": [
+        10,
+        16
+      ]
+    }
+  ],
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10"
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11"
+    },
+    {
+      "id": "12/13",
+      "name": "Jahrgangsstufe 12/13"
+    }
+  ],
+  "module": [
+    {
+      "nr": "10.1",
+      "titel": "Lebenswirklichkeit und Identität",
+      "jgst": "10",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 18",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Rollenbilder und Geschlechterrollen",
+          "text": "Inhalt sind „Rollenbild, Rollenerwartung und Rollenveränderung“, unter anderem Geschlechterrolle und Aufgaben im Betrieb. Die Schülerinnen und Schüler vergleichen ihre unterschiedlichen Lebensweisen und entdecken, dass ein Perspektivenwechsel neue Handlungsziele und Handlungsmöglichkeiten aufzeigt.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 18, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            5
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Rollenerwartungen im Ausbildungsbetrieb",
+          "beschreibung": "Die Klasse untersucht, welche Erwartungen an Auszubildende im Betrieb, in der Familie und in der Gruppe der Gleichaltrigen gerichtet werden, und wie stark Geschlechterrollen dabei mitwirken. Mit der Erzählung von Zachäus (Lk 19,1 bis 10) fragen die Lernenden, wie ein Perspektivenwechsel festgelegte Rollen aufbrechen kann.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            5
+          ],
+          "zu": [
+            "Rollenbilder und Geschlechterrollen"
+          ],
+          "leitfrage": "Welche Rollen übernehmen die Lernenden in Betrieb, Familie und Freundeskreis, und welche würden sie selbst anders gestalten?",
+          "ziele": [
+            "Die Lernenden beschreiben Rollenerwartungen in verschiedenen Lebensbereichen.",
+            "Die Lernenden unterscheiden Erwartungen, die mit dem Geschlecht verbunden werden, von Erwartungen, die mit der Aufgabe verbunden sind.",
+            "Die Lernenden deuten eine biblische Erzählung als Beispiel für einen Perspektivenwechsel."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Erwartungen nennen, die an mich als Auszubildende oder Auszubildender gerichtet werden.",
+            "Ich kann an einem Beispiel zeigen, wo eine Erwartung nur mit dem Geschlecht begründet wird.",
+            "Ich kann erklären, was sich für Zachäus durch die Begegnung mit Jesus verändert."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft nennt Berufe und Tätigkeiten aus dem Betrieb (zum Beispiel Kundengespräch, schwere Montage, Protokoll schreiben, Kaffee kochen). Die Lernenden ordnen spontan zu, wer das im Betrieb meistens übernimmt. Die Klasse betrachtet das Ergebnis."
+            },
+            {
+              "phase": "Rollenkarte",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person zeichnet eine Rollenkarte mit den Bereichen Betrieb, Familie, Freundeskreis und notiert je zwei Erwartungen, die an sie gerichtet werden. Die Karte bleibt privat, ausgetauscht wird nur, was jemand teilen möchte."
+            },
+            {
+              "phase": "Analyse",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln anonymisierte Beispiele und sortieren sie: Erwartung folgt aus der Aufgabe (zum Beispiel pünktlich sein), Erwartung folgt aus dem Geschlecht (zum Beispiel „Frauen machen das Protokoll“), Erwartung folgt aus dem Alter. Sie prüfen, welche Erwartungen sich in den letzten Jahrzehnten verändert haben."
+            },
+            {
+              "phase": "Bibeltext",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen Lk 19,1 bis 10. Leitfragen: Welche Rolle hat Zachäus in seiner Stadt? Wie sieht Jesus ihn? Was verändert sich durch diesen Blick? Die Paare übertragen: Wer im Betrieb wird auf eine Rolle festgelegt?"
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse formuliert drei Sätze, wie im Betrieb Aufgaben nach Fähigkeit und Interesse statt nach Rollenbild verteilt werden können."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Hat jede Gruppe mindestens eine Erwartung gefunden, die nur mit dem Geschlecht begründet wird?",
+            "dann": "Wenn nicht, mit den Tätigkeiten aus dem Einstieg weiterarbeiten."
+          },
+          "ergebnis": "Sortierte Rollenerwartungen, Deutung von Lk 19,1 bis 10 und Vorschläge zur Aufgabenverteilung.",
+          "material": {
+            "vorhanden": [
+              "Bibel"
+            ],
+            "vorbereiten": [
+              "Vorlage Rollenkarte",
+              "Liste mit Tätigkeiten aus verschiedenen Ausbildungsberufen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Rollen sind von Natur aus festgelegt.",
+              "klaerung": "Viele Rollenerwartungen sind gesellschaftlich entstanden und haben sich verändert, etwa der Anteil von Frauen in technischen Berufen oder von Männern in der Pflege. Was sich verändert hat, kann sich weiter verändern."
+            },
+            {
+              "vorstellung": "Wer eine Rolle ablehnt, lehnt die Menschen ab, die sie erwarten.",
+              "klaerung": "Man kann eine Erwartung hinterfragen und trotzdem die Beziehung achten. Ein Gespräch über die Erwartung ist oft der erste Schritt."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Auszubildende in einer Kfz-Werkstatt soll regelmäßig das Telefon übernehmen, während ihre männlichen Kollegen an den Fahrzeugen arbeiten. Beurteilen Sie die Situation und schlagen Sie eine faire Regelung vor.",
+            "erwartung": "Die Aufgabe wird offenbar nach Geschlecht und nicht nach Ausbildungsplan verteilt. Das benachteiligt die Auszubildende, weil ihr praktische Ausbildungsinhalte fehlen. Faire Regelung zum Beispiel: Telefondienst im Wechsel für alle Auszubildenden, Gespräch mit der Ausbilderin oder dem Ausbilder, Bezug auf den Ausbildungsplan. Bewertet werden die Unterscheidung von Aufgabe und Geschlecht und ein begründeter Vorschlag."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren Leitbilder zu Rollen und Geschlecht. Überprüfbar über Analyse und Aufgabe."
+            },
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden entwickeln Vorschläge für eine gerechte Aufgabenverteilung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.2",
+      "titel": "Lebensorientierung und Lebensgestaltung",
+      "jgst": "10",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 19",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Lebensstile und Orientierungsangebote",
+          "text": "Die Schülerinnen und Schüler vergleichen Vorbilder und Orientierungsangebote und wägen deren Folgen für ihr Leben ab. Inhalte sind unter anderem Menschenbilder und Sinnentwürfe aus der Werbung, Lebensstile und Sinnoptionen, Lifestyle sowie Engagement in Vereinen, Parteien und Jugendgruppen.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 19, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Lebensstile in der Werbung und eigene Lebensgestaltung",
+          "beschreibung": "Die Klasse untersucht, welche Lebensstile und Glücksversprechen Werbung und soziale Medien anbieten, und vergleicht sie mit dem Orientierungsangebot des Christentums. Die Lernenden entwickeln Kriterien, mit denen sie Orientierungsangebote prüfen, und beziehen dabei die Folgen für andere Menschen und die Umwelt ein.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Lebensstile und Orientierungsangebote"
+          ],
+          "leitfrage": "Nach welchen Kriterien wählen die Lernenden, woran sie ihr Leben ausrichten, und welche Folgen hat ihr Lebensstil für andere?",
+          "ziele": [
+            "Die Lernenden beschreiben Menschenbilder und Glücksversprechen in Werbung und sozialen Medien.",
+            "Die Lernenden entwickeln Kriterien zur Unterscheidung von Orientierungsangeboten.",
+            "Die Lernenden vergleichen ein Werbeversprechen mit einer biblischen Aussage über gelingendes Leben."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, welches Lebensgefühl eine Werbung verspricht.",
+            "Ich kann drei Kriterien nennen, mit denen ich Orientierungsangebote prüfe.",
+            "Ich kann eine biblische Aussage zum gelingenden Leben mit einer Werbebotschaft vergleichen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt drei Werbeanzeigen oder kurze Beiträge aus sozialen Medien. Frage: Was wird hier eigentlich verkauft, das Produkt oder ein Lebensgefühl?"
+            },
+            {
+              "phase": "Analyse",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen untersuchen je zwei Beispiele: Welches Menschenbild steckt darin (jung, erfolgreich, frei, unabhängig)? Was soll man tun, um so zu leben? Wer zahlt den Preis, zum Beispiel durch Produktionsbedingungen, Ressourcenverbrauch oder Verschuldung?"
+            },
+            {
+              "phase": "Kriterien",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse entwickelt Kriterien für Orientierungsangebote: Hält es, was es verspricht? Trägt es auch in schwierigen Zeiten? Wer profitiert davon? Welche Folgen hat es für andere und für die Umwelt?"
+            },
+            {
+              "phase": "Bibeltext",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare prüfen mit den Kriterien das Gleichnis vom verlorenen Sohn (Lk 15,11 bis 32): Welchem Lebensentwurf folgt der jüngere Sohn zunächst, was trägt ihn am Ende? Sie vergleichen mit einem Werbeversprechen aus der Analyse."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person notiert ein Orientierungsangebot, das ihr wichtig ist (Person, Verein, Glaube, Ziel), und prüft es mit zwei Kriterien. Die Notiz bleibt privat."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Analyse",
+            "text": "Hat jede Gruppe benannt, wer außer der Käuferin oder dem Käufer die Folgen trägt?",
+            "dann": "Wenn nicht, gemeinsam die Herstellung des beworbenen Produkts betrachten."
+          },
+          "ergebnis": "Analyse von Werbebotschaften, Kriterien für Orientierungsangebote und Vergleich mit Lk 15.",
+          "material": {
+            "vorhanden": [
+              "Bibel"
+            ],
+            "vorbereiten": [
+              "Werbeanzeigen oder Beiträge aus sozialen Medien (anonymisiert)",
+              "Arbeitsblatt Kriterien für Orientierungsangebote"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Werbung wirkt nur auf andere, nicht auf mich.",
+              "klaerung": "Werbung wirkt oft unbewusst, über Bilder und Gefühle. Gerade wer sich für unbeeinflussbar hält, prüft Botschaften seltener."
+            },
+            {
+              "vorstellung": "Das Christentum lehnt Besitz und Genuss ab.",
+              "klaerung": "Biblische Texte warnen vor Habgier und davor, das Leben im Besitz zu suchen. Sie feiern aber auch Feste und Freude. Die Frage ist, was das Leben trägt und wem etwas auf Kosten anderer genommen wird."
+            }
+          ],
+          "aufgabe": {
+            "text": "Wählen Sie eine Werbebotschaft, die Ihnen begegnet ist. Beschreiben Sie das versprochene Lebensgefühl und prüfen Sie es mit zwei Kriterien aus dem Unterricht.",
+            "erwartung": "Gute Antworten benennen Produkt und Lebensgefühl (zum Beispiel Freiheit durch ein neues Auto), wenden zwei Kriterien zutreffend an (zum Beispiel „Trägt es auch in schwierigen Zeiten?“: nein, Freiheit hängt nicht am Auto; „Folgen für andere und die Umwelt?“: Kosten, Emissionen, Rohstoffe) und kommen zu einem eigenen, begründeten Urteil."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden reflektieren eigene und angebotene Leitbilder. Überprüfbar über Kriterien und Aufgabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.3",
+      "titel": "Bibel und Lebensdeutung",
+      "jgst": "10",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 20",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Der Mensch als verantwortlicher Mitgestalter",
+          "text": "Zum biblischen Menschenbild nennt der Lehrplan unter anderem „der Mensch als Person, Geschöpf und Abbild Gottes: Gen 1,26f., der Mensch als verantwortlicher Mitgestalter: Gen 1,28“. Die Schülerinnen und Schüler verstehen, dass biblische Texte Beispiele für verantwortungsbewusstes Handeln enthalten.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 20, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            15
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Herrschaftsauftrag und Verantwortung für die Schöpfung",
+          "beschreibung": "Die Klasse liest Gen 1,26 bis 28 und Gen 2,15 und vergleicht zwei Deutungen des Auftrags „macht euch die Erde untertan“: als Erlaubnis zur Ausbeutung und als Auftrag zu verantwortlicher Gestaltung. Die Lernenden übertragen den Gedanken des verantwortlichen Mitgestalters auf ihren Beruf.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            15
+          ],
+          "zu": [
+            "Der Mensch als verantwortlicher Mitgestalter"
+          ],
+          "leitfrage": "Was bedeutet es für die Lernenden, die Erde verantwortlich mitzugestalten, wenn sie in ihrem Beruf mit Material, Energie und Natur umgehen?",
+          "ziele": [
+            "Die Lernenden geben die Aussagen von Gen 1,26 bis 28 und Gen 2,15 zum Auftrag des Menschen wieder.",
+            "Die Lernenden vergleichen zwei Deutungen des Herrschaftsauftrags.",
+            "Die Lernenden übertragen das Bild des verantwortlichen Mitgestalters auf ihr berufliches Handeln."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, welchen Auftrag Gen 1,28 und Gen 2,15 dem Menschen geben.",
+            "Ich kann zwei Deutungen von „macht euch die Erde untertan“ unterscheiden.",
+            "Ich kann an einem Beispiel aus meinem Beruf zeigen, was verantwortliches Mitgestalten heißt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft schreibt „Macht euch die Erde untertan“ an die Tafel. Die Klasse sammelt, wie der Satz heute verstanden wird und welche Bilder er auslöst."
+            },
+            {
+              "phase": "Textarbeit",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen Gen 1,26 bis 28 und Gen 2,15. Sie notieren: Wer gibt den Auftrag? Was ist der Mensch (Abbild, Geschöpf)? Welche Verben beschreiben seinen Auftrag (herrschen, bebauen, bewahren)?"
+            },
+            {
+              "phase": "Deutungen",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erhalten zwei kurze Deutungen: eine, die den Auftrag als Freibrief zur Nutzung versteht, und eine, die ihn im Bild des Königs oder Hirten versteht, der für sein Land und seine Herde sorgt. Sie prüfen, welche Deutung zum Text und zum Menschen als Abbild Gottes besser passt, und begründen."
+            },
+            {
+              "phase": "Übertragung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen übertragen auf ihren Beruf: Wo gestalten sie die Erde mit (Material, Energie, Wasser, Flächen, Lebensmittel)? Was hieße dort „bebauen und bewahren“? Sie formulieren je zwei Beispiele."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält Beispiele fest. Die Lehrkraft verweist darauf, dass das Thema in der Jahrgangsstufe 12/13 (Globalisierung und Gerechtigkeit, Schöpfung) wieder aufgenommen wird."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Deutungen",
+            "text": "Hat jede Gruppe ihre Entscheidung mit einer Stelle im Text begründet?",
+            "dann": "Wenn nicht, die Verben aus Gen 2,15 noch einmal in den Blick nehmen."
+          },
+          "ergebnis": "Textanalyse, begründete Deutung des Herrschaftsauftrags und Beispiele aus dem eigenen Beruf.",
+          "material": {
+            "vorhanden": [
+              "Bibel",
+              "Tafel oder Whiteboard"
+            ],
+            "vorbereiten": [
+              "Zwei Kurztexte mit unterschiedlichen Deutungen des Herrschaftsauftrags"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Die Bibel ist schuld an der Ausbeutung der Natur, weil sie dem Menschen die Herrschaft gibt.",
+              "klaerung": "Diese These wird diskutiert. Viele Auslegungen verstehen die Herrschaft im Zusammenhang mit Gen 2,15 und dem Bild des Menschen als Abbild Gottes als Auftrag zur Fürsorge, nicht als Erlaubnis zur Zerstörung."
+            },
+            {
+              "vorstellung": "Schöpfungsverantwortung ist nur Sache von Umweltberufen.",
+              "klaerung": "Jeder Beruf geht mit Material, Energie oder Lebewesen um. Verantwortliches Mitgestalten zeigt sich in alltäglichen Entscheidungen am Arbeitsplatz."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie mit Gen 1,28 und Gen 2,15, wie der Mensch nach biblischem Verständnis mit der Erde umgehen soll, und wenden Sie das auf ein Beispiel aus Ihrem Beruf an.",
+            "erwartung": "Gen 1,28 gibt dem Menschen den Auftrag, die Erde zu gestalten und über sie zu herrschen. Gen 2,15 präzisiert: den Garten bebauen und bewahren. Als Abbild Gottes soll der Mensch fürsorglich herrschen. Beispiel: In der Werkstatt Material sparsam zuschneiden und Reste verwerten, Gefahrstoffe sachgerecht entsorgen. Bewertet werden zutreffende Wiedergabe beider Stellen und eine passende Übertragung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren das Leitbild des Menschen als verantwortlicher Mitgestalter."
+            },
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erschließen eine neue Perspektive auf einen bekannten Text. Überprüfbar über Deutung und Aufgabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "10.4",
+      "titel": "Christentum und Lebenspraxis",
+      "jgst": "10",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 21",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Der Lernbereich enthält keinen Bezug zur nachhaltigen Entwicklung im Sinne dieses Nachschlagewerks."
+    },
+    {
+      "nr": "10.5",
+      "titel": "Gewissen und Entscheidung",
+      "jgst": "10",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 22",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Gewissensentscheidungen bei Gewalt und Mobbing",
+          "text": "Inhalt sind „Gewissensentscheidungen und ihre Folgen“, unter anderem Dilemmata, Respekt und Achtung (Lk 10,25 bis 37), Extremismus und Fanatismus, Gewalt, Mobbing und Cyberbullying sowie Gewissen und Widerstand (Geschwister Scholl, Martin Luther King). Die Schülerinnen und Schüler entwerfen Handlungsoptionen und wägen deren Folgen ab.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 22, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Mobbing in der Ausbildung als Gewissensentscheidung",
+          "beschreibung": "Die Klasse bearbeitet ein Dilemma: Ein Auszubildender bemerkt, dass ein neuer Kollege im Betrieb und in der Chatgruppe systematisch fertiggemacht wird. Wer etwas sagt, riskiert selbst Ärger. Mit dem Gleichnis vom barmherzigen Samariter (Lk 10,25 bis 37) strukturieren die Lernenden die Situation, entwerfen Handlungsoptionen und wägen ihre Folgen ab.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.1"
+          ],
+          "sdg": [
+            16
+          ],
+          "zu": [
+            "Gewissensentscheidungen bei Gewalt und Mobbing"
+          ],
+          "leitfrage": "Wie entscheiden die Lernenden, wenn sie Mobbing bemerken und Einschreiten für sie selbst Nachteile haben könnte?",
+          "ziele": [
+            "Die Lernenden strukturieren eine Situation, die eine Gewissensentscheidung erfordert.",
+            "Die Lernenden entwerfen Handlungsoptionen und wägen deren Folgen ab.",
+            "Die Lernenden vergleichen ihre Optionen mit der Botschaft von Lk 10,25 bis 37."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, welche Werte im Dilemma gegeneinander stehen.",
+            "Ich kann drei Handlungsmöglichkeiten mit ihren Folgen nennen.",
+            "Ich kann erklären, was das Gleichnis vom barmherzigen Samariter zu der Situation sagt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft schildert das Dilemma. Die Lernenden schreiben spontan auf einen Zettel, was sie tun würden. Die Zettel werden eingesammelt und erst am Ende betrachtet."
+            },
+            {
+              "phase": "Situation",
+              "min": 15,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare strukturieren die Situation: Wer ist beteiligt? Was steht für wen auf dem Spiel? Welche Werte stehen gegeneinander (Zugehörigkeit, Sicherheit, Gerechtigkeit, Mitgefühl)?"
+            },
+            {
+              "phase": "Bibeltext",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen lesen Lk 10,25 bis 37. Leitfragen: Warum gehen Priester und Levit vorbei? Was riskiert der Samariter? Welche Antwort gibt Jesus auf die Frage, wer der Nächste ist?"
+            },
+            {
+              "phase": "Handlungsoptionen",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwerfen mindestens drei Optionen (wegschauen, den Kollegen ansprechen, den Mobbenden widersprechen, Inhalte sichern und Ausbildungsleitung oder Jugend- und Auszubildendenvertretung informieren). Sie wägen Folgen für alle Beteiligten ab und entscheiden sich begründet."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Entscheidung vor. Die Lehrkraft liest die Zettel vom Beginn vor. Die Klasse vergleicht und hält fest, welche Unterstützung es im Betrieb gibt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Handlungsoptionen",
+            "text": "Hat jede Gruppe Folgen für den gemobbten Kollegen, für sich selbst und für die Mobbenden bedacht?",
+            "dann": "Wenn nicht, die Rollen der Beteiligten aus der Situationsanalyse einzeln durchgehen."
+          },
+          "ergebnis": "Strukturierte Dilemmasituation, abgewogene Handlungsoptionen und eine begründete Entscheidung.",
+          "material": {
+            "vorhanden": [
+              "Bibel",
+              "Zettel"
+            ],
+            "vorbereiten": [
+              "Dilemmabeschreibung",
+              "Kontakt von Ansprechpersonen im Betrieb und an der Schule (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mobbing ist ein Streit zwischen zwei Personen, da mischt man sich nicht ein.",
+              "klaerung": "Mobbing ist wiederholtes, gezieltes Herabsetzen, meist mit Zuschauenden. Die Zuschauenden haben großen Einfluss darauf, ob es weitergeht."
+            },
+            {
+              "vorstellung": "Der Samariter handelt nur aus Mitleid, das kann man nicht von allen verlangen.",
+              "klaerung": "Jesus dreht die Frage um: nicht wer mein Nächster ist, sondern wem ich zum Nächsten werde. Das ist eine Haltung, die man üben kann, auch in kleinen Schritten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie, welche Werte im Dilemma gegeneinander stehen, und begründen Sie eine Handlungsoption mit Bezug auf Lk 10,25 bis 37.",
+            "erwartung": "Gegeneinander stehen zum Beispiel die eigene Sicherheit und Zugehörigkeit zur Gruppe gegenüber Gerechtigkeit und Mitgefühl mit dem Kollegen. Begründete Option: den Kollegen ansprechen und Unterstützung anbieten, Inhalte sichern und die Ausbildungsleitung informieren. Wie der Samariter geht man nicht vorbei, sondern wird dem Betroffenen zum Nächsten, ohne sich selbst zu gefährden. Bewertet werden Wertekonflikt, Option und Bezug auf den Text."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden zeigen Empathie und Solidarität mit Betroffenen."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Handlungsoptionen in einem Wertekonflikt ab. Überprüfbar über Optionen und Aufgabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.1",
+      "titel": "Person und Gemeinschaft",
+      "jgst": "11",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 23",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Der Lernbereich enthält keinen Bezug zur nachhaltigen Entwicklung im Sinne dieses Nachschlagewerks."
+    },
+    {
+      "nr": "11.2",
+      "titel": "Gemeinschaft und Verschiedenheit",
+      "jgst": "11",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 24",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Umgang mit Fremden und Fremdenhass",
+          "text": "Inhalt ist das „Vertrautwerden mit Fremdem“, unter anderem Umgang mit Fremden (Ex 20,20, Lev 19,33, Dtn 10,17 bis 19), Verschiedenheit und Vielfalt als Bereicherung, Respekt und Toleranz, interreligiöses und interkulturelles Lernen sowie Fremdenhass, Fanatismus, Radikalismus und Fundamentalismus. Die Schülerinnen und Schüler wirken an Handlungsoptionen mit, die Gemeinschaft fördern.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 24, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            10,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Umgang mit Fremden in der Bibel und im Betrieb",
+          "beschreibung": "Die Klasse liest biblische Gebote zum Umgang mit Fremden (Lev 19,33 bis 34, Dtn 10,17 bis 19) und fragt, warum Israel an die eigene Fremdheit erinnert wird. Die Lernenden übertragen den Gedanken auf neue Kolleginnen und Kollegen, die aus anderen Ländern kommen, und entwickeln Ideen für einen guten Start im Betrieb.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.5"
+          ],
+          "sdg": [
+            10,
+            16
+          ],
+          "zu": [
+            "Umgang mit Fremden und Fremdenhass"
+          ],
+          "leitfrage": "Wie sorgen die Lernenden dafür, dass sich neue Kolleginnen und Kollegen aus anderen Ländern im Betrieb nicht fremd bleiben?",
+          "ziele": [
+            "Die Lernenden geben biblische Gebote zum Umgang mit Fremden und ihre Begründung wieder.",
+            "Die Lernenden erklären, wie Vorurteile und Fremdenhass entstehen können.",
+            "Die Lernenden entwickeln Handlungsoptionen, die Gemeinschaft im Betrieb fördern."
+          ],
+          "erfolgskriterien": [
+            "Ich kann sagen, wie die Bibel den Umgang mit Fremden begründet.",
+            "Ich kann einen Mechanismus nennen, durch den Vorurteile entstehen.",
+            "Ich kann zwei Dinge nennen, die einer neuen Kollegin oder einem neuen Kollegen den Start erleichtern."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft fragt: Wann haben Sie sich selbst einmal fremd gefühlt, zum Beispiel am ersten Ausbildungstag? Wer möchte, erzählt. Die Klasse sammelt, was damals geholfen hat."
+            },
+            {
+              "phase": "Bibeltext",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen Lev 19,33 bis 34 und Dtn 10,17 bis 19. Sie notieren das Gebot und seine Begründung („denn ihr seid selbst Fremde gewesen“) und erklären, warum Erinnerung an eigene Fremdheit das Verhalten verändern kann."
+            },
+            {
+              "phase": "Vorurteile",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft erklärt an einem Beispiel, wie Vorurteile entstehen (Verallgemeinerung, Abgrenzung der eigenen Gruppe, fehlender Kontakt) und wie sie in Fremdenhass umschlagen können. Die Klasse sammelt Gegenmittel (Begegnung, Kennenlernen, gemeinsame Aufgaben)."
+            },
+            {
+              "phase": "Übertragung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln einen Leitfaden „Die ersten zwei Wochen“ für neue Kolleginnen und Kollegen aus anderen Ländern: Patenschaft, verständliche Einweisung, gemeinsame Pause, Fragen ausdrücklich erlauben, Feiertage und Essgewohnheiten respektieren. Sie bedenken, was die neue Person selbst einbringen kann."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Leitfäden vor. Die Klasse wählt die fünf wirksamsten Punkte aus."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Übertragung",
+            "text": "Enthält jeder Leitfaden einen Punkt, bei dem die neue Person selbst etwas einbringt?",
+            "dann": "Wenn nicht, fragen: Was können die Kolleginnen und Kollegen von der neuen Person lernen?"
+          },
+          "ergebnis": "Deutung biblischer Gebote zum Umgang mit Fremden und ein Leitfaden für neue Kolleginnen und Kollegen.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb",
+            "text": "Wer möchte, gibt den Leitfaden an die Ausbildungsleitung oder die Jugend- und Auszubildendenvertretung weiter."
+          },
+          "material": {
+            "vorhanden": [
+              "Bibel",
+              "Plakate"
+            ],
+            "vorbereiten": [
+              "Kurzinformation zur Entstehung von Vorurteilen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer neu kommt, muss sich anpassen, die anderen nicht.",
+              "klaerung": "Integration gelingt, wenn beide Seiten aufeinander zugehen. Die Bibel richtet das Gebot ausdrücklich an die Einheimischen."
+            },
+            {
+              "vorstellung": "Vorurteile hat man oder man hat sie nicht.",
+              "klaerung": "Vorurteile haben alle Menschen in gewissem Maß. Entscheidend ist, sie zu bemerken und durch Begegnung und Wissen zu überprüfen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie die Begründung des Gebots in Lev 19,33 bis 34 und zeigen Sie, was daraus für den Umgang mit einem neuen Kollegen aus einem anderen Land folgt.",
+            "erwartung": "Das Gebot verlangt, den Fremden nicht zu unterdrücken, sondern ihn wie einen Einheimischen zu behandeln und zu lieben wie sich selbst. Begründet wird es mit der eigenen Erfahrung Israels als Fremde in Ägypten. Folgerung: sich an die eigene Unsicherheit als Neuling erinnern und dem Kollegen den Einstieg erleichtern, etwa durch Patenschaft, Erklären von Abläufen und Einbeziehen in die Pause. Bewertet werden Gebot, Begründung und Übertragung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in die Lage neuer Kolleginnen und Kollegen."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen planen gemeinsam einen Leitfaden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.3",
+      "titel": "Trinität und Gemeinschaft",
+      "jgst": "11",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 25",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Der Lernbereich enthält keinen Bezug zur nachhaltigen Entwicklung im Sinne dieses Nachschlagewerks."
+    },
+    {
+      "nr": "11.4",
+      "titel": "Gott und Menschenwürde",
+      "jgst": "11",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 26",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Schutz der Menschenwürde und der Menschenrechte",
+          "text": "Die Schülerinnen und Schüler „treten für den Schutz der Würde des Menschen ein“. Inhalte sind Menschenwürde und Menschenrechte (Entstehung und Inhalt, Gaudium et spes 12, Art. 1 GG) sowie Schutz und Einsatz für Menschenwürde und Menschenrechte, unter anderem Menschenhandel, sexualisierte Gewalt, Zivilcourage und Schulen gegen Rassismus.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 26, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            10,
+            16
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Gerechtes Wirtschaften und Gleichberechtigung",
+          "text": "Zum Einsatz für Menschenwürde nennt der Lehrplan unter anderem Gerechtigkeit, „Gleichberechtigung und Gleichwertigkeit: Gen 1, Gen 2“ sowie „gerechtes Wirtschaften: Laborem exercens, Sollicitudo rei socialis“.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 26, Inhalte zu den Kompetenzen",
+          "sdg": [
+            5,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Einsatz für Menschenwürde an der eigenen Schule",
+          "beschreibung": "Die Klasse erarbeitet die biblische Begründung der Menschenwürde (Gen 1,27) und ihre Verankerung in Art. 1 GG und der Allgemeinen Erklärung der Menschenrechte. Am Beispiel von Initiativen wie „Schule ohne Rassismus, Schule mit Courage“ und SOLWODI (Solidarität mit Frauen in Not) prüfen die Lernenden, wie Einsatz für Menschenwürde konkret aussieht, und planen einen eigenen Beitrag an der Schule.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.2"
+          ],
+          "sdg": [
+            10,
+            16
+          ],
+          "zu": [
+            "Schutz der Menschenwürde und der Menschenrechte"
+          ],
+          "leitfrage": "Wie setzen sich die Lernenden an ihrer Schule dafür ein, dass die Würde jedes Menschen geachtet wird?",
+          "ziele": [
+            "Die Lernenden erklären die biblische Begründung der Menschenwürde und ihre Verankerung im Grundgesetz.",
+            "Die Lernenden beschreiben Initiativen, die sich für Menschenwürde einsetzen.",
+            "Die Lernenden planen einen eigenen Beitrag zum Schutz der Menschenwürde an ihrer Schule."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum nach Gen 1,27 jeder Mensch Würde hat.",
+            "Ich kann eine Initiative und ihr Anliegen beschreiben.",
+            "Ich kann einen konkreten Beitrag nennen, den unsere Klasse leisten kann."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft liest Art. 1 Abs. 1 GG vor: „Die Würde des Menschen ist unantastbar.“ Frage: Woran merkt man im Alltag, dass jemandes Würde verletzt wird?"
+            },
+            {
+              "phase": "Begründung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen Gen 1,27, Art. 1 GG und Art. 1 der Allgemeinen Erklärung der Menschenrechte. Sie notieren, wie jede Quelle die Würde begründet (Gottebenbildlichkeit, Vernunft und Gewissen, Grundsatz des Staates) und was allen gemeinsam ist."
+            },
+            {
+              "phase": "Initiativen",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten je eine Initiative (zum Beispiel Schule ohne Rassismus, Schule mit Courage; SOLWODI; eine Initiative gegen Menschenhandel und Arbeitsausbeutung; eine Beratungsstelle am Schulort): Gegen welche Verletzung der Würde richtet sie sich, was tut sie, wie kann man mitwirken? Angaben aktuell prüfen."
+            },
+            {
+              "phase": "Planung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Klasse prüft, wo an der eigenen Schule die Würde von Menschen verletzt werden kann (Sprache, Ausgrenzung, Umgang mit Menschen mit Behinderung), und plant einen kleinen, realistischen Beitrag (Aktion am Tag der Menschenrechte, Kontakt zum Schulnetzwerk, Plakat zu Sprache im Schulhaus)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person notiert, was sie zum geplanten Beitrag beiträgt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Ist der geplante Beitrag konkret genug (wer, was, bis wann)?",
+            "dann": "Wenn nicht, mit den drei Fragen nachschärfen."
+          },
+          "ergebnis": "Vergleich der Begründungen der Menschenwürde, Steckbriefe zu Initiativen und ein Plan für einen Beitrag an der Schule.",
+          "wirkung": {
+            "an": "Schulgemeinschaft",
+            "text": "Die Klasse setzt ihren Beitrag mit Zustimmung der Schulleitung um, zum Beispiel am Tag der Menschenrechte (10. Dezember)."
+          },
+          "material": {
+            "vorhanden": [
+              "Bibel",
+              "Grundgesetz",
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Text der Allgemeinen Erklärung der Menschenrechte, Art. 1",
+              "Kurzinformationen zu Initiativen (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Würde muss man sich verdienen.",
+              "klaerung": "Nach christlichem Verständnis und nach dem Grundgesetz hat jeder Mensch Würde, unabhängig von Leistung, Herkunft oder Verhalten. Sie kann verletzt, aber nicht verloren werden."
+            },
+            {
+              "vorstellung": "Menschenhandel gibt es nur in fernen Ländern.",
+              "klaerung": "Menschenhandel und Arbeitsausbeutung kommen auch in Deutschland vor, zum Beispiel in der Prostitution, auf Baustellen, in der Landwirtschaft oder in der Fleischindustrie. Beratungsstellen geben aktuelle Informationen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie, wie Gen 1,27 und Art. 1 GG die Würde des Menschen begründen, und beschreiben Sie eine Situation aus dem Alltag, in der Sie für die Würde eines Menschen eintreten könnten.",
+            "erwartung": "Gen 1,27: Jeder Mensch ist als Abbild Gottes geschaffen, Mann und Frau gleichermaßen, daraus folgt seine Würde. Art. 1 GG: Die Würde ist unantastbar, sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt, sie gilt für jeden Menschen ohne Bedingung. Situation zum Beispiel: abwertende Sprüche über eine Mitschülerin mit Behinderung, Eintreten durch Widerspruch und Unterstützung. Bewertet werden beide Begründungen und eine passende Situation."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden zeigen Solidarität mit Menschen, deren Würde verletzt wird."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse plant einen Beitrag und gewinnt andere dafür."
+            }
+          ]
+        },
+        {
+          "titel": "Würde der Arbeit nach Laborem exercens",
+          "beschreibung": "Die Klasse erarbeitet Grundgedanken der Enzyklika Laborem exercens (1981): Die Arbeit ist für den Menschen da, nicht der Mensch für die Arbeit. Die Lernenden prüfen damit Fälle aus der Arbeitswelt, etwa ungleichen Lohn für Frauen und Männer, Arbeit ohne Arbeitsschutz oder Leistungsdruck, und begründen, was gerechtes Wirtschaften verlangt.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.2"
+          ],
+          "sdg": [
+            5,
+            8
+          ],
+          "zu": [
+            "Gerechtes Wirtschaften und Gleichberechtigung"
+          ],
+          "leitfrage": "Was verlangen die Lernenden von einer Arbeit, die der Würde des Menschen gerecht wird, und was tragen sie selbst dazu bei?",
+          "ziele": [
+            "Die Lernenden geben den Grundsatz vom Vorrang der Person vor der Arbeit wieder.",
+            "Die Lernenden prüfen Fälle aus der Arbeitswelt am Maßstab der Menschenwürde.",
+            "Die Lernenden begründen Anforderungen an gerechtes Wirtschaften, auch mit Blick auf die Gleichberechtigung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Grundsatz „Arbeit ist für den Menschen da“ erklären.",
+            "Ich kann an einem Fall zeigen, wo die Würde bei der Arbeit verletzt wird.",
+            "Ich kann eine Anforderung an gerechtes Wirtschaften begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft fragt: Wofür arbeiten Sie? Die Klasse sammelt Antworten (Geld, Anerkennung, Sinn, Gemeinschaft) und ordnet sie."
+            },
+            {
+              "phase": "Textarbeit",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen kurze Auszüge aus Laborem exercens (zum Beispiel Nr. 6 und 9, Vorrang der Arbeit im subjektiven Sinn, Arbeit als Weg der Selbstverwirklichung) und formulieren den Kerngedanken in eigenen Worten."
+            },
+            {
+              "phase": "Fallprüfung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen je einen Fall: Frauen erhalten für vergleichbare Arbeit weniger Lohn; ein Betrieb spart beim Arbeitsschutz; Beschäftigte werden über eine App minütlich bewertet; eine Auszubildende muss regelmäßig ausbildungsfremde Arbeiten erledigen. Leitfrage: Wird der Mensch hier als Person oder als Werkzeug behandelt? Sie ziehen Gen 1,27 (Gleichwertigkeit von Mann und Frau) heran."
+            },
+            {
+              "phase": "Präsentation",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Prüfung vor. Die Klasse sammelt Anforderungen an gerechtes Wirtschaften (gerechter Lohn, Arbeitsschutz, Mitbestimmung, Gleichbehandlung)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person notiert, was sie in ihrer Ausbildung selbst zu einer menschenwürdigen Arbeit beitragen kann, etwa im Umgang mit Kolleginnen und Kollegen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Fallprüfung",
+            "text": "Hat jede Gruppe ihre Bewertung mit einer Stelle aus dem Text begründet?",
+            "dann": "Wenn nicht, den Kerngedanken aus der Textarbeit wörtlich auf den Fall anwenden."
+          },
+          "ergebnis": "Kerngedanke von Laborem exercens, Prüfung von vier Fällen und Anforderungen an gerechtes Wirtschaften.",
+          "material": {
+            "vorhanden": [
+              "Bibel"
+            ],
+            "vorbereiten": [
+              "Auszüge aus Laborem exercens",
+              "Fallkarten aus der Arbeitswelt"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Kirchliche Soziallehre ist gegen Unternehmen und Gewinn.",
+              "klaerung": "Die Soziallehre erkennt Eigentum, Unternehmertum und Gewinn an. Sie verlangt, dass wirtschaftliches Handeln dem Menschen dient und die Würde der Arbeitenden achtet."
+            },
+            {
+              "vorstellung": "Lohnunterschiede zwischen Frauen und Männern sind Vergangenheit.",
+              "klaerung": "Es gibt weiterhin Unterschiede, auch bei vergleichbarer Tätigkeit. Die Lehrkraft stellt aktuelle Zahlen bereit."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Betrieb lässt Auszubildende regelmäßig Überstunden machen, die weder bezahlt noch ausgeglichen werden. Beurteilen Sie den Fall mit dem Grundsatz aus Laborem exercens.",
+            "erwartung": "Nach Laborem exercens ist die Arbeit für den Menschen da. Werden Auszubildende ohne Ausgleich länger eingesetzt, wird ihre Arbeitskraft genutzt, ohne ihre Person, ihre Gesundheit und ihr Recht auf gerechten Lohn zu achten. Das widerspricht dem Vorrang der Person. Hinweis: Auch rechtlich sind Überstunden von Auszubildenden besonders zu vergüten oder auszugleichen. Bewertet werden zutreffende Anwendung des Grundsatzes und begründetes Urteil."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden nutzen Vorstellungen von Gerechtigkeit als Maßstab. Überprüfbar über Fallprüfung und Aufgabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "11.5",
+      "titel": "Menschenwürde und Lebensschutz",
+      "jgst": "11",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 27",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Wertschätzung von Menschen mit Behinderung",
+          "text": "Die Schülerinnen und Schüler „erläutern, warum die Menschenwürde über Nützlichkeitserwägungen steht“. Zum Schutz des Lebens nennt der Lehrplan unter anderem die „Wertschätzung von Menschen mit Handicap“, daneben Abtreibung, Sterbebegleitung, Reproduktionsmedizin und Organspende.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 27, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Menschenwürde vor Nützlichkeit am Beispiel der Inklusion im Betrieb",
+          "beschreibung": "Die Klasse untersucht, wie Menschen mit Behinderung in Ausbildung und Arbeit einbezogen werden, etwa in Inklusionsbetrieben oder durch angepasste Arbeitsplätze. Die Lernenden prüfen die Frage, ob ein Mensch nach seinem Nutzen für den Betrieb bewertet werden darf, mit der christlichen Lehre von der Würde jedes Menschen und entwickeln Ideen für mehr Teilhabe.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.4"
+          ],
+          "sdg": [
+            10
+          ],
+          "zu": [
+            "Wertschätzung von Menschen mit Behinderung"
+          ],
+          "leitfrage": "Wie gestalten die Lernenden einen Arbeitsplatz, an dem ein Mensch nicht nach seiner Leistung, sondern nach seiner Würde zählt?",
+          "ziele": [
+            "Die Lernenden erläutern, warum die Menschenwürde über Nützlichkeitserwägungen steht.",
+            "Die Lernenden beschreiben Formen der Teilhabe von Menschen mit Behinderung am Arbeitsleben.",
+            "Die Lernenden entwickeln Vorschläge für mehr Teilhabe in ihrem Berufsfeld."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum die Würde eines Menschen nicht von seiner Leistung abhängt.",
+            "Ich kann zwei Formen der Teilhabe am Arbeitsleben beschreiben.",
+            "Ich kann einen Vorschlag für mehr Teilhabe in meinem Beruf machen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zitiert einen erfundenen Satz eines Betriebsleiters: „Wir stellen nur ein, wer voll leistungsfähig ist, alles andere rechnet sich nicht.“ Die Klasse nimmt spontan Stellung."
+            },
+            {
+              "phase": "Begründung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten mit Gen 1,27 und einem kurzen Auszug aus einer kirchlichen Stellungnahme (zum Beispiel „Gott ist ein Freund des Lebens“, 1989) die Begründung der Würde unabhängig von Leistung und Gesundheit."
+            },
+            {
+              "phase": "Teilhabe",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten je eine Form der Teilhabe am Arbeitsleben: Inklusionsbetrieb, Werkstatt für Menschen mit Behinderung, angepasster Arbeitsplatz im allgemeinen Betrieb, unterstützte Ausbildung. Sie notieren Chancen und Grenzen. Angaben aktuell prüfen."
+            },
+            {
+              "phase": "Vorschläge",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwickeln für ihr Berufsfeld zwei Vorschläge, wie ein Arbeitsplatz oder ein Ablauf für einen Menschen mit einer bestimmten Beeinträchtigung angepasst werden könnte (zum Beispiel Sehen, Hören, Bewegung, Lernen)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse antwortet gemeinsam dem Betriebsleiter aus dem Einstieg in drei Sätzen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vorschläge",
+            "text": "Ist jeder Vorschlag auf eine konkrete Tätigkeit im Berufsfeld bezogen?",
+            "dann": "Wenn nicht, eine typische Tätigkeit aus dem Ausbildungsberuf auswählen und Schritt für Schritt durchgehen."
+          },
+          "ergebnis": "Begründung der Würde unabhängig von Leistung, Übersicht über Formen der Teilhabe und Vorschläge für das eigene Berufsfeld.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb oder Einrichtung vor Ort",
+            "text": "Wer möchte, besucht mit der Klasse oder privat einen Inklusionsbetrieb in der Region oder lädt eine Person aus einem solchen Betrieb ein."
+          },
+          "material": {
+            "vorhanden": [
+              "Bibel"
+            ],
+            "vorbereiten": [
+              "Auszug aus einer kirchlichen Stellungnahme",
+              "Kurzinformationen zu Formen der Teilhabe am Arbeitsleben (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Menschen mit Behinderung können im normalen Betrieb nicht mithalten.",
+              "klaerung": "Viele Menschen mit Behinderung arbeiten erfolgreich in allgemeinen Betrieben, oft mit kleinen Anpassungen. Entscheidend ist, die Fähigkeiten zu sehen und den Arbeitsplatz passend zu gestalten."
+            },
+            {
+              "vorstellung": "Inklusion ist reine Nächstenliebe und kostet den Betrieb nur.",
+              "klaerung": "Es gibt Förderungen für angepasste Arbeitsplätze, und viele Betriebe berichten von positiven Wirkungen auf das Team. Die christliche Begründung braucht aber keine Kostenrechnung: Die Würde gilt unabhängig vom Nutzen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nehmen Sie Stellung zu der Aussage: „Ein Mensch ist so viel wert, wie er leistet.“ Begründen Sie Ihre Stellungnahme aus christlicher Sicht.",
+            "erwartung": "Aus christlicher Sicht hat jeder Mensch Würde, weil er als Abbild Gottes geschaffen und von Gott gewollt ist (Gen 1,27). Diese Würde hängt nicht von Leistung, Gesundheit oder Nützlichkeit ab. Die Aussage widerspricht dem und würde Kranke, Alte und Menschen mit Behinderung abwerten. Bewertet werden eine klare Stellungnahme und eine zutreffende Begründung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nehmen die Perspektive von Menschen mit Behinderung ein."
+            },
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nutzen die Würde jedes Menschen als Maßstab für die Gestaltung von Arbeit."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Die übrigen Inhalte des Lernbereichs (Abtreibung, Sterbehilfe, Reproduktionsmedizin, Organspende) sind Fragen des Lebensschutzes und hier nicht als Bezug zur nachhaltigen Entwicklung erfasst."
+    },
+    {
+      "nr": "12.1",
+      "titel": "Ehe und Gesellschaft",
+      "jgst": "12/13",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 28",
+      "bezuege": [],
+      "ideen": [],
+      "hinweis": "Der Lernbereich enthält keinen Bezug zur nachhaltigen Entwicklung im Sinne dieses Nachschlagewerks."
+    },
+    {
+      "nr": "12.2",
+      "titel": "Zukunft und Weltgestaltung",
+      "jgst": "12/13",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 29",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Handlungsräume für Frieden und Nachhaltigkeit",
+          "text": "Die Schülerinnen und Schüler „entwerfen umsetzbare Konzepte im Sinne der Reich-Gottes-Botschaft und setzen sich dafür ein“. Als Handlungsräume nennt der Lehrplan Politik, Wirtschaft und soziales Engagement, gerechte Weltordnung, Einsatz für Weltfrieden, Eintreten gegen Unterdrückung und Gewalt sowie das „Eintreten für die Erhaltung der Lebensgrundlagen; Nachhaltigkeit“. Verwiesen wird auf Sozialkunde 12.2 „Lebens- und Zukunftssicherung durch ökologisch nachhaltige Entwicklung“.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 29, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            12,
+            13,
+            16
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Vertrauen in die Zukunft angesichts von Weltuntergangsszenarien",
+          "text": "Inhalt ist „Vertrauen in die Zukunft und Mut zum eigenen Leben“, unter anderem Zukunftsvisionen und Weltuntergangsszenarien, Sinnfrage und Sinnfindung sowie Scheitern und Neubeginn. Die Schülerinnen und Schüler erkennen ihre Freiheit und Möglichkeit zur Veränderung der Welt.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 29, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            13
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Hoffnung und Handeln angesichts der Klimakrise",
+          "beschreibung": "Die Klasse spricht über Zukunftsbilder zwischen Weltuntergang und Fortschrittsglauben, die mit der Klimakrise verbunden sind. Die Lernenden unterscheiden Optimismus und Hoffnung, lernen die christliche Hoffnung als Grund zum Handeln kennen (Röm 8,31; Dietrich Bonhoeffer) und erfahren, dass gemeinsames Handeln gegen Ohnmachtsgefühle hilft.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.3"
+          ],
+          "sdg": [
+            13
+          ],
+          "zu": [
+            "Vertrauen in die Zukunft angesichts von Weltuntergangsszenarien"
+          ],
+          "leitfrage": "Was gibt den Lernenden Hoffnung, wenn sie an die Zukunft des Klimas denken, und was können sie daraus machen?",
+          "ziele": [
+            "Die Lernenden beschreiben eigene Gefühle und Zukunftsbilder zur Klimakrise, soweit sie das möchten.",
+            "Die Lernenden unterscheiden Optimismus, Hoffnung und Verzweiflung.",
+            "Die Lernenden erklären, wie christliche Hoffnung zum Handeln ermutigen kann."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Unterschied zwischen Optimismus und Hoffnung erklären.",
+            "Ich kann eine Aussage Bonhoeffers oder aus Röm 8 in eigenen Worten wiedergeben.",
+            "Ich kann eine Handlung nennen, mit der ich mich weniger ohnmächtig fühle."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Die Lernenden wählen aus einer Bildkartei ein Bild, das ihr Gefühl beim Gedanken an die Zukunft des Klimas ausdrückt (von Untergang bis Zuversicht). Wer möchte, erklärt die Wahl. Alle Gefühle sind zulässig."
+            },
+            {
+              "phase": "Zukunftsbilder",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen untersuchen kurze Texte oder Filmausschnitte mit Weltuntergangsszenarien und mit Fortschrittsversprechen. Leitfragen: Was löst das Bild aus? Was ist dabei richtig, was überzeichnet? Lädt es zum Handeln ein oder lähmt es?"
+            },
+            {
+              "phase": "Hoffnung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen Röm 8,31 bis 39 und einen kurzen Text von Dietrich Bonhoeffer (zum Beispiel „Von guten Mächten“ oder das ihm zugeschriebene Wort vom Apfelbäumchen, Zuschreibung von der Lehrkraft prüfen). Sie unterscheiden: Optimismus (es wird schon gut), Hoffnung (ich handle, auch wenn ich nicht weiß, wie es ausgeht), Verzweiflung (es hat keinen Sinn)."
+            },
+            {
+              "phase": "Handeln",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln Handlungen, die Wirkung haben und Ohnmacht verringern, auf drei Ebenen: persönlich, im Betrieb, gemeinsam mit anderen (Gemeinde, Verband, Kirchengemeinde). Die Lehrkraft weist auf Befunde hin, dass gemeinsames Handeln mit Sorgen leichter umgehen lässt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person wählt eine Handlung aus und notiert einen ersten Schritt. Die Bildkarte vom Beginn kann neu gewählt werden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Hoffnung",
+            "text": "Hat jedes Paar die drei Haltungen an einem eigenen Beispiel unterschieden?",
+            "dann": "Wenn nicht, gemeinsam an einer Situation aus dem Alltag üben, etwa vor einer schwierigen Prüfung."
+          },
+          "ergebnis": "Unterscheidung von Optimismus, Hoffnung und Verzweiflung und eine persönliche Handlung mit erstem Schritt.",
+          "material": {
+            "vorhanden": [
+              "Bibel",
+              "Bildkartei"
+            ],
+            "vorbereiten": [
+              "Kurze Texte oder Filmausschnitte zu Zukunftsbildern",
+              "Text von Dietrich Bonhoeffer"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer über die Klimakrise Angst hat, ist überempfindlich.",
+              "klaerung": "Sorgen über die Klimakrise sind eine verständliche Reaktion auf eine reale Bedrohung. Hilfreich ist, sie ernst zu nehmen und in Handeln zu verwandeln, statt sie wegzuschieben."
+            },
+            {
+              "vorstellung": "Christliche Hoffnung heißt, dass Gott es schon richten wird und man nichts tun muss.",
+              "klaerung": "Christliche Hoffnung vertraut darauf, dass Gott die Welt nicht aufgibt. Das ist nach biblischem Verständnis ein Grund, sich für die Welt einzusetzen, nicht ein Grund zur Untätigkeit."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie den Unterschied zwischen Optimismus und Hoffnung und zeigen Sie an einem Beispiel, wie Hoffnung zum Handeln für den Klimaschutz führen kann.",
+            "erwartung": "Optimismus erwartet, dass sich die Dinge von selbst zum Guten wenden. Hoffnung rechnet mit Schwierigkeiten und handelt trotzdem, weil sie dem Handeln Sinn zuspricht. Beispiel: Jemand weiß, dass eine einzelne Fahrgemeinschaft das Klima nicht rettet, gründet sie trotzdem mit Kolleginnen und Kollegen, weil sie einen Beitrag leistet und andere ermutigt. Bewertet werden zutreffende Unterscheidung und schlüssiges Beispiel."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden finden einen eigenen Handlungsschritt."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden setzen sich mit Unsicherheiten über die Zukunft auseinander."
+            }
+          ]
+        },
+        {
+          "titel": "Konzept für ein Nachhaltigkeitsprojekt im Sinne der Reich-Gottes-Botschaft",
+          "beschreibung": "Die Klasse lernt die Reich-Gottes-Botschaft als Auftrag zur Gestaltung der Gegenwart kennen (Senfkorngleichnis Mt 13,31 bis 32; Gaudium et spes 45) und vergleicht sie mit Gegenentwürfen wie Konsumgesellschaft und Leistungsgesellschaft. Die Lernenden entwerfen ein umsetzbares Projekt in einem der Handlungsräume des Lehrplans: Erhaltung der Lebensgrundlagen, Frieden oder Einsatz gegen Unterdrückung.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.3"
+          ],
+          "sdg": [
+            12,
+            13,
+            16
+          ],
+          "zu": [
+            "Handlungsräume für Frieden und Nachhaltigkeit"
+          ],
+          "leitfrage": "Welches kleine Projekt setzen die Lernenden in Gang, damit von ihrer Schule oder ihrem Betrieb aus die Welt ein Stück gerechter und lebensfreundlicher wird?",
+          "ziele": [
+            "Die Lernenden erklären die Reich-Gottes-Botschaft als Angebot und Auftrag zur Gestaltung der Gegenwart.",
+            "Die Lernenden vergleichen die Botschaft mit Gegenentwürfen wie Konsum- und Leistungsgesellschaft.",
+            "Die Lernenden entwerfen ein umsetzbares Projekt in einem Handlungsraum des Lehrplans."
+          ],
+          "erfolgskriterien": [
+            "Ich kann das Senfkorngleichnis auf ein eigenes Projekt beziehen.",
+            "Ich kann einen Unterschied zwischen Reich-Gottes-Botschaft und Konsumgesellschaft nennen.",
+            "Ich kann unser Projekt mit Ziel, Schritten und Zuständigkeit beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Senfkorn und liest Mt 13,31 bis 32. Frage: Was sagt das Gleichnis über kleine Anfänge?"
+            },
+            {
+              "phase": "Reich Gottes",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten mit einem kurzen Text, wie das Reich Gottes nach christlichem Verständnis schon jetzt beginnt und zugleich noch aussteht. Sie vergleichen mit Leitbildern der Konsumgesellschaft und der Leistungsgesellschaft: Was zählt dort, was zählt im Reich Gottes?"
+            },
+            {
+              "phase": "Projektideen",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen wählen einen Handlungsraum (Erhaltung der Lebensgrundlagen, Frieden, Einsatz gegen Unterdrückung) und sammeln Projektideen in Reichweite der Klasse, zum Beispiel Reparaturtag, Kleidertausch, Pflanzaktion mit der Kirchengemeinde, Begegnung mit Geflüchteten, Spendenlauf für eine Partnerschule."
+            },
+            {
+              "phase": "Konzept",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe arbeitet eine Idee als Konzept aus: Ziel, Zielgruppe, Schritte, Zuständigkeiten, Zeitplan, benötigte Erlaubnisse, mögliche Partner (Schülermitverantwortung, Schulpastoral, Kirchengemeinde, Betrieb)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Konzepte kurz vor. Die Klasse wählt ein Projekt zur Umsetzung oder gibt Konzepte an die Schülermitverantwortung weiter."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Konzept",
+            "text": "Ist für jeden Schritt eine verantwortliche Person benannt?",
+            "dann": "Wenn nicht, Zuständigkeiten in der Gruppe verteilen, bevor das Konzept vorgestellt wird."
+          },
+          "ergebnis": "Vergleich Reich-Gottes-Botschaft und Gegenentwürfe sowie ausgearbeitete Projektkonzepte.",
+          "wirkung": {
+            "an": "Schulgemeinschaft oder Kirchengemeinde",
+            "text": "Die Klasse setzt ein Projekt mit Zustimmung der Schulleitung um oder bietet es einer Kirchengemeinde oder der Schülermitverantwortung an. Ob sie es umsetzt, entscheidet die Klasse."
+          },
+          "material": {
+            "vorhanden": [
+              "Bibel",
+              "Plakate"
+            ],
+            "vorbereiten": [
+              "Senfkorn oder Bild",
+              "Kurztext zur Reich-Gottes-Botschaft",
+              "Vorlage für ein Projektkonzept"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein kleines Projekt ändert nichts.",
+              "klaerung": "Das Senfkorngleichnis betont gerade den kleinen Anfang. Kleine Projekte haben eine unmittelbare Wirkung vor Ort, sie ermutigen andere und zeigen, dass Veränderung möglich ist."
+            },
+            {
+              "vorstellung": "Reich Gottes meint nur das Jenseits.",
+              "klaerung": "Nach christlichem Verständnis beginnt das Reich Gottes schon in dieser Welt, wo Menschen gerecht, friedlich und liebevoll handeln, und wird von Gott vollendet."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie ein Projekt, das Ihre Klasse für die Erhaltung der Lebensgrundlagen umsetzen könnte, und begründen Sie es mit der Reich-Gottes-Botschaft.",
+            "erwartung": "Gute Antworten beschreiben ein realistisches Projekt mit Ziel, Schritten und Beteiligten (zum Beispiel einen Reparaturtag an der Schule mit Auszubildenden verschiedener Berufe) und begründen es: Das Reich Gottes beginnt im Kleinen (Mt 13,31 bis 32), Christen sind beauftragt, die Gegenwart verantwortlich zu gestalten und die Schöpfung zu bewahren."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen planen ein Projekt gemeinsam."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden gewinnen andere für ihr Projekt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.3",
+      "titel": "Globalisierung und Gerechtigkeit",
+      "jgst": "12/13",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 30",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Bewahrung der Schöpfung und nachhaltiges Handeln",
+          "text": "Die Schülerinnen und Schüler „begreifen die Reich-Gottes-Botschaft als Auftrag an die Kirche, sich für Gerechtigkeit und Bewahrung der Schöpfung einzusetzen“ und „entwerfen vom christlichen Standpunkt aus Strategien, die vernetztes Denken und nachhaltiges Handeln fördern“. Inhalte sind unter anderem Ausbeutung oder Schutz der Schöpfung und der Mensch als Teil der Schöpfung (Gen 1,26 bis 31).",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 30, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            13,
+            15
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Gerechter Lohn und fairer Handel",
+          "text": "Zur Soziallehre nennt der Lehrplan unter anderem Sozialenzykliken, „gerechter Lohn und fairer Handel: Gaudium et spes 67-71; Wirtschaftsethik: Produktionsbedingungen und Handelswege“.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 30, Inhalte zu den Kompetenzen",
+          "sdg": [
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Menschenrechte und Asylrecht",
+          "text": "Zum globalen Zusammenleben nennt der Lehrplan unter anderem die UNO, das Leben in einer vernetzten Welt und „Menschenrechte im Kontext von Politik und Wirtschaft: Asylrecht und Asylpolitik“. Die Schülerinnen und Schüler unterscheiden Folgen der Globalisierung, indem sie verschiedene Perspektiven einnehmen.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 30, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            10,
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Schöpfungsverantwortung im eigenen Betrieb",
+          "beschreibung": "Die Klasse erarbeitet, wie die katholische Kirche die Bewahrung der Schöpfung begründet (Gen 1,26 bis 31; Enzyklika Laudato si’ von Papst Franziskus, 2015, über den Lehrplan hinaus), und entwirft für den eigenen Betrieb oder die Schule eine Strategie, die vernetztes Denken und nachhaltiges Handeln fördert.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "10.3",
+            "12.2"
+          ],
+          "sdg": [
+            13,
+            15
+          ],
+          "zu": [
+            "Bewahrung der Schöpfung und nachhaltiges Handeln"
+          ],
+          "leitfrage": "Welche Strategie entwickeln die Lernenden, damit ihr Betrieb oder ihre Schule die Schöpfung achtsamer behandelt?",
+          "ziele": [
+            "Die Lernenden erklären die christliche Begründung der Bewahrung der Schöpfung.",
+            "Die Lernenden stellen Zusammenhänge zwischen Umweltzerstörung und Armut dar (vernetztes Denken).",
+            "Die Lernenden entwerfen eine Strategie für nachhaltiges Handeln in Betrieb oder Schule."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum Christen sich für die Bewahrung der Schöpfung einsetzen.",
+            "Ich kann an einem Beispiel zeigen, wie Umweltfragen und soziale Fragen zusammenhängen.",
+            "Ich kann eine Maßnahme unserer Strategie beschreiben und begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt zwei Bilder: eine intakte Landschaft und eine zerstörte (zum Beispiel Tagebau, Plastik am Strand). Frage: Was ist hier verloren gegangen, und wem?"
+            },
+            {
+              "phase": "Begründung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen Gen 1,26 bis 31 (Rückbezug auf Jahrgangsstufe 10) und kurze Auszüge aus Laudato si’ (zum Beispiel Nr. 13, 49, 139: gemeinsames Haus, Schrei der Erde und Schrei der Armen, ganzheitliche Ökologie). Sie halten fest: Warum ist die Schöpfung zu bewahren, und wie hängen Umwelt und Armut zusammen?"
+            },
+            {
+              "phase": "Vernetzung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen zu einem Thema aus ihrem Berufsfeld ein Wirkungsnetz (zum Beispiel Rohstoffabbau für Elektronik, Lebensmittelabfälle, Energieverbrauch): Welche Folgen hat es für Natur, Menschen vor Ort und Menschen in anderen Ländern?"
+            },
+            {
+              "phase": "Strategie",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entwerfen für Betrieb oder Schule eine Strategie mit drei Maßnahmen, die an verschiedenen Stellen des Netzes ansetzen. Sie bedenken, wer zustimmen muss und was es kostet. Betriebsinterne Angaben nur, wenn sie unbedenklich sind."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Galeriegang. Jede Person markiert die Maßnahme, die sie am ehesten selbst anstoßen könnte."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vernetzung",
+            "text": "Enthält jedes Wirkungsnetz Folgen für Menschen in anderen Ländern?",
+            "dann": "Wenn nicht, nach der Herkunft der Rohstoffe oder dem Ziel der Abfälle fragen."
+          },
+          "ergebnis": "Christliche Begründung der Schöpfungsbewahrung, Wirkungsnetz und Strategie für Betrieb oder Schule.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb oder Schule",
+            "text": "Wer möchte, stellt die Strategie im Betrieb vor oder gibt sie an die Schulleitung oder die Umweltgruppe der Schule weiter."
+          },
+          "material": {
+            "vorhanden": [
+              "Bibel",
+              "Plakate"
+            ],
+            "vorbereiten": [
+              "Auszüge aus Laudato si’",
+              "Bildpaare intakte und zerstörte Landschaft"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Umweltschutz und Kampf gegen Armut stehen in Konkurrenz.",
+              "klaerung": "Arme Menschen sind von Umweltzerstörung oft stärker betroffen, etwa durch Dürren oder verschmutztes Wasser. Laudato si’ spricht deshalb von einer ganzheitlichen Ökologie, die beides zusammen sieht."
+            },
+            {
+              "vorstellung": "Die Kirche äußert sich erst seit Kurzem zur Umwelt.",
+              "klaerung": "Die Verantwortung für die Schöpfung ist biblisch begründet. Kirchliche Stellungnahmen dazu gibt es seit Jahrzehnten, Laudato si’ hat das Thema 2015 ausführlich entfaltet."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie an einem Beispiel aus Ihrem Beruf, wie Umweltzerstörung und soziale Ungerechtigkeit zusammenhängen, und schlagen Sie eine Maßnahme vor.",
+            "erwartung": "Zum Beispiel: Für elektronische Bauteile werden Rohstoffe wie Kobalt abgebaut, teils unter gefährlichen Bedingungen und mit Schäden für Wasser und Böden vor Ort; die Menschen dort tragen die Folgen, der Nutzen entsteht anderswo. Maßnahme: Geräte länger nutzen und reparieren, Altgeräte fachgerecht zurückführen, bei der Beschaffung auf Herkunftsnachweise achten. Bewertet werden ein schlüssiger Zusammenhang und eine passende Maßnahme."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden ökologische und soziale Perspektiven. Überprüfbar über Wirkungsnetz und Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen entwerfen gemeinsam eine Strategie."
+            }
+          ]
+        },
+        {
+          "titel": "Fairer Handel und gerechter Lohn in der Lieferkette",
+          "beschreibung": "Die Klasse untersucht mit der katholischen Soziallehre (Gaudium et spes 67 bis 71), wie ein gerechter Lohn bestimmt wird und welche Rolle der faire Handel spielt. Die Lernenden vergleichen Produktionsbedingungen und Handelswege eines konventionellen und eines fair gehandelten Produkts und prüfen, was Betriebe und Verbraucher tun können.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.4"
+          ],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Gerechter Lohn und fairer Handel"
+          ],
+          "leitfrage": "Was sind die Lernenden bereit, für faire Arbeitsbedingungen am anderen Ende der Lieferkette zu tun, als Kundinnen und Kunden und im Beruf?",
+          "ziele": [
+            "Die Lernenden geben die Aussage von Gaudium et spes zum gerechten Lohn wieder.",
+            "Die Lernenden vergleichen Produktionsbedingungen und Handelswege eines konventionellen und eines fair gehandelten Produkts.",
+            "Die Lernenden beurteilen Möglichkeiten und Grenzen des fairen Handels."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, was nach Gaudium et spes ein gerechter Lohn leisten muss.",
+            "Ich kann zwei Unterschiede zwischen konventionellem und fairem Handel nennen.",
+            "Ich kann eine Grenze des fairen Handels benennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft legt zwei Packungen Kaffee oder Schokolade auf den Tisch, eine mit Fairtrade-Siegel. Frage: Was unterscheidet die beiden, außer dem Preis?"
+            },
+            {
+              "phase": "Textarbeit",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen Gaudium et spes 67 (gerechter Lohn soll ein menschenwürdiges Leben für die Arbeitenden und ihre Familien ermöglichen) und formulieren Kriterien für einen gerechten Lohn."
+            },
+            {
+              "phase": "Lieferkette",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen verfolgen mit vorbereitetem Material den Weg beider Produkte: Anbau, Lohn oder Preis für Erzeuger, Zwischenhandel, Verarbeitung, Verkauf. Sie prüfen die Kriterien für gerechten Lohn und notieren, was das Siegel garantiert und was nicht. Beispielwerte aktuell prüfen."
+            },
+            {
+              "phase": "Beurteilung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse diskutiert Möglichkeiten und Grenzen: Marktanteil, Kosten, Kontrolle, Abhängigkeit, Alternativen wie Lieferkettengesetze und Direkthandel. Unterschiedliche Bewertungen bleiben stehen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person notiert, wo sie im Beruf oder privat Einfluss auf eine Lieferkette hat (Beschaffung, Kantine, Arbeitskleidung, Beratung von Kundschaft)."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Lieferkette",
+            "text": "Hat jede Gruppe festgehalten, was das Siegel nicht garantiert?",
+            "dann": "Wenn nicht, die Siegelkriterien mit den Kriterien für gerechten Lohn vergleichen."
+          },
+          "ergebnis": "Kriterien für gerechten Lohn, Vergleich zweier Lieferketten und Beurteilung des fairen Handels.",
+          "wirkung": {
+            "an": "Schule oder Ausbildungsbetrieb",
+            "text": "Wer möchte, prüft, welche fair gehandelten Produkte es in Schulcafeteria oder Betriebskantine gibt, und schlägt der zuständigen Stelle eine Ergänzung vor."
+          },
+          "material": {
+            "vorhanden": [
+              "Zwei Produkte (Kaffee oder Schokolade)"
+            ],
+            "vorbereiten": [
+              "Auszug aus Gaudium et spes 67 bis 71",
+              "Material zu Lieferketten und Siegelkriterien (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Fair gehandelte Produkte sind nur teurer, das Geld kommt nicht an.",
+              "klaerung": "Siegel wie Fairtrade sichern Mindestpreise und Prämien, die kontrolliert werden. Wie viel bei einzelnen Menschen ankommt, ist unterschiedlich. Fairer Handel löst nicht alle Probleme, verbessert aber nachweislich Bedingungen für viele Erzeuger."
+            },
+            {
+              "vorstellung": "Gerechter Lohn ist, was der Markt zahlt.",
+              "klaerung": "Die katholische Soziallehre misst den Lohn daran, ob er ein menschenwürdiges Leben ermöglicht. Der Marktpreis allein sagt darüber nichts."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erläutern Sie mit Gaudium et spes, was ein gerechter Lohn leisten muss, und beurteilen Sie, ob der faire Handel dazu beiträgt.",
+            "erwartung": "Nach Gaudium et spes 67 muss der Lohn den Arbeitenden und ihren Familien ein menschenwürdiges materielles, soziales, kulturelles und geistiges Leben ermöglichen. Der faire Handel trägt dazu bei, weil er Mindestpreise und Prämien sichert und Arbeitsbedingungen kontrolliert. Grenzen: geringer Marktanteil, nicht alle Beschäftigten profitieren, Kontrollen sind lückenhaft. Bewertet werden die zutreffende Wiedergabe und ein abgewogenes Urteil."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 12,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden nutzen Vorstellungen von gerechtem Lohn als Maßstab. Überprüfbar über Kriterien und Aufgabe."
+            },
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden bauen Wissen über globale Handelswege auf."
+            }
+          ]
+        },
+        {
+          "titel": "Asylrecht und Flucht aus christlicher und menschenrechtlicher Sicht",
+          "beschreibung": "Die Klasse untersucht Fluchtursachen und das Asylrecht nach Art. 16a GG und der Genfer Flüchtlingskonvention. Die Lernenden nehmen verschiedene Perspektiven ein (geflüchtete Person, Kommune, Ausbildungsbetrieb, Kirchengemeinde) und prüfen, was das christliche Gebot der Gastfreundschaft und die Menschenrechte für den Umgang mit Geflüchteten bedeuten.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.2"
+          ],
+          "sdg": [
+            10,
+            16
+          ],
+          "zu": [
+            "Menschenrechte und Asylrecht"
+          ],
+          "leitfrage": "Wie möchten die Lernenden, dass ihr Ort und ihr Betrieb mit Menschen umgehen, die geflohen sind, und was tragen sie selbst bei?",
+          "ziele": [
+            "Die Lernenden beschreiben Fluchtursachen und die Grundzüge des Asylrechts.",
+            "Die Lernenden nehmen verschiedene Perspektiven auf das Thema Asyl ein.",
+            "Die Lernenden beurteilen den Umgang mit Geflüchteten auf der Grundlage der Menschenrechte und christlicher Gebote."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Fluchtursachen nennen.",
+            "Ich kann erklären, wem Asyl nach Art. 16a GG zusteht.",
+            "Ich kann eine Position zum Umgang mit Geflüchteten begründen und die Sicht einer anderen Person darstellen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft fragt: Was würden Sie mitnehmen, wenn Sie in zehn Minuten Ihr Zuhause für immer verlassen müssten? Die Lernenden notieren drei Dinge."
+            },
+            {
+              "phase": "Fluchtursachen",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt Fluchtursachen (Krieg, Verfolgung, Armut, Folgen des Klimawandels) und ordnet sie. Die Lehrkraft unterscheidet Asyl, Flüchtlingsschutz und Migration aus anderen Gründen."
+            },
+            {
+              "phase": "Rechtslage",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen Art. 16a Abs. 1 GG und Art. 14 der Allgemeinen Erklärung der Menschenrechte sowie Mt 25,35 („Ich war fremd und ihr habt mich aufgenommen“). Sie vergleichen, was jeweils verlangt wird. Rechtslage aktuell prüfen."
+            },
+            {
+              "phase": "Perspektiven",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen übernehmen je eine Perspektive: geflüchtete Person, die eine Ausbildung beginnen möchte; Bürgermeisterin einer Gemeinde mit wenig Wohnraum; Ausbildungsbetrieb, der Fachkräfte sucht; Kirchengemeinde mit Helferkreis. Sie formulieren Anliegen, Sorgen und Möglichkeiten. In einem moderierten Gespräch treffen die Perspektiven aufeinander."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person schreibt eine begründete Stellungnahme und nimmt darin auch eine fremde Perspektive auf. Persönliche Fluchterfahrungen werden nicht abgefragt. Unterschiedliche politische Positionen bleiben stehen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Perspektiven",
+            "text": "Hat jede Gruppe neben Sorgen auch Möglichkeiten ihrer Rolle benannt?",
+            "dann": "Wenn nicht, fragen: Was könnte diese Person oder Stelle tun, damit es besser gelingt?"
+          },
+          "ergebnis": "Übersicht zu Fluchtursachen und Rechtslage, Perspektivengespräch und begründete Stellungnahme.",
+          "material": {
+            "vorhanden": [
+              "Bibel",
+              "Grundgesetz"
+            ],
+            "vorbereiten": [
+              "Art. 14 der Allgemeinen Erklärung der Menschenrechte",
+              "Rollenkarten für das Perspektivengespräch",
+              "Aktuelle Zahlen zu Flucht und Asyl (aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Alle Geflüchteten kommen aus wirtschaftlichen Gründen.",
+              "klaerung": "Viele Menschen fliehen vor Krieg, Gewalt und Verfolgung. Fluchtgründe sind oft gemischt. Das Asylverfahren prüft den Einzelfall."
+            },
+            {
+              "vorstellung": "Als Christ muss man jede Asylpolitik befürworten, die viele Menschen aufnimmt.",
+              "klaerung": "Das christliche Gebot verlangt, Fremde menschenwürdig aufzunehmen. Wie das politisch am besten gelingt, wird auch unter Christen unterschiedlich beurteilt. Entscheidend ist, die Würde jedes Menschen zu achten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Erklären Sie, was Art. 16a Abs. 1 GG und Mt 25,35 für den Umgang mit Geflüchteten verlangen, und begründen Sie, was Ihr Ausbildungsbetrieb zur Aufnahme beitragen könnte.",
+            "erwartung": "Art. 16a Abs. 1 GG gewährt politisch Verfolgten Asyl, es ist ein Grundrecht, das im Einzelfall geprüft wird. Mt 25,35 fordert, Fremde aufzunehmen, weil Christus im Fremden begegnet. Beitrag des Betriebs zum Beispiel: Praktikum oder Ausbildungsplatz, Patenschaft, Unterstützung beim Spracherwerb. Bewertet werden zutreffende Wiedergabe beider Quellen und ein begründeter Beitrag."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in die Lage geflüchteter Menschen."
+            },
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden nehmen verschiedene Perspektiven auf. Überprüfbar über die Stellungnahme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.4",
+      "titel": "Religionen und Dialog",
+      "jgst": "12/13",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 31",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Beitrag der Religionen zu Frieden und Gerechtigkeit",
+          "text": "Inhalt ist der „Beitrag der Religionen zu Frieden und Gerechtigkeit“, unter anderem Friedensgebet, Friedensinitiativen und kirchliche Friedenspolitik, dazu der Dialog der Konfessionen und Religionen. Die Schülerinnen und Schüler respektieren Andersgläubige und gestalten Umgangsformen für ein friedliches Zusammenleben in der Gesellschaft.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 31, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            16
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Interreligiöse Friedensinitiativen vor Ort",
+          "beschreibung": "Die Klasse erkundet, wie Religionen zum Frieden beitragen: das Weltgebetstreffen in Assisi (1986), interreligiöse Initiativen und Räte der Religionen in Städten. Die Lernenden untersuchen gemeinsame Anliegen und Unterschiede der Religionen und entwerfen Umgangsformen für ein friedliches Miteinander in der Klasse und im Betrieb.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.2"
+          ],
+          "sdg": [
+            16
+          ],
+          "zu": [
+            "Beitrag der Religionen zu Frieden und Gerechtigkeit"
+          ],
+          "leitfrage": "Was tragen die Lernenden dazu bei, dass Menschen verschiedener Religionen in ihrer Klasse und ihrem Betrieb friedlich zusammenarbeiten?",
+          "ziele": [
+            "Die Lernenden beschreiben Beispiele für den Beitrag von Religionen zum Frieden.",
+            "Die Lernenden entdecken gemeinsame Anliegen und Unterschiede von Religionen.",
+            "Die Lernenden gestalten Umgangsformen für ein friedliches Zusammenleben."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine interreligiöse Friedensinitiative beschreiben.",
+            "Ich kann ein gemeinsames Anliegen und einen Unterschied zweier Religionen nennen.",
+            "Ich kann eine Umgangsregel für unsere Klasse formulieren und begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Bild vom Weltgebetstreffen in Assisi 1986, bei dem Papst Johannes Paul II. Vertreter vieler Religionen zum Gebet für den Frieden einlud. Frage: Warum ist ein solches Bild ungewöhnlich, und was soll es zeigen?"
+            },
+            {
+              "phase": "Gemeinsamkeiten",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen kurze Texte zu Frieden und Nächstenliebe aus Christentum, Judentum, Islam und einer weiteren Religion (zum Beispiel Goldene Regel in verschiedenen Fassungen). Sie notieren gemeinsame Anliegen und Unterschiede."
+            },
+            {
+              "phase": "Initiativen",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen recherchieren eine Initiative (zum Beispiel Rat der Religionen einer Stadt, interreligiöser Arbeitskreis, gemeinsames Friedensgebet, Projekt Weltethos) und halten fest: Wer macht mit, was wird getan, was ist erreicht worden? Angaben aktuell prüfen."
+            },
+            {
+              "phase": "Umgangsformen",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Klasse entwickelt Umgangsformen für Klasse und Betrieb: Rücksicht auf Feiertage und Fastenzeiten, respektvolle Fragen statt Spott, kein Druck zu religiösen Handlungen, Gesprächsregeln bei Streit über Glaubensfragen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person notiert eine Umgangsform, die ihr besonders wichtig ist, mit Begründung. Eigene religiöse Überzeugungen werden nur freiwillig eingebracht."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Gemeinsamkeiten",
+            "text": "Hat jede Gruppe neben Gemeinsamkeiten auch einen Unterschied festgehalten?",
+            "dann": "Wenn nicht, nach unterschiedlichen Begründungen für das gemeinsame Anliegen fragen."
+          },
+          "ergebnis": "Vergleich von Friedenstexten, Steckbriefe zu Friedensinitiativen und Umgangsformen für Klasse und Betrieb.",
+          "wirkung": {
+            "an": "Interreligiöse Initiative am Ort",
+            "text": "Wer möchte, besucht eine Veranstaltung einer interreligiösen Initiative oder lädt eine Person in die Klasse ein."
+          },
+          "material": {
+            "vorhanden": [
+              "Internetzugang",
+              "Plakat"
+            ],
+            "vorbereiten": [
+              "Bild vom Weltgebetstreffen Assisi 1986",
+              "Kurztexte zu Frieden und Nächstenliebe aus verschiedenen Religionen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Religionen sind vor allem Ursache von Kriegen.",
+              "klaerung": "Religionen wurden und werden für Konflikte missbraucht. Zugleich gibt es viele Beispiele, in denen religiöse Menschen und Gemeinschaften Frieden gestiftet und vermittelt haben."
+            },
+            {
+              "vorstellung": "Interreligiöser Dialog heißt, dass alle Religionen gleich sind.",
+              "klaerung": "Dialog setzt voraus, dass Unterschiede ernst genommen werden. Ziel ist Verständigung und Zusammenarbeit, nicht das Aufgeben der eigenen Überzeugung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beschreiben Sie eine interreligiöse Friedensinitiative und erklären Sie, warum Religionen zum Frieden beitragen können.",
+            "erwartung": "Gute Antworten beschreiben eine Initiative zutreffend (zum Beispiel Weltgebetstreffen Assisi 1986: Vertreter vieler Religionen beten nebeneinander für den Frieden) und begründen: Religionen haben gemeinsame Werte wie Nächstenliebe und Gerechtigkeit, sie erreichen viele Menschen und können Feindbilder abbauen, wenn ihre Vertreter sich gemeinsam für den Frieden aussprechen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erweitern ihr Wissen um andere religiöse Perspektiven. Überprüfbar über Vergleich und Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse erarbeitet gemeinsam Umgangsformen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nr": "12.5",
+      "titel": "Kirche und Welt",
+      "jgst": "12/13",
+      "bereich": "Fachlehrplan",
+      "art": "P",
+      "stunden": null,
+      "fundstelle": "LP KR (2013) S. 32",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Soziales Engagement der Kirche",
+          "text": "Inhalte sind unter anderem die Wechselwirkung zwischen Kirche und Gesellschaft mit dem sozialen Engagement der Kirche (zum Beispiel Gemeinschaft Sant’Egidio), die Kirche als Mitgestalterin einer humanen Gesellschaft und die Katholische Soziallehre. Die Schülerinnen und Schüler begreifen den Auftrag der Christen, sich in Kirche und Welt einzusetzen.",
+          "zitat": false,
+          "fundstelle": "LP KR (2013) S. 32, Kompetenzerwartungen und Inhalte zu den Kompetenzen",
+          "sdg": [
+            1,
+            10
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Soziale Einrichtungen der Kirche am Schulort",
+          "beschreibung": "Die Klasse erkundet soziale Einrichtungen in kirchlicher Trägerschaft am Schulort oder im Wohnort, zum Beispiel Caritas-Beratungsstellen, Tafeln, Sozialkaufhäuser, Hospize oder Angebote der Jugendberufshilfe. Die Lernenden stellen dar, auf welche Not die Einrichtungen antworten, wie sie mit der Katholischen Soziallehre begründet sind und wo Auszubildende mitwirken können.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            "11.4"
+          ],
+          "sdg": [
+            1,
+            10
+          ],
+          "zu": [
+            "Soziales Engagement der Kirche"
+          ],
+          "leitfrage": "Wo setzen die Lernenden ihre beruflichen Fähigkeiten für Menschen in Not ein, wenn sie es möchten?",
+          "ziele": [
+            "Die Lernenden beschreiben soziale Einrichtungen in kirchlicher Trägerschaft und ihre Aufgaben.",
+            "Die Lernenden erklären die Prinzipien Personalität, Solidarität und Subsidiarität der Katholischen Soziallehre.",
+            "Die Lernenden prüfen Möglichkeiten, eigene Fähigkeiten im sozialen Engagement einzusetzen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine kirchliche Einrichtung am Schulort und ihre Aufgabe beschreiben.",
+            "Ich kann die drei Prinzipien der Soziallehre mit eigenen Worten erklären.",
+            "Ich kann sagen, wo meine beruflichen Fähigkeiten gebraucht würden."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft fragt: Wer hat schon einmal eine Einrichtung der Caritas, der Diakonie oder eine Tafel von innen gesehen? Die Klasse sammelt, welche kirchlichen sozialen Einrichtungen sie kennt."
+            },
+            {
+              "phase": "Soziallehre",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft erklärt die Prinzipien Personalität (der Mensch im Mittelpunkt), Solidarität (füreinander einstehen) und Subsidiarität (Hilfe zur Selbsthilfe, Vorrang der kleineren Einheit)."
+            },
+            {
+              "phase": "Erkundung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen recherchieren je eine Einrichtung am Schulort (Internetseite, Flyer, wenn möglich Telefonat mit Zustimmung der Lehrkraft): Auf welche Not antwortet sie? Wer wird unterstützt? Welche Prinzipien der Soziallehre erkennt man? Wo werden Ehrenamtliche gebraucht? Angaben aktuell prüfen."
+            },
+            {
+              "phase": "Präsentation",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen vor. Die Klasse ordnet zu, welche beruflichen Fähigkeiten aus den vertretenen Ausbildungsberufen in den Einrichtungen gebraucht werden (zum Beispiel Reparaturen, Kochen, Beratung, Buchhaltung)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Jede Person notiert, ob und wo sie sich ein Engagement vorstellen könnte. Die Entscheidung ist freiwillig."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erkundung",
+            "text": "Hat jede Gruppe mindestens ein Prinzip der Soziallehre an ihrer Einrichtung gezeigt?",
+            "dann": "Wenn nicht, mit der Frage nach Hilfe zur Selbsthilfe weiterarbeiten."
+          },
+          "ergebnis": "Steckbriefe sozialer Einrichtungen am Schulort mit Bezug zur Katholischen Soziallehre und eine Übersicht über gebrauchte Fähigkeiten.",
+          "wirkung": {
+            "an": "Soziale Einrichtung am Schulort",
+            "text": "Wer möchte, nimmt Kontakt zu einer Einrichtung auf, etwa für einen Aktionstag der Klasse oder ein Ehrenamt. Die Entscheidung liegt bei den Lernenden."
+          },
+          "material": {
+            "vorhanden": [
+              "Internetzugang"
+            ],
+            "vorbereiten": [
+              "Liste sozialer Einrichtungen am Schulort als Ausgangspunkt (aktuell prüfen)",
+              "Kurzübersicht zu den Prinzipien der Katholischen Soziallehre"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Soziale Arbeit der Kirche ist nur für Kirchenmitglieder.",
+              "klaerung": "Kirchliche Einrichtungen wie Caritas oder Tafeln helfen Menschen unabhängig von Religion und Herkunft."
+            },
+            {
+              "vorstellung": "Wer hilft, macht die Menschen abhängig.",
+              "klaerung": "Das Prinzip der Subsidiarität zielt auf Hilfe zur Selbsthilfe. Gute Hilfe stärkt die eigenen Möglichkeiten der Unterstützten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Wählen Sie eine soziale Einrichtung in kirchlicher Trägerschaft und erklären Sie an ihrem Beispiel die Prinzipien Solidarität und Subsidiarität.",
+            "erwartung": "Zum Beispiel eine Schuldnerberatung der Caritas: Solidarität, weil die Gesellschaft Menschen in finanzieller Not nicht allein lässt; Subsidiarität, weil die Beratung die Menschen befähigt, ihre Finanzen selbst wieder zu ordnen, statt die Schulden einfach zu übernehmen. Bewertet werden eine zutreffende Beschreibung und die richtige Anwendung beider Prinzipien."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nehmen die Lage von Menschen in Not wahr."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden prüfen eigene Möglichkeiten des Engagements."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
