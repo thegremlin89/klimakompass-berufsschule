@@ -13,6 +13,20 @@
       "gueltig_ab": "Schuljahr 2026/27 (genehmigt mit Verfügung vom 18.07.2014, zuletzt aktualisiert mit Verfügung vom 20.07.2026)",
       "url": "https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Lehrplan/bs_lp_bgj_bau_holz_26_7.pdf",
       "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für den Ausbildungsberuf Tischler/Tischlerin (LF 1 bis 4 im 1. Ausbildungsjahr)",
+      "stand": "Beschluss vom 13.01.2006. Die LPR nennt einen Rahmenlehrplan für das Berufsgrundschuljahr Holztechnik vom 08.03.2006, der im Downloadbereich der KMK nicht angeboten wird",
+      "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=12887&type=150",
+      "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung zum Tischler/zur Tischlerin (TischlAusbV 2006)",
+      "stand": "vom 25.01.2006, BGBl. I S. 245",
+      "url": "https://www.gesetze-im-internet.de/tischlausbv_2006/",
+      "kuerzel": "AO"
     }
   ],
   "standardberufsbildposition_nachhaltigkeit": false,
@@ -132,6 +146,17 @@
       "sdg": [
         3,
         8
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Umweltschutz in der Ausbildungsordnung",
+      "text": "Umweltschutz ist ein Teil des Ausbildungsberufsbildes. Die Auszubildenden tragen zur Vermeidung betriebsbedingter Umweltbelastungen bei, nutzen Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung, vermeiden Abfälle und führen Stoffe und Materialien einer umweltschonenden Entsorgung zu.",
+      "zitat": false,
+      "fundstelle": "AO § 4 Nr. 4 und Anlage, lfd. Nr. 4",
+      "sdg": [
+        7,
+        12
       ]
     },
     {

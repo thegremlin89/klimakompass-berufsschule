@@ -6,6 +6,7 @@ Berufsgrundschuljahr Holztechnik, gemeinsame Beschulung in der Berufsgruppe BGJ 
 gültig ab Schuljahr 2026/27). Erfasst ist das BGJ Holztechnik: LF 1 bis 4 (gemeinsam mit dem BGJ Zimmerer) und
 LF 5 und 6 (berufsspezifisch Holztechnik). Seitenangaben sind die gedruckten Seitenzahlen.
 Die LF 5 bis 9 des BGJ Zimmerer stehen im selben Plan und sind hier nicht erfasst.
+Ausbildungsordnung und KMK-Rahmenlehrplan Tischler/Tischlerin (2006) in quellen/tischler_*, verlinkt mit Freigabe von Simon.
 Aufruf im Hauptordner: python3 tools/neu/bgj-holztechnik.py
 """
 import json
@@ -645,6 +646,8 @@ BERUF = {
     'stand': '2026-12-18',
     'quellen': [
         {'art': 'Lehrplan Bayern', 'titel': 'Lehrpläne für die Berufsschule, Berufsgrundschuljahr Zimmerer und Berufsgrundschuljahr Holztechnik, gemeinsame Beschulung in der Berufsgruppe BGJ Bau-Holz, Jahrgangsstufe 10', 'herausgeber': 'ISB München im Auftrag des StMUK', 'stand': '2026-07', 'gueltig_ab': 'Schuljahr 2026/27 (genehmigt mit Verfügung vom 18.07.2014, zuletzt aktualisiert mit Verfügung vom 20.07.2026)', 'url': URL_LPR, 'kuerzel': 'LPR'},
+        {'art': 'Rahmenlehrplan KMK', 'titel': 'Rahmenlehrplan für den Ausbildungsberuf Tischler/Tischlerin (LF 1 bis 4 im 1. Ausbildungsjahr)', 'stand': 'Beschluss vom 13.01.2006. Die LPR nennt einen Rahmenlehrplan für das Berufsgrundschuljahr Holztechnik vom 08.03.2006, der im Downloadbereich der KMK nicht angeboten wird', 'url': 'https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=12887&type=150', 'kuerzel': 'RLP'},
+        {'art': 'Ausbildungsordnung', 'titel': 'Verordnung über die Berufsausbildung zum Tischler/zur Tischlerin (TischlAusbV 2006)', 'stand': 'vom 25.01.2006, BGBl. I S. 245', 'url': 'https://www.gesetze-im-internet.de/tischlausbv_2006/', 'kuerzel': 'AO'},
     ],
     'standardberufsbildposition_nachhaltigkeit': False,
     'jahrgangsstufen': [
@@ -679,6 +682,7 @@ BERUF = {
     'uebergreifend': [
         bz('explizit', 'Maschinen, Materialien und Energie unter Aspekten der Nachhaltigkeit', 'der Einsatz von Maschinen, Materialien und Energie unter wirtschaftlichen, umweltverträglichen und sozialen Aspekten der Nachhaltigkeit', 'LPR S. 13, Berufsbezogene Vorbemerkungen (durchgängiges Ziel aller Lernfelder)', [7, 8, 12], zitat=True),
         bz('direkt', 'Arbeitssicherheit und Gesundheitsschutz in allen Lernfeldern', 'Arbeitssicherheit sowie Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder. Das Berufsgrundschuljahr deckt außerdem die Inhalte des G-TSM an stationären Maschinen und Handmaschinen ab.', 'LPR S. 13 und 15, Berufsbezogene Vorbemerkungen und berufsspezifische Hinweise', [3, 8]),
+        bz('explizit', 'Umweltschutz in der Ausbildungsordnung', 'Umweltschutz ist ein Teil des Ausbildungsberufsbildes. Die Auszubildenden tragen zur Vermeidung betriebsbedingter Umweltbelastungen bei, nutzen Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung, vermeiden Abfälle und führen Stoffe und Materialien einer umweltschonenden Entsorgung zu.', 'AO § 4 Nr. 4 und Anlage, lfd. Nr. 4', [7, 12]),
         bz('indirekt', 'Projektarbeit mit Freiräumen für eigene Ideen', 'Zum Ende des Berufsgrundschuljahres wird eine umfassende Projektarbeit durchgeführt, die den Schülerinnen und Schülern Freiräume für eigene Ideen und Entscheidungen lässt. Hier kann die Klasse ein Projekt mit Nutzen über den Unterricht hinaus wählen, zum Beispiel Möbel für eine Einrichtung.', 'LPR S. 13 f., Berufsbezogene Vorbemerkungen', [4, 12]),
     ],
     'lernfelder': LF,
