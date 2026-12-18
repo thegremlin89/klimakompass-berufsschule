@@ -61,7 +61,7 @@ function spalte(f, j) {
 function quellenHtml(f) {
   return `<details class="kasten quellen">
     <summary><span class="sum-t">Quellen</span><span class="sum-s">Lehrplan, aus dem die Angaben stammen</span></summary>
-    <ul>${f.quellen.map((q) => `<li><span class="kuerzel">${esc(q.kuerzel || '')}</span> <span>${esc(q.titel)}${q.stand ? `, Stand ${esc(q.stand)}` : ''}${q.herausgeber ? `, ${esc(q.herausgeber)}` : ''}</span></li>`).join('')}</ul>
+    <ul>${f.quellen.map((q) => `<li><span class="kuerzel">${esc(q.kuerzel || '')}</span> <span>${q.url ? `<a href="${esc(q.url)}" rel="noopener">${esc(q.titel)}</a>` : esc(q.titel)}${q.stand ? `, Stand ${esc(q.stand)}` : ''}${q.herausgeber ? `, ${esc(q.herausgeber)}` : ''}</span></li>`).join('')}</ul>
   </details>`;
 }
 

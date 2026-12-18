@@ -3,6 +3,13 @@
   "version": "2026-12-18T14:35",
   "eintraege": [
     {
+      "version": "offen",
+      "titel": "Quellen direkt verlinkt",
+      "punkte": [
+        "Die Quellenangaben aller Berufe und Fächer verweisen jetzt direkt auf die PDF des Lehrplans beim ISB, auch im Bericht „Nachhaltige Entwicklung im Lehrplan“."
+      ]
+    },
+    {
       "version": "2026-12-18T14:07",
       "titel": "Neue Seite „Was ist BNE?“",
       "punkte": [

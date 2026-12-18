@@ -94,7 +94,7 @@ export async function berichtAnsicht(main, r) {
 
     <section class="br-abschnitt">
       <h2>Quellen</h2>
-      <ul class="br-quellen">${b.quellen.map((q) => `<li>${esc(quelleKurz(q))}</li>`).join('')}</ul>
+      <ul class="br-quellen">${b.quellen.map((q) => `<li>${q.url ? `<a href="${esc(q.url)}">${esc(quelleKurz(q))}</a>` : esc(quelleKurz(q))}</li>`).join('')}</ul>
       <p class="br-klein">Erstellt mit „Nachhaltig unterrichten“ (thegremlin89.github.io/klimakompass-berufsschule), ein Projekt von Simon Dümig. Kein offizielles Angebot des ISB. Maßgeblich sind immer die Lehrpläne selbst. Stand ${heute()}.</p>
     </section>
   </div>`;
