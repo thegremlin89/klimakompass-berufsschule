@@ -112,6 +112,21 @@ abbr { text-decoration: none; }
 #hauptnav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px; color: var(--mute); text-decoration: none; font-weight: 600; font-size: 15px; }
 #hauptnav a:hover { background: var(--soft); color: var(--ink); }
 #hauptnav a[aria-current="page"] { color: var(--ink); background: var(--soft); }
+/* Handy: Navigation hinter dem Knopf „Menü“, Kopf in einer Zeile. */
+.menue-knopf { display: none; }
+@media screen and (max-width: 700px) {
+  .top { position: relative; }
+  .top-row { flex-wrap: nowrap; gap: 12px; }
+  .menue-knopf { display: inline-flex; align-items: center; gap: 8px; flex: none; min-height: 44px; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+  .menue-knopf[aria-expanded="true"] { background: var(--soft); border-color: var(--ink); }
+  #hauptnav ul { display: none; }
+  #hauptnav.offen ul { display: grid; gap: 0; position: absolute; left: 0; right: 0; top: 100%; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 8px 16px rgb(0 0 0 / .08); padding: 6px max(4vw, 16px) 10px; }
+  #hauptnav.offen a { display: flex; min-height: 48px; font-size: 17px; padding: 0 12px; }
+}
+@media screen and (max-width: 420px) {
+  .menue-knopf { padding: 0 12px; }
+  .menue-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
 main { padding: clamp(24px, 4vw, 44px) 0 48px; min-height: 60vh; }
 main:focus, h1:focus { outline: none; }
 .laden { color: var(--mute); }

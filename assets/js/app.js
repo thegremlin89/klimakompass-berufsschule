@@ -39,17 +39,19 @@ function route() {
   return { ansicht: 'start', q: new URLSearchParams(h.split('?')[1] || '') };
 }
 
+// Hauptnavigation. Auf dem Handy steht sie hinter dem Knopf „Menü“ (CSS blendet den Knopf am Desktop aus).
 function nav(r) {
   const el = document.getElementById('hauptnav');
-  const liste = (links) => `<ul>${links.map(([href, t, on]) => `<li><a href="${href}"${on ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul>`;
+  const liste = (links, id = '') => `<ul${id ? ` id="${id}"` : ''}>${links.map(([href, t, on]) => `<li><a href="${href}"${on ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul>`;
   const n = merkLesen().length;
-  el.innerHTML = liste([
+  el.classList.remove('offen');
+  el.innerHTML = `<button type="button" class="menue-knopf" aria-expanded="false" aria-controls="hauptliste"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="menue-text">Menü</span>${n ? ` <span class="merk-zahl" aria-label="${n} gemerkt">${n}</span>` : ''}</button>` + liste([
     ['#/', 'Alle Berufe', r.ansicht === 'start'],
     ['#/bne', 'Was ist BNE?', r.ansicht === 'bne'],
     ['#/grundlagen', 'Grundlagen', r.ansicht === 'grundlagen'],
     ['#/faq', 'FAQ', r.ansicht === 'faq'],
     ['#/merkliste', `<span aria-hidden="true">★</span> Merkliste${n ? ` <span class="merk-zahl">${n}</span>` : ''}`, r.ansicht === 'merkliste']
-  ]);
+  ], 'hauptliste');
   kontextLeiste(r, liste);
 }
 
@@ -153,6 +155,25 @@ async function render() {
 }
 
 window.addEventListener('hashchange', render);
+// Menü auf dem Handy: öffnen und schließen, Escape und Klick daneben schließen es.
+const hauptnav = document.getElementById('hauptnav');
+const menue = (auf) => {
+  hauptnav.classList.toggle('offen', auf);
+  hauptnav.querySelector('.menue-knopf')?.setAttribute('aria-expanded', String(auf));
+};
+hauptnav.addEventListener('click', (e) => {
+  if (e.target.closest('.menue-knopf')) menue(!hauptnav.classList.contains('offen'));
+  else if (e.target.closest('a')) menue(false);
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && hauptnav.classList.contains('offen')) {
+    menue(false);
+    hauptnav.querySelector('.menue-knopf')?.focus();
+  }
+});
+document.addEventListener('click', (e) => {
+  if (hauptnav.classList.contains('offen') && !hauptnav.contains(e.target)) menue(false);
+});
 // Merken-Knöpfe in allen Ansichten.
 main.addEventListener('click', (e) => {
   const b = e.target.closest('[data-merk]');
