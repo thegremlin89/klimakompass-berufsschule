@@ -157,5 +157,5 @@ Geprüft gegen `quellen/elektroniker-betriebstechnik_lpr-bayern-2018.txt` und de
 
 - [ ] **Übernahme LF 1 bis 8:** Die Lernfelder 1 bis 8 sind wortgleich mit der Fachrichtung Energie- und Gebäudetechnik und von dort übernommen. In LF 6 kommt die Idee „Schutzeinrichtungen einer automatisierten Anlage prüfen“ hinzu, in LF 7 „Leerlaufabschaltung in einer Steuerung“ (beides aus dem Elektroniker für Automatisierungstechnik).
 - [x] **Ideen:** Alle Ideen sind mit gleichem Titel aus den anderen Elektroberufen übernommen, es gibt keine neue Idee. Simon (18.12.2026): bei sehr ähnlichem Plantext in Ordnung.
-- [ ] **fpL:** LF 9 und LF 12 haben in der LPR keinen fpL-Anteil.
-- [ ] **Einstufungen:** In LF 11 sind die vorbeugende Instandhaltung sowie Optimierung und Kundenberatung als indirekt eingestuft, die Entsorgung ist explizit (Umweltschutz wörtlich genannt).
+- [x] **fpL:** LF 9 und LF 12 haben in der LPR keinen fpL-Anteil. Simon (18.12.2026): so übernehmen.
+- [x] **Einstufungen:** In LF 11 sind die vorbeugende Instandhaltung sowie Optimierung und Kundenberatung als indirekt eingestuft, die Entsorgung ist explizit (Umweltschutz wörtlich genannt). Simon (18.12.2026): in Ordnung.
