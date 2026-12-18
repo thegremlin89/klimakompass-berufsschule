@@ -647,7 +647,8 @@ h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-l
 @media print {
   :root { color-scheme: light; }
   body { font-size: 10pt; line-height: 1.35; }
-  .top, .kontext, .foot, .noprint, .skip, .leg-mini { display: none !important; }
+  .top > :not(.stripes), .kontext, .foot, .noprint, .skip, .leg-mini { display: none !important; }
+  .top { position: static; border: 0; }
   .stripes { height: 4px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   main { padding: 6mm 0 0; }
   .wrap { max-width: none; padding: 0; }

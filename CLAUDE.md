@@ -44,7 +44,7 @@ Vorbild ist der "Klimakompass Gymnasium Bayern" (ein Claude Artefakt von Simon).
 - Weißer Grund, Schrift Blau-Schwarz `#14202b`, gedämpft `#5b6873`, Linien `#dde3e8`.
 - Atkinson Hyperlegible Next (gut lesbar, variable Schrift), 300 für Titel, 400 bis 700 für Text. Simon hat die Schrift freigegeben („gut lesbar“), sie ersetzt Hanken Grotesk aus dem Vorbild.
 - Ruhig, eine Sache pro Ansicht, große Klickflächen, mobil benutzbar.
-- Der Kopf (Marke, Menü, Kontextleiste) bleibt beim Scrollen stehen (Simon, 18.12.2026), außer bei sehr niedrigen Fenstern. Seine Höhe steht in `--kopf-h` für `scroll-padding-top`.
+- Der Kopf (Klimastreifen, Marke, Menü, Kontextleiste) bleibt beim Scrollen stehen (Simon, 18.12.2026), außer bei sehr niedrigen Fenstern. Seine Höhe steht in `--kopf-h` für `scroll-padding-top`.
 - Intuitiv: Überschriften müssen sich klar vom Fließtext abheben (Größe, Gewicht, Farbe `--ink` gegen `--text`), auch im Dunkelmodus. Was man ansehen kann, kann man auch drucken (Druckknopf, sauberes A4).
 
 ## Inhaltliche Regeln (wichtig)
