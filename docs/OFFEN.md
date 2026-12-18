@@ -2,6 +2,15 @@
 
 Fragen und Unsicherheiten, die Simon klären muss. Erledigtes mit Datum abhaken.
 
+## Als Nächstes (Todo)
+
+- [ ] **BGJ Holztechnik** einarbeiten (Wunsch von Simon, 18.12.2026). Lehrplan beim ISB suchen.
+- [ ] **Zimmerer/Zimmerin** einarbeiten (Wunsch von Simon, 18.12.2026). Lehrplan beim ISB suchen, Rahmenlehrplan und Ausbildungsordnung vor der Verwendung mit Simon abstimmen.
+- [ ] **Berufsvorbereitung** (Lehrplan für die Berufsvorbereitung) einarbeiten (Wunsch von Simon, 18.12.2026).
+- [ ] **Maler und Lackierer/Malerin und Lackiererin, Fachrichtungen Gestaltung und Instandhaltung** einarbeiten (Wunsch von Simon, 18.12.2026).
+- [ ] **Bauten- und Objektbeschichter/Bauten- und Objektbeschichterin** einarbeiten (Wunsch von Simon, 18.12.2026).
+- [ ] **Fahrzeuglackierer/Fahrzeuglackiererin** einarbeiten (Wunsch von Simon, 18.12.2026).
+
 ## Website
 
 - [x] **Name (2026-12-12):** „Nachhaltig unterrichten“ mit Untertitel „BNE in den Lernfeldern der Berufsschule“, Erdkugel als SVG statt Emoji (seit 12.12. grün mit Europa und Afrika, wie von Hand gezeichnet, eigener Entwurf aus Natural-Earth-Küstenlinien mit `tools/erde.py`, angelehnt an, aber nicht kopiert von Teachers for Future). Geprüft per Websuche: „BNE-Kompass“, „Klimakompass“ und „Zukunftsatlas“ sind belegt, „for Future“ ist politisch besetzt. Vor dem eigenen Hosting noch DPMAregister und Domain prüfen. Repository-Name bleibt vorerst `klimakompass-berufsschule`.
