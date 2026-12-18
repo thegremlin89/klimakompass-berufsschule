@@ -157,6 +157,11 @@ async function render() {
 window.addEventListener('hashchange', render);
 // Menü auf dem Handy: öffnen und schließen, Escape und Klick daneben schließen es.
 const hauptnav = document.getElementById('hauptnav');
+// Höhe des stehenden Kopfs für scroll-padding-top (Sprungziele, Suche, Ideen)
+const kopf = document.querySelector('.top');
+const kopfHoehe = () => document.documentElement.style.setProperty('--kopf-h', `${kopf.offsetHeight}px`);
+if ('ResizeObserver' in window) new ResizeObserver(kopfHoehe).observe(kopf);
+kopfHoehe();
 const menue = (auf) => {
   hauptnav.classList.toggle('offen', auf);
   hauptnav.querySelector('.menue-knopf')?.setAttribute('aria-expanded', String(auf));

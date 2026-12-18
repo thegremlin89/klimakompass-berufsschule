@@ -41,7 +41,7 @@
 }
 
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-padding-top: 16px; -webkit-text-size-adjust: 100%; }
+html { scroll-padding-top: calc(var(--kopf-h, 0px) + 16px); -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--bg);
@@ -69,7 +69,7 @@ code { font-size: .92em; background: var(--soft); padding: 1px 5px; border-radiu
 abbr { text-decoration: none; }
 
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.skip { position: absolute; left: 12px; top: -60px; background: var(--ink); color: var(--bg); padding: 10px 14px; border-radius: 8px; z-index: 10; }
+.skip { position: absolute; left: 12px; top: -60px; background: var(--ink); color: var(--bg); padding: 10px 14px; border-radius: 8px; z-index: 40; }
 .skip:focus { top: 12px; }
 .wrap { max-width: 1240px; margin: 0 auto; padding: 0 max(4vw, 16px); }
 .klein { font-size: 14px; color: var(--mute); }
@@ -83,7 +83,9 @@ abbr { text-decoration: none; }
 .stripes i { flex: 1; }
 
 /* Kopf und Fuß */
-.top { border-bottom: 1px solid var(--line); }
+/* Kopf bleibt beim Scrollen stehen (Simon, 18.12.2026). Höhe setzt app.js in --kopf-h, damit Sprungziele nicht darunter verschwinden. */
+.top { position: sticky; top: 0; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--line); }
+@media screen and (max-height: 500px) { .top { position: relative; } html { scroll-padding-top: 16px; } }
 .top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; min-height: 60px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; padding: 10px 0; }
 .brand .erde { width: 36px; height: 36px; flex: none; }
@@ -115,7 +117,6 @@ abbr { text-decoration: none; }
 /* Handy: Navigation hinter dem Knopf „Menü“, Kopf in einer Zeile. */
 .menue-knopf { display: none; }
 @media screen and (max-width: 700px) {
-  .top { position: relative; }
   .top-row { flex-wrap: nowrap; gap: 12px; }
   .menue-knopf { display: inline-flex; align-items: center; gap: 8px; flex: none; min-height: 44px; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
   .menue-knopf[aria-expanded="true"] { background: var(--soft); border-color: var(--ink); }
