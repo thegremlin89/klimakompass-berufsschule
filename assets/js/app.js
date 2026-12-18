@@ -7,6 +7,7 @@ import { lernfeldAnsicht } from './ansicht-lernfeld.js';
 import { planungAnsicht } from './ansicht-planung.js';
 import { faqAnsicht } from './ansicht-faq.js';
 import { grundlagenAnsicht } from './ansicht-grundlagen.js';
+import { bneAnsicht } from './ansicht-bne.js';
 import { fachAnsicht, modulAnsicht } from './ansicht-fach.js';
 import { merklisteAnsicht } from './ansicht-merkliste.js';
 import { aenderungenAnsicht, versionText } from './ansicht-aenderungen.js';
@@ -30,6 +31,7 @@ function route() {
     return { ansicht: 'beruf', id: t[1] };
   }
   if (t[0] === 'faq') return { ansicht: 'faq' };
+  if (t[0] === 'bne') return { ansicht: 'bne', abschnitt: t[1] || null };
   if (t[0] === 'grundlagen') return { ansicht: 'grundlagen', abschnitt: t[1] || null };
   if (t[0] === 'merkliste') return { ansicht: 'merkliste' };
   if (t[0] === 'aenderungen') return { ansicht: 'aenderungen' };
@@ -43,6 +45,7 @@ function nav(r) {
   const n = merkLesen().length;
   el.innerHTML = liste([
     ['#/', 'Alle Berufe', r.ansicht === 'start'],
+    ['#/bne', 'Was ist BNE?', r.ansicht === 'bne'],
     ['#/grundlagen', 'Grundlagen', r.ansicht === 'grundlagen'],
     ['#/faq', 'FAQ', r.ansicht === 'faq'],
     ['#/merkliste', `<span aria-hidden="true">★</span> Merkliste${n ? ` <span class="merk-zahl">${n}</span>` : ''}`, r.ansicht === 'merkliste']
@@ -79,8 +82,12 @@ async function kontextLeiste(r, liste) {
   }
 }
 
+// Abschnitte, die von den Grundlagen auf die Seite „Was ist BNE?“ umgezogen sind (alte Links bleiben gültig).
+const UMGEZOGEN = { gestaltungskompetenz: 'gestaltungskompetenz', handabdruck: 'handabdruck' };
+
 async function render() {
   const r = route();
+  if (r.ansicht === 'grundlagen' && UMGEZOGEN[r.abschnitt]) return location.replace(`#/bne/${UMGEZOGEN[r.abschnitt]}`);
   document.body.dataset.ansicht = r.ansicht;
   nav(r);
   try {
@@ -90,6 +97,7 @@ async function render() {
     else if (r.ansicht === 'planung') await planungAnsicht(main, r);
     else if (r.ansicht === 'faq') faqAnsicht(main);
     else if (r.ansicht === 'grundlagen') grundlagenAnsicht(main);
+    else if (r.ansicht === 'bne') bneAnsicht(main);
     else if (r.ansicht === 'fach') await fachAnsicht(main, r);
     else if (r.ansicht === 'modul') await modulAnsicht(main, r);
     else if (r.ansicht === 'merkliste') await merklisteAnsicht(main);
@@ -136,10 +144,12 @@ async function render() {
       k.scrollIntoView({ block: 'start' });
     }
   }
+  // Abschnitt der Seite „Was ist BNE?“, zum Beispiel #/bne/gestaltungskompetenz.
+  if (r.ansicht === 'bne' && r.abschnitt) main.querySelector(`#bne-${CSS.escape(r.abschnitt)}`)?.scrollIntoView({ block: 'start' });
   const h1 = main.querySelector('h1');
-  const teil = { beruf: 'Verlauf', planung: 'Jahresplanung', faq: 'FAQ', grundlagen: 'Grundlagen' }[r.ansicht];
+  const teil = { beruf: 'Verlauf', planung: 'Jahresplanung', faq: 'FAQ', grundlagen: 'Grundlagen', bne: 'Was ist BNE?' }[r.ansicht];
   const fachName = r.fach && main.querySelector('.druck-beruf')?.textContent;
-  document.title = h1 && r.ansicht !== 'start' ? [teil, ['faq', 'grundlagen'].includes(r.ansicht) ? '' : h1.textContent.trim(), fachName, 'Nachhaltig unterrichten'].filter(Boolean).join(' | ') : 'Nachhaltig unterrichten | BNE in den Lernfeldern der Berufsschule';
+  document.title = h1 && r.ansicht !== 'start' ? [teil, ['faq', 'grundlagen', 'bne'].includes(r.ansicht) ? '' : h1.textContent.trim(), fachName, 'Nachhaltig unterrichten'].filter(Boolean).join(' | ') : 'Nachhaltig unterrichten | BNE in den Lernfeldern der Berufsschule';
 }
 
 window.addEventListener('hashchange', render);

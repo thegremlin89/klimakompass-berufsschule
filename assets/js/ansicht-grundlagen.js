@@ -1,10 +1,10 @@
-// Grundlagen: worauf die ausgearbeiteten Unterrichtsideen beruhen (Nachhaltigkeit und BNE, Fußabdruck und Handabdruck,
-// Gestaltungskompetenz, Unterrichtsqualität,
+// Grundlagen: wie die Website arbeitet und worauf die ausgearbeiteten Unterrichtsideen beruhen (Unterrichtsqualität,
 // Beutelsbacher Konsens, Sprechen über Nachhaltigkeit ohne Angst, typische Fehlvorstellungen) und Quellen.
+// Was BNE ist (Dimensionen, Gestaltungskompetenz, Handabdruck), steht seit Dezember 2026 auf der Seite „Was ist BNE?“ (ansicht-bne.js).
 // Inhalte und Quellen von Simon am 12.12.2026 freigegeben, Vorbild ist die Grundlagenseite des Klimakompasses Gymnasium.
-import { verzeichnis, gemeinsam, beruf, fach } from './daten.js';
 import { esc, druckeAnsicht } from './hilfen.js';
-import { GK, GK_GRUPPEN, ausgearbeitet, ideeDatei } from './impuls.js';
+import { ideeDatei } from './impuls.js';
+import { alleIdeen } from './ideen-alle.js';
 
 const link = (url, text) => `<a href="${esc(url)}" rel="noopener">${esc(text)}</a>`;
 
@@ -22,15 +22,6 @@ const FEHL = [
 ];
 
 const QUELLEN = [
-  ['Nachhaltigkeit, BNE und Handabdruck', [
-    'Hauff, V. (Hrsg.) (1987): Unsere gemeinsame Zukunft. Der Brundtland-Bericht der Weltkommission für Umwelt und Entwicklung. Greven: Eggenkamp.',
-    'Vare, P.; Scott, W. (2007): Learning for a Change. Exploring the Relationship Between Education and Sustainable Development. Journal of Education for Sustainable Development 1(2), 191 bis 198.',
-    `Germanwatch e. V.: Was ist der Handabdruck? ${link('https://www.germanwatch.org/de/handabdruck', 'germanwatch.org/de/handabdruck')} (abgerufen am 12.12.2026). Germanwatch ist eine Nichtregierungsorganisation mit eigenen politischen Positionen.`
-  ]],
-  ['Gestaltungskompetenz', [
-    `de Haan, G.: Die zwölf Teilkompetenzen der Gestaltungskompetenz. ${link('https://www.globaleslernen.de/sites/default/files/files/link-elements/die_zwoelf_kompetenzen_der_bne_de_haan.pdf', 'globaleslernen.de (PDF)')}.`,
-    `LMU München: BNE-Box, BNE-Kompetenzen. ${link('https://www.bne-box.lehrerbildung-at-lmu.mzl.lmu.de/bne-kompetenzen/', 'bne-box.lehrerbildung-at-lmu.mzl.lmu.de')} (Bezeichnungen und Gruppen der Teilkompetenzen).`
-  ]],
   ['Unterrichtsqualität', [
     'Klieme, E.; Schümer, G.; Knoll, S. (2001): Mathematikunterricht in der Sekundarstufe I: „Aufgabenkultur“ und Unterrichtsgestaltung. In: BMBF (Hrsg.): TIMSS. Impulse für Schule und Unterricht. Bonn, S. 43 bis 57 (Basisdimensionen der Unterrichtsqualität).',
     `Praetorius, A.-K. u. a. (2020): Unterrichtsqualität in den Fachdidaktiken im deutschsprachigen Raum. Zwischen Generik und Fachspezifik. Unterrichtswissenschaft 48, 409 bis 446. ${link('https://doi.org/10.1007/s42010-020-00082-8', 'doi:10.1007/s42010-020-00082-8')}.`,
@@ -50,95 +41,28 @@ const pdf = (i) => `<a class="klein" href="${esc(ideeDatei(i.titel))}" download>
 
 // Liste aller ausgearbeiteten Ideen (Berufe und allgemeinbildende Fächer) mit Link zur Fundstelle.
 async function ideenListe() {
-  const gruppen = [];
-  const gesehen = new Set();
-  const vz = await verzeichnis();
-  for (const e of vz.berufe.filter((x) => x.datei)) {
-    const d = await beruf(e.id);
-    const zeilen = [];
-    for (const lf of d?.beruf.lernfelder || [])
-      for (const i of lf.ideen || [])
-        // Ideen der gemeinsamen Jgst. 10 nur einmal (beim ersten Beruf des Berufsfelds).
-        if (ausgearbeitet(i) && !gesehen.has(i.titel) && gesehen.add(i.titel)) zeilen.push(`<li><a href="#/beruf/${esc(e.id)}/lf/${lf.nr}">${esc(i.titel)}</a> <span class="klein">Jgst. ${esc(lf.jgst)}, LF ${lf.nr}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span> ${pdf(i)}</li>`);
-    if (zeilen.length) gruppen.push([d.beruf.name, zeilen]);
-  }
-  const g = await gemeinsam();
-  for (const a of (g.allgemeinbildung || []).filter((x) => x.id && x.datei)) {
-    const f = await fach(a.id);
-    const zeilen = [];
-    for (const m of f?.module || [])
-      for (const i of m.ideen || [])
-        if (ausgearbeitet(i)) zeilen.push(`<li><a href="#/fach/${esc(a.id)}/modul/${esc(m.nr)}">${esc(i.titel)}</a> <span class="klein">Modul ${esc(m.nr)}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span> ${pdf(i)}</li>`);
-    if (zeilen.length) gruppen.push([f.name, zeilen]);
-  }
+  const gruppen = await alleIdeen();
   return gruppen.length
-    ? gruppen.map(([name, zeilen]) => `<h4>${esc(name)} <span class="klein">(${zeilen.length})</span></h4><ul class="gl-ideen">${zeilen.join('')}</ul>`).join('')
+    ? gruppen.map(({ gruppe, ideen }) => `<h4>${esc(gruppe)} <span class="klein">(${ideen.length})</span></h4><ul class="gl-ideen">${ideen
+        .map(({ idee: i, href, ort }) => `<li><a href="${esc(href)}">${esc(i.titel)}</a> <span class="klein">${esc(ort)}${i.dauer ? `, ${esc(i.dauer)}` : ''}</span> ${pdf(i)}</li>`)
+        .join('')}</ul>`).join('')
     : '<p>Noch keine.</p>';
 }
 
 export async function grundlagenAnsicht(main) {
-  const gruppen = GK_GRUPPEN.map(([name, nrs]) => `<div class="gl-gruppe"><h3>${esc(name)}</h3><ol class="gl-gk">${nrs
-    .map((n) => `<li><span class="im-gk-nr" aria-hidden="true">${n}</span><span>${esc(GK[n])}</span></li>`)
-    .join('')}</ol></div>`).join('');
   main.innerHTML = `<div class="wrap faq grundlagen">
     <h1>Grundlagen</h1>
-    <p class="lead">Worauf die ausgearbeiteten Unterrichtsideen beruhen und wie Themen nachhaltiger Entwicklung fachlich sicher und fair unterrichtet werden.</p>
+    <p class="lead">Wie die Unterrichtsideen auf dieser Seite aufgebaut sind, worauf sie beruhen und wie Themen nachhaltiger Entwicklung fachlich sicher und fair unterrichtet werden. Was Bildung für nachhaltige Entwicklung bedeutet, steht unter <a href="#/bne">Was ist BNE?</a></p>
     <p class="noprint"><button type="button" class="knopf" id="drucken">Seite drucken</button></p>
     <div class="faq-liste">
 
     <details class="kasten" id="gl-ideen">
       <summary><span class="sum-t">Ausgearbeitete Unterrichtsideen</span></summary>
       <div class="faq-a">
-      <p>Zu jedem Bezug im Lehrplan gibt es mindestens eine Unterrichtsidee. Die Ideen sind als Stundenablauf ausgearbeitet und tragen das Etikett „mit Stundenablauf“. Sie enthalten Leitfrage, Lernziele, Erfolgskriterien in „Ich kann“-Form, einen Ablauf mit Zeiten und Sozialformen, einen Zwischencheck, Material, eine typische Fehlvorstellung, eine Aufgabenidee mit Erwartungshorizont und die geförderte Gestaltungskompetenz. Wo es passt, endet eine Idee mit einem Schritt, der über den Unterricht hinaus wirkt (Wirkung, Handabdruck).</p>
+      <p>Zu jedem Bezug im Lehrplan gibt es mindestens eine Unterrichtsidee. Die Ideen sind als Stundenablauf ausgearbeitet und tragen das Etikett „mit Stundenablauf“. Sie enthalten Leitfrage, Lernziele, Erfolgskriterien in „Ich kann“-Form, einen Ablauf mit Zeiten und Sozialformen, einen Zwischencheck, Material, eine typische Fehlvorstellung, eine Aufgabenidee mit Erwartungshorizont und die geförderte <a href="#/bne/gestaltungskompetenz">Gestaltungskompetenz</a>. Wo es passt, endet eine Idee mit einem Schritt, der über den Unterricht hinaus wirkt (Wirkung, <a href="#/bne/handabdruck">Handabdruck</a>).</p>
       <p>Die Ausarbeitungen gehen über den Lehrplan hinaus und bringen Fachwissen ein. Sie sind Vorschläge, die an die eigene Klasse angepasst werden. Zahlen wie Preise oder Emissionsfaktoren sind Beispielwerte und vor dem Einsatz zu prüfen. Die Zeit ist Teil des Zeitrichtwerts des Lernfelds und kommt nicht hinzu.</p>
       <h3>Bisher ausgearbeitet</h3>
       <div id="gl-ideen-liste"><p class="klein">Wird geladen.</p></div>
-      </div>
-    </details>
-
-    <details class="kasten" id="gl-handabdruck">
-      <summary><span class="sum-t">Nachhaltigkeit, BNE und Handabdruck</span></summary>
-      <div class="faq-a">
-      <p><b>Nachhaltigkeit</b> beschreibt ein Ziel: die Bedürfnisse der heutigen Generation decken, ohne die Möglichkeiten künftiger Generationen zu gefährden (Brundtland-Bericht 1987). Sie hat eine ökologische, eine soziale und eine ökonomische Dimension. Die Lehrplanbezüge auf dieser Seite zeigen, wo solche Themen im Plan stehen.</p>
-      <p><b>Bildung für nachhaltige Entwicklung</b> beschreibt einen Bildungsprozess. Lernende übernehmen nicht ein vorgegebenes Verhalten, sondern verstehen Zusammenhänge, wägen Zielkonflikte ab und entscheiden und handeln begründet selbst. De Haan nennt das Gestaltungskompetenz. Das Wort Entwicklung zeigt: Das Ziel steht nicht ein für alle Mal fest, es wird immer wieder neu ausgehandelt. Der Lehrplan liefert das Thema, die Bildung geschieht im Unterricht.</p>
-      <dl class="gl-stufen">
-        <dt>Verhalten lenken</dt><dd>Der Unterricht vermittelt, was richtig ist, und zielt auf erwünschtes Verhalten, zum Beispiel Energie sparen oder Abfall trennen. Das ist bei gesichertem Wissen sinnvoll, wirkt aber schnell belehrend.</dd>
-        <dt>Urteilsfähigkeit stärken</dt><dd>Der Unterricht befähigt, selbst zu prüfen, abzuwägen und zu entscheiden, auch wenn das Ergebnis anders ausfällt als erwartet. Guter Unterricht verbindet beides (Vare und Scott 2007).</dd>
-      </dl>
-      <h3>Fußabdruck und Handabdruck</h3>
-      <dl class="gl-stufen">
-        <dt>Fußabdruck</dt><dd>Wie stark belastet das eigene Handeln Umwelt und Mitmenschen? Der Fußabdruck zeigt, wo Wirkung entsteht. Allein betrachtet führt er leicht zu Verzicht, schlechtem Gewissen und dem Gefühl, gegen große Probleme nichts ausrichten zu können.</dd>
-        <dt>Handabdruck</dt><dd>Was bewirkt das eigene Handeln positiv, vor allem wenn es Bedingungen verändert, die das Handeln vieler prägen? Der Handabdruck baut auf der Analyse des Fußabdrucks auf und richtet den Blick auf Gestaltung (Germanwatch).</dd>
-      </dl>
-      <p>Auszubildende haben im Beruf einen Handabdruck, der über das Private hinausgeht: Sie wählen Betriebsmittel aus, beraten Kundschaft, bringen Verbesserungsvorschläge ein, wirken in der Jugend- und Auszubildendenvertretung mit und gestalten die eigene Schule. Eine gut begründete Empfehlung an eine Kundin kann mehr bewirken als viele kleine Verzichte.</p>
-      <h3>Selbstwirksamkeit in den Unterrichtsideen</h3>
-      <p>Selbstwirksamkeit entsteht, wenn Lernende erleben, dass ihr Handeln etwas bewirkt. Die Unterrichtsideen greifen das so auf:</p>
-      <ul class="punkte">
-        <li><b>Eigener Fall, wo es passt:</b> Klassenraum, Schulwerkstatt, Gemeinde oder, freiwillig, der Ausbildungsbetrieb. Ein vorbereiteter Musterfall steht immer zur Verfügung.</li>
-        <li><b>Echter Adressat:</b> Das Ergebnis geht an jemanden, der darüber entscheidet, etwa Schulleitung, Hausmeister, Systembetreuung oder Gemeinde, oder die Klasse setzt selbst etwas um.</li>
-        <li><b>Offenes Ergebnis:</b> Die Klasse entscheidet selbst, was sie empfiehlt. Auch „lohnt sich nicht“ ist eine gute, begründete Antwort (Beutelsbacher Konsens).</li>
-        <li><b>Rückmeldung aufgreifen:</b> Die Antwort wird später besprochen, auch eine Ablehnung. Dann wird geklärt, wer entscheidet und warum.</li>
-        <li><b>Betriebe als Partner:</b> Beispiele aus dem Betrieb sind freiwillig, Vorschläge an Ausbildende sind ein Angebot und kein Auftrag. Die Schule bewertet Betriebe nicht.</li>
-        <li><b>Nur wo es Sinn ergibt:</b> Beim Prüfen von Schutzmaßnahmen oder beim Aufbau von Grundlagenwissen bleibt es bei einer klaren Leitfrage.</li>
-      </ul>
-      <p>Ideen mit einem solchen Schritt nennen unter „Wirkung (Handabdruck)“, an wen sich das Ergebnis richtet und was geschieht.</p>
-      </div>
-    </details>
-
-    <details class="kasten" id="gl-gestaltungskompetenz">
-      <summary><span class="sum-t">Gestaltungskompetenz nach de Haan</span></summary>
-      <div class="faq-a">
-      <p>Bildung für nachhaltige Entwicklung soll nicht nur Wissen vermitteln, sondern befähigen, nachhaltige Entwicklung mitzugestalten. Der Erziehungswissenschaftler Gerhard de Haan hat dafür den Begriff Gestaltungskompetenz geprägt. Er umfasst Wissen darüber, wie nachhaltige Entwicklung vorankommt und woran nicht nachhaltige Entwicklung zu erkennen ist, sowie die Werte und Fähigkeiten, die zu eigenem und gemeinsamem Handeln motivieren. Die Gestaltungskompetenz gliedert sich in zwölf Teilkompetenzen in drei Bereichen. Die Bezeichnungen folgen der BNE-Box der LMU München.</p>
-      <div class="gl-gruppen">${gruppen}</div>
-      <h3>Wie stark eine Teilkompetenz angesprochen wird</h3>
-      <p>Jede ausgearbeitete Idee nennt höchstens zwei Teilkompetenzen, die im Ablauf am deutlichsten geübt werden, mit einer von drei Abstufungen:</p>
-      <dl class="gl-stufen">
-        <dt>thematisiert</dt><dd>Die Teilkompetenz ist Gegenstand des Gesprächs, wird aber nicht eigens geübt.</dd>
-        <dt>gefördert</dt><dd>Eine konkrete Lernaktivität übt sie ein.</dd>
-        <dt>gefördert und überprüfbar</dt><dd>Zusätzlich macht ein Lernprodukt oder die Aufgabenidee sie beobachtbar.</dd>
-      </dl>
-      <p>Eine Aufgabe zeigt nur, was sich in einer Antwort zeigt. „Überprüfbar“ gilt deshalb nur für Teilkompetenzen mit kognitivem Kern (1 bis 4, 8, 9, 12). Gemeinsam planen, an Entscheidungen teilhaben und selbstständig handeln (5, 6, 10) zeigen sich höchstens in einem Lernprodukt oder in der Beobachtung, andere motivieren sowie Empathie und Solidarität (7, 11) gelten höchstens als „gefördert“. Aus der Teilnahme an einer Aktivität wird kein gesicherter Kompetenzerwerb abgeleitet.</p>
-      <p>Im handlungsorientierten Unterricht nach dem Lernfeldkonzept (Informieren, Planen, Entscheiden, Durchführen, Kontrollieren, Bewerten) bieten vor allem Planen, Entscheiden und Bewerten Gelegenheiten für die Gestaltungskompetenz.</p>
       </div>
     </details>
 

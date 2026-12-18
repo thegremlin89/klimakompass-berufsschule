@@ -170,8 +170,8 @@
       "ideen": [
         {
           "titel": "Leistungsaufnahme von Geräten messen",
-          "beschreibung": "Die Klasse misst Spannung, Stromstärke und Leistungsaufnahme ausgewählter Geräte im Betrieb und im Bereitschaftsbetrieb und hält die Werte in einem Messprotokoll fest. Die Messwerte dienen in LF 2 als Grundlage für die Ermittlung des Energiebedarfs.",
-          "dauer": "3 UE",
+          "beschreibung": "Die Klasse misst die Leistungsaufnahme von Geräten im Schulgebäude im Betrieb, im Leerlauf und im Bereitschaftsbetrieb, berechnet den Energiebedarf pro Jahr und rechnet ihn auf alle gleichartigen Geräte der Schule hoch. Als Energiescouts übernimmt sie eine Abschaltroutine und legt der Schulleitung einen kurzen Bericht mit Vorschlägen vor. Die Messwerte dienen in LF 2 als Grundlage für die Ermittlung des Energiebedarfs.",
+          "dauer": "4 UE",
           "baut_auf": [],
           "sdg": [
             7,
@@ -180,66 +180,76 @@
           "zu": [
             "Elektrische Grundgrößen und Messverfahren"
           ],
-          "leitfrage": "Wo nehmen Geräte in der Schule unbemerkt Leistung auf, und welche Maßnahme setzt die Klasse selbst um?",
+          "leitfrage": "Wo nehmen Geräte im Schulgebäude unbemerkt Leistung auf, und was übernimmt die Klasse als Energiescouts?",
           "ziele": [
-            "Die Lernenden messen die Wirkleistung von Geräten im Betrieb und im Bereitschaftsbetrieb fachgerecht und sicher.",
-            "Die Lernenden unterscheiden Leistung (W) und elektrische Arbeit (Wh, kWh) und berechnen den Energiebedarf mit W = P · t.",
-            "Die Lernenden schätzen ab, welchen Anteil der Bereitschaftsbetrieb am Energiebedarf eines Geräts über ein Jahr hat."
+            "Die Lernenden messen die Wirkleistung von Geräten im Betrieb, im Leerlauf und im Bereitschaftsbetrieb fachgerecht und sicher.",
+            "Die Lernenden unterscheiden Leistung (W) und elektrische Arbeit (Wh, kWh), berechnen den Energiebedarf mit W = P · t und ordnen die Größenordnung einer Kilowattstunde ein.",
+            "Die Lernenden rechnen Messwerte auf alle gleichartigen Geräte der Schule hoch und schätzen ab, welchen Anteil der Bereitschaftsbetrieb am Energiebedarf über ein Jahr hat.",
+            "Die Lernenden vereinbaren gemeinsam Maßnahmen und Aufgaben als Energiescouts und begründen sie gegenüber der Schulleitung."
           ],
           "erfolgskriterien": [
             "Ich kann ein Zwischenstecker-Energiemessgerät richtig einsetzen und den Messwert ablesen.",
-            "Ich kann erklären, warum Watt und Kilowattstunde nicht dasselbe sind.",
-            "Ich kann aus einer gemessenen Leistung und einer Nutzungsdauer den Energiebedarf pro Jahr berechnen.",
-            "Ich kann eine Maßnahme gegen unnötigen Bereitschaftsbetrieb begründet auswählen und umsetzen."
+            "Ich kann erklären, warum Watt und Kilowattstunde nicht dasselbe sind, und an einem Beispiel zeigen, wie viel eine Kilowattstunde ist.",
+            "Ich kann aus einer gemessenen Leistung und einer Nutzungsdauer den Energiebedarf pro Jahr berechnen und auf alle gleichartigen Geräte der Schule hochrechnen.",
+            "Ich kann eine Maßnahme gegen unnötigen Leerlauf und Bereitschaftsbetrieb begründet vorschlagen und mit der Klasse umsetzen."
           ],
           "ablauf": [
             {
               "phase": "Einstieg",
-              "min": 15,
+              "min": 20,
               "sozialform": "Plenum",
-              "text": "Die Lehrkraft zeigt ein Ladegerät in der Steckdose ohne angeschlossenes Gerät und einen Monitor im Bereitschaftsbetrieb. Die Lernenden schätzen, ob und wie viel Leistung die Geräte aufnehmen, und notieren ihre Schätzung. Daraus ergibt sich die Leitfrage."
+              "text": "Die Lehrkraft zeigt ein Ladegerät in der Steckdose ohne angeschlossenes Gerät und einen Monitor im Bereitschaftsbetrieb. Die Lernenden schätzen, ob und wie viel Leistung die Geräte aufnehmen, und notieren ihre Schätzung. Dann wird die Kilowattstunde greifbar: Wie lange müsste ein trainierter Mensch auf einem Fahrradgenerator treten, um eine Kilowattstunde bereitzustellen? Bei einer Dauerleistung von etwa 100 bis 150 W (Beispielwert) sind es sieben bis zehn Stunden. Wo ein Fahrradgenerator vorhanden ist, probieren einzelne Lernende es kurz aus. Daraus ergibt sich die Leitfrage."
             },
             {
               "phase": "Wiederholung und Sicherheit",
               "min": 15,
               "sozialform": "Plenum",
-              "text": "Kurze Wiederholung von P = U · I und der Einheit Watt. Die Lehrkraft erklärt das Zwischenstecker-Energiemessgerät (Anzeige der Wirkleistung, Messbereich, Genauigkeit bei kleinen Leistungen). Sicherheitsregel: Netzbetriebene Geräte werden nur über das Zwischenstecker-Messgerät gemessen, keine Messung an Netzspannung mit dem Multimeter und kein Öffnen von Geräten."
+              "text": "Kurze Wiederholung von P = U · I und der Einheit Watt. Die Lehrkraft erklärt das Zwischenstecker-Energiemessgerät (Anzeige der Wirkleistung, Messbereich, Genauigkeit bei kleinen Leistungen). Sicherheitsregel: Netzbetriebene Geräte werden nur über das Zwischenstecker-Messgerät gemessen, keine Messung an Netzspannung mit dem Multimeter und kein Öffnen von Geräten. Gemessen werden nur Geräte, die mit Hausmeister oder Systembetreuung abgesprochen sind."
             },
             {
               "phase": "Messung",
               "min": 50,
               "sozialform": "Gruppenarbeit",
-              "text": "Jede Gruppe misst drei bis vier Geräte (zum Beispiel Ladegerät, Monitor, Drucker, Kaffeemaschine, Lötstation) in den Zuständen Betrieb, Bereitschaft und ausgeschaltet am Gerätetaster. Die Werte kommen in ein Messprotokoll mit Gerät, Zustand und Leistung. Die Gruppen vergleichen Messwerte mit ihrer Schätzung aus dem Einstieg."
+              "text": "Jede Gruppe misst drei bis vier Geräte an einem Ort im Schulgebäude, zum Beispiel Arbeitsplatzrechner mit Monitor im Rechnerraum (beide über eine Mehrfachsteckdose), Beamer oder Anzeigetafel im Klassenzimmer, Drucker, Kaffeemaschine im Lehrerzimmer, Lötstation in der Werkstatt. Gemessen werden die Zustände Betrieb, Leerlauf (eingeschaltet, aber nicht genutzt), Bereitschaft und ausgeschaltet am Gerätetaster. Die Werte kommen in ein Messprotokoll mit Ort, Gerät, Zustand und Leistung. Die Gruppen vergleichen die Messwerte mit ihrer Schätzung aus dem Einstieg."
             },
             {
               "phase": "Berechnung",
-              "min": 35,
+              "min": 40,
               "sozialform": "Partnerarbeit",
-              "text": "Die Lernenden legen für ein Gerät eine realistische Nutzung fest (Stunden im Betrieb, Stunden in Bereitschaft pro Tag) und berechnen den Energiebedarf pro Jahr getrennt nach Betrieb und Bereitschaft. Mit einem Arbeitspreis, den die Lehrkraft als Beispielwert vorgibt, berechnen sie die Kosten. Schnelle Paare rechnen auf alle gleichartigen Geräte der Schule oder des Ausbildungsbetriebs hoch."
+              "text": "Die Lernenden legen für ein Gerät eine realistische Nutzung fest (Stunden im Betrieb, im Leerlauf und in Bereitschaft an Schultagen und an unterrichtsfreien Tagen) und berechnen den Energiebedarf pro Jahr getrennt nach Zuständen. Mit der Zahl der gleichartigen Geräte, die vorab bei Hausmeister oder Systembetreuung erfragt wurde, rechnen sie auf die ganze Schule hoch. Mit einem Arbeitspreis, den die Lehrkraft als Beispielwert vorgibt, berechnen sie die Kosten."
             },
             {
               "phase": "Sicherung",
-              "min": 20,
+              "min": 25,
               "sozialform": "Plenum",
-              "text": "Die Gruppen stellen ihr auffälligstes Ergebnis vor. Gemeinsam werden Maßnahmen gesammelt (schaltbare Steckdosenleiste, Abschaltung nach Arbeitsende, Beachtung der Bereitschaftsleistung beim Kauf). Die Klasse wählt eine Maßnahme, die sie in der Schulwerkstatt oder im Klassenraum selbst umsetzt, zum Beispiel eine Abschaltroutine am Ende des Unterrichtstags, und legt fest, wer daran erinnert. Wer möchte, nimmt die Messwerte als Anregung in den Ausbildungsbetrieb mit. Ausblick: In LF 2 dienen die Messwerte als Grundlage für die Ermittlung des Energiebedarfs, dort wird die Wirkung der Maßnahme abgeschätzt."
+              "text": "Die Gruppen stellen ihr auffälligstes Ergebnis vor. Gemeinsam werden Maßnahmen gesammelt und nach Aufwand und Wirkung geordnet: Abschaltroutine am Ende des Unterrichtstags, schaltbare Steckdosenleiste, Energiesparmodus (Vertiefung in LF 4), Beachtung der Bereitschaftsleistung beim Kauf. Die Klasse hält fest, welche Maßnahmen sie selbst umsetzen kann und welche nur die Schule entscheiden kann."
+            },
+            {
+              "phase": "Wirkung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Klasse übernimmt die Rolle der Energiescouts: Sie legt für den eigenen Klassenraum und die Werkstatt eine Abschaltroutine fest und bestimmt, wer im Wechsel daran erinnert. Eine Gruppe verfasst einen kurzen Bericht an Schulleitung und Hausmeister mit Messwerten, Hochrechnung und den Vorschlägen, die nur die Schule umsetzen kann. Die Klasse entscheidet selbst, was sie empfiehlt, auch „lohnt sich nicht“ ist eine begründete Antwort. Ob der Sachaufwandsträger Schulen an eingesparten Energiekosten beteiligt (zum Beispiel über ein Fifty-Fifty-Programm), klärt die Lehrkraft vorab. Wer möchte, nimmt die Messwerte als Anregung in den Ausbildungsbetrieb mit. Ausblick: In LF 2 wird abgeschätzt, wie viel elektrische Energie die Maßnahmen sparen."
             }
           ],
           "zwischencheck": {
             "phase": "Berechnung",
             "text": "Vor dem Rechnen beantwortet jedes Paar kurz: Ein Gerät nimmt 2 W auf. Wie viel Energie benötigt es in 10 Stunden?",
-            "dann": "Wenn 2 W oder 2 kWh genannt werden, die Unterscheidung von Leistung und Arbeit an der Tafel mit W = P · t und den Einheiten wiederholen, bevor die Jahresrechnung beginnt."
+            "dann": "Wenn 2 W oder 2 kWh genannt werden, die Unterscheidung von Leistung und Arbeit an der Tafel mit W = P · t und den Einheiten wiederholen und an den Fahrradgenerator aus dem Einstieg erinnern, bevor die Jahresrechnung beginnt."
           },
-          "ergebnis": "Messprotokoll je Gruppe und eine Jahresrechnung für ein Gerät, getrennt nach Betrieb und Bereitschaft.",
+          "ergebnis": "Messprotokoll je Gruppe, Jahresrechnung und Hochrechnung auf die Schule, vereinbarte Abschaltroutine und Kurzbericht an die Schulleitung.",
           "material": {
             "vorhanden": [
               "Zwischenstecker-Energiemessgeräte (eines je Gruppe)",
-              "Geräte aus Werkstatt und Klassenzimmer",
+              "Mehrfachsteckdosen für Rechner mit eigenem Monitorstecker",
+              "Geräte im Schulgebäude nach Absprache",
               "Tabellenbuch, Taschenrechner"
             ],
             "vorbereiten": [
-              "Messprotokoll mit Spalten Gerät, Zustand, Leistung in W",
+              "Messprotokoll mit Spalten Ort, Gerät, Zustand, Leistung in W",
+              "Absprache mit Hausmeister und Systembetreuung: welche Geräte gemessen werden dürfen und wie viele gleichartige Geräte es gibt",
               "Arbeitspreis für elektrische Energie als Beispielwert (aktuellen Wert prüfen)",
-              "Ladegerät und Monitor für den Einstieg"
+              "Ladegerät und Monitor für den Einstieg, wenn vorhanden ein Fahrradgenerator",
+              "Klären, ob der Sachaufwandsträger ein Programm zur Beteiligung an Einsparungen anbietet"
             ]
           },
           "fehlvorstellungen": [
@@ -260,17 +270,22 @@
             {
               "nr": 2,
               "stufe": "ueberpruefbar",
-              "lern": "Die Lernenden rechnen einen Messwert auf ein Jahr hoch und beurteilen, welche Bedeutung der Bereitschaftsbetrieb für den Energiebedarf hat. Überprüfbar über die Aufgabe."
+              "lern": "Die Lernenden rechnen Messwerte auf ein Jahr und auf alle Geräte der Schule hoch und beurteilen, welche Bedeutung Leerlauf und Bereitschaftsbetrieb für den Energiebedarf haben. Überprüfbar über die Aufgabe."
             },
             {
-              "nr": 10,
-              "stufe": "thematisiert",
-              "lern": "Die Lernenden leiten aus ihren Messwerten eine Maßnahme für den eigenen Arbeitsplatz oder Ausbildungsbetrieb ab."
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse vereinbart als Energiescouts Maßnahmen und Zuständigkeiten und verfasst gemeinsam den Bericht an die Schulleitung."
             }
           ],
           "wirkung": {
-            "an": "Klasse selbst, Schulwerkstatt",
-            "text": "Die Klasse setzt eine selbst gewählte Maßnahme gegen unnötigen Bereitschaftsbetrieb um und schätzt in LF 2 ab, wie viel elektrische Energie sie spart. Die Weitergabe an den Ausbildungsbetrieb ist freiwillig."
+            "an": "Klasse selbst, Schulleitung und Hausmeister",
+            "text": "Die Klasse setzt als Energiescouts eine Abschaltroutine in Klassenraum und Werkstatt um und schlägt der Schulleitung weitere Maßnahmen vor. Ob und wie diese umgesetzt werden, entscheidet die Schule, die Rückmeldung wird in der Klasse besprochen. In LF 2 schätzt die Klasse ab, wie viel elektrische Energie sie spart. Die Weitergabe an den Ausbildungsbetrieb ist freiwillig."
+          },
+          "anregung": {
+            "titel": "Energiescouts. oder: Was ist eine Kilowattstunde?",
+            "von": "Holzer, Klose, Neubauer, Maier (2024), BNE-Box der LMU München",
+            "url": "https://www.bne-box.lehrerbildung-at-lmu.mzl.lmu.de/energiescouts/"
           }
         },
         {

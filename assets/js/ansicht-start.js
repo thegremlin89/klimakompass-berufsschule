@@ -45,7 +45,7 @@ export async function startAnsicht(main) {
   main.innerHTML = `<div class="wrap">
     <section class="hero">
       <h1>Nachhaltige Entwicklung im Lehrplan der Ausbildungsberufe</h1>
-      <p class="lead">Für Lehrkräfte an bayerischen Berufsschulen: Hier sehen Sie, an welchen Stellen der Lehrplan Ihres Berufs ökologische, soziale und ökonomische Nachhaltigkeit anspricht, geordnet nach dem Verlauf der Ausbildung. Zu jeder Stelle finden Sie Ideen für den Unterricht. Antworten auf häufige Fragen stehen in den <a href="#/faq">FAQ</a>.</p>
+      <p class="lead">Für Lehrkräfte an bayerischen Berufsschulen: Hier sehen Sie, an welchen Stellen der Lehrplan Ihres Berufs ökologische, soziale und ökonomische Nachhaltigkeit anspricht, geordnet nach dem Verlauf der Ausbildung. Zu jeder Stelle finden Sie Ideen für den Unterricht. Was Bildung für nachhaltige Entwicklung bedeutet, erklärt die Seite <a href="#/bne">Was ist BNE?</a>, Antworten auf häufige Fragen stehen in den <a href="#/faq">FAQ</a>.</p>
     </section>
 
 

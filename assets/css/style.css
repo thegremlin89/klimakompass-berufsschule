@@ -329,6 +329,52 @@ details.kasten:hover { border-color: color-mix(in srgb, var(--ink) 40%, var(--li
 .gl-ideen li { margin-bottom: 6px; }
 .gl-quellen { padding-left: 20px; font-size: 15px; }
 .gl-quellen li { margin-bottom: 6px; overflow-wrap: anywhere; }
+/* Was ist BNE? Zwei Grafiken (Wedding Cake, Gestaltungskompetenz) als Knöpfe, daneben die Tafel des gewählten Teils.
+   Eigene Farben, unabhängig von den Grünstufen der Einstufung. Jede Fläche ist beschriftet. */
+.bne-seite section { max-width: 1000px; }
+.bne-seite section h2 { border-top: 2px solid var(--ink); padding-top: 14px; }
+.bne-bild { display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: 18px 36px; align-items: start; margin: 18px 0 8px; }
+@media screen and (max-width: 760px) { .bne-bild { grid-template-columns: 1fr; } .bne-fig { max-width: 380px; } }
+.bne-fig { margin: 0; }
+.bne-fig figcaption { margin-top: 6px; }
+.bne-grafik { width: 100%; height: auto; display: block; }
+.bne-grafik text { text-anchor: middle; font: inherit; pointer-events: none; }
+.bne-knopf { cursor: pointer; }
+.bne-knopf rect, .bne-knopf path { stroke: var(--bg); stroke-width: 3; transition: opacity .15s; }
+.bne-knopf[aria-expanded="false"] rect, .bne-knopf[aria-expanded="false"] path { opacity: .55; }
+.bne-knopf[aria-expanded="true"] rect, .bne-knopf[aria-expanded="true"] path { stroke: var(--ink); }
+.bne-knopf:hover rect, .bne-knopf:hover path { opacity: 1; }
+.bne-knopf:focus { outline: none; }
+.bne-knopf:focus-visible rect, .bne-knopf:focus-visible path { stroke: var(--link); stroke-width: 5; opacity: 1; }
+.wc-name, .gk-name { font-size: 15px; font-weight: 700; fill: light-dark(#14202b, #ffffff); }
+.wc-sdg { font-size: 13px; font-weight: 600; fill: light-dark(#14202b, #ffffff); }
+.wc-oeko rect { fill: light-dark(#8fcfa0, #2f6b43); }
+.wc-sozial rect { fill: light-dark(#f1cf8a, #7a5a1c); }
+.wc-oekon rect { fill: light-dark(#a9c8ea, #2d5378); }
+.wc-17 rect { fill: light-dark(#c9d1d8, #4a5662); }
+.wc-stab { stroke: var(--mute); stroke-width: 3; }
+.gk-sach path { fill: light-dark(#f1df8f, #6f5f1d); }
+.gk-sozial path { fill: light-dark(#9fd8cc, #22665a); }
+.gk-selbst path { fill: light-dark(#cdbbe8, #5a4682); }
+.gk-mitte circle { fill: var(--card); stroke: var(--ink); stroke-width: 2; }
+.gk-mitte text { font-size: 14px; font-weight: 700; fill: var(--ink); }
+.bne-tafel { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; background: var(--card); }
+.bne-tafel.aus { display: none; }
+.bne-tafel h3 { margin-top: 0; }
+.bne-sdg { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.bne-sdg li { display: flex; gap: 10px; align-items: center; }
+.bne-gk { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.bne-gk > li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; }
+.bne-gk p { margin: 2px 0 4px; }
+.bne-ideen summary { cursor: pointer; color: var(--link); font-size: 15px; }
+.bne-ideen .gl-ideen { margin: 6px 0 0; font-size: 15px; }
+.fi-was { align-self: center; }
+@media print {
+  .bne-tafel.aus { display: block; }
+  .bne-bild { display: block; }
+  .bne-tafel { border: none; padding: 4px 0; break-inside: avoid; }
+  .bne-seite section h2 { border-top-width: 1px; padding-top: 6px; }
+}
 .faq-a p:first-child { margin-top: 0; }
 .quellen { margin-top: 32px; }
 .gem-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start; }
@@ -426,6 +472,7 @@ h4 a.klein { text-transform: none; letter-spacing: 0; font-weight: 400; margin-l
 .im-gk li { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; }
 .im-gk-nr { display: inline-flex; justify-content: center; align-items: center; width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--ink); font-weight: 700; font-size: 14px; color: var(--ink); }
 .im-gk-st { font-size: 14px; color: var(--mute); }
+.im-anregung { margin-top: 16px; }
 .idee-t { font-weight: 700; font-size: 18px; color: var(--ink); line-height: 1.35; }
 .idee-fuss { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px; }
 .idee-d { font-size: 15px; font-weight: 700; color: var(--ex); }

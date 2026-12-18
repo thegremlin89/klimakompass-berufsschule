@@ -73,7 +73,7 @@ export function ausarbeitung(i, ctx = {}) {
   const ergebnis = i.ergebnis ? `<h4>Ergebnis</h4><p>${esc(i.ergebnis)}</p>` : '';
   // Wirkung über den Unterricht hinaus: echter Adressat, offenes Ergebnis (Handabdruck, siehe Grundlagen).
   const wirkung = i.wirkung
-    ? `<div class="im-wirkung"><h4>Wirkung (Handabdruck)${ctx.druck ? '' : ' <a class="klein" href="#/grundlagen/handabdruck">Was ist das?</a>'}</h4>${i.wirkung.an ? `<p><b>An:</b> ${esc(i.wirkung.an)}</p>` : ''}<p>${esc(i.wirkung.text)}</p></div>`
+    ? `<div class="im-wirkung"><h4>Wirkung (Handabdruck)${ctx.druck ? '' : ' <a class="klein" href="#/bne/handabdruck">Was ist das?</a>'}</h4>${i.wirkung.an ? `<p><b>An:</b> ${esc(i.wirkung.an)}</p>` : ''}<p>${esc(i.wirkung.text)}</p></div>`
     : '';
   const links = ziele + ek;
   const rechts = material(i.material) + ergebnis + wirkung;
@@ -91,11 +91,16 @@ export function ausarbeitung(i, ctx = {}) {
         : ''}</div>`
     : '';
   const gk = i.gestaltungskompetenz?.length
-    ? `<h4>Gestaltungskompetenz nach de Haan${ctx.druck ? '' : ' <a class="klein" href="#/grundlagen/gestaltungskompetenz">Was ist das?</a>'}</h4><ul class="im-gk">${i.gestaltungskompetenz
+    ? `<h4>Gestaltungskompetenz nach de Haan${ctx.druck ? '' : ' <a class="klein" href="#/bne/gestaltungskompetenz">Was ist das?</a>'}</h4><ul class="im-gk">${i.gestaltungskompetenz
         .map((g) => `<li><span class="im-gk-nr" aria-hidden="true">${g.nr}</span><span><b>${esc(GK[g.nr] || '')}</b> <span class="im-gk-st">${esc(gkGruppe(g.nr))}, ${esc(GK_STUFE[g.stufe] || g.stufe)}</span>${g.lern ? `<br>${esc(g.lern)}` : ''}</span></li>`)
         .join('')}</ul>`
     : '';
-  return kopf + ablauf + fehl + aufgabe + gk;
+  // Fremde Unterrichtsidee, die als Anregung diente (eigene Fassung, kein übernommener Wortlaut).
+  const a = i.anregung;
+  const anregung = a
+    ? `<p class="klein im-anregung"><b>Angeregt durch:</b> ${a.url && !ctx.druck ? `<a href="${esc(a.url)}" rel="noopener">${esc(a.titel)}</a>` : `„${esc(a.titel)}“`}${a.von ? `, ${esc(a.von)}` : ''}${a.url && ctx.druck ? `, ${esc(a.url)}` : ''}. Eigene Fassung für die Berufsschule.</p>`
+    : '';
+  return kopf + ablauf + fehl + aufgabe + gk + anregung;
 }
 
 export const leitfrage = (i) => (i.leitfrage ? `<p class="im-leit">${esc(i.leitfrage)}</p>` : '');
@@ -121,6 +126,7 @@ export function ausarbeitungText(i) {
   if (i.wirkung) z.push(`Wirkung über den Unterricht hinaus${i.wirkung.an ? ` (an: ${i.wirkung.an})` : ''}: ${i.wirkung.text}`);
   (i.fehlvorstellungen || []).forEach((f) => z.push(`Typische Fehlvorstellung: „${f.vorstellung}“ Klärung: ${f.klaerung}`));
   if (i.aufgabe) z.push(`Aufgabenidee: ${i.aufgabe.text}`);
+  if (i.anregung) z.push(`Angeregt durch: ${i.anregung.titel}${i.anregung.von ? `, ${i.anregung.von}` : ''}`);
   return z;
 }
 

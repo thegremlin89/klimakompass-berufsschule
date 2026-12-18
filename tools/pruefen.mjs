@@ -141,6 +141,15 @@ function ausarbeitung(i, ort) {
       text(i.wirkung, 'an', `${ort}.wirkung`, false);
     }
   }
+  if (i.anregung !== undefined) {
+    if (!i.anregung || typeof i.anregung !== 'object' || Array.isArray(i.anregung)) F(ort, '"anregung" muss {titel, von, url} sein.');
+    else {
+      text(i.anregung, 'titel', `${ort}.anregung`);
+      text(i.anregung, 'von', `${ort}.anregung`, false);
+      text(i.anregung, 'url', `${ort}.anregung`, false);
+      if (i.anregung.url && !/^https:\/\//.test(i.anregung.url)) F(`${ort}.anregung`, '"url" muss mit https:// beginnen.');
+    }
+  }
   if (i.aufgabe !== undefined) {
     text(i.aufgabe, 'text', `${ort}.aufgabe`);
     text(i.aufgabe, 'erwartung', `${ort}.aufgabe`, false);

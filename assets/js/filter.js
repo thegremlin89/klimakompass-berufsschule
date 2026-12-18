@@ -34,6 +34,7 @@ export function filterPanel(einheit) {
         ${DIMENSIONEN.map((d) => `<button type="button" class="fi-dim-k dim-${d.id}" data-dim="${d.id}" aria-pressed="false" title="${esc(`${d.lang}: SDG ${d.sdg.join(', ')}`)}"><span aria-hidden="true">${d.zeichen}</span> ${esc(d.name)}</button>`).join('')}
       </div>
       <button type="button" class="fi-weg" hidden>Filter aufheben</button>
+      <a class="klein fi-was" href="#/bne/dimensionen">Was bedeuten die Dimensionen?</a>
       <details class="fi-mehr"><summary>einzelne SDGs</summary>
         <div class="fi-liste">${kaesten}</div>
       </details>

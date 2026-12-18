@@ -68,3 +68,7 @@ Alle 57 Ideen (22 Elektroniker/-in für Betriebstechnik einschließlich Jgst. 10
 ## Handabdruck (12.12.2026)
 
 Simon wünscht, dass die Lernenden Selbstwirksamkeit erfahren (Handabdruck statt nur Fußabdruck), ohne dass die Schule mit erhobenem Zeigefinger gegenüber den Betrieben auftritt. Umgesetzt: Abschnitt „Nachhaltigkeit, BNE und Handabdruck“ auf der Grundlagenseite, optionales Feld `wirkung` (Darstellung in `assets/js/impuls.js`, Prüfung in `tools/pruefen.mjs`), positiv formulierte Leitfragen und ein Schritt „Wirkung“ bei den Ideen, wo er Sinn ergibt.
+
+## Was ist BNE? (18.12.2026)
+
+Anregung aus dem Kollegium: eine eigene Rubrik, die BNE erklärt, mit interaktiver Veranschaulichung wie in der BNE-Box, dazu de Haan, und die Unterrichtsidee „Energiescouts“ der BNE-Box. Umgesetzt: Menüpunkt „Was ist BNE?“ (`#/bne`) mit Begriff, SDG-Wedding-Cake und Gestaltungskompetenz als anklickbare Grafiken (Tastatur, Druck mit allen Tafeln) und Fuß‑ und Handabdruck. Die Abschnitte dazu sind von den Grundlagen dorthin umgezogen. Je Teilkompetenz zeigt die Seite die ausgearbeiteten Ideen, die sie fördern. Die Energiescouts sind als eigene Fassung in „Leistungsaufnahme von Geräten messen“ (Jgst. 10, LF 1) eingeflossen (neues optionales Feld `anregung`).
