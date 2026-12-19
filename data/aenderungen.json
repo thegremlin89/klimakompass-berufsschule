@@ -1,7 +1,14 @@
 {
   "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
-  "version": "2026-12-19T06:31",
+  "version": "2026-12-19T06:49",
   "eintraege": [
+    {
+      "version": "2026-12-19T06:49",
+      "titel": "Ausbildungsordnungen Zimmerer/-in und Maler/-in und Lackierer/-in",
+      "punkte": [
+        "Die Ausbildungsordnungen für Zimmerer/-in (2024) und Maler/-in und Lackierer/-in (2021) sind als Quelle verlinkt, jeweils mit dem Bezug zur Berufsbildposition Umweltschutz und Nachhaltigkeit."
+      ]
+    },
     {
       "version": "2026-12-19T06:31",
       "titel": "Maler/-in und Lackierer/-in",

@@ -20,6 +20,13 @@
       "stand": "Beschluss vom 29.09.2023",
       "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=49606&type=150",
       "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung in Ausbauberufen (Ausbauberufeausbildungsverordnung, AusbauBAusbV), Zimmerer und Zimmerin in § 5",
+      "stand": "vom 03.06.2024, BGBl. 2024 I Nr. 179 (Artikel 3), geändert am 23.12.2024 (BGBl. 2024 I Nr. 425)",
+      "url": "https://www.gesetze-im-internet.de/ausbaubausbv/",
+      "kuerzel": "AO"
     }
   ],
   "standardberufsbildposition_nachhaltigkeit": true,
@@ -229,6 +236,17 @@
         11,
         13,
         15
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Umweltschutz und Nachhaltigkeit in der Ausbildungsordnung",
+      "text": "Umweltschutz und Nachhaltigkeit ist eine der integrativ zu vermittelnden Berufsbildpositionen der Ausbildung zum Zimmerer und zur Zimmerin. Sie wird während der gesamten Ausbildung zusammen mit den berufsprofilgebenden Inhalten vermittelt.",
+      "zitat": false,
+      "fundstelle": "AO § 5 Abs. 3 Nr. 3",
+      "sdg": [
+        4,
+        12
       ]
     },
     {

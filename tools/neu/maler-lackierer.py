@@ -1475,6 +1475,7 @@ URL_RLP = 'https://www.kmk.org/service/servicebereich-berufliche-schulen/downloa
 QUELLEN = [
     {'art': 'Lehrplanrichtlinien Bayern', 'titel': 'Lehrplanrichtlinien für die Berufsschule, Fachklassen Maler und Lackierer/Malerin und Lackiererin, Jahrgangsstufen 10 bis 12', 'herausgeber': 'ISB München im Auftrag des StMUK', 'stand': '2021-08', 'gueltig_ab': 'Schuljahr 2021/22 (Verfügung vom 20.08.2021)', 'url': URL_LPR, 'kuerzel': 'LPR'},
     {'art': 'Rahmenlehrplan KMK', 'titel': 'Rahmenlehrplan für den Ausbildungsberuf Maler und Lackierer und Malerin und Lackiererin', 'stand': 'Beschluss vom 18.12.2020', 'url': URL_RLP, 'kuerzel': 'RLP'},
+    {'art': 'Ausbildungsordnung', 'titel': 'Verordnung über die Berufsausbildung zum Maler und Lackierer und zur Malerin und Lackiererin (Maler- und Lackiererausbildungsverordnung, MalerLackAusbV)', 'stand': 'vom 29.06.2021, BGBl. I S. 2300', 'url': 'https://www.gesetze-im-internet.de/malerlackausbv_2021/', 'kuerzel': 'AO'},
 ]
 
 FAECHER_ALLE = {
@@ -1525,6 +1526,7 @@ def stundentafel(fr, fundstelle):
 
 UEBERGREIFEND = [
     bz('explizit', 'Mitgestaltung von Arbeitswelt und Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung', 'Damit werden die Schülerinnen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf sowie zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung […] befähigt.', 'LPR S. 2, Bildungs- und Erziehungsauftrag', [4, 8, 12], zitat=True),
+    bz('explizit', 'Umweltschutz und Nachhaltigkeit in der Ausbildungsordnung', 'Umweltschutz und Nachhaltigkeit ist eine der fachrichtungsübergreifenden Berufsbildpositionen, die während der gesamten Ausbildung integrativ vermittelt werden. Dazu gehört, Materialien und Energie unter wirtschaftlichen, umweltverträglichen und sozialen Gesichtspunkten der Nachhaltigkeit zu nutzen, Abfälle zu vermeiden und Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich zu entwickeln.', 'AO § 4 Abs. 8 Nr. 3 und Anlage, Abschnitt G, lfd. Nr. 3', [4, 12]),
     bz('explizit', 'Arbeitssicherheit, Gesundheits- und Umweltschutz als durchgängige Ziele', 'Die Förderung und Anwendung von Kompetenzen in den Bereichen Arbeitssicherheit, Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder.', 'LPR S. 19, Berufsbezogene Vorbemerkungen', [3, 8, 12], zitat=True),
 ]
 UEBERGREIFEND_FR = {

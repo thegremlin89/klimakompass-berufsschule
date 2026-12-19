@@ -20,6 +20,13 @@
       "stand": "Beschluss vom 18.12.2020",
       "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=46879&type=150",
       "kuerzel": "RLP"
+    },
+    {
+      "art": "Ausbildungsordnung",
+      "titel": "Verordnung über die Berufsausbildung zum Maler und Lackierer und zur Malerin und Lackiererin (Maler- und Lackiererausbildungsverordnung, MalerLackAusbV)",
+      "stand": "vom 29.06.2021, BGBl. I S. 2300",
+      "url": "https://www.gesetze-im-internet.de/malerlackausbv_2021/",
+      "kuerzel": "AO"
     }
   ],
   "standardberufsbildposition_nachhaltigkeit": true,
@@ -235,6 +242,17 @@
       "sdg": [
         4,
         8,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Umweltschutz und Nachhaltigkeit in der Ausbildungsordnung",
+      "text": "Umweltschutz und Nachhaltigkeit ist eine der fachrichtungsübergreifenden Berufsbildpositionen, die während der gesamten Ausbildung integrativ vermittelt werden. Dazu gehört, Materialien und Energie unter wirtschaftlichen, umweltverträglichen und sozialen Gesichtspunkten der Nachhaltigkeit zu nutzen, Abfälle zu vermeiden und Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich zu entwickeln.",
+      "zitat": false,
+      "fundstelle": "AO § 4 Abs. 8 Nr. 3 und Anlage, Abschnitt G, lfd. Nr. 3",
+      "sdg": [
+        4,
         12
       ]
     },
