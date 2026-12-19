@@ -72,3 +72,13 @@ Simon wünscht, dass die Lernenden Selbstwirksamkeit erfahren (Handabdruck statt
 ## Was ist BNE? (18.12.2026)
 
 Anregung aus dem Kollegium: eine eigene Rubrik, die BNE erklärt, mit interaktiver Veranschaulichung wie in der BNE-Box, dazu de Haan, und die Unterrichtsidee „Energiescouts“ der BNE-Box. Umgesetzt: Menüpunkt „Was ist BNE?“ (`#/bne`) mit Begriff, SDG-Wedding-Cake und Gestaltungskompetenz als anklickbare Grafiken (Tastatur, Druck mit allen Tafeln) und Fuß‑ und Handabdruck. Die Abschnitte dazu sind von den Grundlagen dorthin umgezogen. Je Teilkompetenz zeigt die Seite die ausgearbeiteten Ideen, die sie fördern. Die Energiescouts sind als eigene Fassung in „Leistungsaufnahme von Geräten messen“ (Jgst. 10, LF 1) eingeflossen (neues optionales Feld `anregung`).
+
+## Weitere To-dos (19.12.2026)
+
+Vorgemerkt, noch nicht begonnen:
+
+- [ ] **Generationengerechtigkeit und Klimagerechtigkeit** als Querschnittsperspektive ergänzen. Form klären (eigenes Feld, Filter oder Hinweis in den Ideen), vorher mit Simon abstimmen.
+- [ ] **Klimabildung im engeren Sinn** auffindbar machen, zum Beispiel über einen Filter für SDG 13, ohne den Ansatz BNE in drei Dimensionen aufzugeben.
+- [ ] **Fächerübergreifende Verweise** zwischen den allgemeinbildenden Fächern und den Lernfeldern der Berufe ausbauen.
+- [ ] **Prüfstatus** je Bezug und Idee (geprüft von, Datum) im Datenmodell ergänzen und anzeigen, damit nachvollziehbar ist, welche Inhalte Lehrkräfte bereits geprüft haben.
+- [ ] **Arbeitsablauf „neuer Beruf“** aus `CLAUDE.md` als Anleitung aufbereiten, damit andere Lehrkräfte und andere Schularten nach demselben Verfahren arbeiten können.
