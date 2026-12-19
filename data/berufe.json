@@ -5,7 +5,8 @@
     { "id": "metalltechnik", "name": "Metalltechnik" },
     { "id": "wirtschaft", "name": "Wirtschaft und Verwaltung" },
     { "id": "gastgewerbe", "name": "Gastgewerbe" },
-    { "id": "holztechnik", "name": "Holztechnik" }
+    { "id": "holztechnik", "name": "Holztechnik" },
+    { "id": "bautechnik", "name": "Bautechnik" }
   ],
   "berufe": [
     {
@@ -152,6 +153,17 @@
       "status": "in-arbeit",
       "hinweis": "Jgst. 10 (Berufsgrundschuljahr Holztechnik) sowie Jgst. 11 und 12 aus der LPR 2015 erfasst.",
       "suchbegriffe": ["Schreiner", "Schreinerin", "Tischler", "Tischlerin", "Holz", "Möbel", "Fenster", "Treppen"]
+    },
+    {
+      "id": "zimmerer",
+      "name": "Zimmerer/-in",
+      "berufsfeld": "bautechnik",
+      "datei": "berufe/zimmerer.json",
+      "bericht": "berichte/zimmerer.pdf",
+      "grundstufe": "berufsfelder/bgj-zimmerer-jgst10.json",
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 (Berufsgrundschuljahr Zimmerer) sowie Jgst. 11 und 12 aus der Lehrplanstrukturvorgabe 2026 (gültig ab 2027/28) erfasst.",
+      "suchbegriffe": ["Zimmerer", "Zimmerin", "Zimmermann", "Holzbau", "Dach", "Dachstuhl", "Fachwerk", "Ausbaufacharbeiter", "BGJ Zimmerer", "BGJ Bau-Holz"]
     }
   ]
 }

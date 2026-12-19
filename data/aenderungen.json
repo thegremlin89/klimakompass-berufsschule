@@ -1,7 +1,15 @@
 {
   "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
-  "version": "2026-12-19T00:57",
+  "version": "2026-12-19T01:17",
   "eintraege": [
+    {
+      "version": "2026-12-19T01:17",
+      "titel": "Zimmerer/-in",
+      "punkte": [
+        "Neu: Zimmerer/-in mit dem Berufsgrundschuljahr Zimmerer als Jahrgangsstufe 10 (9 Lernfelder) und den 11 fachlichen Pflichtfächern der Jahrgangsstufen 11 und 12 aus der neuen Lehrplanstrukturvorgabe (gültig ab Schuljahr 2027/28), mit 26 neuen ausgearbeiteten Unterrichtsideen, unter anderem zu Dämmstoffen für Wand und Dach, Fundamenten mit möglichst wenig Beton, Absturzsicherung beim Eindecken und Richten, Holzdecken nach Schallschutz und Materialbedarf, Photovoltaik und Dachflächenfenstern in einer Entscheidungsvorlage, dem Rückbau von Verbundkonstruktionen, der Sanierung mit nachwachsenden Rohstoffen und dem Erhalt historischer Fachwerke.",
+        "Neues Berufsfeld Bautechnik."
+      ]
+    },
     {
       "version": "2026-12-19T00:57",
       "titel": "Tischler/-in",

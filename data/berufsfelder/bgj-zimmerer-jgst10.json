@@ -1,0 +1,2186 @@
+{
+  "berufsfeld": "bautechnik",
+  "titel": "Berufsgrundschuljahr Zimmerer, Jahrgangsstufe 10",
+  "stand": "2026-12-19",
+  "hinweis": "Die Jahrgangsstufe 10 ist das Berufsgrundschuljahr Zimmerer in Vollzeit (Lehrplan BGJ Bau-Holz, Juli 2026, gültig ab 2026/27). Die Lehrplanstrukturvorgabe Zimmerer/-in baut darauf auf (LPSV S. 9 und 11). LF 1 bis 4 gelten auch für das Berufsgrundschuljahr Holztechnik und die gemeinsame Beschulung in der Berufsgruppe BGJ Bau-Holz, LF 5 bis 9 sind berufsspezifisch. Dazu kommen ein sechswöchiges Betriebspraktikum (drei Wochen in der Schulzeit, drei in den Ferien) und eine abschließende Projektarbeit (LP BGJ S. 13 f.).",
+  "quellen": [
+    {
+      "art": "Lehrplan Bayern",
+      "titel": "Lehrpläne für die Berufsschule, Berufsgrundschuljahr Zimmerer und Berufsgrundschuljahr Holztechnik, gemeinsame Beschulung in der Berufsgruppe BGJ Bau-Holz, Jahrgangsstufe 10",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2026-07",
+      "gueltig_ab": "Schuljahr 2026/27",
+      "url": "https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Lehrplan/bs_lp_bgj_bau_holz_26_7.pdf",
+      "kuerzel": "LP BGJ"
+    }
+  ],
+  "faecher": [
+    {
+      "id": "ghp",
+      "name": "Grundlagen Holzprodukte"
+    },
+    {
+      "id": "gia",
+      "name": "Grundlagen Innenausbau"
+    },
+    {
+      "id": "wdk",
+      "name": "Wand- und Deckenkonstruktionen"
+    },
+    {
+      "id": "dk",
+      "name": "Dachkonstruktionen"
+    },
+    {
+      "id": "ghk",
+      "name": "Gründungen und Holzbaukonstruktionen"
+    }
+  ],
+  "stundentafel": {
+    "beschreibung": "Vollzeitunterricht im Berufsgrundschuljahr Zimmerer, Wochenstunden bei 34 Unterrichtswochen. Die Stunden gelten auch bei gemeinsamer Beschulung in der Berufsgruppe BGJ Bau-Holz (LF 1 bis 4 gemeinsam, LF 5 bis 9 berufsspezifisch).",
+    "spalten": [
+      "10"
+    ],
+    "zeilen": [
+      {
+        "fach": "Religionslehre",
+        "werte": [
+          1
+        ]
+      },
+      {
+        "fach": "Deutsch",
+        "werte": [
+          2
+        ]
+      },
+      {
+        "fach": "Politik und Gesellschaft",
+        "werte": [
+          2
+        ]
+      },
+      {
+        "fach": "Sport",
+        "werte": [
+          2
+        ]
+      },
+      {
+        "fach": "Grundlagen Holzprodukte",
+        "werte": [
+          11
+        ]
+      },
+      {
+        "fach": "Grundlagen Innenausbau",
+        "werte": [
+          4
+        ]
+      },
+      {
+        "fach": "Wand- und Deckenkonstruktionen",
+        "werte": [
+          4
+        ]
+      },
+      {
+        "fach": "Dachkonstruktionen",
+        "werte": [
+          6
+        ]
+      },
+      {
+        "fach": "Gründungen und Holzbaukonstruktionen",
+        "werte": [
+          5
+        ]
+      }
+    ],
+    "fundstelle": "LP BGJ S. 8 und 10"
+  },
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Maschinen, Materialien und Energie unter Aspekten der Nachhaltigkeit",
+      "text": "der Einsatz von Maschinen, Materialien und Energie unter wirtschaftlichen, umweltverträglichen und sozialen Aspekten der Nachhaltigkeit",
+      "zitat": true,
+      "fundstelle": "LP BGJ S. 13, Berufsbezogene Vorbemerkungen (durchgängiges Ziel aller Lernfelder)",
+      "sdg": [
+        7,
+        8,
+        12
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Arbeitssicherheit und Gesundheitsschutz mit Gefährdungsbeurteilung",
+      "text": "Die berufsgenossenschaftlichen Vorschriften für Arbeitssicherheit und Gesundheitsschutz, insbesondere im Rahmen der Gefährdungsbeurteilung, sind in allen Lernfeldern situationsbezogen zu unterrichten. Das Berufsgrundschuljahr deckt die Inhalte des ZM 1 an stationären Maschinen und Handmaschinen ab.",
+      "zitat": false,
+      "fundstelle": "LP BGJ S. 14, Berufsspezifische Hinweise Zimmerer",
+      "sdg": [
+        3,
+        8
+      ]
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 1,
+      "titel": "Einfache Produkte aus Holz herstellen",
+      "jgst": "10",
+      "fach": "ghp",
+      "stunden": 282,
+      "fpl": 180,
+      "fundstelle": "LP BGJ S. 17 f.",
+      "kompetenz": "Anforderungen an einfache Produkte aus Holz ermitteln, Lösungen skizzieren und zeichnen, auch rechnergestützt Fertigungsunterlagen und Holzlisten erstellen, material- und produktbezogene Berechnungen durchführen, Hölzer auswählen, mit Handwerkzeugen und handgeführten Maschinen fertigen, die Sicherheit am Arbeitsplatz beachten und das Ergebnis nach Qualitätskriterien bewerten.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Sicherheit am Arbeitsplatz für sich und andere",
+          "text": "Die Schülerinnen und Schüler übernehmen Verantwortung für die Sicherheit am Arbeitsplatz (Berufsgenossenschaftliche Vorschriften/Unfallverhütungsvorschriften) für sich und andere",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 18, Absatz 4",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Ergonomische Einrichtung des Arbeitsplatzes",
+          "text": "Sie richten ihren Arbeitsplatz nach betrieblichen und ergonomischen Vorgaben (Arbeitshaltung) ein.",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 17, Absatz 3",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Materialberechnung und Auswahl der vorhandenen Hölzer",
+          "text": "Die Schülerinnen und Schüler berechnen Material einschließlich Verschnitt und beurteilen die Verwendbarkeit der vorhandenen Hölzer. Daran lässt sich der sparsame Umgang mit dem Rohstoff Holz anschließen.",
+          "zitat": false,
+          "fundstelle": "LP BGJ S. 17, Absatz 2 und 3 („Verschnitt“, „Verwendbarkeit der vorhandenen Hölzer“)",
+          "sdg": [
+            12,
+            15
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Gefährdungen und Ergonomie am Hobelbankarbeitsplatz beurteilen",
+          "beschreibung": "Zu Beginn des Berufsgrundschuljahres beurteilt die Klasse ihre eigenen Arbeitsplätze in der Schulwerkstatt: Welche Gefährdungen gehen von Handwerkzeugen und handgeführten Maschinen aus, und wie wirkt sich die Arbeitshaltung an der Hobelbank auf den Körper aus? Die Lernenden passen ihren Arbeitsplatz an und halten Regeln fest, die für die ganze Klasse gelten.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Sicherheit am Arbeitsplatz für sich und andere",
+            "Ergonomische Einrichtung des Arbeitsplatzes"
+          ],
+          "leitfrage": "Wie richtet die Klasse ihre Arbeitsplätze so ein, dass alle über das ganze Schuljahr sicher und ohne Beschwerden arbeiten können?",
+          "ziele": [
+            "Die Lernenden ermitteln Gefährdungen an einem Arbeitsplatz mit Handwerkzeugen und handgeführten Maschinen.",
+            "Die Lernenden ordnen Schutzmaßnahmen nach der Rangfolge technisch, organisatorisch, persönlich.",
+            "Die Lernenden stellen die Arbeitshöhe an der Hobelbank auf ihre Körpergröße ein und begründen die Arbeitshaltung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Gefährdungen an meinem Arbeitsplatz nennen und je eine Schutzmaßnahme zuordnen.",
+            "Ich kann erklären, warum eine technische Schutzmaßnahme Vorrang vor der persönlichen Schutzausrüstung hat.",
+            "Ich kann meine Arbeitshöhe prüfen und bei Bedarf anpassen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos typischer Situationen aus einer Werkstatt (Stechbeitel zum Körper geführt, Kabel der Handkreissäge im Arbeitsbereich, gebeugte Haltung an einer zu niedrigen Hobelbank). Frage: Was fällt auf, und was kann daraus folgen?"
+            },
+            {
+              "phase": "Erkundung",
+              "min": 40,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare untersuchen ihren eigenen Arbeitsplatz mit einem Beobachtungsbogen: Werkzeuge, Maschinen, Spannmittel, Ordnung, Beleuchtung, Arbeitshöhe. Zu jeder Gefährdung notieren sie mögliche Folgen und eine Schutzmaßnahme."
+            },
+            {
+              "phase": "Ergonomie",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare messen ihre Körpergröße und die Höhe der Hobelbank, vergleichen mit einer Richtwerttabelle (Beispielwerte, die die Lehrkraft prüft) und probieren Hobeln und Sägen in verschiedenen Haltungen. Sie halten fest, welche Haltung den Rücken entlastet und wie sich die Arbeitshöhe anpassen lässt (Unterlage, anderer Platz)."
+            },
+            {
+              "phase": "Zusammenführung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Ergebnisse werden gesammelt und nach der Rangfolge der Schutzmaßnahmen geordnet. Die Klasse einigt sich auf höchstens acht Werkstattregeln, die sie selbst formuliert."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle tragen die vereinbarten Regeln und ihre eigene Arbeitshöhe in das Werkstattheft ein."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erkundung",
+            "text": "Hat jedes Paar zu jeder Gefährdung eine Maßnahme gefunden, die an der Ursache ansetzt?",
+            "dann": "Stehen nur Handschuhe und Schutzbrille auf der Liste, gemeinsam an einem Beispiel prüfen, ob sich die Gefahr durch ein Spannmittel oder eine andere Arbeitsweise ganz vermeiden lässt."
+          },
+          "ergebnis": "Ausgefüllte Beobachtungsbögen, angepasste Arbeitsplätze und von der Klasse formulierte Werkstattregeln.",
+          "wirkung": {
+            "an": "Schule (Werkstattleitung)",
+            "text": "Die Klasse übergibt ihre Werkstattregeln der Werkstattleitung. Sie können als Aushang dienen oder mit der Betriebsanweisung der Werkstatt abgeglichen werden."
+          },
+          "material": {
+            "vorhanden": [
+              "Arbeitsplätze in der Schulwerkstatt",
+              "Maßband"
+            ],
+            "vorbereiten": [
+              "Fotos typischer Situationen",
+              "Beobachtungsbogen",
+              "Richtwerttabelle Arbeitshöhe (Beispielwerte, aktuelle Empfehlungen der Berufsgenossenschaft prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wer aufpasst, braucht keine Schutzmaßnahmen.",
+              "klaerung": "Unfälle entstehen häufig bei Routinearbeiten und Ablenkung. Schutzmaßnahmen wirken auch dann, wenn die Aufmerksamkeit nachlässt."
+            },
+            {
+              "vorstellung": "Rückenbeschwerden sind eine Frage des Alters.",
+              "klaerung": "Beschwerden entstehen über Jahre durch ungünstige Haltung und einseitige Belastung. Eine passende Arbeitshöhe zu Beginn der Ausbildung beugt vor."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Mitschüler stemmt ein Zapfenloch, das Werkstück liegt lose auf der Hobelbank, er beugt sich weit darüber. Nennen Sie zwei Gefährdungen und ordnen Sie ihnen Schutzmaßnahmen nach der Rangfolge zu.",
+            "erwartung": "Abrutschen des Stechbeitels durch loses Werkstück: Werkstück einspannen (technisch). Rückenbelastung durch gebeugte Haltung: Arbeitshöhe anpassen oder Werkstück höher spannen (technisch), Pausen und Haltungswechsel (organisatorisch). Gute Antworten setzen an der Ursache an, bevor sie Schutzausrüstung nennen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen und wägen Schutzmaßnahmen ab. Überprüfbar über Beobachtungsbogen und Aufgabe."
+            },
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse legt ihre Werkstattregeln gemeinsam fest."
+            }
+          ]
+        },
+        {
+          "titel": "Holzliste aus vorhandenen Hölzern mit geringem Verschnitt erstellen",
+          "beschreibung": "Für ein einfaches Produkt (zum Beispiel ein Wandregal) erstellt die Klasse eine Holzliste und legt die Teile so auf die in der Werkstatt vorhandenen Bretter und Reste, dass möglichst wenig Verschnitt entsteht. Sie berechnet den Verschnitt in Prozent, vergleicht zwei Varianten und beurteilt, welche Reste sich für andere Arbeiten eignen.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            12,
+            15
+          ],
+          "zu": [
+            "Materialberechnung und Auswahl der vorhandenen Hölzer"
+          ],
+          "leitfrage": "Wie plant die Klasse ihr Werkstück so, dass aus dem vorhandenen Holz möglichst viel genutzt wird?",
+          "ziele": [
+            "Die Lernenden erstellen eine Holzliste mit Fertig- und Rohmaßen.",
+            "Die Lernenden planen den Zuschnitt auf vorhandenen Brettern und berechnen den Verschnitt.",
+            "Die Lernenden beurteilen vorhandene Hölzer und Reste nach Verwendbarkeit (Holzfehler, Holzfeuchte)."
+          ],
+          "erfolgskriterien": [
+            "Ich kann aus einer Zeichnung eine Holzliste mit Zugaben erstellen.",
+            "Ich kann den Verschnitt in Prozent berechnen.",
+            "Ich kann begründen, warum ich ein Brett oder einen Rest verwende oder nicht."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt die Restekiste der Werkstatt. Frage: Wie viel von dem Holz, das eine Werkstatt einkauft, wird zum Produkt, und was geschieht mit dem Rest?"
+            },
+            {
+              "phase": "Holzliste",
+              "min": 35,
+              "sozialform": "Einzelarbeit",
+              "text": "Aus der Zeichnung des Wandregals erstellen alle eine Holzliste mit Fertigmaßen, Zugaben für die Bearbeitung und Rohmaßen. Die Lehrkraft gibt die Zugaben vor."
+            },
+            {
+              "phase": "Zuschnittplan",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erhalten die Maße der vorhandenen Bretter und Reste, prüfen sie an den Hölzern selbst (Äste, Risse, Holzfeuchte mit Messgerät) und legen die Teile in zwei Varianten auf: einmal nur aus neuen Brettern, einmal unter Verwendung von Resten. Sie berechnen für beide Varianten den Verschnitt in Prozent."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Paare stellen ihre Varianten vor. Die Klasse vergleicht Verschnitt, Arbeitsaufwand und Qualität und hält fest, wann sich die Verwendung von Resten lohnt und wann nicht."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle übertragen den gewählten Zuschnittplan in ihre Fertigungsunterlagen und kennzeichnen verwendbare Reste für die Restekiste."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Zuschnittplan",
+            "text": "Haben die Paare Holzfehler und Holzfeuchte vor dem Auflegen geprüft?",
+            "dann": "Werden nur Maße verglichen, ein Brett mit Riss oder zu hoher Holzfeuchte zeigen und klären, warum ein rechnerisch passender Rest trotzdem ungeeignet sein kann."
+          },
+          "ergebnis": "Holzliste, Zuschnittplan in zwei Varianten mit Verschnittberechnung und gekennzeichnete Reste.",
+          "wirkung": {
+            "an": "Schule (Werkstatt)",
+            "text": "Die Klasse sortiert die Restekiste nach Holzart und Maßen und beschriftet sie, damit nachfolgende Klassen verwendbare Reste schneller finden."
+          },
+          "material": {
+            "vorhanden": [
+              "Zeichnung eines einfachen Werkstücks",
+              "Bretter und Reste der Werkstatt",
+              "Holzfeuchtemessgerät"
+            ],
+            "vorbereiten": [
+              "Vorlage Holzliste",
+              "Liste der vorhandenen Bretter mit Maßen",
+              "Rasterpapier oder Tabellenkalkulation für den Zuschnittplan"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Verschnitt lässt sich nicht vermeiden, deshalb lohnt die Planung nicht.",
+              "klaerung": "Ein Teil des Verschnitts ist unvermeidbar (Schnittfugen, Holzfehler). Wie viel darüber hinaus anfällt, hängt stark von der Planung des Zuschnitts ab."
+            },
+            {
+              "vorstellung": "Reste sind immer die günstigere Wahl.",
+              "klaerung": "Reste sparen Material, können aber Arbeitszeit kosten oder Holzfehler enthalten. Die Entscheidung wägt Material, Zeit und Qualität ab."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für ein Regal werden 3,2 m² Fertigfläche benötigt. Zugeschnitten werden 4,0 m² Brettware. Berechnen Sie den Verschnitt in Prozent und nennen Sie zwei Möglichkeiten, ihn zu verringern.",
+            "erwartung": "(4,0 m² minus 3,2 m²) geteilt durch 4,0 m² = 20 Prozent. Möglichkeiten: Teile anders anordnen, Bretter mit passender Breite wählen, Reste für kleine Teile nutzen. Gute Antworten beziehen den Verschnitt auf die eingesetzte Menge."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen ihren Zuschnitt selbstständig."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Materialersparnis, Arbeitszeit und Qualität gegeneinander ab. Überprüfbar über den Variantenvergleich."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 2,
+      "titel": "Holzprodukte für den Außenbereich herstellen",
+      "jgst": "10",
+      "fach": "ghp",
+      "stunden": 92,
+      "fpl": 56,
+      "fundstelle": "LP BGJ S. 19 f.",
+      "kompetenz": "Einfache Holzprodukte für den Außenbereich nach Kundenwünschen planen, Beanspruchung beurteilen, Holzarten und Verbindungen nach Dauerhaftigkeit wählen, konstruktiven Holzschutz anwenden, Fertigungsunterlagen erstellen, mit stationären Holzbearbeitungsmaschinen sicher fertigen und den Arbeitsprozess gemeinsam prüfen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Konstruktiver Holzschutz und ökologische Aspekte",
+          "text": "Die Schülerinnen und Schüler planen und fertigen einfache Holzprodukte für den Außenbereich unter Berücksichtigung des konstruktiven Holzschutzes und ökologischer Aspekte.",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 19, Kernkompetenz und Absatz 3 („konstruktiver Holzschutz“)",
+          "sdg": [
+            12,
+            15
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Holzartenwahl unter ökologischen und ökonomischen Gesichtspunkten",
+          "text": "beurteilen die Verwendung unter ökologischen und ökonomischen Gesichtspunkten (Nachhaltigkeit)",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 19, Absatz 2 (Holzarten Lärche, Douglasie, Eiche, Teakholz und Bangkirai, Thermoholz, Beschaffung der Hölzer)",
+          "sdg": [
+            12,
+            15
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Sicherer Umgang mit Holzbearbeitungsmaschinen",
+          "text": "Sie berücksichtigen die Gefahren im Umgang mit den Holzbearbeitungsmaschinen und agieren verantwortungsvoll und zuverlässig (Werkzeugwechsel, Wartung und Instandhaltung, Gefährdung, Schutzmaßnahmen, Betriebsanleitung).",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 19, Absatz 4 (Formatkreissäge, Bandsäge)",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Holzarten für eine Gartenbank nach Dauerhaftigkeit, Herkunft und Kosten bewerten",
+          "beschreibung": "Ein Kunde wünscht eine Gartenbank. Die Klasse vergleicht die im Plan genannten Holzarten (Lärche, Douglasie, Eiche, Teakholz, Bangkirai) mit Thermoholz nach natürlicher Dauerhaftigkeit, Herkunft, Transportweg, Beschaffung und Preis. Sie erstellt eine Bewertungsmatrix und formuliert eine begründete Empfehlung für das Kundengespräch.",
+          "dauer": "4 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            12,
+            15
+          ],
+          "zu": [
+            "Holzartenwahl unter ökologischen und ökonomischen Gesichtspunkten"
+          ],
+          "leitfrage": "Welche Holzart würde die Klasse dem Kunden für seine Gartenbank empfehlen, und wie begründet sie das?",
+          "ziele": [
+            "Die Lernenden ordnen Holzarten den Dauerhaftigkeitsklassen und Gebrauchsklassen zu.",
+            "Die Lernenden vergleichen heimische, importierte und modifizierte Hölzer nach ökologischen und ökonomischen Kriterien.",
+            "Die Lernenden formulieren eine Empfehlung für den Kunden und benennen offene Fragen zur Herkunft."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für eine Gartenbank die passende Gebrauchsklasse bestimmen.",
+            "Ich kann zwei Holzarten nach Dauerhaftigkeit, Herkunft und Preis vergleichen.",
+            "Ich kann einem Kunden meine Empfehlung in wenigen Sätzen begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Muster der Holzarten und zwei Angebote für eine Gartenbank (eines aus Bangkirai, eines aus Lärche, Beispielpreise). Frage: Welche Bank würden Sie kaufen, und was möchten Sie vorher noch wissen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 60,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe erarbeitet mit Tabellenbuch und Merkblättern ein bis zwei Holzarten: natürliche Dauerhaftigkeit, Eignung für die Gebrauchsklasse, Herkunftsregion, Transportweg, Verfügbarkeit im Holzhandel, Preis je Kubikmeter (Beispielwerte, die die Lehrkraft prüft). Die Gruppe mit Thermoholz klärt zusätzlich, wie die Modifizierung die Eigenschaften verändert."
+            },
+            {
+              "phase": "Bewertungsmatrix",
+              "min": 40,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen tragen ihre Ergebnisse in eine gemeinsame Matrix ein. Die Klasse legt Gewichte für die Kriterien fest und diskutiert, wie sich Herkunftsnachweise (zum Beispiel Zertifikate für nachhaltige Waldwirtschaft) und die Rechtslage zu Holz aus illegalem Einschlag auf die Beschaffung auswirken."
+            },
+            {
+              "phase": "Kundengespräch",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare formulieren eine Empfehlung für den Kunden und üben das Gespräch im Rollenspiel. Die beobachtende Person achtet darauf, ob Dauerhaftigkeit, Herkunft und Preis verständlich erklärt werden."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält fest, welche Holzarten sich für den Außenbereich eignen und welche Angaben beim Einkauf zu prüfen sind."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Bewertungsmatrix",
+            "text": "Hat die Klasse für jede Holzart die Herkunft und nicht nur die Dauerhaftigkeit bewertet?",
+            "dann": "Fehlt die Herkunft, am Beispiel eines Tropenholzes klären, welche Informationen der Holzhandel liefern muss und woran sich nachhaltige Waldwirtschaft erkennen lässt."
+          },
+          "ergebnis": "Bewertungsmatrix mit Gewichtung, begründete Empfehlung und Prüfliste für den Holzeinkauf.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb (freiwillig)",
+            "text": "Wer möchte, fragt im Praktikumsbetrieb nach, welche Hölzer für Außenprodukte eingesetzt werden und welche Herkunftsnachweise vorliegen, und berichtet der Klasse."
+          },
+          "material": {
+            "vorhanden": [
+              "Holzmuster",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Zwei Beispielangebote",
+              "Merkblätter zu Dauerhaftigkeit und Gebrauchsklassen",
+              "Preisangaben als Beispielwerte (aktuell prüfen)",
+              "Informationen zu Zertifizierung und zur aktuellen Rechtslage beim Holzhandel"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Tropenholz ist immer die schlechtere Wahl.",
+              "klaerung": "Entscheidend sind Herkunft und Bewirtschaftung. Tropenholz aus nachweislich nachhaltiger Waldwirtschaft kann vertretbar sein, Holz ohne Herkunftsnachweis nicht. Heimische Hölzer haben meist kürzere Transportwege."
+            },
+            {
+              "vorstellung": "Je dauerhafter das Holz, desto nachhaltiger das Produkt.",
+              "klaerung": "Dauerhaftigkeit verlängert die Nutzungsdauer, ersetzt aber nicht die Frage nach Herkunft und Transport. Ein guter konstruktiver Holzschutz kann auch weniger dauerhafte Hölzer geeignet machen (siehe Idee zum konstruktiven Holzschutz)."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde möchte eine Gartenbank, die ohne Anstrich mindestens 15 Jahre hält. Vergleichen Sie Lärche und Bangkirai nach drei Kriterien und geben Sie eine begründete Empfehlung.",
+            "erwartung": "Kriterien zum Beispiel Dauerhaftigkeit (Bangkirai höher, Lärche mittel), Herkunft und Transportweg (Lärche heimisch, Bangkirai aus Südostasien), Preis und Herkunftsnachweis. Empfehlung offen, muss aber Dauerhaftigkeit und Herkunft verbinden, etwa Lärche mit konstruktivem Holzschutz oder Bangkirai nur mit Nachweis nachhaltiger Waldwirtschaft."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Dauerhaftigkeit, Herkunft und Kosten ab. Überprüfbar über Matrix und Aufgabe."
+            },
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden beziehen die Herkunftsregionen der Hölzer in ihre Entscheidung ein."
+            }
+          ]
+        },
+        {
+          "titel": "Konstruktiven Holzschutz an einem Außenprodukt planen",
+          "beschreibung": "Die Klasse untersucht an Fotos und Musterstücken, wo Holz im Außenbereich feucht wird und Schäden entstehen (Hirnholz, waagerechte Flächen, Bodenkontakt, Fugen). Sie überarbeitet den Entwurf eines Pflanzkastens oder einer Bank so, dass Wasser schnell abläuft und das Holz trocknen kann, und vergleicht die Lösung mit chemischem Holzschutz.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            12,
+            15
+          ],
+          "zu": [
+            "Konstruktiver Holzschutz und ökologische Aspekte"
+          ],
+          "leitfrage": "Wie konstruiert die Klasse ein Außenprodukt so, dass es lange hält, ohne dass chemischer Holzschutz nötig wird?",
+          "ziele": [
+            "Die Lernenden erklären Quellen, Schwinden und Ausgleichsfeuchte als Ursache für Schäden im Außenbereich.",
+            "Die Lernenden wenden Regeln des konstruktiven Holzschutzes auf einen Entwurf an.",
+            "Die Lernenden vergleichen konstruktiven und chemischen Holzschutz nach Wirkung, Umwelt und Gesundheit."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Stellen benennen, an denen Holz im Außenbereich besonders gefährdet ist.",
+            "Ich kann einen Entwurf mit mindestens drei Maßnahmen des konstruktiven Holzschutzes verbessern.",
+            "Ich kann erklären, warum konstruktiver Holzschutz Vorrang hat."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Fotos verwitterter Holzprodukte aus der Umgebung der Schule (Bank, Zaun, Hochbeet). Frage: Wo hat das Holz zuerst Schaden genommen, und warum gerade dort?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen untersuchen Musterstücke (Hirnholz, Brett mit stehendem Wasser, Brett mit Gefälle) und erarbeiten mit dem Fachbuch die Regeln des konstruktiven Holzschutzes: Wasser ableiten, Hirnholz abdecken, Abstand zum Boden, Fugen zum Trocknen, Kontaktflächen klein halten."
+            },
+            {
+              "phase": "Überarbeitung",
+              "min": 45,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erhalten den Entwurf eines Pflanzkastens mit typischen Fehlern und überarbeiten ihn in einer Skizze. Jede Änderung wird mit der Regel begründet, die sie umsetzt."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse stellt konstruktiven und chemischen Holzschutz gegenüber: Wirkdauer, Pflegeaufwand, Belastung für Umwelt und Gesundheit, Entsorgung des Holzes am Ende der Nutzung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren die Regeln als Prüfliste für die eigene Fertigung im Lernfeld."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Überarbeitung",
+            "text": "Begründen die Paare jede Änderung mit einer Regel?",
+            "dann": "Werden nur Maße geändert, an einem Musterstück zeigen, wohin das Wasser läuft, und die Regel gemeinsam formulieren."
+          },
+          "ergebnis": "Überarbeiteter Entwurf mit begründeten Maßnahmen und Prüfliste konstruktiver Holzschutz.",
+          "material": {
+            "vorhanden": [
+              "Musterstücke aus der Werkstatt",
+              "Fachbuch"
+            ],
+            "vorbereiten": [
+              "Fotos verwitterter Holzprodukte",
+              "Entwurf eines Pflanzkastens mit typischen Fehlern",
+              "Informationen zu chemischen Holzschutzmitteln (aktuelle Regelungen prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein guter Anstrich ersetzt die Konstruktion.",
+              "klaerung": "Anstriche altern und reißen. Dringt Wasser ein und kann nicht abtrocknen, entsteht der Schaden darunter. Die Konstruktion entscheidet, ob Holz wieder trocknen kann."
+            },
+            {
+              "vorstellung": "Chemischer Holzschutz ist im Außenbereich immer nötig.",
+              "klaerung": "Bei geeigneter Holzart und gutem konstruktivem Holzschutz kann er oft entfallen. Chemischer Holzschutz kommt erst in Frage, wenn konstruktive Maßnahmen nicht ausreichen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Hochbeet aus Douglasie steht direkt auf der Erde, die Oberkanten der Bretter sind waagerecht und offen. Nennen Sie drei Verbesserungen und begründen Sie sie.",
+            "erwartung": "Abstand zum Boden (Füße, Unterlage), Abdeckung der Oberkanten mit Gefälle, Innenseite gegen Erdkontakt schützen (zum Beispiel Folie mit Abstand), Fugen zur Belüftung. Gute Antworten nennen jeweils den Wasserweg."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden denken die Nutzungsdauer des Produkts bei der Konstruktion voraus. Überprüfbar über die überarbeitete Skizze."
+            },
+            {
+              "nr": 4,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden wägen Risiken chemischer Holzschutzmittel ab."
+            }
+          ]
+        },
+        {
+          "titel": "Betriebsanweisung für die Formatkreissäge erarbeiten",
+          "beschreibung": "Bevor die Klasse zum ersten Mal an der Formatkreissäge arbeitet, erarbeitet sie aus Betriebsanleitung und berufsgenossenschaftlichen Informationen eine Betriebsanweisung in eigenen Worten. Sie vergleicht ihr Ergebnis mit der Betriebsanweisung der Werkstatt und übt die Abläufe beim Werkzeugwechsel ohne laufende Maschine.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Sicherer Umgang mit Holzbearbeitungsmaschinen"
+          ],
+          "leitfrage": "Was muss jede Person in der Klasse wissen, bevor sie an der Formatkreissäge arbeitet?",
+          "ziele": [
+            "Die Lernenden entnehmen der Betriebsanleitung Gefährdungen und Schutzeinrichtungen der Formatkreissäge.",
+            "Die Lernenden gliedern die Informationen nach dem Aufbau einer Betriebsanweisung.",
+            "Die Lernenden beschreiben das Vorgehen bei Werkzeugwechsel, Störung und Unfall."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Schutzeinrichtungen der Formatkreissäge benennen und ihre Aufgabe erklären.",
+            "Ich kann die Abschnitte einer Betriebsanweisung nennen.",
+            "Ich kann beschreiben, wie ich vor einem Werkzeugwechsel vorgehe."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt die Formatkreissäge im Stillstand und benennt die Schutzeinrichtungen nicht. Frage: Welche Teile dieser Maschine schützen Sie, und wovor?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bearbeiten je einen Abschnitt der Betriebsanweisung (Anwendungsbereich, Gefahren für Mensch und Umwelt, Schutzmaßnahmen und Verhaltensregeln, Verhalten bei Störungen, Verhalten bei Unfällen, Instandhaltung) mit Betriebsanleitung und Informationen der Berufsgenossenschaft."
+            },
+            {
+              "phase": "Zusammenführung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Abschnitte werden zu einer Betriebsanweisung zusammengefügt und mit der Betriebsanweisung der Werkstatt verglichen. Abweichungen werden besprochen und mit der Lehrkraft geklärt."
+            },
+            {
+              "phase": "Übung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "An der vom Netz getrennten Maschine üben die Gruppen unter Aufsicht die Schritte vor einem Werkzeugwechsel und das Einstellen von Spaltkeil und Schutzhaube. Eine Person liest die Schritte vor, eine führt aus, eine beobachtet."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle unterschreiben, dass sie die Betriebsanweisung kennen, und notieren eine offene Frage für die erste Maschinenunterweisung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Übung",
+            "text": "Ist die Maschine vor jedem Handgriff sicher vom Netz getrennt?",
+            "dann": "Wenn nicht, die Übung unterbrechen und gemeinsam klären, warum ein ausgeschalteter Schalter nicht genügt."
+          },
+          "ergebnis": "Betriebsanweisung der Klasse für die Formatkreissäge und geübte Abläufe beim Werkzeugwechsel.",
+          "material": {
+            "vorhanden": [
+              "Formatkreissäge der Werkstatt",
+              "Betriebsanleitung des Herstellers",
+              "Betriebsanweisung der Werkstatt"
+            ],
+            "vorbereiten": [
+              "Vorlage Betriebsanweisung",
+              "Informationen der Berufsgenossenschaft zur Formatkreissäge (aktuellen Stand prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Die Schutzhaube behindert nur und kann bei schmalen Teilen entfallen.",
+              "klaerung": "Gerade bei schmalen Teilen ist die Gefahr des Rückschlags und des Kontakts mit dem Sägeblatt groß. Dafür gibt es Schiebestock und passende Einstellungen der Haube."
+            },
+            {
+              "vorstellung": "Erfahrene Fachkräfte brauchen keine Betriebsanweisung.",
+              "klaerung": "Die Betriebsanweisung gilt für alle. Viele Unfälle an Holzbearbeitungsmaschinen geschehen bei erfahrenen Personen, die eine Schutzeinrichtung weglassen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beim Längsschnitt an der Formatkreissäge wird ein schmales Werkstück zurückgeschleudert. Nennen Sie zwei mögliche Ursachen und zwei Schutzmaßnahmen.",
+            "erwartung": "Ursachen zum Beispiel fehlender oder falsch eingestellter Spaltkeil, Klemmen des Werkstücks zwischen Sägeblatt und Anschlag, stumpfes Sägeblatt. Schutzmaßnahmen: Spaltkeil richtig einstellen, Schiebestock verwenden, Parallelanschlag passend einstellen, seitlich vom Werkstück stehen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen die Gefahren einer Maschine und leiten Verhaltensregeln ab. Überprüfbar über Betriebsanweisung und Aufgabe."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen erarbeiten die Betriebsanweisung arbeitsteilig."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 3,
+      "titel": "Einfache Treppen herstellen",
+      "jgst": "10",
+      "fach": "gia",
+      "stunden": 68,
+      "fpl": 44,
+      "fundstelle": "LP BGJ S. 21",
+      "kompetenz": "Bauliche Situation erfassen und Bauaufmaß darstellen, Konstruktionsmaße nach Norm berechnen (Steigungsverhältnis, Schrittmaßregel), Bauart und Holzart wählen, Fertigung und Montage planen, Konstruktionsteile fertigen, die Treppe montieren und den Arbeitsprozess im Team reflektieren.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Sicher begehbare Treppe nach Norm",
+          "text": "Die Schülerinnen und Schüler berechnen unter Berücksichtigung der grundlegenden Norm die Konstruktionsmaße (Steigungsverhältnis, Schrittmaßregel). Daran lässt sich die Nutzungssicherheit von Treppen für Kinder, ältere Menschen und Menschen mit Gehhilfe anschließen.",
+          "zitat": false,
+          "fundstelle": "LP BGJ S. 21, Absatz 2",
+          "sdg": [
+            3,
+            11
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Treppenmaße nach Nutzungssicherheit prüfen",
+          "beschreibung": "Die Klasse misst Treppen im Schulgebäude und zu Hause, berechnet Steigungsverhältnis und Schrittmaß und vergleicht die Werte mit der Norm und der Schrittmaßregel. Sie erörtert, für welche Personen (Kinder, ältere Menschen, Menschen mit Gehhilfe) eine Treppe sicher und bequem begehbar ist, und plant ihre eigene Treppe danach.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            11
+          ],
+          "zu": [
+            "Sicher begehbare Treppe nach Norm"
+          ],
+          "leitfrage": "Wie plant die Klasse eine Treppe, die auch für Kinder und ältere Menschen sicher begehbar ist?",
+          "ziele": [
+            "Die Lernenden ermitteln Steigung, Auftritt und Schrittmaß an vorhandenen Treppen.",
+            "Die Lernenden vergleichen die Werte mit der Norm und der Schrittmaßregel.",
+            "Die Lernenden leiten Anforderungen an eine sicher begehbare Treppe ab und wenden sie auf die eigene Planung an."
+          ],
+          "erfolgskriterien": [
+            "Ich kann das Steigungsverhältnis einer Treppe messen und berechnen.",
+            "Ich kann mit der Schrittmaßregel prüfen, ob eine Treppe bequem begehbar ist.",
+            "Ich kann zwei Merkmale nennen, die eine Treppe für ältere Menschen sicherer machen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Frage: Auf welcher Treppe sind Sie schon einmal gestolpert, und woran lag es? Die Antworten werden gesammelt (zu hohe Stufen, ungleiche Stufen, fehlender Handlauf, schlechtes Licht)."
+            },
+            {
+              "phase": "Messung",
+              "min": 40,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen messen zwei bis drei Treppen im Schulgebäude (Steigung, Auftritt, Laufbreite, Handlauf) und berechnen Steigungsverhältnis und Schrittmaß. Sie notieren, ob alle Stufen gleich sind."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen ihre Werte mit den Anforderungen der Norm und der Schrittmaßregel. Sie erörtern, welche Werte für Kinder, ältere Menschen oder Menschen mit Gehhilfe ungünstig sind, und welche Rolle Handlauf und Beleuchtung spielen."
+            },
+            {
+              "phase": "Anwendung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen für die Geschosshöhe ihrer Übungstreppe die Stufenzahl und das Steigungsverhältnis in zwei Varianten und wählen die Variante, die sich sicherer begehen lässt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält eine kurze Prüfliste für sicher begehbare Treppen fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Auswertung",
+            "text": "Haben die Gruppen Abweichungen zwischen einzelnen Stufen festgestellt?",
+            "dann": "Wenn alle nur Mittelwerte berechnet haben, klären, warum schon eine abweichende Stufe zum Stolpern führen kann."
+          },
+          "ergebnis": "Messprotokoll mit Bewertung, berechnete Treppenvarianten und Prüfliste für sicher begehbare Treppen.",
+          "wirkung": {
+            "an": "Schule (Hausverwaltung)",
+            "text": "Fallen bei der Messung im Schulgebäude Mängel auf (fehlender Handlauf, beschädigte Stufenkante), gibt die Klasse eine kurze Mitteilung an die Hausverwaltung. Ergebnis offen."
+          },
+          "material": {
+            "vorhanden": [
+              "Treppen im Schulgebäude",
+              "Zollstock oder Maßband"
+            ],
+            "vorbereiten": [
+              "Messprotokoll",
+              "Auszug aus der Treppennorm (aktuellen Stand prüfen)",
+              "Geschosshöhe der Übungstreppe"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine steile Treppe ist nur unbequem, aber nicht gefährlich.",
+              "klaerung": "Hohe Stufen mit kurzem Auftritt erhöhen die Sturzgefahr, vor allem beim Abwärtsgehen. Stürze auf Treppen gehören zu den häufigen Unfällen im Haushalt."
+            },
+            {
+              "vorstellung": "Wenn die Treppe in die Öffnung passt, stimmt sie auch.",
+              "klaerung": "Passen heißt noch nicht sicher begehbar. Steigungsverhältnis und Gleichmäßigkeit der Stufen entscheiden über die Nutzungssicherheit."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Treppe hat eine Steigung von 20 cm und einen Auftritt von 22 cm. Prüfen Sie sie mit der Schrittmaßregel (2 s + a = 59 bis 65 cm) und beurteilen Sie sie für ältere Menschen.",
+            "erwartung": "2 · 20 cm + 22 cm = 62 cm, die Schrittmaßregel ist erfüllt. Die Steigung ist aber hoch und der Auftritt kurz, für ältere Menschen ist die Treppe ungünstig. Gute Antworten erkennen, dass die Regel allein nicht genügt, und nennen flachere Steigung, längeren Auftritt und beidseitigen Handlauf."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in Menschen, für die Treppen ein Hindernis sein können."
+            },
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen Sturzrisiken anhand von Messwerten ein. Überprüfbar über Messprotokoll und Aufgabe."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 4,
+      "titel": "Einfache Trockenbaukonstruktionen herstellen",
+      "jgst": "10",
+      "fach": "gia",
+      "stunden": 68,
+      "fpl": 44,
+      "fundstelle": "LP BGJ S. 22",
+      "kompetenz": "Anforderungen an Trockenbaukonstruktionen festlegen, Bauprodukte und Systeme nach konstruktiven, bauphysikalischen und gestalterischen Anforderungen beurteilen, Anschlüsse planen, den Ressourcenverbrauch durch Arbeitsvorbereitung verringern, beplanken und verspachteln, Reststoffe trennen und das Ergebnis nach Qualitätsstufen beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ressourcenverbrauch durch gründliche Arbeitsvorbereitung reduzieren",
+          "text": "Die Schülerinnen und Schüler reduzieren den Ressourcenverbrauch durch eine gründliche Arbeitsvorbereitung (Zuschnittliste, Platteneinteilung).",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 22, Absatz 2",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Reststoffe trennen und umweltschonend entsorgen",
+          "text": "Sie trennen Reststoffe und prüfen die Voraussetzungen für eine umweltschonende Entsorgung.",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 22, Absatz 4",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Auswahl von Bauprodukten und Dämmstoffen",
+          "text": "Sie beurteilen, mit welchen Bauprodukten (Metallprofile, Holzquerschnitte, Gipsplatten, Dämmstoffe) und Systemen die Anforderungen erfüllt werden können. Hier lassen sich Rohstoff, Verarbeitung und Rückbau der Bauprodukte als weitere Kriterien einbeziehen.",
+          "zitat": false,
+          "fundstelle": "LP BGJ S. 22, Absatz 2",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Platteneinteilung einer Trockenbauwand mit Zuschnittliste planen",
+          "beschreibung": "Für eine Trennwand mit Türöffnung plant die Klasse die Einteilung der Gipsplatten so, dass möglichst wenig Verschnitt entsteht und die Fugen den Regeln entsprechen. Sie vergleicht zwei Einteilungen, berechnet Plattenbedarf und Verschnitt und überträgt die bessere Lösung in eine Zuschnittliste.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Ressourcenverbrauch durch gründliche Arbeitsvorbereitung reduzieren"
+          ],
+          "leitfrage": "Wie teilt die Klasse die Platten einer Wand ein, damit möglichst wenig Material im Container landet?",
+          "ziele": [
+            "Die Lernenden planen die Platteneinteilung einer Wand unter Beachtung der Fugenregeln.",
+            "Die Lernenden berechnen Plattenbedarf und Verschnitt für zwei Varianten.",
+            "Die Lernenden erstellen eine Zuschnittliste und begründen die Wahl der Variante."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Platteneinteilung zeichnen, die die Fugenregeln einhält.",
+            "Ich kann den Verschnitt einer Variante berechnen.",
+            "Ich kann erklären, wie Reststücke sinnvoll eingeplant werden."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Foto eines Containers mit Gipsplattenresten von einer Baustelle. Frage: Wie viel davon hätte man vermeiden können, und was kostet es?"
+            },
+            {
+              "phase": "Regeln",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft erläutert mit Herstellerunterlagen die Regeln für die Platteneinteilung (Fugenversatz, keine Fugen in Verlängerung der Türkanten, Mindestbreiten von Reststücken)."
+            },
+            {
+              "phase": "Planung",
+              "min": 50,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare zeichnen auf Rasterpapier zwei Einteilungen für die vorgegebene Wand: eine mit Beginn an der linken Wandecke und eine, die vom Türsturz ausgeht. Sie berechnen Plattenbedarf, Verschnitt in Prozent und Anzahl der Schnitte."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Zwei Paare stellen ihre Varianten vor. Die Klasse wählt die bessere Lösung nach Verschnitt, Fugenbild und Arbeitsaufwand."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 30,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle übertragen die gewählte Einteilung in eine Zuschnittliste und markieren Reststücke, die an anderer Stelle der Wand eingesetzt werden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Halten beide Varianten die Fugenregeln ein?",
+            "dann": "Liegen Fugen in Verlängerung der Türkanten, an der Zeichnung zeigen, wo Risse entstehen, und eine Variante gemeinsam korrigieren."
+          },
+          "ergebnis": "Zwei Platteneinteilungen mit Verschnittberechnung und Zuschnittliste der gewählten Variante.",
+          "material": {
+            "vorhanden": [
+              "Herstellerunterlagen zum Trockenbau",
+              "Rasterpapier"
+            ],
+            "vorbereiten": [
+              "Grundriss und Ansicht einer Trennwand mit Türöffnung",
+              "Plattenformate und Beispielpreise (aktuell prüfen)",
+              "Vorlage Zuschnittliste"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Weniger Verschnitt heißt immer weniger Arbeit.",
+              "klaerung": "Eine Einteilung mit wenig Verschnitt kann mehr Schnitte und mehr Fugen bedeuten. Die Planung wägt Material, Arbeitszeit und Qualität ab."
+            },
+            {
+              "vorstellung": "Reststücke kann man überall einsetzen.",
+              "klaerung": "Zu schmale Reststücke und Fugen an ungünstigen Stellen führen zu Rissen. Reststücke werden nur nach den Regeln des Herstellers eingeplant."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Wand ist 4,10 m lang und 2,60 m hoch, die Platten messen 1,25 m mal 2,60 m. Berechnen Sie die Anzahl der Platten für eine Seite ohne Öffnung und den Verschnitt in Prozent, wenn das Reststück nicht weiterverwendet wird.",
+            "erwartung": "4,10 m geteilt durch 1,25 m = 3,28, also 4 Platten. Eingesetzte Fläche 4 · 1,25 m · 2,60 m = 13,0 m², benötigte Fläche 4,10 m · 2,60 m = 10,66 m², Verschnitt (13,0 minus 10,66) geteilt durch 13,0 = rund 18 Prozent. Gute Antworten schlagen vor, das Reststück auf der zweiten Wandseite zu verwenden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen die Einteilung selbstständig."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Verschnitt, Arbeitszeit und Fugenbild ab. Überprüfbar über den Variantenvergleich."
+            }
+          ]
+        },
+        {
+          "titel": "Unterkonstruktion und Dämmstoff einer Trennwand nach Umweltkriterien vergleichen",
+          "beschreibung": "Für eine Trennwand mit Anforderungen an den Schallschutz vergleicht die Klasse Unterkonstruktionen aus Metallprofilen und aus Holz sowie Dämmstoffe aus Mineralwolle und aus Holzfasern. Kriterien sind die bauphysikalische Eignung, Herstellung und Rohstoff, Verarbeitung (Staub, Schutzmaßnahmen) und die Trennbarkeit bei einem späteren Rückbau.",
+          "dauer": "3 UE",
+          "baut_auf": [],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Auswahl von Bauprodukten und Dämmstoffen"
+          ],
+          "leitfrage": "Welche Bauprodukte würde die Klasse für eine Trennwand wählen, wenn neben der Funktion auch Umwelt und Gesundheit zählen?",
+          "ziele": [
+            "Die Lernenden vergleichen Unterkonstruktionen und Dämmstoffe nach bauphysikalischen Anforderungen.",
+            "Die Lernenden entnehmen Herstellerunterlagen und Sicherheitsdatenblättern Angaben zu Rohstoff, Verarbeitung und Entsorgung.",
+            "Die Lernenden begründen eine Auswahl und benennen Zielkonflikte."
+          ],
+          "erfolgskriterien": [
+            "Ich kann zwei Dämmstoffe nach Schallschutz und Brandverhalten vergleichen.",
+            "Ich kann eine Angabe zu Verarbeitung oder Entsorgung in einer Herstellerunterlage finden.",
+            "Ich kann einen Zielkonflikt bei der Auswahl beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Muster von Metallprofil, Holzlatte, Mineralwolle und Holzfaserdämmung liegen aus. Frage: Woraus bestehen diese Produkte, und was geschieht mit ihnen, wenn die Wand in 30 Jahren abgerissen wird?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 50,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erarbeiten je ein Bauprodukt mit Herstellerunterlagen, technischen Merkblättern und Sicherheitsdatenblatt: Eignung für die Anforderung (Schallschutz, Brandverhalten, Feuchte), Rohstoff und Herstellung, Schutzmaßnahmen bei der Verarbeitung, Hinweise zu Rückbau und Entsorgung."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 35,
+              "sozialform": "Plenum",
+              "text": "Die Ergebnisse werden in einer Tabelle zusammengeführt. Die Klasse diskutiert Zielkonflikte (zum Beispiel Brandschutz und nachwachsender Rohstoff, Preis und Verarbeitung) und wo die Anforderung keine Wahl lässt."
+            },
+            {
+              "phase": "Entscheidung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare wählen für die Übungswand eine Kombination und begründen sie in drei Sätzen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält fest, welche Angaben vor der Auswahl eines Bauprodukts zu prüfen sind."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Wird die Eignung für die Anforderung vor den Umweltkriterien geprüft?",
+            "dann": "Wird ein Produkt nur wegen des Rohstoffs gewählt, klären, dass zuerst die Anforderungen (Schallschutz, Brandschutz) erfüllt sein müssen und die Umweltkriterien unter den geeigneten Produkten entscheiden."
+          },
+          "ergebnis": "Vergleichstabelle der Bauprodukte und begründete Auswahl für die Übungswand.",
+          "material": {
+            "vorhanden": [
+              "Muster der Bauprodukte",
+              "Herstellerunterlagen"
+            ],
+            "vorbereiten": [
+              "Technische Merkblätter und Sicherheitsdatenblätter",
+              "Anforderungen an die Übungswand (Schallschutz, Brandschutz)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Natürliche Dämmstoffe sind immer besser.",
+              "klaerung": "Sie haben Vorteile beim Rohstoff, müssen aber dieselben Anforderungen erfüllen. Je nach Einsatz sind Brandschutz, Feuchte oder Preis entscheidend."
+            },
+            {
+              "vorstellung": "Was in der Wand verschwindet, spielt für die Umwelt keine Rolle.",
+              "klaerung": "Bauprodukte werden beim Rückbau wieder zu Abfall. Ob sie sich trennen und verwerten lassen, entscheidet sich schon bei der Planung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für eine Trennwand in einem Wohnhaus stehen Mineralwolle und Holzfaserdämmung zur Wahl, beide erfüllen den Schallschutz. Nennen Sie je einen Vorteil und einen Nachteil und geben Sie eine begründete Empfehlung.",
+            "erwartung": "Zum Beispiel Mineralwolle: nicht brennbar, meist günstiger; Nachteil Faserstaub bei der Verarbeitung, Entsorgung als eigener Abfall. Holzfaser: nachwachsender Rohstoff; Nachteil höherer Preis, Brandverhalten beachten. Empfehlung offen, muss die Anforderungen voranstellen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden benennen Zielkonflikte bei der Auswahl von Bauprodukten. Überprüfbar über Tabelle und Aufgabe."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden denken den späteren Rückbau der Wand mit."
+            }
+          ]
+        },
+        {
+          "titel": "Reststoffe beim Trockenbau trennen und Entsorgungswege festlegen",
+          "beschreibung": "Nach dem Bau der Übungswand sortiert die Klasse die angefallenen Reststoffe (Gipsplattenreste, Metallprofile, Holzreste, Dämmstoffreste, Verpackungen, Spachtelreste). Sie ordnet jeder Fraktion einen Entsorgungs- oder Verwertungsweg zu, klärt, warum Gips getrennt gesammelt wird, und schreibt eine Anleitung für die Schulwerkstatt.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Reststoffe trennen und umweltschonend entsorgen"
+          ],
+          "leitfrage": "Wie trennt die Klasse ihre Reststoffe so, dass möglichst viel verwertet werden kann?",
+          "ziele": [
+            "Die Lernenden unterscheiden die Reststoffe einer Trockenbauarbeit nach Material.",
+            "Die Lernenden ordnen den Fraktionen Verwertungs- und Entsorgungswege zu.",
+            "Die Lernenden begründen, warum gipshaltige Abfälle getrennt gesammelt werden."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Reststoffe meiner Arbeit richtig sortieren.",
+            "Ich kann für drei Fraktionen den Verwertungsweg nennen.",
+            "Ich kann erklären, warum Gips nicht in den Bauschutt gehört."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Reststoffe der Übungswand liegen gemischt auf einer Plane. Frage: Was davon ist Abfall, und was ist Rohstoff?"
+            },
+            {
+              "phase": "Sortieren",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sortieren die Reststoffe in Fraktionen und schätzen die Mengen. Sie notieren, welche Stücke sich noch verwenden lassen (zum Beispiel größere Plattenreste, Profilstücke)."
+            },
+            {
+              "phase": "Entsorgungswege",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Mit einem Informationsblatt (Abfallarten auf Baustellen, Hinweise des Herstellers, Angebot des örtlichen Entsorgers) ordnen die Gruppen jeder Fraktion einen Weg zu. Sie klären, warum Gips getrennt gesammelt wird und was mit Dämmstoffresten zu tun ist."
+            },
+            {
+              "phase": "Anleitung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Klasse erstellt eine kurze, bebilderte Anleitung zur Trennung der Reststoffe für die Schulwerkstatt."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Entsorgungswege",
+            "text": "Haben die Gruppen gipshaltige Reste getrennt von mineralischem Bauschutt eingeordnet?",
+            "dann": "Wenn nicht, klären, dass Gips im Bauschutt dessen Verwertung erschwert und Gipsplattenreste eigens recycelt werden können."
+          },
+          "ergebnis": "Sortierte Reststoffe, Zuordnung der Entsorgungswege und Anleitung für die Schulwerkstatt.",
+          "wirkung": {
+            "an": "Schule (Werkstattleitung)",
+            "text": "Die Anleitung wird der Werkstattleitung übergeben. Die Klasse schlägt vor, ob ein eigener Sammelbehälter für Gipsreste sinnvoll ist. Ergebnis offen."
+          },
+          "material": {
+            "vorhanden": [
+              "Reststoffe der Übungswand",
+              "Plane, Behälter"
+            ],
+            "vorbereiten": [
+              "Informationsblatt zu Abfallarten auf Baustellen und zur Getrenntsammlung (aktuelle Rechtslage und Angebot des örtlichen Entsorgers prüfen)",
+              "Herstellerhinweise zu Rücknahme und Recycling"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Trockenbaureste sind alle Bauschutt.",
+              "klaerung": "Gips, Metall, Holz, Dämmstoffe und Verpackungen sind unterschiedliche Abfallarten mit eigenen Verwertungswegen. Gemischt sind sie schwer zu verwerten und meist teurer in der Entsorgung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nach dem Bau einer Trennwand fallen Gipsplattenreste, Metallprofile, Mineralwollereste und Folienverpackungen an. Ordnen Sie jeder Fraktion einen Entsorgungs- oder Verwertungsweg zu.",
+            "erwartung": "Gipsplattenreste getrennt sammeln und dem Gipsrecycling zuführen, Metallprofile zum Schrott, Mineralwollereste staubdicht verpackt als eigener Abfall nach Vorgabe des Entsorgers, Folien zu den Verpackungsabfällen. Gute Antworten prüfen zuerst, ob größere Reste weiterverwendet werden können."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse setzt die Trennung an der eigenen Baustelle um."
+            },
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Anleitung soll auch andere Klassen zur Trennung bewegen."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 5,
+      "titel": "Wand- und Deckenkonstruktionen herstellen",
+      "jgst": "10",
+      "fach": "wdk",
+      "stunden": 136,
+      "fpl": 82,
+      "fundstelle": "LP BGJ S. 23 f.",
+      "kompetenz": "Historische Wand- und Deckenkonstruktionen (Fachwerk, Blockbau) und ihren Erhaltungswert erläutern, mit modernen Systemen vergleichen, einfache Wand- und Deckenkonstruktionen nach gestalterischen, konstruktiven, statischen und bauphysikalischen Anforderungen entwickeln, Materialbedarf und U-Wert ermitteln, Bauprodukte und Verbindungen wählen, Ausführungszeichnungen erstellen und die Bauteile rationell fertigen.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "U-Wert und energetischer Standard der Wandkonstruktion",
+          "text": "Die Schülerinnen und Schüler berücksichtigen bauphysikalische Anforderungen (Wärme- und Schallschutz, energetischer Standard, Wind- und Luftdichtheit) und ermitteln die Wärmedämmkennwerte (U-Wert).",
+          "zitat": false,
+          "fundstelle": "LP BGJ S. 23, Absatz 4",
+          "sdg": [
+            7,
+            13
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Auswahl der Bauprodukte für Wand und Decke",
+          "text": "Sie entscheiden sich für die geeigneten Bauprodukte (Dämmstoff, BSH, KVH, Holzwerkstoffe, Gipsfaserplatte). Rohstoff, Herkunft und Entsorgung der Bauprodukte lassen sich als weitere Kriterien einbeziehen.",
+          "zitat": false,
+          "fundstelle": "LP BGJ S. 23, Absatz 4",
+          "sdg": [
+            12,
+            15
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "U-Wert einer Holzrahmenbauwand mit verschiedenen Dämmstoffen berechnen",
+          "beschreibung": "Für eine Außenwand in Holzrahmenbauweise berechnen die Lernenden den U-Wert mit zwei Dämmstoffen (zum Beispiel Holzfaser und Mineralwolle) und vergleichen die Ergebnisse mit einem Zielwert. Sie stellen dazu Rohstoff, Herkunft und Entsorgung der Dämmstoffe gegenüber und begründen eine Auswahl.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            4
+          ],
+          "sdg": [
+            7,
+            12,
+            13
+          ],
+          "zu": [
+            "U-Wert und energetischer Standard der Wandkonstruktion",
+            "Auswahl der Bauprodukte für Wand und Decke"
+          ],
+          "leitfrage": "Mit welchem Wandaufbau hält das Haus über Jahrzehnte die Wärme, und welche Baustoffe wählt die Klasse dafür?",
+          "ziele": [
+            "Die Lernenden berechnen den U-Wert eines mehrschichtigen Wandaufbaus mit Gefachanteil.",
+            "Die Lernenden vergleichen zwei Dämmstoffe nach Wärmeleitfähigkeit, Rohstoff und Entsorgung.",
+            "Die Lernenden begründen eine Materialentscheidung mit mindestens zwei Kriterien."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den U-Wert eines Wandaufbaus Schritt für Schritt berechnen.",
+            "Ich kann erklären, warum Holzständer im Gefach den U-Wert verschlechtern.",
+            "Ich kann eine Dämmstoffwahl technisch und ökologisch begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt zwei Wandmuster oder Schnitte gleicher Dicke mit unterschiedlichem Dämmstoff. Frage: Welche Wand hält die Wärme besser, und woran lässt sich das berechnen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 35,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen mit einem Schichtenblatt (Wärmeleitfähigkeiten als Beispielwerte aus Herstellerangaben) den U-Wert für beide Dämmstoffe, zuerst im Gefach, dann mit dem Holzanteil der Ständer."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ergänzen eine Tabelle: Rohstoff (nachwachsend, mineralisch, erdölbasiert), Herstellung, sommerlicher Wärmeschutz, Verarbeitung, Rückbau und Entsorgung. Grundlage sind Produktdatenblätter, die die Lehrkraft bereitstellt."
+            },
+            {
+              "phase": "Entscheidung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Wahl vor und begründen sie. Abweichende Entscheidungen bleiben nebeneinander stehen, wenn sie begründet sind."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren den Rechenweg und ihre Begründung im Heft."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Haben die Paare die Wärmeübergangswiderstände innen und außen berücksichtigt?",
+            "dann": "Fehlen sie, am Schichtenblatt gemeinsam die erste und letzte Zeile ergänzen und den Unterschied im Ergebnis zeigen."
+          },
+          "ergebnis": "Berechnete U-Werte für zwei Wandaufbauten und eine begründete Dämmstoffwahl.",
+          "material": {
+            "vorhanden": [
+              "Taschenrechner",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Wandmuster oder Schnittzeichnungen",
+              "Schichtenblatt",
+              "Produktdatenblätter zweier Dämmstoffe (Beispielwerte, aktuelle Angaben prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der dickere Dämmstoff ist immer der bessere.",
+              "klaerung": "Entscheidend sind Dicke und Wärmeleitfähigkeit zusammen. Dazu kommen Eigenschaften wie Wärmespeicherung, Feuchteverhalten und Entsorgung."
+            },
+            {
+              "vorstellung": "Die Holzständer spielen für den U-Wert keine Rolle.",
+              "klaerung": "Holz leitet Wärme besser als die meisten Dämmstoffe. Der Ständeranteil verschlechtert den U-Wert der Wand spürbar."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Wand erreicht mit 160 mm Dämmstoff den Zielwert nicht. Nennen Sie zwei Möglichkeiten, den U-Wert zu verbessern, und je eine Folge für Kosten oder Material.",
+            "erwartung": "Zum Beispiel dickere Dämmung oder zusätzliche Installationsebene (mehr Material, mehr Kosten, weniger Wohnfläche), Dämmstoff mit geringerer Wärmeleitfähigkeit (andere Kosten und Eigenschaften), Holzfaserplatte außen (verringert Wärmebrücken). Gute Antworten nennen die Folge zur Maßnahme."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen die Wirkung des Wandaufbaus über die Nutzungsdauer ab. Überprüfbar über Rechnung und Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Wärmeschutz, Kosten und Ökologie gegeneinander ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 6,
+      "titel": "Einfache Pfetten- und Sparrendächer herstellen",
+      "jgst": "10",
+      "fach": "dk",
+      "stunden": 136,
+      "fpl": 76,
+      "fundstelle": "LP BGJ S. 25",
+      "kompetenz": "Dachtragwerke und ihre funktions- und konstruktionsbedingten Anforderungen erläutern, Lastabtragung und Aussteifung für ein einfaches Pfetten- oder Sparrendach planen, Abbundmaße ermitteln und einen Abbundplan erstellen, das Dachtragwerk nach herkömmlichen, rechnerischen und CNC-unterstützten Techniken fertigen und vergleichen und Mängel analysieren.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Herkömmliche und CNC-unterstützte Herstellung des Dachtragwerks",
+          "text": "Die Schülerinnen und Schüler vergleichen den Arbeitsablauf und die Herstellungsweise nach herkömmlichen (Aufriss), rechnerischen, EDV- und CNC-unterstützten Techniken (Abbund Software). Daran lassen sich Materialeinsatz, Verschnitt und körperliche Belastung vergleichen.",
+          "zitat": false,
+          "fundstelle": "LP BGJ S. 25, Absatz 5",
+          "sdg": [
+            8,
+            9,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Handabbund und CNC-Abbund nach Materialeinsatz und Arbeitsbelastung vergleichen",
+          "beschreibung": "Die Lernenden stellen für ein einfaches Sparrendach den Abbund nach Aufriss und den Abbund mit Abbundsoftware und Abbundanlage gegenüber. Sie vergleichen Zeitbedarf, Verschnitt, Fehlerquellen und körperliche Belastung und beurteilen, wo welches Verfahren sinnvoll ist.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            8,
+            9,
+            12
+          ],
+          "zu": [
+            "Herkömmliche und CNC-unterstützte Herstellung des Dachtragwerks"
+          ],
+          "leitfrage": "Wie lässt sich ein Dachstuhl so abbinden, dass möglichst wenig Holz verloren geht und die Arbeit gesund bleibt?",
+          "ziele": [
+            "Die Lernenden beschreiben die Arbeitsschritte des Abbunds nach Aufriss und mit Abbundsoftware.",
+            "Die Lernenden vergleichen beide Verfahren nach Zeit, Verschnitt, Fehlerquellen und Belastung.",
+            "Die Lernenden begründen, für welchen Auftrag sich welches Verfahren eignet."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Arbeitsschritte beider Verfahren in der richtigen Reihenfolge nennen.",
+            "Ich kann zwei Vorteile und zwei Nachteile des CNC-Abbunds begründen.",
+            "Ich kann erklären, warum ein Fehler beim Anreißen Holz kostet."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein falsch abgebundenes Holz aus der Werkstatt oder ein Foto davon. Frage: Was kostet dieser Fehler, außer Zeit?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Eine Hälfte der Gruppen beschreibt den Abbund nach Aufriss in der Schulwerkstatt, die andere den Ablauf mit Abbundsoftware anhand eines Kurzvideos eines Herstellers oder einer Betriebserkundung. Beide halten Zeitbedarf, Verschnitt und Fehlerquellen fest."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Je eine Gruppe beider Hälften vergleicht in einer Tabelle: Zeit, Holzverbrauch, Genauigkeit, Heben und Tragen, Lärm und Staub, Kosten der Anlage, Eignung für Einzelstücke und Serien."
+            },
+            {
+              "phase": "Diskussion",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse diskutiert, ob das Anreißen von Hand im Beruf noch gebraucht wird (Reparaturen, Altbau, Ausfall der Anlage) und was der Abbund mit Maschine für die Gesundheit bedeutet."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren ihr Fazit in drei Sätzen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Nennen die Gruppen auch die Arbeitsbelastung und nicht nur Zeit und Kosten?",
+            "dann": "Fehlt sie, die Frage stellen, wer im Betrieb die Hölzer bewegt und wie oft am Tag."
+          },
+          "ergebnis": "Vergleichstabelle beider Verfahren und ein begründetes Fazit.",
+          "material": {
+            "vorhanden": [
+              "Schulwerkstatt",
+              "Pläne eines einfachen Sparrendachs"
+            ],
+            "vorbereiten": [
+              "Kurzvideo oder Erkundung einer Abbundanlage",
+              "Vergleichstabelle"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mit der Abbundanlage entsteht kein Verschnitt.",
+              "klaerung": "Die Anlage arbeitet genau, aber Eingabefehler und ungünstige Holzlängen erzeugen weiterhin Verschnitt. Die Planung der Holzliste bleibt entscheidend."
+            },
+            {
+              "vorstellung": "Handabbund ist veraltet und nicht mehr nötig.",
+              "klaerung": "Bei Reparaturen, im Altbau und bei Einzelstücken ist das Anreißen von Hand weiterhin Teil des Berufs."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Betrieb bindet einen Carport ab und einen Dachstuhl für ein Mehrfamilienhaus. Begründen Sie für beide Aufträge, welches Verfahren Sie wählen würden.",
+            "erwartung": "Carport als Einzelstück auch von Hand oder mit Handmaschinen möglich, Dachstuhl mit vielen gleichen Teilen eher mit Abbundsoftware und Anlage (Genauigkeit, Zeit, weniger Heben). Gute Antworten nennen Kriterien und keine pauschale Wertung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden technische, wirtschaftliche und gesundheitliche Gesichtspunkte."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Zeit, Kosten, Material und Gesundheit ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 7,
+      "titel": "Dacheindeckungen mit Dachziegeln und -steinen herstellen",
+      "jgst": "10",
+      "fach": "dk",
+      "stunden": 68,
+      "fpl": 32,
+      "fundstelle": "LP BGJ S. 26",
+      "kompetenz": "Schutzaufgaben und Konstruktionsprinzipien des Daches erläutern, Anforderungen wie Regensicherheit und Flugschnee nach Dachneigung, Nutzung und klimatischen Verhältnissen ableiten, die Deckung objektspezifisch und unter Berücksichtigung der regionalen Baukultur planen, Maßnahmen zur Arbeitssicherheit dokumentieren, ein Dach eindecken und Deckarten vergleichen.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Arbeitssicherheit und Gesundheitsschutz beim Eindecken",
+          "text": "Die Schülerinnen und Schüler dokumentieren die notwendigen Maßnahmen zur Arbeitssicherheit und zum Gesundheitsschutz (Dachlatten als Arbeitsplatz, Absturzsicherungen).",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 26, Absatz 4",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Anforderungen an die Dachdeckung nach klimatischen Verhältnissen",
+          "text": "Sie identifizieren vorhandene Anforderungen (Regensicherheit, Treibregen, Flugschnee, Eisschanzen, Flugfeuer) und beschreiben unter Berücksichtigung relevanter Faktoren (Dachneigung, Nutzung, Konstruktion, klimatische Verhältnisse) die notwendigen konstruktiven Maßnahmen. Hier lässt sich die Anpassung an häufigere Wetterextreme aufgreifen.",
+          "zitat": false,
+          "fundstelle": "LP BGJ S. 26, Absatz 2",
+          "sdg": [
+            13
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Optisches Erscheinungsbild und regionale Baukultur",
+          "text": "Die Schülerinnen und Schüler planen objektspezifisch das Decken eines geneigten Daches. Dabei berücksichtigen sie auch das optische Erscheinungsbild und die regionale Baukultur (Ortgangausbildung).",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 26, Absatz 3",
+          "sdg": [
+            11
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Absturzsicherung beim Eindecken eines Dachs planen",
+          "beschreibung": "Bevor die Klasse ein Übungsdach eindeckt, plant sie die Schutzmaßnahmen gegen Absturz: Gerüst, Seitenschutz, Dachlatten als Arbeitsplatz und persönliche Schutzausrüstung gegen Absturz. Sie dokumentiert die Maßnahmen und prüft sie vor Arbeitsbeginn gemeinsam.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Arbeitssicherheit und Gesundheitsschutz beim Eindecken"
+          ],
+          "leitfrage": "Wie organisiert die Klasse das Eindecken so, dass niemand stürzt?",
+          "ziele": [
+            "Die Lernenden nennen Absturzkanten und Gefährdungen beim Eindecken eines geneigten Dachs.",
+            "Die Lernenden ordnen Schutzmaßnahmen nach der Rangfolge kollektiv vor individuell.",
+            "Die Lernenden erstellen eine Checkliste für die Prüfung vor Arbeitsbeginn."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Absturzkanten an einem Übungsdach zeigen.",
+            "Ich kann erklären, warum ein Seitenschutz Vorrang vor dem Auffanggurt hat.",
+            "Ich kann mit der Checkliste eine Schutzmaßnahme prüfen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse betrachtet das Übungsdach oder Fotos einer Baustelle. Frage: Wo kann man hier abstürzen, und was verhindert es?"
+            },
+            {
+              "phase": "Erkundung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen markieren auf einer Skizze alle Absturzkanten (Traufe, Ortgang, Öffnungen) und informieren sich mit Unterlagen der Berufsgenossenschaft über Gerüst, Dachfanggerüst, Seitenschutz und Anschlageinrichtungen."
+            },
+            {
+              "phase": "Planung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe legt für einen Abschnitt des Übungsdachs die Maßnahmen fest, ordnet sie nach der Rangfolge und regelt, wer was vor Arbeitsbeginn prüft. Sie beachtet die Lattung als Arbeitsplatz (Lattenabstand, Tragfähigkeit)."
+            },
+            {
+              "phase": "Checkliste",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Aus den Gruppenergebnissen entsteht eine gemeinsame Checkliste. Die Klasse prüft damit vor Ort eine aufgebaute Sicherung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle tragen die Maßnahmen in die Dokumentation zum Lernfeld ein."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Beginnen die Gruppen mit kollektiven Maßnahmen oder sofort mit dem Gurt?",
+            "dann": "Steht der Gurt zuerst, fragen, was passiert, wenn jemand vergisst, sich einzuhaken."
+          },
+          "ergebnis": "Skizze mit Absturzkanten, Maßnahmenplan und gemeinsame Checkliste.",
+          "wirkung": {
+            "an": "Schule (Werkstattleitung)",
+            "text": "Die Checkliste geht an die Werkstattleitung und kann bei jedem Übungsdach der Schule verwendet werden."
+          },
+          "material": {
+            "vorhanden": [
+              "Übungsdach oder Dachmodell",
+              "Gerüst und Seitenschutz der Schule"
+            ],
+            "vorbereiten": [
+              "Unterlagen der Berufsgenossenschaft zur Absturzsicherung (aktuelle Fassung prüfen)",
+              "Skizze des Übungsdachs"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Auf einem niedrigen Dach braucht es keine Absturzsicherung.",
+              "klaerung": "Auch Stürze aus geringer Höhe führen zu schweren Verletzungen. Die Vorschriften legen Absturzhöhen fest, ab denen Sicherungen nötig sind."
+            },
+            {
+              "vorstellung": "Wer angeseilt ist, ist sicher.",
+              "klaerung": "Persönliche Schutzausrüstung wirkt nur bei richtiger Anwendung und geeignetem Anschlagpunkt. Kollektive Maßnahmen schützen alle, ohne dass jemand etwas tun muss."
+            }
+          ],
+          "aufgabe": {
+            "text": "Auf einem Dach mit 40 Grad Neigung soll eine Traufe neu eingedeckt werden. Nennen Sie zwei Schutzmaßnahmen in der richtigen Rangfolge und begründen Sie die Reihenfolge.",
+            "erwartung": "Zuerst kollektiv, zum Beispiel Gerüst mit Dachfang oder Seitenschutz, danach individuell, zum Beispiel Anseilschutz an geprüftem Anschlagpunkt. Kollektiver Schutz wirkt unabhängig vom Verhalten Einzelner."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen und wägen Schutzmaßnahmen ab."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse plant die Sicherung gemeinsam und prüft sie gemeinsam."
+            }
+          ]
+        },
+        {
+          "titel": "Dachdeckung nach Wetterbeanspruchung und regionaler Bauweise planen",
+          "beschreibung": "Die Lernenden planen die Deckung für ein Dach an einem bestimmten Standort. Sie werten aus, welchen Beanspruchungen das Dach dort ausgesetzt ist (Starkregen, Sturm, Schnee, Hagel), und leiten daraus Regensicherheit, Windsogsicherung und Zusatzmaßnahmen ab. Dazu betrachten sie die regionale Baukultur am Beispiel der Ortgangausbildung.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            6
+          ],
+          "sdg": [
+            11,
+            13
+          ],
+          "zu": [
+            "Anforderungen an die Dachdeckung nach klimatischen Verhältnissen",
+            "Optisches Erscheinungsbild und regionale Baukultur"
+          ],
+          "leitfrage": "Welche Deckung hält am Standort der Klasse auch künftige Unwetter aus und passt zum Ort?",
+          "ziele": [
+            "Die Lernenden ermitteln Wind- und Schneelastzone sowie die Regensicherheit für einen Standort.",
+            "Die Lernenden leiten Zusatzmaßnahmen (Unterdeckung, Klammerung) aus Dachneigung und Beanspruchung ab.",
+            "Die Lernenden beschreiben regionale Merkmale der Dachgestaltung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für einen Standort die Wind- und Schneelastzone bestimmen.",
+            "Ich kann begründen, wann eine Unterdeckung oder zusätzliche Klammerung nötig ist.",
+            "Ich kann zwei regionale Merkmale von Dächern in der Umgebung nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos von Sturmschäden an Dächern aus einer regionalen Zeitung. Frage: Was hat hier versagt?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ermitteln für den Schulort und einen zweiten Ort (zum Beispiel im Alpenvorland) Wind- und Schneelastzone und entnehmen den Herstellerunterlagen Regeldachneigung und Anforderungen an die Befestigung."
+            },
+            {
+              "phase": "Planung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare legen für ein Dach mit vorgegebener Neigung Unterdeckung, Lattung, Klammerung und Schneefang fest und begründen die Wahl."
+            },
+            {
+              "phase": "Baukultur",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt, wie Dächer in der Region aussehen (Dachneigung, Deckmaterial, Ortgang, Farbe), und bespricht, warum sich Bauweisen regional unterscheiden."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle halten fest, welche Maßnahme die Deckung gegen welche Beanspruchung sichert."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Begründen die Paare die Zusatzmaßnahmen mit Dachneigung und Beanspruchung?",
+            "dann": "Wenn nicht, eine Tabelle mit den Spalten Beanspruchung, Maßnahme, Begründung vorgeben."
+          },
+          "ergebnis": "Deckungsplanung für zwei Standorte mit begründeten Zusatzmaßnahmen.",
+          "material": {
+            "vorhanden": [
+              "Herstellerunterlagen für Dachziegel oder Dachsteine",
+              "Fachregeln oder Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Fotos von Sturmschäden",
+              "Karte der Wind- und Schneelastzonen (aktuelle Fassung prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein Ziegeldach ist von selbst sturmsicher, weil die Ziegel schwer sind.",
+              "klaerung": "Bei starkem Wind entsteht Sog. Je nach Windzone, Dachbereich und Neigung müssen Ziegel zusätzlich befestigt werden."
+            },
+            {
+              "vorstellung": "Die Regeldachneigung darf man nicht unterschreiten.",
+              "klaerung": "Unterschreitungen sind mit Zusatzmaßnahmen nach Fachregeln möglich. Wichtig ist, sie zu planen und zu begründen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde möchte bei einem Neubau die Deckung möglichst günstig ausführen. Erläutern Sie ihm, warum Sie an der Windsogsicherung nicht sparen würden.",
+            "erwartung": "Sturmschäden führen zu Folgeschäden an Dämmung und Innenraum und zu hohen Kosten. Die Befestigung richtet sich nach Windzone und Dachbereich. Gute Antworten sprechen sachlich, ohne Panikmache."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beziehen künftige Beanspruchungen in die Planung ein."
+            },
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden betrachten regionale Bauweisen als Antwort auf örtliche Bedingungen."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 8,
+      "titel": "Fundamente und Sockel herstellen",
+      "jgst": "10",
+      "fach": "ghk",
+      "stunden": 102,
+      "fpl": 60,
+      "fundstelle": "LP BGJ S. 27 f.",
+      "kompetenz": "Vermessungsarbeiten durchführen, eine Gründung nach Baugrund ermitteln, Baugruben herstellen, Stahlbetonbauteil und einschaliges Mauerwerk planen, Schalung und Bewehrung herstellen, betonieren und mauern, dabei Unfallverhütung, Ergonomie und Umweltbelastungen beachten und die Baustoffe nach wirtschaftlichen, umweltverträglichen und nachhaltigen Aspekten beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Vor- und Nachteile der Baustoffe hinsichtlich wirtschaftlicher, umweltverträglicher und nachhaltiger Aspekte",
+          "text": "Sie beschreiben die Vor- und Nachteile der verwendeten Baustoffe hinsichtlich wirtschaftlicher, umweltverträglicher sowie nachhaltiger Aspekte.",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 28, Absatz 2",
+          "sdg": [
+            9,
+            12,
+            13
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft",
+          "text": "Sie achten auf […] Möglichkeiten zur Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft im eigenen Aufgabenbereich (Entsorgung, Recycling).",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 27, Absatz 6",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Unfallverhütung und Hautschutz beim Betonieren",
+          "text": "Sie achten auf die Unfallverhütungsvorschriften (Hautschutz, Augenschutz) und ergonomische Arbeitsabläufe.",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 27, Absatz 6",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Fundament für einen Holzbau nach Baustoff und Betonmenge vergleichen",
+          "beschreibung": "Für ein kleines Holzbauwerk (zum Beispiel einen Geräteschuppen) vergleichen die Lernenden ein Streifenfundament, Einzelfundamente und Schraubfundamente. Sie berechnen die Betonmenge, schätzen mit Beispielwerten die Emissionen des Zements ab und beurteilen Kosten, Aufwand und Rückbau.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            9,
+            12,
+            13
+          ],
+          "zu": [
+            "Vor- und Nachteile der Baustoffe hinsichtlich wirtschaftlicher, umweltverträglicher und nachhaltiger Aspekte",
+            "Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft"
+          ],
+          "leitfrage": "Welche Gründung trägt den Schuppen sicher und braucht dabei so wenig Beton wie nötig?",
+          "ziele": [
+            "Die Lernenden berechnen die Betonmenge für drei Gründungsarten.",
+            "Die Lernenden vergleichen die Varianten nach Tragfähigkeit, Kosten, Emissionen und Rückbau.",
+            "Die Lernenden planen den Umgang mit Restbeton und Reinigungswasser."
+          ],
+          "erfolgskriterien": [
+            "Ich kann das Volumen eines Fundaments berechnen.",
+            "Ich kann erklären, warum Zement bei der Herstellung viel Kohlenstoffdioxid freisetzt.",
+            "Ich kann zwei Maßnahmen gegen Umweltbelastungen auf der Baustelle nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt den Grundriss eines Geräteschuppens und drei Fotos von Gründungen. Frage: Welche Gründung würde die Klasse wählen, und warum?"
+            },
+            {
+              "phase": "Berechnung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen die Betonmenge für Streifenfundament und Einzelfundamente und ermitteln mit einem Beispielwert für die Emissionen je Kubikmeter Beton die Größenordnung. Für Schraubfundamente notieren sie Stahlmenge und Einbau."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bewerten die Varianten nach Baugrund, Tragfähigkeit, Kosten, Arbeitszeit, Emissionen und Rückbau und einigen sich auf eine Empfehlung."
+            },
+            {
+              "phase": "Baustelle",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt, wie Restbeton, Zementschlämme und Reinigungswasser auf der Baustelle zu behandeln sind (nicht in Boden oder Kanal, Absetzbecken, Rückgabe an das Werk)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren ihre Empfehlung mit Begründung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Berechnung",
+            "text": "Liegen die Betonmengen in einer plausiblen Größenordnung?",
+            "dann": "Bei Abweichungen gemeinsam ein Fundament im Maßstab an die Tafel zeichnen und Länge, Breite und Tiefe prüfen."
+          },
+          "ergebnis": "Mengenvergleich dreier Gründungen, begründete Empfehlung und Regeln für den Umgang mit Restbeton.",
+          "material": {
+            "vorhanden": [
+              "Taschenrechner",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Grundriss eines Geräteschuppens",
+              "Beispielwerte für Emissionen von Beton und Kosten (aktuelle Werte prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mehr Beton ist immer sicherer.",
+              "klaerung": "Das Fundament muss zum Baugrund und zur Last passen. Überdimensionierung kostet Geld und verursacht unnötige Emissionen."
+            },
+            {
+              "vorstellung": "Restbeton kann man einfach in eine Grube kippen.",
+              "klaerung": "Frischer Beton und Zementwasser sind stark alkalisch und belasten Boden und Gewässer. Sie müssen getrennt und ordnungsgemäß behandelt werden."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde wünscht für einen Carport ein durchgehendes Streifenfundament. Begründen Sie eine Alternative und nennen Sie eine Voraussetzung, die dafür erfüllt sein muss.",
+            "erwartung": "Zum Beispiel Einzelfundamente unter den Stützen, weniger Beton und Aushub. Voraussetzung: ausreichend tragfähiger Baugrund und statischer Nachweis. Gute Antworten verbinden Material und Tragfähigkeit."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Statik, Kosten und Emissionen."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Sicherheit, Kosten und Umweltwirkung ab."
+            }
+          ]
+        },
+        {
+          "titel": "Hautschutz beim Umgang mit Frischbeton und Mörtel",
+          "beschreibung": "Die Lernenden untersuchen, warum Zement die Haut schädigt, und legen für das Betonieren und Mauern im Lernfeld einen Hautschutzplan fest: Handschuhe, Schutzbrille, Hautschutz vor, Reinigung und Pflege nach der Arbeit.",
+          "dauer": "1 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Unfallverhütung und Hautschutz beim Betonieren"
+          ],
+          "leitfrage": "Wie schützt sich die Klasse beim Betonieren, damit die Haut über das ganze Berufsleben gesund bleibt?",
+          "ziele": [
+            "Die Lernenden erklären die Wirkung von Frischbeton auf die Haut (alkalisch, Chromat).",
+            "Die Lernenden erstellen einen Hautschutzplan für die Arbeit im Lernfeld."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum Frischbeton Verätzungen und Ekzeme verursachen kann.",
+            "Ich kann die drei Schritte Schutz, Reinigung und Pflege nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt das Sicherheitsdatenblatt eines Zements. Frage: Was steht hier zur Haut?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare entnehmen dem Sicherheitsdatenblatt und einem Merkblatt der Berufsgenossenschaft Gefährdungen und Schutzmaßnahmen und wählen geeignete Handschuhe aus (Material, Länge, Innenfutter)."
+            },
+            {
+              "phase": "Hautschutzplan",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse erstellt einen Hautschutzplan für die Schulwerkstatt und hängt ihn am Waschplatz aus."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren die drei Schritte und ihre Handschuhgröße."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Haben die Paare erkannt, dass Leder- oder Stoffhandschuhe nicht genügen?",
+            "dann": "Wenn nicht, die Frage stellen, was mit nassem Beton in einem Stoffhandschuh geschieht."
+          },
+          "ergebnis": "Hautschutzplan für die Schulwerkstatt.",
+          "wirkung": {
+            "an": "Schule (Werkstatt)",
+            "text": "Der Hautschutzplan hängt am Waschplatz der Werkstatt und gilt für alle Klassen, die dort betonieren und mauern."
+          },
+          "material": {
+            "vorhanden": [
+              "Sicherheitsdatenblatt eines Zements",
+              "Schutzhandschuhe zur Ansicht"
+            ],
+            "vorbereiten": [
+              "Merkblatt der Berufsgenossenschaft zum Hautschutz (aktuelle Fassung prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Hautschutzcreme ersetzt Handschuhe.",
+              "klaerung": "Hautschutzmittel ergänzen Handschuhe, sie ersetzen sie beim Umgang mit Frischbeton nicht."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kollege arbeitet mit nassen Händen ohne Handschuhe, weil er so mehr spürt. Was sagen Sie ihm?",
+            "erwartung": "Frischbeton ist stark alkalisch, es drohen Verätzungen und auf Dauer Zementekzeme, die zur Berufsaufgabe führen können. Geeignete Handschuhe mit Innenfutter verwenden. Gute Antworten bleiben sachlich."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen eine langfristige Gefährdung der Gesundheit."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 9,
+      "titel": "Einfache Holzbaukonstruktionen planen und herstellen",
+      "jgst": "10",
+      "fach": "ghk",
+      "stunden": 68,
+      "fpl": 38,
+      "fundstelle": "LP BGJ S. 29",
+      "kompetenz": "Anforderungen an eine Holzbaukonstruktion in einer Anforderungsliste erfassen, Entwürfe im Team entwickeln und präsentieren, Fertigungsunterlagen erstellen, die Fertigung im Projektteam organisieren, rationell und unter Beachtung der Gefährdungsbeurteilung herstellen, Projektfortschritte steuern, dokumentieren und präsentieren (Richtspruch) und die Qualität bewerten.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ästhetische, funktionale, technisch-konstruktive und ökologisch-ökonomische Erfordernisse in Einklang bringen",
+          "text": "Hierbei bringen sie die ästhetischen und funktionalen Anforderungen mit den technisch-konstruktiven sowie den ökologisch-ökonomischen Erfordernissen in Einklang.",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 29, Kernkompetenz",
+          "sdg": [
+            11,
+            12,
+            15
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Gefährdungsbeurteilung und Unfallverhütung bei Gerüst und Leiter",
+          "text": "Dabei beachten sie die Gefährdungsbeurteilung und Unfallverhütungsvorschriften (Arbeitsgerüst, Leitern) und führen die Arbeiten umsichtig aus.",
+          "zitat": true,
+          "fundstelle": "LP BGJ S. 29, Absatz 4",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Holzbaukonstruktion für einen Nutzer an der Schule planen",
+          "beschreibung": "Die Klasse plant als Projekt eine einfache Holzbaukonstruktion mit echtem Nutzen, zum Beispiel einen überdachten Fahrradständer, einen Unterstand oder eine Sitzgruppe für den Schulhof. Sie erstellt eine Anforderungsliste mit dem Nutzer und bringt Gestaltung, Funktion, Konstruktion, Holzherkunft, Materialeinsatz und Kosten in Einklang.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            2,
+            5,
+            6
+          ],
+          "sdg": [
+            11,
+            12,
+            15
+          ],
+          "zu": [
+            "Ästhetische, funktionale, technisch-konstruktive und ökologisch-ökonomische Erfordernisse in Einklang bringen"
+          ],
+          "leitfrage": "Was soll die Konstruktion für ihre Nutzer leisten, und wie baut die Klasse sie dauerhaft, schön und mit vertretbarem Aufwand?",
+          "ziele": [
+            "Die Lernenden erstellen mit einem Nutzer eine Anforderungsliste mit Forderungen und Wünschen.",
+            "Die Lernenden entwickeln im Team Entwürfe und bewerten sie mit einer Bewertungsmatrix.",
+            "Die Lernenden begründen Holzart, Herkunft und konstruktiven Holzschutz."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Forderungen und Wünsche in einer Anforderungsliste unterscheiden.",
+            "Ich kann einen Entwurf nach Gestaltung, Funktion, Konstruktion, Ökologie und Kosten bewerten.",
+            "Ich kann erklären, wie der Entwurf das Holz ohne chemischen Holzschutz dauerhaft schützt."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Ein Nutzer (zum Beispiel Schulleitung, Hausmeister oder eine Kindertagesstätte in der Nähe) schildert seinen Bedarf, alternativ liegt eine schriftliche Anfrage vor. Die Klasse stellt Rückfragen."
+            },
+            {
+              "phase": "Anforderungsliste",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen eine Anforderungsliste: Forderungen (Maße, Tragfähigkeit, Sicherheit) und Wünsche (Aussehen, Kosten). Sie ergänzen Kriterien zu Holzherkunft, Holzschutz und Lebensdauer."
+            },
+            {
+              "phase": "Entwurf",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe skizziert einen Entwurf und baut bei Bedarf ein einfaches Modell. Sie wählt Holzart und Verbindungen und notiert konstruktive Holzschutzmaßnahmen (Abstand zum Boden, Dachüberstand, Hirnholzschutz)."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Entwürfe werden vorgestellt. Die Klasse bewertet sie mit einer Matrix (Gestaltung, Funktion, Konstruktion, Ökologie, Kosten) und entscheidet sich für einen Entwurf oder eine Kombination."
+            },
+            {
+              "phase": "Wirkung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse bereitet die Vorstellung des Entwurfs beim Nutzer vor und klärt, ob und wann er gebaut werden kann."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Entwurf",
+            "text": "Enthalten die Entwürfe konstruktive Maßnahmen gegen stehende Nässe?",
+            "dann": "Fehlen sie, an einem Foto eines vergrauten, faulenden Pfostens die Ursache besprechen."
+          },
+          "ergebnis": "Anforderungsliste, bewertete Entwürfe und ein ausgewählter Entwurf für den Nutzer.",
+          "wirkung": {
+            "an": "Nutzer an der Schule oder in der Nachbarschaft",
+            "text": "Die Klasse stellt den Entwurf dem Nutzer vor. Er entscheidet, ob er gebaut wird. Auch eine Ablehnung ist ein brauchbares Ergebnis, wenn die Gründe festgehalten werden."
+          },
+          "material": {
+            "vorhanden": [
+              "Schulwerkstatt",
+              "Modellbaumaterial"
+            ],
+            "vorbereiten": [
+              "Anfrage oder Gesprächstermin mit einem Nutzer",
+              "Bewertungsmatrix",
+              "Holzartentabelle mit Dauerhaftigkeitsklassen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine schöne Konstruktion ist teurer.",
+              "klaerung": "Gute Gestaltung ergibt sich oft aus klaren Proportionen und sauberen Details, nicht aus mehr Material."
+            },
+            {
+              "vorstellung": "Ohne Holzschutzmittel hält Holz im Freien nicht lange.",
+              "klaerung": "Konstruktiver Holzschutz und die Wahl einer dauerhaften Holzart schützen wirksam. Chemischer Holzschutz ist oft nicht nötig."
+            }
+          ],
+          "aufgabe": {
+            "text": "Begründen Sie für Ihren Entwurf eine Holzart und zwei Maßnahmen des konstruktiven Holzschutzes.",
+            "erwartung": "Zum Beispiel Lärche oder Douglasie aus regionaler Herkunft, Pfostenschuh mit Abstand zum Boden, Dachüberstand, abgeschrägte Oberkanten. Gute Antworten verbinden Holzart, Beanspruchung und Konstruktion."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse plant das Projekt gemeinsam mit einem Nutzer."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Gestaltung, Funktion, Ökologie und Kosten in der Bewertungsmatrix ab."
+            }
+          ]
+        },
+        {
+          "titel": "Gefährdungsbeurteilung für Arbeiten auf Gerüst und Leiter erstellen",
+          "beschreibung": "Vor dem Aufrichten der Projektkonstruktion erstellt die Klasse eine Gefährdungsbeurteilung für Arbeiten auf Arbeitsgerüst und Leiter. Sie prüft, ob eine Leiter überhaupt das geeignete Arbeitsmittel ist, und legt Prüfungen vor Arbeitsbeginn fest.",
+          "dauer": "1 UE",
+          "baut_auf": [
+            7
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Gefährdungsbeurteilung und Unfallverhütung bei Gerüst und Leiter"
+          ],
+          "leitfrage": "Wann ist die Leiter das richtige Arbeitsmittel und wann muss ein Gerüst her?",
+          "ziele": [
+            "Die Lernenden ermitteln Gefährdungen bei Arbeiten auf Leiter und Arbeitsgerüst.",
+            "Die Lernenden begründen die Wahl des Arbeitsmittels für eine konkrete Aufgabe."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Gefährdungen auf der Leiter nennen.",
+            "Ich kann begründen, warum für eine Arbeit ein Gerüst nötig ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Die Klasse betrachtet die geplanten Arbeitsschritte beim Aufrichten der Projektkonstruktion. Frage: Wo arbeiten wir in der Höhe?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ordnen jedem Arbeitsschritt ein Arbeitsmittel zu und tragen Gefährdungen und Maßnahmen in ein Formblatt zur Gefährdungsbeurteilung ein. Grundlage ist ein Merkblatt der Berufsgenossenschaft."
+            },
+            {
+              "phase": "Abgleich",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen vergleichen ihre Zuordnungen. Die Klasse einigt sich auf Arbeitsmittel und Prüfungen vor Arbeitsbeginn."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle unterschreiben die Gefährdungsbeurteilung als Teilnehmende der Unterweisung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Wird die Leiter auch für Arbeiten mit beiden Händen oder schweren Teilen eingesetzt?",
+            "dann": "Wenn ja, nachfragen, wie man sich dabei festhält."
+          },
+          "ergebnis": "Gefährdungsbeurteilung für die Arbeiten beim Aufrichten.",
+          "material": {
+            "vorhanden": [
+              "Leitern und Arbeitsgerüst der Schule"
+            ],
+            "vorbereiten": [
+              "Formblatt Gefährdungsbeurteilung",
+              "Merkblatt der Berufsgenossenschaft zu Leitern und Tritten (aktuelle Fassung prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Für kurze Arbeiten reicht immer die Leiter.",
+              "klaerung": "Entscheidend sind Höhe, Art der Arbeit und Kraftaufwand. Bei Arbeiten, die beide Hände brauchen, ist ein Gerüst oder eine Hubarbeitsbühne meist das sicherere Arbeitsmittel."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Pfettenanker soll in 3,5 m Höhe verschraubt werden. Begründen Sie, welches Arbeitsmittel Sie wählen.",
+            "erwartung": "Für das Verschrauben braucht man beide Hände und Kraft, deshalb ein Arbeitsgerüst oder eine fahrbare Arbeitsbühne. Die Leiter nur, wenn Sicherheit und Standfestigkeit gegeben sind und die Arbeit kurz und leicht ist."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Gefährdungen für die eigene Arbeit."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    }
+  ]
+}

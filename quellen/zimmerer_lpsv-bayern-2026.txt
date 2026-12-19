@@ -1,0 +1,1002 @@
+ Lehrplanstrukturvorgabe
+ für die Berufsschule
+ Fachklassen
+ Ausbaufacharbeiter Schwerpunkt
+ Zimmerarbeiten
+ Ausbaufacharbeiterin Schwerpunkt
+ Zimmerarbeiten
+
+ Zimmerer
+ Zimmerin
+
+Jahrgangsstufen 11 bis 12
+
+
+
+
+Juli 2026
+Die Lehrplanstrukturvorgabe für die Berufsschule wurde mit Verfügung vom 20.07.2026
+(AZ VII.3-BS9414.Z5-1/1/1) für verbindlich erklärt und gilt mit Beginn des Schuljahres 2027/2028.
+
+Herausgeber:
+Staatsinstitut für Schulqualität und Bildungsforschung, Schellingstr. 155, 80797 München,
+Telefon 089 2170-2211, Telefax 089 2170-2215
+Internet: www.isb.bayern.de
+                               Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+INHALTSVERZEICHNIS
+
+                                                                                                                          SEITE
+
+
+EINFÜHRUNG                                                                                                                 2
+
+1 Bildungs- und Erziehungsauftrag der Berufsschule ................................................... 2
+2 Leitlinien für den Unterricht an Berufsschulen ........................................................... 4
+3 Verbindlichkeit der Lehrplanstrukturvorgabe ............................................................. 6
+4 Ordnungsmittel und Stundentafeln ............................................................................ 7
+5 Berufsbezogene Vorbemerkungen für den Unterricht in Bayern ............................. 10
+6 Übersicht über die fachlichen Pflichtfächer .............................................................. 12
+
+
+FACHLICHE PFLICHTFÄCHER NACH JAHRGANGSSTUFEN                                                                             13
+
+Jahrgangsstufe 11
+Gleich geneigte Dächer planen und richten ................................................................. 13
+Steildach-Aufbauten herstellen .................................................................................... 14
+Tragende Holzwände errichten .................................................................................... 15
+Holzdecken einbauen................................................................................................... 16
+Treppen herstellen ....................................................................................................... 17
+
+Jahrgangsstufe 12
+Ungleichgeneigte Dächer richten ................................................................................. 18
+Dachbauteile einbauen ................................................................................................ 19
+Verbundkonstruktionen herstellen ................................................................................ 20
+Hallenbinder fertigen und richten ................................................................................. 21
+Bestandsgebäude sanieren ......................................................................................... 22
+Historische Fachwerke sanieren .................................................................................. 23
+
+
+ANHANG                                                                                                                   24
+
+Mitglieder der Lehrplankommission.............................................................................. 24
+Einführung            Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+EINFÜHRUNG
+1 Bildungs- und Erziehungsauftrag der Berufsschule
+  Die Berufsschule hat gemäß Art. 11 des Bayerischen Gesetzes über das Erziehungs-
+  und Unterrichtswesen (BayEUG) die Aufgabe, den Schülerinnen und Schülern berufliche
+  und allgemeinbildende Lerninhalte unter besonderer Berücksichtigung der Anforderun-
+  gen der Berufsausbildung zu vermitteln. Die Berufsschule und die Ausbildungsbetriebe
+  erfüllen dabei in der dualen Berufsausbildung einen gemeinsamen Bildungsauftrag.
+
+  Zentrales Ziel von Berufsschule ist es, die Entwicklung umfassender berufsbezogener
+  und berufsübergreifender Handlungskompetenz zu fördern. Damit werden die Schülerin-
+  nen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf sowie zur Mitgestal-
+  tung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer
+  Verantwortung, insbesondere vor dem Hintergrund sich wandelnder Anforderungen, be-
+  fähigt.
+
+  Das schließt die Förderung der Kompetenzen der jungen Menschen
+  -   zur persönlichen und strukturellen Reflexion,
+  -   zum verantwortungsbewussten und eigenverantwortlichen Umgang mit zukunftsori-
+      entierten Technologien, digital vernetzten Medien sowie Daten- und Informationssys-
+      temen,
+  -   in berufs- und fachsprachlichen Situationen adäquat zu handeln,
+  -   zum lebensbegleitenden Lernen sowie zur beruflichen und individuellen Flexibilität zur
+      Bewältigung der sich wandelnden Anforderungen in der Arbeitswelt und Gesellschaft,
+  -   zur beruflichen sowie individuellen Flexibilität und Mobilität im Hinblick auf das Zu-
+      sammenwachsen Europas
+  -   zum Verständnis demokratischer Werte und gesellschaftlicher Verantwortung sowie
+      zur reflektierten Beteiligung an demokratischen Meinungsbildungs- und Entschei-
+      dungsprozessen
+  ein.
+
+
+  Um ihren Bildungsauftrag zu erfüllen, muss die Berufsschule ein differenziertes Bildungs-
+  angebot gewährleisten, das
+  -   in didaktischen Planungen für das Schuljahr mit der betrieblichen Ausbildung abge-
+      stimmte handlungsorientierte Lernarrangements entwickelt,
+  -   einen inklusiven Unterricht mit entsprechender individueller Förderung vor dem Hin-
+      tergrund unterschiedlicher Erfahrungen, Fähigkeiten und Begabungen aller Schüle-
+      rinnen und Schüler ermöglicht,
+  -   ein individuelles und selbstorganisiertes Lernen in der digitalen Welt fördert,
+  -   die Förderung der bildungs-, berufs- und fachsprachlichen Kompetenz unter Einbe-
+      ziehung des sprachlich-kommunikativen Aspekts im Sinne des durchgängigen Unter-
+      richtsprinzips Berufssprache Deutsch berücksichtigt,
+
+                                                                                        Seite 2
+Einführung          Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+ -   eine nachhaltige Entwicklung der Arbeits- und Lebenswelt und eine selbstbestimmte
+     Teilhabe an der Gesellschaft unterstützt,
+ -   für Gesunderhaltung sowie spezifische Unfallgefahren in Beruf, für Privatleben und
+     Gesellschaft sensibilisiert,
+ -   einen Überblick über die Bildungs- und beruflichen Entwicklungsperspektiven ein-
+     schließlich unternehmerischer Selbstständigkeit aufzeigt, um eine selbstverantwortli-
+     che Berufs- und Lebensplanung zu unterstützen
+ -   an den relevanten wissenschaftlichen Erkenntnissen und Ergebnissen im Hinblick auf
+     Kompetenzentwicklung und Kompetenzfeststellung ausgerichtet ist,
+ -   politische Bildung und Demokratieerziehung als durchgängige Unterrichtsprinzipien
+     im Schulleben und Unterricht verankert.
+
+
+
+
+                                                                                  Seite 3
+Einführung            Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+2 Leitlinien für den Unterricht an Berufsschulen
+  Die Umsetzung kompetenzorientierter Lehrpläne hat zum Ziel, die Handlungskompetenz
+  der Schülerinnen und Schüler zu fördern.
+
+  Unter Handlungskompetenz wird hier die Bereitschaft und Befähigung des Einzelnen,
+  sich in beruflichen, gesellschaftlichen und privaten Situationen sachgerecht durchdacht,
+  sowie individuell und sozial verantwortlich zu verhalten, verstanden. Sie entfaltet sich in
+  den Dimensionen von Fachkompetenz, Selbstkompetenz und Sozialkompetenz.
+
+  Fachkompetenz
+  Bereitschaft und Fähigkeit, auf der Grundlage fachlichen Wissens und Könnens Aufga-
+  ben und Probleme zielorientiert, sachgerecht, methodengeleitet und selbstständig zu lö-
+  sen und das Ergebnis zu beurteilen.
+
+  Selbstkompetenz
+  Bereitschaft und Fähigkeit, als individuelle Persönlichkeit die Entwicklungschancen, An-
+  forderungen und Einschränkungen in Familie, Beruf und öffentlichem Leben zu klären,
+  zu durchdenken und zu beurteilen, eigene Begabungen zu entfalten sowie Lebenspläne
+  zu fassen und fortzuentwickeln. Sie umfasst Eigenschaften wie Selbstständigkeit, Kritik-
+  fähigkeit, Selbstvertrauen, Zuverlässigkeit, Verantwortungs- und Pflichtbewusstsein. Zu
+  ihr gehören insbesondere auch die Entwicklung durchdachter Wertvorstellungen und die
+  selbstbestimmte Bindung an Werte.
+
+  Sozialkompetenz
+  Bereitschaft und Fähigkeit, soziale Beziehungen zu leben und zu gestalten, Zuwendun-
+  gen und Spannungen zu erfassen und zu verstehen sowie sich mit anderen rational und
+  verantwortungsbewusst auseinanderzusetzen und zu verständigen. Hierzu gehört insbe-
+  sondere auch die Entwicklung sozialer Verantwortung und Solidarität.
+
+  Methodenkompetenz, kommunikative Kompetenz und Lernkompetenz sind immanenter
+  Bestandteil von Fachkompetenz, Selbstkompetenz und Sozialkompetenz.
+
+  Methodenkompetenz
+  Bereitschaft und Fähigkeit zu zielgerichtetem, planmäßigem Vorgehen bei der Bearbei-
+  tung von Aufgaben und Problemen (zum Beispiel bei der Planung der Arbeitsschritte).
+
+  Kommunikative Kompetenz
+  Bereitschaft und Fähigkeit, kommunikative Situationen zu verstehen und zu gestalten.
+  Hierzu gehört es, eigene Absichten und Bedürfnisse sowie die der Anderen wahrzuneh-
+  men, zu verstehen und darzustellen.
+
+  Lernkompetenz
+  Bereitschaft und Fähigkeit, Informationen über Sachverhalte und Zusammenhänge
+  selbstständig und gemeinsam mit anderen zu verstehen, auszuwerten und in gedankliche
+  Strukturen einzuordnen. Zur Lernkompetenz gehört insbesondere auch die Fähigkeit und
+  Bereitschaft, im Beruf und über den Berufsbereich hinaus Lerntechniken und Lernstrate-
+  gien zu entwickeln und diese für lebenslanges Lernen zu nutzen.
+                                                                                     Seite 4
+Einführung           Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+ Unterricht im Rahmen der Kompetenzorientierung richtet sich somit prioritär an hand-
+ lungssystematischen Strukturen und stellt gegenüber vorrangig fachsystematischem Un-
+ terricht eine veränderte Perspektive dar. Ziel des Unterrichts ist es, dass die Schülerinnen
+ und Schüler die Bereitschaft und die Befähigung entwickeln, Arbeitsaufgaben im Rahmen
+ ihrer Berufstätigkeit selbstständig zu planen, durchzuführen und die erzielten Ergebnisse
+ zu beurteilen.
+
+ Bei der Planung und Umsetzung des Unterrichts sollten folgende Orientierungspunkte
+ Berücksichtigung finden:
+
+ -   Didaktische Bezugspunkte sind Situationen, die für die Berufsausübung bedeutsam
+     sind.
+
+ -   Lernen vollzieht sich in vollständigen Handlungen, möglichst selbst ausgeführt oder
+     zumindest gedanklich nachvollzogen.
+
+ -   Handlungen fördern das ganzheitliche Erfassen der beruflichen Wirklichkeit in einer
+     zunehmend globalisierten und digitalisierten Lebens- und Arbeitswelt (zum Beispiel
+     ökonomische, ökologische, rechtliche, technische, sicherheitstechnische, berufs-,
+     fach- und fremdsprachliche, soziale und ethische Aspekte).
+ -   Handlungen greifen die Erfahrungen der Lernenden auf und reflektieren sie in Bezug
+     auf ihre gesellschaftlichen Auswirkungen.
+
+ -   Handlungen berücksichtigen auch soziale Prozesse, zum Beispiel die Interessener-
+     klärung oder die Konfliktbewältigung, sowie unterschiedliche Perspektiven der Berufs-
+     und Lebensplanung.
+
+
+
+
+                                                                                     Seite 5
+Einführung            Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+3 Verbindlichkeit der Lehrplanstrukturvorgabe
+  Die Ziele und Inhalte der Lehrplanstrukturvorgabe bilden zusammen mit den Prinzipien
+  des Grundgesetzes für die Bundesrepublik Deutschland, der Verfassung des Freistaates
+  Bayern und des Bayerischen Gesetzes über das Erziehungs- und Unterrichtswesen die
+  verbindliche Grundlage für den Unterricht und die Erziehungsarbeit. Im Rahmen dieser
+  Bindung trifft die Lehrkraft ihre Entscheidungen in pädagogischer Verantwortung.
+
+  Die Lernfelder des Rahmenlehrplans werden unverändert als fachliche Pflichtfächer für
+  den Unterricht an Berufsschulen in Bayern festgelegt. Die Umfänge der einzelnen Unter-
+  richtsfächer bemessen sich an den Stundentafeln dieser Lehrplanstrukturvorgabe.
+
+  Die Reihenfolge der fachlichen Pflichtfächer innerhalb einer Jahrgangsstufe ist nicht ver-
+  bindlich. Die fachlichen Pflichtfächer können somit zeitlich nacheinander oder parallel an-
+  geboten werden. Dies erfordert eine gegenseitige Absprache der Lehrkräfte zur Unter-
+  richtsplanung.
+
+  Die in den fachlichen Pflichtfächern formulierten Kompetenzen beschreiben den Qualifi-
+  kationsstand am Ende des Lernprozesses und stellen den Mindestumfang dar. Inhalte
+  sind in Kursivschrift nur dann aufgeführt, wenn die in den Zielformulierungen beschriebe-
+  nen Kompetenzen konkretisiert oder eingeschränkt werden sollen. Sie werden nur ein-
+  malig erwähnt und sind auch danach Bestandteil der weiteren Pflichtfächer und im Sinne
+  des spiralcurricularen Aufbaus vertiefend zu behandeln.
+
+
+
+
+                                                                                     Seite 6
+Einführung               Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+4 Ordnungsmittel und Stundentafeln
+   Ordnungsmittel
+   Der Lehrplanstrukturvorgabe1 liegen der Rahmenlehrplan für die Ausbildungsberufe Aus-
+   baufacharbeiter Schwerpunkt Zimmererarbeiten und Ausbaufacharbeiterin Schwerpunkt
+   Zimmererarbeiten, Zimmerer und Zimmerin– Beschluss der Kultusministerkonferenz vom
+   29.09.2023 – und die Verordnung über die Berufsausbildung zum Ausbaufacharbeiter
+   Schwerpunkt Zimmererarbeiten und zur Ausbaufacharbeiterin Schwerpunkt Zimmererar-
+   beiten, zum Zimmerer und zur Zimmerin vom 03.06.2024 (BGBl. I, Nr. 179, S. 2 ff.) zu-
+   grunde.
+
+    •   Der Rahmenlehrplan für die Berufsausbildung Ausbaufacharbeiter Schwerpunkt Zim-
+        mererarbeiten und Ausbaufacharbeiterin Schwerpunkt Zimmererarbeiten, Zimmerer
+        und Zimmerin steht auf der Homepage der Kultusministerkonferenz (www.kmk.org)
+        zum Download bereit.
+
+    •   Die Verordnung über die Berufsausbildung Ausbaufacharbeiter Schwerpunkt Zimme-
+        rerarbeiten und Ausbaufacharbeiterin Schwerpunkt Zimmererarbeiten, Zimmerer und
+        Zimmerin ist auf der Homepage des Bundesgesetzblattes (www.recht.bund.de) ein-
+        sehbar.
+
+
+   Die Vorgaben des Rahmenlehrplans werden unter Berücksichtigung der Lehrplanstruk-
+   turvorgabe in Bayern umgesetzt.
+
+   Die Ausbildungszeit zum Ausbaufacharbeiter Schwerpunkt Zimmererarbeiten und zur
+   Ausbaufacharbeiterin Schwerpunkt Zimmererarbeiten beträgt 2 Jahre.
+
+   Die Ausbildungszeit zum Zimmerer und zur Zimmerin beträgt 3 Jahre.
+
+
+
+
+_______________
+1 Lehrplanstrukturvorgaben übernehmen die Lernfelder und die Formulierungen der Lernziele und Lerninhalte
+
+ aus den KMK-Rahmenlehrplänen im Wesentlichen unverändert.
+                                                                                                Seite 7
+Einführung                Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+   Stundentafeln
+   Der Lehrplanstrukturvorgabe liegen die folgenden Stundentafeln zugrunde:
+
+     Ausbildungsberufe
+     Ausbaufacharbeiter und Ausbaufacharbeiterin – Schwerpunkt Zimmerarbeiten
+     Zimmerer und Zimmerin
+     Beschulung                                                                Blockunterricht
+     Jahrgangsstufe                                                                     11
+     Wochen                                                                              9
+     Allgemeinbildender Unterricht2
+     Religionslehre                                                                      3
+     Deutsch                                                                             3
+     Politik und Gesellschaft                                                            4
+     Sport                                                                               2
+     Fachlicher Unterricht
+     Gleich geneigte Dächer richten                                                      6
+     Steildach-Aufbauten herstellen                                                      5
+     Tragende Holzwände errichten                                                        5
+     Holzdecken einbauen                                                                 4
+     Treppen herstellen                                                                  7
+     Summe                                                                              39
+
+
+
+
+_______________
+2 Für den allgemeinbildenden Pflichtunterricht gelten die Lehrpläne des Bayerischen Staatsministeriums für
+
+ Unterricht und Kultus in ihrer jeweils gültigen Fassung.
+                                                                                                   Seite 8
+Einführung                Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+     Ausbildungsberuf
+     Zimmerer und Zimmerin
+     Beschulung                                                                Blockunterricht
+     Jahrgangsstufe                                                                     12
+     Wochen                                                                              9
+     Allgemeinbildender Unterricht3
+     Religionslehre                                                                      3
+     Deutsch                                                                             3
+     Politik und Gesellschaft                                                            4
+     Sport                                                                               2
+     Fachlicher Unterricht
+     Ungleichgeneigte Dächer richten                                                     8
+     Dachbauteile einbauen                                                               4
+     Verbundkonstruktionen herstellen                                                    4
+     Hallenbinder fertigen und richten                                                   4
+     Bestandgebäude sanieren                                                             4
+     Historische Fachwerke sanieren                                                      3
+     Summe                                                                              39
+
+   Ggf. wird die Stundentafel durch Wahlunterricht gemäß BSO in der jeweiligen Fassung
+   ergänzt.
+
+   Die Lehrplaninhalte und Stundentafel für die Jahrgangsstufe 10 ist dem Lehrplan für das
+   Berufsgrundschuljahr Zimmerer zu entnehmen.
+
+
+
+
+_______________
+3 Für den allgemeinbildenden Pflichtunterricht gelten die Lehrpläne des Bayerischen Staatsministeriums für
+
+ Unterricht und Kultus in ihrer jeweils gültigen Fassung.
+                                                                                                   Seite 9
+Einführung          Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+5 Berufsbezogene Vorbemerkungen für den Unterricht in Bayern
+ Traditionell wird das Zimmererhandwerk mit dem Bau von Dachstühlen aus Holz verbun-
+ den. Das ist jedoch nur ein Tätigkeitbereich für Zimmerinnen und Zimmerer. Zu ihren
+ Aufgaben gehören heutzutage ebenso das Planen, Herstellen und Errichten von Holz-
+ häusern, Ingenieurbauten wie Hallentragwerke, Brücken oder Türme, Gauben und Dach-
+ aufbauten, Dacheindeckungen mit Dachziegeln oder Dachsteinen, Treppen, Terrassen,
+ Balkonen, Garagen sowie Carports. Darüber hinaus arbeiten Zimmerinnen und Zimmerer
+ in der Restaurierung Denkmal geschützter Holzkonstruktionen. Im Zuge des Klimawan-
+ dels gewinnt außerdem das Bauen mit dem nachwachsenden Rohstoff Holz eine stetig
+ wachsende Bedeutung. Daher werden im Zimmererhandwerk das Sanieren und Moder-
+ nisieren von bestehenden Gebäuden unter Berücksichtigung der Energieeffizienz und
+ Nachhaltigkeit immer wichtiger. Hierzu zählen Aufstockungen, Anbauten, Außenwandbe-
+ kleidungen aus Holz oder der Ausbau eines Dachgeschosses. Um diese Arbeiten fach-
+ gerecht ausführen zu können, lernen Zimmerinnen und Zimmerer, die richtigen Baustoffe
+ entsprechend der jeweiligen Anforderungen an das Projekt auszuwählen. Das beginnt
+ bei der Holzsortierung, geht über die Auswahl des Dämmmaterials und der Holzwerk-
+ stoffe bis hin zu den Verbindungsmitteln. Dabei berücksichtigen sie stets die konstrukti-
+ ven sowie bauphysikalischen Rahmenbedingungen. Die Arbeitsvorbereitung erfolgt mit
+ rechnerischen und zeichnerischen Mitteln oder Computer gestützt über CAD-
+ Programme. Sie verarbeiten die Baustoffe zu Bauteilen und bauen diese auf der Bau-
+ stelle ein. Dazu müssen sie den Montageablauf planen und die Baustelle für ihre Leis-
+ tungen einrichten und vermessen. Das erfordert einerseits die Bereitschaft, in einem
+ Team zusammenzuarbeiten, und andererseits die Abstimmung mit anderen Handwer-
+ kern. Großer Wert wird ebenso auf die Arbeitssicherheit gelegt. Zimmerinnen und Zim-
+ merer lernen beispielsweise wie sie Gerüste und Montagesicherungen bauen. Die Aus-
+ bildung beinhaltet außerdem die Unterweisung im sicheren Umgang, der Wartung sowie
+ dem Einsatz von Werkzeugen und Maschinen. Hierzu gehören sowohl Hand- als auch
+ stationäre Maschinen.
+
+ Die Lehrplanstrukturvorgabe weist keine eigenen/ speziellen Ziel- und Inhaltsangaben für
+ den fachpraktischen Unterricht aus. Diese sind entsprechend der oben genannten Ziel-
+ setzung aus den fachlichen Pflichtfächern abzuleiten. Sie dienen der Erschließung, Ver-
+ tiefung und Bestätigung der gewonnenen Kenntnisse und Einsichten.
+
+ Das Üben und Vertiefen von mathematischen und naturwissenschaftlichen Grundkennt-
+ nissen und -fertigkeiten muss während der gesamten Ausbildung in ausreichendem
+ Maße sichergestellt sein.
+
+ SI-Einheiten, einschlägige Normen bzw. technische Vorschriften sind durchgehend an-
+ zuwenden. Hierzu gehören auch gesetzliche Regelwerke und einschlägige Fachregeln.
+
+ Da das Zimmererhandwerk einen langen geschichtlichen Hintergrund besitzt, sollte in
+ den Lernprozessen der Schülerinnen und Schüler auch die Auseinandersetzung mit der
+ Geschichte des Zimmererhandwerks eine angemessene Rolle spielen, um ein Traditi-
+ onsverständnis zu schaffen bzw. ein Traditionsbewusstsein aufzubauen.
+
+ Bei der Auseinandersetzung mit Lastannahmen, Kräften und Lastabtragung durch Ver-
+ bindungsmittel geht es im Wesentlichen um die grundsätzlichen Zusammenhänge und
+ nicht um statische Berechnungen.
+                                                                                 Seite 10
+Einführung          Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+ Der Kompetenzerwerb im fachlichen Unterricht sollte durch fächerübergreifenden Unter-
+ richt unterstützt werden. Die fremdsprachlichen Kompetenzen und Inhalte sind in den
+ fachlichen Unterrichtsfächern integriert.
+
+ Die Auszubildenden entwickeln ihre Kompetenzen und erweitern ihr fachspezifisches
+ Wissen in der Fachstufe aufbauend auf einem schulischen, berufsspezifischen Berufs-
+ grundschuljahr Zimmerer. Bei den Kompetenzen, dem Wissen und den Fertigkeiten der
+ Fachstufe handelt es sich um ein zu erreichendes Mindestniveau.
+
+ Die hinzugefügten Inhalte und Kompetenzen unterhalb der Beschreibung der Fächer sind
+ optionale, nicht verpflichtende Erweiterungen und dienen der differenzierenden Aus-
+ gestaltung einzelner Lernbereiche.
+
+ Die Inhalte und Kompetenzen des Lernfelds Leichte Trennwände einziehen aus der Jahr-
+ gangsstufe 11 des Rahmenlehrplans werden durch das Lernfeld Einfache Trockenbau-
+ konstruktionen herstellen des Berufsgrundschuljahrs Zimmerer bereits abgedeckt.
+
+ Die Ausbildungsstruktur der zweijährigen Ausbildungsberufe gliedert sich in zwei Ausbil-
+ dungsphasen jeweils vor und nach der Zwischenprüfung. Die in den Lernfeldern des ers-
+ ten Ausbildungsjahres beschriebenen Kompetenzen entsprechen den bereichsübergrei-
+ fenden Berufsbildpositionen der ersten 12 Monate des Ausbildungsrahmenplans für die
+ betriebliche Ausbildung und sind Grundlage für die Zwischenprüfung.
+
+ Die Ausbildungsstruktur der dreijährigen Ausbildungsberufe gliedert sich in zwei Ausbil-
+ dungsphasen jeweils vor und nach Teil 1 der gestreckten Gesellen- oder Abschlussprü-
+ fung. Die in den Lernfeldern des ersten und in den fachlichen Pflichtfächern des zweiten
+ Ausbildungsjahres beschriebenen Kompetenzen entsprechen den Berufsbildpositionen
+ der ersten 24 Monate des Ausbildungsrahmenplans für die betriebliche Ausbildung und
+ sind Grundlage für Teil 1 der Gesellen- oder Abschlussprüfung.
+
+ Die berufsbezogenen Prüfungsbereiche für die Abschlussprüfung der zweijährigen Aus-
+ bildungsberufe sind im Schwerpunkt identisch mit den Prüfungsbereichen des Teil 1 der
+ Gesellen- oder Abschlussprüfung des entsprechenden dreijährigen Ausbildungsberufes.
+
+ Zur Lehrplanstrukturvorgabe können ergänzende Umsetzungshilfen sowie weitere Mate-
+ rialien auf der Homepage des ISB (www.isb.bayern.de) sowie in der Mediathek des Hubs
+ für berufliche Schulen (www.hubbs.schule) abgerufen werden.
+
+
+
+
+                                                                                Seite 11
+Einführung             Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+6 Übersicht über die fachlichen Pflichtfächer
+  Blockunterricht:
+
+
+
+  Jahrgangsstufe 11                                           Zeitrichtwerte in
+                                                                  Stunden
+  Gleich geneigte Dächer richten                                     54
+  Steildach-Aufbauten herstellen                                     45
+  Tragende Holzwände errichten                                       45
+  Holzdecken einbauen                                                36
+  Treppen herstellen                                                 63
+
+
+
+
+  Jahrgangsstufe 12                                           Zeitrichtwerte in
+                                                                  Stunden
+  Ungleichgeneigte Dächer richten                                    72
+  Dachbauteile einbauen                                              36
+  Verbundkonstruktionen herstellen                                   36
+  Hallenbinder fertigen und richten                                  36
+  Bestandgebäude sanieren                                            36
+  Historische Fachwerke sanieren                                     27
+
+
+
+
+                                                                                  Seite 12
+                     Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+FACHLICHE PFLICHTFÄCHER NACH JAHRGANGSSTUFEN
+
+Jahrgangsstufe 11
+
+Gleich geneigte Dächer planen und richten                                 Block: 54 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, gleich geneigte Dach-
+konstruktionen nach konstruktiven, wirtschaftlichen und ökologischen Gesichtspunk-
+ten zu planen und herzustellen.
+Die Schülerinnen und Schüler analysieren die auftragsbezogenen Vorgaben zum Grundriss
+(rechteckig), zum Tragwerk und zum Verwendungszweck des Dachraumes und erläutern die
+daraus erforderlichen Eigenschaften für die Dachkonstruktion.
+Die Schülerinnen und Schüler informieren sich auch mit Hilfe digitaler Medien über die
+Dachformen (Pultdach, Satteldach, gleichgeneigtes Walmdach) und deren Dachausmittlung
+auch in einer fremden Sprache. Sie unterscheiden Dachkonstruktionen nach ihren statischen
+Anforderungen und erfassen die Einsatzmöglichkeiten von ingenieursmäßigen Verbindungs-
+techniken auch mit digital unterstützten Fertigungstechniken.
+Die Schülerinnen und Schüler entwerfen und planen Dachkonstruktionen auch mit Hilfe digi-
+taler Medien (Pfetten- und Sparrendächer, Hänge- und Sprengwerke). Dazu berücksichtigen
+sie die auftragsspezifischen Vorgaben zum Gebäudegrundriss und zum Verwendungszweck
+des Dachraumes. Sie ermitteln die wahren Längen und die wahren Flächen rechnerisch und
+zeichnerisch. Sie wählen die Art der Dachkonstruktion und die Verbindungstechniken aus.
+Sie erstellen Skizzen und Zeichnungen (Längs- und Querschnitte, Detail- und Abbundzeich-
+nungen), ermitteln den Materialbedarf und erstellen Materiallisten. Sie wählen Fertigungs-
+techniken aus und planen den Einsatz von Werkzeugen und Maschinen, auch computerge-
+stützt. Sie beschreiben die Arbeitsabläufe unter Berücksichtigung ergonomischer, ökologi-
+scher und ökonomischer Gesichtspunkte und entwickeln Vorschläge für nachhaltiges Han-
+deln im eigenen Arbeitsbereich.
+Die Schülerinnen und Schüler richten die Hölzer auf Grundlage der Zeichnungen und Holz-
+listen zu und fertigen und errichten die Dachkonstruktionen. Dabei achten sie auf Sicherheit
+am Arbeitsplatz für sich und andere und die Einhaltung der geplanten Unfallverhütungsmaß-
+nahmen (Absturzsicherungen).
+Die Schülerinnen und Schüler prüfen die Ausführung hinsichtlich Tragfähigkeit, Maßhaltig-
+keit und Passgenauigkeit. In diesem Zusammenhang ergreifen sie Maßnahmen zur Quali-
+tätssicherung.
+Die Schülerinnen und Schüler bewerten den Maschineneinsatz, den Arbeitsablauf und die
+Dachkonstruktion hinsichtlich wirtschaftlicher und umweltverträglicher Aspekte.
+Die Schülerinnen und Schüler reflektieren die Auswahl der Dachkonstruktion, der Verbin-
+dungen sowie den Herstellungsprozess der gesamten Dachkonstruktion hinsichtlich der auf-
+tragsbezogenen Vorgaben.
+
+Optionale Inhalte zur Differenzierung:
+Die Schülerinnen und Schüler konstruieren und fertigen gleichgeneigte Hölzer sowie ausstei-
+fende Bauteile (Klauen- und Schifterbug) für liegende Pfettendachstühle.
+
+
+                                                                                    Seite 13
+                    Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+
+Steildach-Aufbauten herstellen                                        Block: 45 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, Aufbauten von Steil-
+dächern nach bauphysikalischen, wirtschaftlichen und ökologischen Gesichts-
+punkten zu planen und herzustellen.
+Die Schülerinnen und Schüler analysieren die Vorgaben des Kundenauftrags zur Erstel-
+lung der Dachaufbauten und die örtlichen Gegebenheiten (Dachneigung, Dachkonstruk-
+tion, Gebäudenutzung und -lage, baurechtliche Vorgaben, Denkmalschutz, Bauschä-
+den).
+Die Schülerinnen und Schüler informieren sich über die Dachaufbauten von Steildä-
+chern (Vollsparrendämmung, Aufsparrendämmung, Untersparrendämmung) über die
+konstruktiven und bauphysikalischen Anforderungen (Windsogsicherung, Regensicher-
+heit, Entwässerung, Feuchteschutz, Wärmeschutz). Sie beschreiben die Funktionen und
+Materialien der Schichten des Dachaufbaus und vergleichen die Deckwerkstoffe (Dach-
+ziegel, Dachsteine, Faserzementplatten, Schindeln).
+Die Schülerinnen und Schüler planen die Dachaufbauten auch mit Hilfe digitaler Medien.
+Dazu berücksichtigen sie die Vorgaben des Wärme- und Feuchteschutzes (Luftdichtheit,
+Winddichtheit, rechnerischer Nachweis Wärmeschutz), die Anforderungen an Regensi-
+cherheit und Windsogsicherheit sowie die Vorgaben des Kundenauftrags (Planvorgaben,
+Sicherung und Schutz verbleibender Dachteile, -schichten, Rückbau). Sie planen die Be-
+lüftung der Deckung und regensichernde Zusatzmaßnahmen (Regeldachneigung, Unter-
+deckungen, Unterdächer). Sie legen die Baustoffe des Dachaufbaus und die Deckarten
+im Hinblick auf eine ressourcenschonende Verwendung der Baustoffe und Bauteile fest
+und wählen die Befestigungsmittel aus. Sie erstellen Zeichnungen (Schnitte, Detailzeich-
+nungen) von Dachabschlüssen (Traufe, Ortgang, Dachöffnung) auch mit digitalen Me-
+dien unter Beachtung des Datenschutzes und der Datensicherheit. Sie planen Werk-
+zeuge ein und beschreiben die Arbeitsabläufe unter Berücksichtigung ergonomischer,
+ökologischer und ökonomischer Gesichtspunkte.
+Die Schülerinnen und Schüler stellen die Steildach-Aufbauten mit ihren Dachabschlüs-
+sen her. Dabei achten auf Sicherheit am Arbeitsplatz für sich und andere (Staubschutz,
+Rückbau und Entsorgung von Dämmstoffen, Gefahrstoffe in vorhandenen Untergründen
+und Bauteilen) und die Einhaltung der geplanten Unfallverhütungsmaßnahmen.
+Die Schülerinnen und Schüler beurteilen die Dachaufbauten hinsichtlich der Erfüllung
+der konstruktiven und bauphysikalischen Anforderungen, der Vorgaben des Kundenauf-
+trags sowie der Nachhaltigkeit der eingesetzten Baustoffe.
+Die Schülerinnen und Schüler reflektieren die Auswahl des Dachaufbaus und der Bau-
+stoffe hinsichtlich der auftragsbezogenen Vorgaben und diskutieren Alternativen.
+
+Optionale Inhalte zur Differenzierung:
+Die Schülerinnen und Schüler recherchieren Detailausbildungs-möglichkeiten bei Dach-
+verschneidungen (Gratlinie, Kehllinie), entscheiden sich für eine Variante und veran-
+schaulichen den Dachaufbau auch mit Hilfe von Applikationen.
+
+
+
+
+                                                                                Seite 14
+                    Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+
+Tragende Holzwände errichten                                          Block: 45 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, tragende Holzwände
+nach konstruktiven, wirtschaftlichen und ökologischen Gesichtspunkten gemäß
+dem Kundenauftrag zu planen und herzustellen.
+Die Schülerinnen und Schüler analysieren die Vorgaben des Kundenauftrags und die
+örtlichen Gegebenheiten zur Erstellung von tragenden Holzwänden.
+Die Schülerinnen und Schüler informieren sich über die Bauweisen von tragenden
+Wänden (Fachwerkbau, Holztafel- und Holzrahmenbau, Holzmassivbau) und über die
+konstruktiven und bauphysikalischen Anforderungen. Sie erfassen die Vorteile der unter-
+schiedlichen Bauweisen, ihre baugeschichtliche Entwicklung sowie die Vorfertigung, den
+Transport und die Montage der tragenden Holzwände.
+Die Schülerinnen und Schüler planen die Wandaufbauten (Wärme- und Feuchteschutz,
+konstruktiven Holzschutz, haustechnischen Installationen) und die Wandbekleidung (Vor-
+satzschale, Unterkonstruktion, Befestigungsmittel). Sie achten auf eine ressourcenscho-
+nende Verwendung bei den Baustoffen (natürliche Dämmstoffe) und unterscheiden Ein-
+bringverfahren (Einblasverfahren). Die Schülerinnen und Schüler erstellen Zeichnungen
+(Längs- und Querschnitte) und Detailanschlüsse an Fundamente, Decken, Dächer und
+Wände auch mit Hilfe digitaler Medien. Sie berücksichtigen bei der Planung die Vorferti-
+gung von Bauteilen, den Transport und den Montageablauf. Sie wählen Werkzeuge, Ma-
+schinen und Fertigungstechniken aus und beschreiben die Arbeitsabläufe unter Berück-
+sichtigung ergonomischer, ökologischer und ökonomischer Gesichtspunkte.
+Sie fertigen die tragenden Holzwände und stellen sie. Dabei achten auf Sicherheit am
+Arbeitsplatz für sich und andere.
+Die Schülerinnen und Schüler prüfen die Ausführung hinsichtlich des Wärmeschutzes,
+konstruktivem Holzschutz und Maßhaltigkeit. Sie bewerten die eingesetzten Materialien,
+den Maschineneinsatz und den organisatorischen Arbeitsablauf hinsichtlich wirtschaftli-
+cher und umweltverträglicher Aspekte.
+Die Schülerinnen und Schüler reflektieren im Team die Auswahl des Wandaufbaus so-
+wie den Herstellungsprozess der tragenden Holzwände.
+
+
+
+
+                                                                                Seite 15
+                     Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+
+Holzdecken einbauen                                                     Block: 36 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, Decken aus Holz auf-
+tragsgemäß nach konstruktiven, wirtschaftlichen und ökologischen Gesichtspunk-
+ten zu planen und herzustellen.
+Die Schülerinnen und Schüler analysieren die Vorgaben des Kundenauftrags (Decken-
+öffnungen, statische Vorgaben, Bodenaufbau, Deckenuntersicht, Gebäudenutzung) und
+leiten die Eigenschaften für die Konstruktion ab. Sie erfassen die bauliche Situation auch
+mit Hilfe digitaler Messgeräte.
+Die Schülerinnen und Schüler informieren sich über die Konstruktionsarten von Decken
+aus Holz (Holzbalkendecken, Massivholzdecken, Hybriddecken). Dabei berücksichtigen
+Sie den Einfluss der Tragfähigkeit und die Anforderungen aus Schall- und Brandschutz
+auch in Bezug auf die Nutzung (Bodenaufbau, Installationen) entsprechend den allge-
+mein anerkannten Regeln der Technik.
+Die Schülerinnen und Schüler wählen eine Konstruktionsart und entwerfen und planen
+die Deckenkonstruktionen. Dabei berücksichtigen sie die Kundenanforderungen (Aus-
+sparungen, Öffnungen). Sie ermitteln Auflagerkräfte (Tabellen) und entwickeln An-
+schlussdetails, Decken und Bodenaufbauten (Trocken- und Nassbauweise). Sie berück-
+sichtigen den Verlauf der Kräfte in der Konstruktion und wählen die Verbindungsmittel
+aus. Sie erstellen Zeichnungen (Verlegepläne, Detailpläne, Ausführungspläne), ermitteln
+den Materialbedarf (Verschnitt- Berechnungen) und erstellen Materiallisten (Holzlisten)
+auch mit digitalen Medien. Dabei achten sie auf eine wirtschaftliche Ausführung (Arbeits-
+richtwerte, Lohnkosten, Materialkosten) und entwickeln Vorschläge für nachhaltiges Han-
+deln im eigenen Arbeitsbereich.
+Die Schülerinnen und Schüler fertigen und errichten die Deckenkonstruktion mit Hölzern
+oder vorgefertigten Elementen. Dabei achten sie auf Sicherheit am Arbeitsplatz für sich
+und andere (Absturzsicherung, Elementierung und Vormontage), die Einhaltung der ge-
+planten Unfallverhütungsmaßnahmen bei Transport (Ladeplan, Ladungssicherung,
+Transportgeräte) und Beförderung (Lastaufnahmeeinrichtung, Anschlagpunkte, An-
+schlagmittel). Sie verlegen die Deckenelemente gemäß Verlegeplan und Anschlussde-
+tails (aussteifende Scheibe) und bereiten den Bodenaufbau vor.
+Die Schülerinnen und Schüler beurteilen die Ausführungsqualität der Deckenkonstruk-
+tion. In diesem Zusammenhang ergreifen sie Maßnahmen zur Qualitätssicherung.
+Die Schülerinnen und Schüler reflektieren im Team die Konstruktionsauswahl und beur-
+teilen die Aspekte Tragfähigkeit, Brandschutz und Schallschutz in Bezug auf die ge-
+plante Konstruktion.
+
+Optionale Inhalte zur Differenzierung:
+Die Schülerinnen und Schüler beachten dabei technische Informationen der Hersteller
+sowie die Verarbeitungsrichtlinien, um die Funktion des Gesamtsystems sicherzustellen.
+
+
+
+
+                                                                                  Seite 16
+                     Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+
+Treppen herstellen                                                     Block: 63 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, Treppen auftragsbe-
+zogen nach konstruktiven, wirtschaftlichen und ökologischen Gesichtspunkten
+herzustellen.
+Die Schülerinnen und Schüler analysieren die auftragsbezogenen Vorgaben zur Her-
+stellung der Treppe und leiten daraus die Eigenschaften der Konstruktion ab.
+Die Schülerinnen und Schüler informieren sich über die gesetzlichen Vorschriften und
+Anforderungen zur Herstellung von Treppen. Sie unterscheiden die Treppenarten hin-
+sichtlich ihrer Verwendung (Wohngebäude, öffentliche, gewerbliche Gebäude, Bautrep-
+pen), der Form (einläufig, mehrläufig, gerade, gewendelt), der Laufrichtung und der Trep-
+penkonstruktion (aufgesattelt, gestemmt, eingeschoben). Sie unterscheiden die Verbin-
+dungsmittel, die Holzarten im Treppenbau, deren Oberflächenbehandlung und berück-
+sichtigen deren gesundheits- und umwelttechnische Eigenschaften. Sie informieren sich
+über den Einbau vorgefertigter Treppen, deren Anschlüsse, Befestigungs- und Montage-
+hilfsmittel sowie den Bau von Schalungen für Stahlbetontreppen, auch in einer fremden
+Sprache.
+Die Schülerinnen und Schüler entwerfen und planen eine Treppe auch mit Anwendungs-
+software und treffen eine Holzauswahl. Sie wählen Verbindungsmittel aus und erstellen
+Ausführungs- und Detailzeichnungen (Grundriss, Schnitt, An- und Austrittdetail, An-
+schluss Geländer). Sie wählen Bearbeitungswerkzeuge aus, achten auf eine wirtschaftli-
+che Ausführung und entwickeln Vorschläge für nachhaltiges Handeln im eigenen Arbeits-
+bereich.
+Die Schülerinnen und Schüler fertigen und errichten die Treppe mit den gewählten Ver-
+bindungen. Dabei beachten sie auf den Schutz der fertiggestellten Treppe, auf Sicherheit
+am Arbeitsplatz für sich und andere sowie die Einhaltung der geplanten Unfallverhü-
+tungsmaßnahmen.
+Die Schülerinnen und Schüler beurteilen die Ausführungsqualität der Treppe. In diesem
+Zusammenhang ergreifen sie Maßnahmen zur Qualitätssicherung.
+Die Schülerinnen und Schüler reflektieren die Auswahl der Verbindungen, die Material-
+auswahl sowie den Herstellungsprozess und beurteilen die Dauerhaftigkeit und Nachhal-
+tigkeit der gesamten Treppenkonstruktion.
+
+Optionale Inhalte zur Differenzierung:
+Die Schülerinnen und Schüler nutzen geeignete Verfahren für die Einteilung von gewen-
+delten Stufen (Verziehungsmethoden). Dabei berücksichtigen sie auch die ästhetischen
+Aussagen der Konstruktion zur Raumgestaltung (Geländerausführung). Die Schülerin-
+nen und Schüler erzeugen Konstruktionsdaten (aufgeklebte 1:1 Schablone, CNC).
+
+
+
+
+                                                                                 Seite 17
+                                                                  Zimmerer und Zimmerin
+
+
+Jahrgangsstufe 12
+
+Ungleichgeneigte Dächer richten                                         Block: 72 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, nach Kundenauftrag
+ungleich geneigte Dächer zu entwickeln, abzubinden und aufzurichten.
+Die Schülerinnen und Schüler analysieren die Vorgaben des Kundenauftrags hinsicht-
+lich der geforderten Geometrie des Daches. Sie dokumentieren und bewerten die bauli-
+chen Gegebenheiten auch mit Hilfe digitaler Geräte.
+Die Schülerinnen und Schüler informieren sich über die Möglichkeiten, Dachflächen,
+Dachlinien und ihre Schiftungshölzer (Gratsparren, Kehlsparren, schräger Giebelsparren,
+Kehlbohle, Schifter) über zusammengesetzten Grundrissen auch mit digitalen Hilfsmit-
+teln zu bestimmen und auszutragen.
+Die Schülerinnen und Schüler planen die Dachkonstruktion über zusammengesetzten
+Grundrissen auch mit Hilfe digitaler Geräte. Sie mitteln die Dachflächen aus (gleiche und
+ungleiche Dachneigung, gleiche und ungleiche Traufhöhe) und bestimmen die wahren
+Flächen, wahren Längen und deren Höhenlagen. Sie tragen Schiftungshölzer aus dem
+Dachverband aus und vergleichen Ausführungsvarianten (Hexenschnitt, senkrechte und
+waagrechte Abschnitte). Sie ermitteln die Maße zum Anreißen der Hölzer unter Anwen-
+dung rechnerischer und zeichnerischer Lösungswege (Abbundplan) auch mit Hilfe digita-
+ler Medien.
+Die Schülerinnen und Schüler fertigen die Dachkonstruktion. Sie setzen Bearbeitungs-
+werkzeuge ein und erzeugen Maschinendaten für programmierbare Anlagen. Sie planen
+und dokumentieren Transport, Vormontage und Richten der Konstruktion. Dabei achten
+sie auf die Einhaltung der geplanten Unfallverhütungsmaßnahmen. Sie rüsten die Bau-
+stelle ein und dokumentieren dies. Sie bestimmen Standort und Art der Hebeeinrichtung
+(Lastaufnahmeeinrichtung, Anschlagpunkte, Anschlagmittel), legen den Arbeitsablauf
+zum Richten fest und errichten die Dachkonstruktion. Sie übergeben den geräumten Ar-
+beitsbereich.
+Die Schülerinnen und Schüler erstellen ein Aufmaß der durchgeführten Arbeiten, über-
+prüfen die Arbeitsweise in Hinblick auf Wirtschaftlichkeit und Durchführbarkeit und opti-
+mieren den Planungsweg. Sie präsentieren den Planungs- und Arbeitsverlauf sowie die
+Arbeitsergebnisse den Kunden.
+Die Schülerinnen und Schüler wählen Möglichkeiten der Qualitätssicherung zur Erhe-
+bung der Kundenzufriedenheit in Bezug auf das Arbeitsergebnis aus. Mit Hilfe dieser
+Maßnahme, auch in digitaler Form, reflektieren sie den Planungsprozess.
+
+Optionale Inhalte zur Differenzierung:
+Die Schülerinnen und Schüler führen eine Grundverschiebung an den Verschneidungsli-
+nien durch.
+
+
+
+
+                                                                                  Seite 18
+                                                               Zimmerer und Zimmerin
+
+
+
+Dachbauteile einbauen                                                 Block: 36 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, Dachbauteile in ge-
+gebene Dachsituationen einzubauen.
+Die Schülerinnen und Schüler analysieren die bestehende oder geplante Dachsituation,
+in die sie gemäß Kundenauftrag Dachbauteile einbauen.
+Die Schülerinnen und Schüler informieren sich mit Hilfe technischer Unterlagen (Her-
+stellerangaben, Regelwerke des Dachdeckerhandwerks) über die Anforderungen an die
+Dachbauteile (Bauelemente, vorgefertigte Bauteile, Gauben, Dachflächenfenster, Photo-
+voltaikelemente, Solarthermiekollektoren, Dachdurchdringungen) hinsichtlich der As-
+pekte bauphysikalischer und konstruktiver Umsetzbarkeit, Gestaltung, Wirtschaftlichkeit
+und Nachhaltigkeit. Sie bereiten eine Entscheidungsfindung unter Einbeziehung der Kun-
+denwünsche vor.
+Die Schülerinnen und Schüler planen auch mit Hilfe digitaler Medien den Einbau der
+Dachbauteile. Sie wählen Verbindungsmittel zur Verankerung aus und zeichnen An-
+schlussdetails (Handskizzen, Ausführungszeichnungen). Sie erstellen Aufmaße und Ma-
+teriallisten zur Bestellung der Elemente sowie Bauablaufpläne unter Berücksichtigung
+der sich anschließenden Gewerke.
+Die Schülerinnen und Schüler fertigen und montieren gemäß Planung und Vorgabe der
+Montageunterlagen, auch mit fremdsprachigen Fachbegriffen, die Dachbauteile. Sie er-
+stellen Anschlüsse zu vorhandenen Bauteilen. Sie ergreifen und dokumentieren Schutz-
+maßnahmen für den bewohnten Innenraum und minimieren die Beeinträchtigungen für
+die Bewohner. Die Schülerinnen und Schüler übergeben den geräumten Arbeitsbereich.
+Zur Qualitätssicherung wenden sie Prüfverfahren (Funktions-, Sichtprüfung) an. Sie
+nehmen Reklamationen entgegen und ergreifen Maßnahmen zur Vermeidung und Behe-
+bung von Mängeln.
+Die Schülerinnen und Schüler präsentieren die Einbaumaßnahme, beurteilen den Pla-
+nungs- und Herstellungsprozess und reflektieren die Zusammenarbeit im Team (Team-
+fähigkeit, Konfliktlösung).
+
+Optionale Inhalte zur Differenzierung:
+Die Schülerinnen und Schüler ermitteln mögliche Gefährdungen im Arbeitsprozess (Ge-
+fährdungsbeurteilung), legen geeignete Schutzmaßnahmen fest (Dachfanggerüst, Dach-
+schutzwand, PSAgA) und gewährleisten die Funktionsfähigkeit (Checkliste).
+
+
+
+
+                                                                               Seite 19
+                                                                Zimmerer und Zimmerin
+
+
+
+Verbundkonstruktionen herstellen                                       Block: 36 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, Verbundkonstruktio-
+nen auftragsgemäß nach konstruktiven, wirtschaftlichen und ökologischen Ge-
+sichtspunkten zu planen und herzustellen.
+Die Schülerinnen und Schüler analysieren die Vorgaben des Kundenauftrags. Sie erfas-
+sen die bauliche Situation auch mit Hilfe digitaler Geräte.
+Die Schülerinnen und Schüler informieren sich über Verbundkonstruktionen (Hybridkon-
+struktionen, Massivholzkonstruktionen). Sie berücksichtigen deren Anforderungen (Trag-
+fähigkeit, Wärme-, Schall- und den Brandschutz) und unterscheiden Möglichkeiten der
+nachhaltigen Herstellung und des Rückbaus.
+Die Schülerinnen und Schüler entwerfen und planen die Verbundkonstruktion. Dazu tref-
+fen sie eine Konstruktionsauswahl. Sie bemessen die Verbundkonstruktion mit Hilfe von
+Tabellen. Sie wählen die Verbindungsmittel aus, dabei berücksichtigen sie den Verlauf
+der Kräfte in der Konstruktion. Sie entwickeln Anschlussdetails (Ausführungspläne; De-
+tailpläne).
+Die Schülerinnen und Schüler fertigen und errichten die Verbundkonstruktion. Dabei
+achten sie auf Sicherheit am Arbeitsplatz für sich und andere und die Einhaltung der ge-
+planten Unfallverhütungsmaßnahmen (Absturzsicherung). Sie errichten die Konstruktion
+gemäß der Ausführungs- und Detailpläne und übergeben den geräumten Arbeitsbereich.
+ Die Schülerinnen und Schüler beurteilen die Ausführungsqualität der Verbundkonstruk-
+tion und ergreifen Maßnahmen zur Qualitätssicherung.
+Die Schülerinnen und Schüler reflektieren die Konstruktionsauswahl hinsichtlich ihrer
+Nachhaltigkeit und entwickeln Vorschläge zur Optimierung.
+
+
+
+
+                                                                                Seite 20
+                                                                Zimmerer und Zimmerin
+
+
+
+Hallenbinder fertigen und richten                                      Block: 36 Std.
+
+Die Schülerinnen und Schüler besitzen die Kompetenz, Hallenbinder auftragsbezo-
+gen nach konstruktiven, wirtschaftlichen und ökologischen Gesichtspunkten her-
+zustellen und zu richten.
+Die Schülerinnen und Schüler analysieren die auftragsbezogenen Vorgaben zum Ein-
+satz der Hallenbinder und leiten daraus die Eigenschaften der Konstruktion ab.
+Die Schülerinnen und Schüler informieren sich über Binderarten (Vollwandträger, Fach-
+werkträger), Binderformen und deren statische Systeme (Fachwerk, Dreigelenkrahmen)
+und vergleichen diese. Sie unterscheiden die Arten der Verbindung (Verleimung, Nägel,
+Nagelplatten, Dübel besonderer Bauart).
+Die Schülerinnen und Schüler planen die Herstellung, den Zusammenbau und die De-
+tailausbildungen der Binder (Ausführungszeichnungen) auf Basis der Tragwerksplanung.
+Sie berücksichtigen den Verlauf der Kräfte in der Konstruktion. Sie planen den Transport
+und das Richten der Konstruktion (Wind-, Knickverbände).
+Die Schülerinnen und Schüler fertigen die Hallenbinder. Sie setzen Bearbeitungswerk-
+zeuge und Hebevorrichtungen ein. Dabei achten sie auf wirtschaftliche und ergonomi-
+sche Abläufe, Sicherheit am Arbeitsplatz für sich und andere und die Einhaltung der ge-
+planten Unfallverhütungsmaßnahmen. Sie entwickeln Vorschläge für nachhaltiges Han-
+deln im eigenen Arbeitsbereich. Sie richten die Hallenbinder und räumen den Arbeits-
+platz.
+Die Schülerinnen und Schüler beurteilen die Ausführungsqualität der Hallenbinder. In
+diesem Zusammenhang ergreifen sie Maßnahmen zur Qualitätssicherung.
+Die Schülerinnen und Schüler reflektieren den Montageprozesse und beurteilen die
+Dauerhaftigkeit und Nachhaltigkeit der gesamten Binderkonstruktion.
+
+Optionale Inhalte zur Differenzierung:
+Die Schülerinnen und Schüler unterscheiden einzelne Konstruktionsteile (Primär- und
+Sekundärtragwerk, Einfeldträger, Mehrfeldträger) nach der statischen Funktion (Zug-,
+Druck-, Nullstab) und stellen diese mit statischen Symbolen dar.
+
+
+
+
+                                                                                Seite 21
+                                                                Zimmerer und Zimmerin
+
+
+
+Bestandsgebäude sanieren                                              Block: 36 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, Bestandsgebäude
+nach Kundenauftrag zu sanieren.
+Die Schülerinnen und Schüler analysieren die bauliche Situation unter konstruktiven
+und bauphysikalischen Gesichtspunkten (Wärme-, Feuchte-, Schall-, Brandschutz) auch
+mit digitalen Medien (Thermografie, Luftdichtheitsprüfung). Sie erfassen und dokumen-
+tieren bauliche Mängel am Bestandsgebäude.
+Die Schülerinnen und Schüler informieren sich auch mit Hilfe digitaler Medien über Sa-
+nierungsmaßnahmen für Steildach und Außenwand (Maßnahmen gegen Wärmeverlust
+und Feuchtschäden, Verbesserung des sommerlichen Wärmeschutzes, des Schallschut-
+zes, des Raumklimas, des Strahlenschutzes).
+Die Schülerinnen und Schüler planen die Maßnahmen zur Sanierung des Bestandsge-
+bäudes und zum Rückbau von Bauteilen. Sie wählen Verfahren, die eine wirtschaftliche
+und nachhaltige Sanierung ermöglichen, indem sie vorrangig nachwachsende Rohstoffe
+nutzen und die Vermeidung von Abfällen planen. Sie ermitteln den Materialbedarf und
+fertigen Planungsunterlagen (Materiallisten, Dokumentationen, Zeichnungen, Handskiz-
+zen) auch mit Hilfe digitaler Geräte an. Sie berücksichtigen den Arbeitsschutz (Asbest,
+Mineralfaserdämmung) sowie die Unfallverhütungsmaßnahmen.
+Die Schülerinnen und Schüler führen die Sanierungsmaßnahme durch. Beim Rückbau
+führen sie Stoffe und Materialien einer umweltschonenden Wiederverwertung oder Ent-
+sorgung zu (Gefahrstoffe, Rückbau, Recycling). Sie bieten den Kunden weitere Service-
+leistungen im Rahmen der durchgeführten Arbeiten an, informieren sie über Instandhal-
+tungsmaßnahmen und -intervalle und dokumentieren diese auch in einer fremden Spra-
+che.
+Die Schülerinnen und Schüler beurteilen die Ausführungsqualität der Sanierungsmaß-
+nahme.
+Die Schülerinnen und Schüler reflektieren die Sanierungsmaßnahme und entwickeln
+Strategien Kundenreklamationen zu begegnen.
+
+Optionale Inhalte zur Differenzierung:
+Die Schülerinnen und Schüler berücksichtigen zur Sanierung und Modernisierung die ak-
+tuell gültigen Anforderungen (Gebäudeenergiegesetz) und prüfen die sich aus der Sanie-
+rung ergebenden Mindestanforderungen.
+
+
+
+
+                                                                                Seite 22
+                                                                 Zimmerer und Zimmerin
+
+
+
+Historische Fachwerke sanieren                                          Block: 27 Std.
+
+Die Schülerinnen und Schüler verfügen über die Kompetenz, historische Fach-
+werke auftragsbezogen nach konstruktiven, wirtschaftlichen und ökologischen
+Gesichtspunkten zu sanieren.
+Die Schülerinnen und Schüler analysieren (Laserscanning, Tachymetrie, Bohrwider-
+standsmessung) und dokumentieren den baulichen Zustand des historischen Fach-
+werks.
+Die Schülerinnen und Schüler informieren sich über historische Fachwerkstile sowie
+Zunft und Brauchtum des Zimmereihandwerks. Sie erkennen erhaltenswerte Bausub-
+stanz, ermitteln die Schadensursachen und unterscheiden Verfahren zur Sanierung von
+Holzkonstruktionen.
+Die Schülerinnen und Schüler planen die Maßnahmen zum Erhalt und Schutz der Bau-
+substanz (konstruktiver, chemischer Holzschutz) unter Berücksichtigung temporärer Si-
+cherungsmaßnahmen, der auftragsspezifischen Vorgaben (Denkmalschutz) sowie der
+bauphysikalischen und ökologischen Anforderungen. Sie wählen Holzverbindungen und
+Verbindungsmittel aus. Dabei berücksichtigen sie den Verlauf der Kräfte in der Holzkon-
+struktion. Sie erstellen Skizzen, Ausführungszeichnungen und ermitteln den Materialbe-
+darf.
+Die Schülerinnen und Schüler ersetzen und ergänzen Holzbauteile (Anlaschung, Abfan-
+gung, Prothese, Form, Schablone). Dabei achten sie auf Sicherheit am Arbeitsplatz für
+sich und andere, die Einhaltung der geplanten Unfallverhütungsmaßnahmen sowie den
+Umgang mit Gefahrstoffen (Gesundheitsschutz, Entsorgung).
+Die Schülerinnen und Schüler beurteilen die Ausführungsqualität der Fachwerkkon-
+struktion (Gestaltung, Tragfähigkeit, Maßhaltigkeit, Nachhaltigkeit). In diesem Zusam-
+menhang ergreifen sie Maßnahmen zur Qualitätssicherung.
+Die Schülerinnen und Schüler reflektieren die Auswahl der Verbindungen, die Material-
+auswahl sowie den Herstellungsprozess und beurteilen die Dauerhaftigkeit der Fach-
+werkkonstruktion.
+
+Optionale Inhalte zur Differenzierung:
+Die Schülerinnen und Schüler wenden ihre gewonnenen Erkenntnisse auch auf die Res-
+taurierung von regionalspezifischen Konstruktionen an.
+
+
+
+
+                                                                                 Seite 23
+                         Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in
+
+
+ANHANG
+
+
+Mitglieder der Lehrplankommission
+Oliver Klein                            Staatliches Berufliches Schulzentrum Immen-
+                                        stadt
+Brigitte Lang                           Staatliches Berufliches Schulzentrum Neumarkt
+                                        in der Oberpfalz
+Matthias Lang                           Berufliche Schulen Altötting
+Hans Morhard                            Staatliches Berufliches Schulzentrum Waldkir-
+                                        chen
+Andreas Pfeuffer                        Josef-Greising-Schule Würzburg
+Josef Staber                            Staatliche Berufsschule Bad Aibling
+Rainer Witt                             Berufliche Schule 11 Nürnberg
+
+
+Berater:
+Martin Paul Gorchs                      Landesinnungsverband des Bayerischen Zim-
+                                        mererhandwerks München
+
+
+
+Ebru Aikele                             Staatsinstitut für Schulqualität und Bildungs-
+                                        forschung (ISB) München
+Christina Schleibinger                  Staatsinstitut für Schulqualität und Bildungs-
+                                        forschung (ISB) München
+
+
+
+
+                                                                                   Seite 24
+

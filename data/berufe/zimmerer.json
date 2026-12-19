@@ -1,0 +1,2540 @@
+{
+  "id": "zimmerer",
+  "name": "Zimmerer/-in",
+  "berufsfeld": "bautechnik",
+  "dauer_monate": 36,
+  "stand": "2026-12-19",
+  "quellen": [
+    {
+      "art": "Lehrplan Bayern",
+      "titel": "Lehrplanstrukturvorgabe für die Berufsschule, Fachklassen Ausbaufacharbeiter/-in Schwerpunkt Zimmerarbeiten, Zimmerer/-in, Jahrgangsstufen 11 bis 12",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2026-07",
+      "gueltig_ab": "Schuljahr 2027/28 (Verfügung vom 20.07.2026)",
+      "url": "https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Lehrplan/bs_lpsv_zimmerer_26_7.pdf",
+      "kuerzel": "LPSV"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für die Berufsausbildung in Ausbauberufen (unter anderem Ausbaufacharbeiter/-in und Zimmerer/-in)",
+      "stand": "Beschluss vom 29.09.2023",
+      "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=49606&type=150",
+      "kuerzel": "RLP"
+    }
+  ],
+  "standardberufsbildposition_nachhaltigkeit": true,
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "ausbildungsjahr": "Berufsgrundschuljahr Zimmerer in Vollzeit (1. Ausbildungsjahr)"
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "ausbildungsjahr": "2. Ausbildungsjahr",
+      "hinweis": "Die Reihenfolge der fachlichen Pflichtfächer innerhalb einer Jahrgangsstufe ist nicht verbindlich (LPSV S. 6). Die Jahrgangsstufe 11 gilt auch für Ausbaufacharbeiterinnen und Ausbaufacharbeiter Schwerpunkt Zimmerarbeiten (zweijährige Ausbildung)."
+    },
+    {
+      "id": "12",
+      "name": "Jahrgangsstufe 12",
+      "ausbildungsjahr": "3. Ausbildungsjahr"
+    }
+  ],
+  "faecher": [
+    {
+      "id": "gd",
+      "name": "Gleich geneigte Dächer planen und richten"
+    },
+    {
+      "id": "sa",
+      "name": "Steildach-Aufbauten herstellen"
+    },
+    {
+      "id": "th",
+      "name": "Tragende Holzwände errichten"
+    },
+    {
+      "id": "hd",
+      "name": "Holzdecken einbauen"
+    },
+    {
+      "id": "tr",
+      "name": "Treppen herstellen"
+    },
+    {
+      "id": "ud",
+      "name": "Ungleichgeneigte Dächer richten"
+    },
+    {
+      "id": "db",
+      "name": "Dachbauteile einbauen"
+    },
+    {
+      "id": "vk",
+      "name": "Verbundkonstruktionen herstellen"
+    },
+    {
+      "id": "hb",
+      "name": "Hallenbinder fertigen und richten"
+    },
+    {
+      "id": "bs",
+      "name": "Bestandsgebäude sanieren"
+    },
+    {
+      "id": "hf",
+      "name": "Historische Fachwerke sanieren"
+    }
+  ],
+  "stundentafel": {
+    "fundstelle": "LPSV S. 8 und 9",
+    "block": {
+      "beschreibung": "Blockunterricht, je 9 Blockwochen, Wochenstunden. Jedes Lernfeld ist ein eigenes fachliches Pflichtfach, 0 heißt: in dieser Jahrgangsstufe nicht unterrichtet. Die Jahrgangsstufe 10 ist das Berufsgrundschuljahr in Vollzeit (eigene Stundentafel oben). Dazu Wahlunterricht nach BSO.",
+      "spalten": [
+        "11",
+        "12"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            4,
+            4
+          ]
+        },
+        {
+          "fach": "Sport",
+          "werte": [
+            2,
+            2
+          ]
+        },
+        {
+          "fach": "Gleich geneigte Dächer richten",
+          "werte": [
+            6,
+            0
+          ]
+        },
+        {
+          "fach": "Steildach-Aufbauten herstellen",
+          "werte": [
+            5,
+            0
+          ]
+        },
+        {
+          "fach": "Tragende Holzwände errichten",
+          "werte": [
+            5,
+            0
+          ]
+        },
+        {
+          "fach": "Holzdecken einbauen",
+          "werte": [
+            4,
+            0
+          ]
+        },
+        {
+          "fach": "Treppen herstellen",
+          "werte": [
+            7,
+            0
+          ]
+        },
+        {
+          "fach": "Ungleichgeneigte Dächer richten",
+          "werte": [
+            0,
+            8
+          ]
+        },
+        {
+          "fach": "Dachbauteile einbauen",
+          "werte": [
+            0,
+            4
+          ]
+        },
+        {
+          "fach": "Verbundkonstruktionen herstellen",
+          "werte": [
+            0,
+            4
+          ]
+        },
+        {
+          "fach": "Hallenbinder fertigen und richten",
+          "werte": [
+            0,
+            4
+          ]
+        },
+        {
+          "fach": "Bestandsgebäude sanieren",
+          "werte": [
+            0,
+            4
+          ]
+        },
+        {
+          "fach": "Historische Fachwerke sanieren",
+          "werte": [
+            0,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  "einleitung": "Zimmerinnen und Zimmerer planen, fertigen und errichten Dachstühle, Holzhäuser, Hallentragwerke, Treppen und Decken, sanieren Bestandsgebäude und erhalten historische Fachwerke. Die Jahrgangsstufe 10 ist das Berufsgrundschuljahr Zimmerer in Vollzeit, die Jahrgangsstufen 11 und 12 folgen im Blockunterricht nach der neuen Lehrplanstrukturvorgabe (ab 2027/28). Die Vorbemerkungen verbinden das Bauen mit dem nachwachsenden Rohstoff Holz ausdrücklich mit dem Klimawandel und nennen das Sanieren und Modernisieren unter Berücksichtigung von Energieeffizienz und Nachhaltigkeit. Fast alle Pflichtfächer nennen ökologische Gesichtspunkte in der Kernkompetenz, Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich, die ressourcenschonende Verwendung der Baustoffe, nachwachsende Rohstoffe, Abfallvermeidung und Rückbau.",
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Mitgestaltung von Arbeitswelt und Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung",
+      "text": "Damit werden die Schülerinnen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf sowie zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung […] befähigt. Das Bildungsangebot soll außerdem eine nachhaltige Entwicklung der Arbeits- und Lebenswelt unterstützen.",
+      "zitat": false,
+      "fundstelle": "LPSV S. 2 f., Bildungs- und Erziehungsauftrag",
+      "sdg": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Bauen mit Holz, Energieeffizienz und Nachhaltigkeit im Zuge des Klimawandels",
+      "text": "Im Zuge des Klimawandels gewinnt außerdem das Bauen mit dem nachwachsenden Rohstoff Holz eine stetig wachsende Bedeutung. Daher werden im Zimmererhandwerk das Sanieren und Modernisieren von bestehenden Gebäuden unter Berücksichtigung der Energieeffizienz und Nachhaltigkeit immer wichtiger.",
+      "zitat": true,
+      "fundstelle": "LPSV S. 10, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        7,
+        11,
+        13,
+        15
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Arbeitssicherheit, Gerüste und Montagesicherungen",
+      "text": "Großer Wert wird ebenso auf die Arbeitssicherheit gelegt. Zimmerinnen und Zimmerer lernen beispielsweise wie sie Gerüste und Montagesicherungen bauen.",
+      "zitat": true,
+      "fundstelle": "LPSV S. 10, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        8
+      ]
+    },
+    {
+      "stufe": "indirekt",
+      "thema": "Geschichte des Zimmererhandwerks",
+      "text": "Die Auseinandersetzung mit der Geschichte des Zimmererhandwerks soll eine angemessene Rolle spielen, um ein Traditionsbewusstsein aufzubauen. Daran lässt sich der Erhalt von Baukultur und historischer Bausubstanz anschließen.",
+      "zitat": false,
+      "fundstelle": "LPSV S. 10, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        11
+      ]
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 10,
+      "titel": "Gleich geneigte Dächer planen und richten",
+      "jgst": "11",
+      "fach": "gd",
+      "stunden": 54,
+      "fpl": null,
+      "fundstelle": "LPSV S. 13",
+      "kompetenz": "Auftragsbezogene Vorgaben analysieren, Dachformen und Verbindungstechniken unterscheiden, Pfetten- und Sparrendächer sowie Hänge- und Sprengwerke entwerfen und planen, wahre Längen und Flächen ermitteln, Zeichnungen und Materiallisten erstellen, Arbeitsabläufe unter ergonomischen, ökologischen und ökonomischen Gesichtspunkten beschreiben, Dachkonstruktionen fertigen und errichten, prüfen und bewerten.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich",
+          "text": "Sie beschreiben die Arbeitsabläufe unter Berücksichtigung ergonomischer, ökologischer und ökonomischer Gesichtspunkte und entwickeln Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 13, Planen",
+          "sdg": [
+            8,
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Bewertung von Maschineneinsatz, Arbeitsablauf und Dachkonstruktion nach wirtschaftlichen und umweltverträglichen Aspekten",
+          "text": "Die Schülerinnen und Schüler bewerten den Maschineneinsatz, den Arbeitsablauf und die Dachkonstruktion hinsichtlich wirtschaftlicher und umweltverträglicher Aspekte.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 13, Beurteilen",
+          "sdg": [
+            9,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Sicherheit am Arbeitsplatz und Absturzsicherungen beim Richten",
+          "text": "Dabei achten sie auf Sicherheit am Arbeitsplatz für sich und andere und die Einhaltung der geplanten Unfallverhütungsmaßnahmen (Absturzsicherungen).",
+          "zitat": true,
+          "fundstelle": "LPSV S. 13, Durchführen",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Holzbedarf und Arbeitsablauf eines Pfettendachstuhls nachhaltig planen",
+          "beschreibung": "Für einen Pfettendachstuhl über rechteckigem Grundriss erstellen die Lernenden Holzliste und Arbeitsablauf. Sie prüfen Querschnitte, Längen und Verschnitt, vergleichen Konstruktionsholz aus der Region mit Brettschichtholz und entwickeln Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            6,
+            9
+          ],
+          "sdg": [
+            9,
+            12,
+            15
+          ],
+          "zu": [
+            "Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich",
+            "Bewertung von Maschineneinsatz, Arbeitsablauf und Dachkonstruktion nach wirtschaftlichen und umweltverträglichen Aspekten"
+          ],
+          "leitfrage": "Wie plant die Klasse den Dachstuhl so, dass Holz, Energie und Arbeitskraft sinnvoll eingesetzt werden?",
+          "ziele": [
+            "Die Lernenden erstellen eine Holzliste und ermitteln den Verschnitt bei handelsüblichen Längen.",
+            "Die Lernenden vergleichen Bauholz und Brettschichtholz nach Kosten, Verfügbarkeit, Transport und Verarbeitung.",
+            "Die Lernenden formulieren umsetzbare Vorschläge für nachhaltiges Handeln im Betrieb oder auf der Baustelle."
+          ],
+          "erfolgskriterien": [
+            "Ich kann aus einer Zeichnung eine Holzliste mit Verschnitt erstellen.",
+            "Ich kann zwei Vorteile und einen Nachteil von Brettschichtholz gegenüber Vollholz nennen.",
+            "Ich kann einen eigenen Vorschlag für nachhaltiges Handeln begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt einen Restholzcontainer einer Zimmerei (Foto). Frage: Was davon hätte sich bei der Planung vermeiden lassen?"
+            },
+            {
+              "phase": "Holzliste",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen die Holzliste für Sparren, Pfetten, Stiele und Kopfbänder, ordnen die Teile handelsüblichen Längen zu und berechnen den Verschnitt."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen Konstruktionsvollholz aus der Region und Brettschichtholz (Herkunft, Transport, Leimanteil, Maßhaltigkeit, Preis als Beispielwert)."
+            },
+            {
+              "phase": "Vorschläge",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe formuliert zwei Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich, zum Beispiel Restholzverwertung, Bündelung von Fahrten, Absaugung und Reststoffe beim Abbund, und schätzt Aufwand und Nutzen ein."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Vorschläge werden gesammelt und nach Umsetzbarkeit geordnet."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Holzliste",
+            "text": "Ist der Verschnitt realistisch, oder rechnen die Paare mit Maßlängen ohne Zugabe?",
+            "dann": "Gemeinsam an einem Sparren Zugaben für Kappen und Abbund ergänzen."
+          },
+          "ergebnis": "Holzliste mit Verschnitt, Vergleich zweier Holzprodukte und eine geordnete Liste von Vorschlägen.",
+          "wirkung": {
+            "an": "Ausbildungsbetriebe (freiwillig)",
+            "text": "Wer möchte, bespricht einen Vorschlag mit dem Ausbildungsbetrieb. Ob er umgesetzt wird, entscheidet der Betrieb, die Rückmeldung kann in der Klasse geteilt werden."
+          },
+          "material": {
+            "vorhanden": [
+              "Pläne eines Pfettendachs",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Foto eines Restholzcontainers",
+              "Preisliste mit Beispielwerten (aktuell prüfen)",
+              "Produktinformationen Konstruktionsvollholz und Brettschichtholz"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Verschnitt lässt sich nicht vermeiden, also lohnt die Planung nicht.",
+              "klaerung": "Ein Teil des Verschnitts ist unvermeidbar. Durch passende Längen, Kombination von Teilen und Nutzung der Reste lässt er sich deutlich verringern."
+            },
+            {
+              "vorstellung": "Brettschichtholz ist wegen des Leims schlechter für die Umwelt.",
+              "klaerung": "Der Leimanteil ist gering. Brettschichtholz ermöglicht große Querschnitte aus kleineren Hölzern. Die Bewertung hängt von Herkunft, Transport und Einsatz ab."
+            }
+          ],
+          "aufgabe": {
+            "text": "Begründen Sie einen Vorschlag, wie in Ihrem Arbeitsbereich Holz oder Energie gespart werden kann, und nennen Sie eine mögliche Hürde.",
+            "erwartung": "Zum Beispiel Reststücke für Kopfbänder oder Klötze sammeln (Hürde: Lagerplatz), Fahrten bündeln (Hürde: Terminplanung), Maschinen nicht leer laufen lassen. Gute Antworten sind konkret und realistisch."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Kosten, Aufwand und Umweltwirkung ab."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden entwickeln eigene Vorschläge für ihren Arbeitsbereich."
+            }
+          ]
+        },
+        {
+          "titel": "Richten eines Dachstuhls mit Absturzsicherung planen",
+          "beschreibung": "Die Lernenden planen das Aufrichten des abgebundenen Dachstuhls: Reihenfolge der Bauteile, Gerüst und Seitenschutz, Absturzsicherung an offenen Kanten und Kommunikation im Team. Sie erstellen einen Ablaufplan mit den Schutzmaßnahmen je Schritt.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            7,
+            9
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Sicherheit am Arbeitsplatz und Absturzsicherungen beim Richten"
+          ],
+          "leitfrage": "Wie richtet das Team den Dachstuhl so, dass bei jedem Schritt alle gesichert sind?",
+          "ziele": [
+            "Die Lernenden legen die Reihenfolge des Richtens fest.",
+            "Die Lernenden ordnen jedem Schritt Absturzsicherungen zu.",
+            "Die Lernenden vereinbaren Regeln für die Kommunikation beim Richten."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Reihenfolge des Richtens begründen.",
+            "Ich kann für jeden Schritt eine Absturzsicherung nennen.",
+            "Ich kann erklären, warum klare Zeichen und Absprachen Unfälle verhindern."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse betrachtet einen Bauablauf mit Fotos vom Richten. Frage: In welchem Moment ist das Risiko am größten?"
+            },
+            {
+              "phase": "Ablauf",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen einen Ablaufplan (Pfetten, Stiele, Sparren, Aussteifung) und markieren, wann offene Kanten entstehen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ordnen jedem Schritt Maßnahmen zu: Gerüst mit Seitenschutz, Auffangnetze, Anschlageinrichtungen, Absperrung unter dem Arbeitsbereich. Sie nutzen ein Merkblatt der Berufsgenossenschaft."
+            },
+            {
+              "phase": "Kommunikation",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vereinbart Zeichen und Zuständigkeiten (wer gibt Kommandos, wer sichert, wer räumt) und übt sie kurz am Übungsdach."
+            },
+            {
+              "phase": "Abschluss",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren den kritischsten Schritt und die zugehörige Maßnahme."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Sicherung",
+            "text": "Sind auch Personen unter dem Arbeitsbereich berücksichtigt?",
+            "dann": "Wenn nicht, nach herabfallenden Teilen fragen und Absperrung ergänzen."
+          },
+          "ergebnis": "Ablaufplan für das Richten mit Schutzmaßnahmen und Teamregeln.",
+          "material": {
+            "vorhanden": [
+              "Übungsdach oder Dachmodell",
+              "Gerüst der Schule"
+            ],
+            "vorbereiten": [
+              "Fotos eines Richtablaufs",
+              "Merkblatt der Berufsgenossenschaft zu Arbeiten auf Dächern (aktuelle Fassung prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Erfahrene Zimmerer brauchen beim Richten keine Sicherung.",
+              "klaerung": "Absturzunfälle betreffen auch Erfahrene. Routine und Zeitdruck erhöhen das Risiko eher."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beim Aufstellen der Sparren entsteht an der Traufe eine offene Kante. Nennen Sie zwei geeignete Maßnahmen.",
+            "erwartung": "Zum Beispiel Gerüst mit Seitenschutz oder Dachfang an der Traufe, Auffangnetz, Anseilschutz an geprüfter Anschlageinrichtung. Kollektive Maßnahmen zuerst."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen im Ablauf."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Das Team plant und übt den Ablauf gemeinsam."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 7. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    },
+    {
+      "nr": 11,
+      "titel": "Steildach-Aufbauten herstellen",
+      "jgst": "11",
+      "fach": "sa",
+      "stunden": 45,
+      "fpl": null,
+      "fundstelle": "LPSV S. 14",
+      "kompetenz": "Kundenauftrag und örtliche Gegebenheiten analysieren, Dachaufbauten und ihre konstruktiven und bauphysikalischen Anforderungen beschreiben, Wärme- und Feuchteschutz rechnerisch nachweisen, Belüftung und Zusatzmaßnahmen planen, Baustoffe ressourcenschonend festlegen, Dachabschlüsse zeichnen, Steildach-Aufbauten unter Staubschutz und sicherer Entsorgung herstellen und die Nachhaltigkeit der Baustoffe beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ressourcenschonende Verwendung der Baustoffe und Bauteile",
+          "text": "Sie legen die Baustoffe des Dachaufbaus und die Deckarten im Hinblick auf eine ressourcenschonende Verwendung der Baustoffe und Bauteile fest.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 14, Planen",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltigkeit der eingesetzten Baustoffe beurteilen",
+          "text": "Die Schülerinnen und Schüler beurteilen die Dachaufbauten hinsichtlich der Erfüllung der konstruktiven und bauphysikalischen Anforderungen, der Vorgaben des Kundenauftrags sowie der Nachhaltigkeit der eingesetzten Baustoffe.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 14, Beurteilen",
+          "sdg": [
+            12,
+            13
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Wärme- und Feuchteschutz mit rechnerischem Nachweis",
+          "text": "Dazu berücksichtigen sie die Vorgaben des Wärme- und Feuchteschutzes (Luftdichtheit, Winddichtheit, rechnerischer Nachweis Wärmeschutz).",
+          "zitat": true,
+          "fundstelle": "LPSV S. 14, Planen",
+          "sdg": [
+            7,
+            13
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Staubschutz, Rückbau und Entsorgung von Dämmstoffen und Gefahrstoffen",
+          "text": "Dabei achten auf Sicherheit am Arbeitsplatz für sich und andere (Staubschutz, Rückbau und Entsorgung von Dämmstoffen, Gefahrstoffe in vorhandenen Untergründen und Bauteilen).",
+          "zitat": true,
+          "fundstelle": "LPSV S. 14, Durchführen",
+          "sdg": [
+            3,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Dämmstoffe für eine Aufsparrendämmung nach Wärmeschutz und Nachhaltigkeit vergleichen",
+          "beschreibung": "Für die Erneuerung eines Steildachs vergleichen die Lernenden drei Aufsparrendämmsysteme (zum Beispiel Holzfaser, Polyurethan, Mineralwolle). Sie weisen den Wärmeschutz rechnerisch nach und beurteilen sommerlichen Wärmeschutz, Rohstoff, Herstellung, Rückbau und Entsorgung.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            5,
+            7
+          ],
+          "sdg": [
+            7,
+            12,
+            13
+          ],
+          "zu": [
+            "Ressourcenschonende Verwendung der Baustoffe und Bauteile",
+            "Nachhaltigkeit der eingesetzten Baustoffe beurteilen",
+            "Wärme- und Feuchteschutz mit rechnerischem Nachweis"
+          ],
+          "leitfrage": "Welcher Dachaufbau hält das Haus im Winter warm, im Sommer kühl und lässt sich später gut rückbauen?",
+          "ziele": [
+            "Die Lernenden berechnen den U-Wert für drei Dachaufbauten.",
+            "Die Lernenden vergleichen sommerlichen Wärmeschutz und Feuchteverhalten der Dämmstoffe.",
+            "Die Lernenden beurteilen Rohstoff, Herstellung und Entsorgung und begründen eine Empfehlung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für einen Dachaufbau den U-Wert berechnen.",
+            "Ich kann erklären, warum Dichte und Wärmespeicherfähigkeit für den Sommer wichtig sind.",
+            "Ich kann eine Empfehlung mit mindestens drei Kriterien begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft schildert einen Kunden: Das Dachgeschoss ist im Winter kalt und im Sommer zu heiß. Frage: Was erwartet der Kunde vom neuen Dach?"
+            },
+            {
+              "phase": "Nachweis",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen für drei Aufbauten den U-Wert mit Beispielwerten aus Herstellerunterlagen und prüfen den Zielwert."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ergänzen eine Bewertungstabelle: Dichte und sommerlicher Wärmeschutz, Feuchteverhalten, Rohstoff, Herstellung, Brandverhalten, Rückbau und Entsorgung, Preis als Beispielwert."
+            },
+            {
+              "phase": "Empfehlung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Jede Gruppe stellt eine Empfehlung an den Kunden vor. Die Klasse diskutiert Zielkonflikte (Dicke gegen Wärmeschutz, Preis gegen Rückbau)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren ihre Empfehlung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Bewertung",
+            "text": "Beziehen die Gruppen den Rückbau und die Entsorgung ein?",
+            "dann": "Wenn nicht, fragen, was in 40 Jahren mit dem Dämmstoff geschieht."
+          },
+          "ergebnis": "U-Wert-Nachweise, Bewertungstabelle und eine begründete Kundenempfehlung.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch",
+              "Taschenrechner"
+            ],
+            "vorbereiten": [
+              "Herstellerunterlagen dreier Aufsparrendämmsysteme (Beispielwerte, aktuell prüfen)",
+              "Bewertungstabelle"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein guter U-Wert schützt auch vor Sommerhitze.",
+              "klaerung": "Der U-Wert beschreibt den Wärmedurchgang im Beharrungszustand. Für den Sommer zählen zusätzlich Wärmespeicherfähigkeit und Phasenverschiebung."
+            },
+            {
+              "vorstellung": "Natürliche Dämmstoffe sind immer die beste Wahl.",
+              "klaerung": "Sie haben Vorteile bei Rohstoff und Sommerwärmeschutz, brauchen aber oft mehr Dicke. Die Wahl hängt vom Auftrag ab und wird begründet."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde möchte die dünnste mögliche Dämmung, weil die Dachhöhe begrenzt ist. Wägen Sie zwei Lösungen ab.",
+            "erwartung": "Dünnere Dämmung mit geringer Wärmeleitfähigkeit (zum Beispiel Polyurethan, weniger Sommerwärmeschutz, schwierigere Entsorgung) oder Kombination mit Untersparrendämmung aus Holzfaser. Gute Antworten nennen Vor- und Nachteile und keine Pauschalurteile."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen die Wirkung über die Nutzungsdauer bis zum Rückbau."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Wärmeschutz, Platz, Preis und Ökologie ab."
+            }
+          ]
+        },
+        {
+          "titel": "Rückbau alter Dämmstoffe unter Staubschutz planen",
+          "beschreibung": "Bei einer Dacherneuerung müssen alte Dämmstoffe ausgebaut werden. Die Lernenden prüfen, ob es sich um alte Mineralwolle (vor 1996) oder andere Gefahrstoffe handeln kann, und planen Schutzmaßnahmen, Verpackung, Kennzeichnung und Entsorgung.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            4
+          ],
+          "sdg": [
+            3,
+            12
+          ],
+          "zu": [
+            "Staubschutz, Rückbau und Entsorgung von Dämmstoffen und Gefahrstoffen"
+          ],
+          "leitfrage": "Wie baut das Team alte Dämmung so aus, dass niemand gefährdet wird und der Abfall richtig entsorgt wird?",
+          "ziele": [
+            "Die Lernenden erkennen Hinweise auf alte Mineralwolle und andere Gefahrstoffe im Dach.",
+            "Die Lernenden planen Schutzmaßnahmen nach der Rangfolge.",
+            "Die Lernenden legen Verpackung, Kennzeichnung und Entsorgungsweg fest."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum alte Mineralwolle anders behandelt wird als neue.",
+            "Ich kann drei Schutzmaßnahmen beim Ausbau nennen.",
+            "Ich kann den Entsorgungsweg für alte Mineralwolle beschreiben."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos aus einem Altbaudach mit vergilbter Mineralwolle. Frage: Was muss vor dem Ausbau geklärt sein?"
+            },
+            {
+              "phase": "Recherche",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entnehmen Merkblättern der Berufsgenossenschaft und der Gefahrstoffverordnung (in der Fassung, die die Lehrkraft bereitstellt), wie alte Mineralwolle, Holzschutzmittel und Asbest im Dach erkannt und behandelt werden."
+            },
+            {
+              "phase": "Planung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen einen Arbeitsplan: Abschottung, Befeuchtung, staubarme Arbeitsweise, Absaugung, Schutzkleidung und Atemschutz, Verpackung in reißfesten Säcken, Kennzeichnung, Zwischenlager und Entsorgungsnachweis."
+            },
+            {
+              "phase": "Abgleich",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen vergleichen ihre Pläne. Die Klasse klärt, wann eine Fachfirma hinzugezogen werden muss."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren die drei wichtigsten Maßnahmen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Steht die persönliche Schutzausrüstung erst nach staubarmen Arbeitsverfahren?",
+            "dann": "Wenn nicht, an der Rangfolge der Schutzmaßnahmen gemeinsam umordnen."
+          },
+          "ergebnis": "Arbeitsplan für den Rückbau alter Dämmstoffe mit Entsorgungsweg.",
+          "material": {
+            "vorhanden": [
+              "Schutzausrüstung der Schule zur Ansicht"
+            ],
+            "vorbereiten": [
+              "Fotos aus einem Altbaudach",
+              "Merkblätter der Berufsgenossenschaft zu Mineralwolle und Gefahrstoffen beim Rückbau (aktuelle Fassung prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mineralwolle ist Mineralwolle, egal wie alt.",
+              "klaerung": "Bei vor etwa 1996 hergestellter Mineralwolle sind krebserzeugende Fasern möglich. Sie wird mit besonderen Schutzmaßnahmen ausgebaut und getrennt entsorgt."
+            },
+            {
+              "vorstellung": "Eine Staubmaske genügt.",
+              "klaerung": "Atemschutz ist die letzte Stufe. Zuerst kommen staubarme Verfahren, Befeuchtung, Absaugung und Abschottung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beim Öffnen eines Dachs finden Sie gelbliche, alte Mineralwolle. Beschreiben Sie Ihr Vorgehen in vier Schritten.",
+            "erwartung": "Arbeit unterbrechen und Vorgesetzte informieren, Einstufung klären, Schutzmaßnahmen nach Rangfolge festlegen (staubarm, befeuchten, absaugen, Schutzausrüstung), in gekennzeichneten Säcken verpacken und über einen zugelassenen Entsorger entsorgen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen und bewerten Gefahrstoffrisiken."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 8. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    },
+    {
+      "nr": 12,
+      "titel": "Tragende Holzwände errichten",
+      "jgst": "11",
+      "fach": "th",
+      "stunden": 45,
+      "fpl": null,
+      "fundstelle": "LPSV S. 15",
+      "kompetenz": "Bauweisen tragender Wände (Fachwerk, Holztafel- und Holzrahmenbau, Holzmassivbau) und ihre baugeschichtliche Entwicklung beschreiben, Wandaufbauten mit Wärme- und Feuchteschutz und konstruktivem Holzschutz planen, Baustoffe ressourcenschonend wählen, Vorfertigung, Transport und Montage berücksichtigen, Wände fertigen und stellen, Ausführung prüfen und Materialien und Abläufe wirtschaftlich und umweltbezogen bewerten.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Ressourcenschonende Verwendung natürlicher Dämmstoffe",
+          "text": "Sie achten auf eine ressourcenschonende Verwendung bei den Baustoffen (natürliche Dämmstoffe) und unterscheiden Einbringverfahren (Einblasverfahren).",
+          "zitat": true,
+          "fundstelle": "LPSV S. 15, Planen",
+          "sdg": [
+            12,
+            15
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Wärmeschutz und konstruktiver Holzschutz der Wand",
+          "text": "Die Schülerinnen und Schüler planen die Wandaufbauten (Wärme- und Feuchteschutz, konstruktiven Holzschutz, haustechnischen Installationen) und prüfen die Ausführung hinsichtlich des Wärmeschutzes, konstruktivem Holzschutz und Maßhaltigkeit.",
+          "zitat": false,
+          "fundstelle": "LPSV S. 15, Planen und Beurteilen",
+          "sdg": [
+            7,
+            13
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Bewertung von Materialien, Maschineneinsatz und Arbeitsablauf nach wirtschaftlichen und umweltverträglichen Aspekten",
+          "text": "Sie bewerten die eingesetzten Materialien, den Maschineneinsatz und den organisatorischen Arbeitsablauf hinsichtlich wirtschaftlicher und umweltverträglicher Aspekte.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 15, Beurteilen",
+          "sdg": [
+            9,
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Vorfertigung, Transport und Montage tragender Holzwände",
+          "text": "Die Schülerinnen und Schüler erfassen die Vorteile der unterschiedlichen Bauweisen sowie die Vorfertigung, den Transport und die Montage der tragenden Holzwände. Hier lassen sich Arbeitsbedingungen, Witterungsschutz und Materialeinsatz vergleichen.",
+          "zitat": false,
+          "fundstelle": "LPSV S. 15, Informieren",
+          "sdg": [
+            8,
+            9
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Holzrahmenwand mit eingeblasenem Dämmstoff aus nachwachsenden Rohstoffen planen",
+          "beschreibung": "Die Lernenden planen den Aufbau einer tragenden Außenwand in Holzrahmenbauweise mit eingeblasener Dämmung aus Zellulose oder Holzfaser. Sie berechnen U-Wert und Dämmstoffmenge, planen den konstruktiven Holzschutz und die Luftdichtheit und vergleichen das Einblasverfahren mit Dämmplatten.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            5,
+            11
+          ],
+          "sdg": [
+            7,
+            12,
+            15
+          ],
+          "zu": [
+            "Ressourcenschonende Verwendung natürlicher Dämmstoffe",
+            "Wärmeschutz und konstruktiver Holzschutz der Wand"
+          ],
+          "leitfrage": "Wie baut die Klasse eine Wand, die gut dämmt, lange hält und aus nachwachsenden Rohstoffen besteht?",
+          "ziele": [
+            "Die Lernenden planen einen Wandaufbau mit allen Schichten und ihren Aufgaben.",
+            "Die Lernenden berechnen U-Wert und Einblasmenge.",
+            "Die Lernenden vergleichen Einblasdämmung und Dämmplatten nach Verarbeitung, Verschnitt und Hohlräumen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Schichten einer Holzrahmenwand von innen nach außen nennen und begründen.",
+            "Ich kann die Einblasmenge aus Gefachvolumen und Einblasdichte berechnen.",
+            "Ich kann zwei Maßnahmen des konstruktiven Holzschutzes an der Wand nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos einer Wand vor und nach dem Einblasen. Frage: Wozu dienen die Löcher in der Platte?"
+            },
+            {
+              "phase": "Aufbau",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare zeichnen den Wandaufbau (Installationsebene, Luftdichtheitsschicht, Gefach, Holzfaserplatte, Hinterlüftung, Bekleidung) und ordnen jeder Schicht ihre Aufgabe zu."
+            },
+            {
+              "phase": "Berechnung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen U-Wert und Einblasmenge für eine Wand mit Fenstern (Beispielwerte aus Herstellerunterlagen)."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht Einblasdämmung und Dämmplatten: Verschnitt, Hohlräume, Verarbeitung im Werk und auf der Baustelle, Rückbau."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren die Aufgaben der Schichten und zwei Holzschutzmaßnahmen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Aufbau",
+            "text": "Liegt die Luftdichtheitsschicht auf der warmen Seite?",
+            "dann": "Wenn nicht, mit einer Skizze des Temperaturverlaufs den Ort des Tauwassers zeigen."
+          },
+          "ergebnis": "Wandaufbau mit Schichtenfunktionen, U-Wert, Einblasmenge und Vergleich der Verfahren.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch",
+              "Taschenrechner"
+            ],
+            "vorbereiten": [
+              "Fotos oder Muster einer eingeblasenen Wand",
+              "Herstellerunterlagen zur Einblasdämmung (Beispielwerte, aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Zellulose ist Altpapier und brennt deshalb leicht.",
+              "klaerung": "Einblasdämmstoffe aus Zellulose werden für den Brandschutz behandelt und sind für den Einsatz in Gebäuden geprüft. Maßgeblich ist die Klassifizierung des Produkts."
+            }
+          ],
+          "aufgabe": {
+            "text": "Begründen Sie, warum eine eingeblasene Dämmung Hohlräume besser vermeidet als zugeschnittene Platten, und nennen Sie eine Bedingung dafür.",
+            "erwartung": "Der lose Dämmstoff füllt das Gefach vollständig, auch an Installationen und Ecken. Bedingung: richtige Einblasdichte, sonst setzt sich der Dämmstoff. Gute Antworten nennen die Kontrolle der Dichte."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Bauphysik, Holzschutz und Ressourcen."
+            }
+          ]
+        },
+        {
+          "titel": "Vorfertigung im Werk und Fertigung auf der Baustelle vergleichen",
+          "beschreibung": "Die Lernenden vergleichen für ein Einfamilienhaus in Holzrahmenbauweise die Vorfertigung der Wände im Werk mit der Fertigung auf der Baustelle. Sie bewerten Materialeinsatz, Maschineneinsatz, Witterungsschutz, Transport, Arbeitsbedingungen und Bauzeit.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            5
+          ],
+          "sdg": [
+            8,
+            9,
+            12
+          ],
+          "zu": [
+            "Bewertung von Materialien, Maschineneinsatz und Arbeitsablauf nach wirtschaftlichen und umweltverträglichen Aspekten",
+            "Vorfertigung, Transport und Montage tragender Holzwände"
+          ],
+          "leitfrage": "Wo entsteht die Wand am besten, im Werk oder auf der Baustelle, und für wen ist das besser?",
+          "ziele": [
+            "Die Lernenden beschreiben die Abläufe beider Fertigungsarten.",
+            "Die Lernenden bewerten sie nach Material, Energie, Transport, Qualität und Arbeitsbedingungen.",
+            "Die Lernenden begründen eine Entscheidung für einen konkreten Auftrag."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Arbeitsschritte der Vorfertigung beschreiben.",
+            "Ich kann zwei Vorteile für die Arbeitsbedingungen im Werk nennen.",
+            "Ich kann begründen, wann die Fertigung auf der Baustelle sinnvoller ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Foto eines Wandelements am Kran und eines Rohbaus im Regen. Frage: Welche Unterschiede in der Arbeit fallen auf?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Eine Hälfte der Gruppen beschreibt die Vorfertigung (Fertigungsstraße, Witterungsschutz, Transport, Kran), die andere die Fertigung auf der Baustelle. Beide nutzen Erfahrungen aus den Betrieben und Unterlagen der Lehrkraft."
+            },
+            {
+              "phase": "Bewertung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Je zwei Gruppen bewerten beide Verfahren nach Material und Verschnitt, Energie und Maschinen, Transport, Qualität, Arbeitsschutz und Ergonomie, Bauzeit und Kosten."
+            },
+            {
+              "phase": "Entscheidung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse entscheidet für zwei Aufträge (Neubau auf freiem Grundstück, Anbau in enger Innenstadtlage), welches Verfahren sie wählt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren ihre Entscheidung für einen der Aufträge."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Bewertung",
+            "text": "Werden Arbeitsbedingungen und Gesundheit berücksichtigt?",
+            "dann": "Wenn nicht, die Frage stellen, wo man lieber im Januar arbeitet."
+          },
+          "ergebnis": "Bewertungstabelle beider Verfahren und begründete Entscheidungen für zwei Aufträge.",
+          "wirkung": {
+            "an": "Klasse (freiwillig: Ausbildungsbetriebe)",
+            "text": "Wer möchte, fragt im Betrieb nach, wie dort entschieden wird, und berichtet in der nächsten Stunde."
+          },
+          "material": {
+            "vorhanden": [
+              "Erfahrungen aus den Betrieben"
+            ],
+            "vorbereiten": [
+              "Fotos von Vorfertigung und Baustellenfertigung",
+              "Bewertungstabelle"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Vorfertigung bedeutet Fließbandarbeit ohne handwerkliches Können.",
+              "klaerung": "Auch in der Vorfertigung sind Planung, Abbund, Qualitätskontrolle und Montage handwerkliche Aufgaben. Die Bedingungen ändern sich, das Können bleibt gefragt."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für einen Anbau in einer engen Gasse ist kein Kranstandort möglich. Begründen Sie Ihr Fertigungsverfahren.",
+            "erwartung": "Ohne Kran sind große Elemente schwer zu montieren, deshalb kleinere Elemente oder Fertigung vor Ort, mit Witterungsschutz und Hebehilfen. Gute Antworten verbinden Baustellenbedingungen und Verfahren."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Kosten, Umwelt und Arbeitsbedingungen ab."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen entscheiden gemeinsam."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 9. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    },
+    {
+      "nr": 13,
+      "titel": "Holzdecken einbauen",
+      "jgst": "11",
+      "fach": "hd",
+      "stunden": 36,
+      "fpl": null,
+      "fundstelle": "LPSV S. 16",
+      "kompetenz": "Vorgaben des Kundenauftrags analysieren, Konstruktionsarten von Holzdecken mit Tragfähigkeit, Schall- und Brandschutz unterscheiden, Deckenkonstruktionen entwerfen und planen, Auflagerkräfte ermitteln, Pläne und Materiallisten erstellen, wirtschaftlich ausführen, Vorschläge für nachhaltiges Handeln entwickeln, Decken mit Hölzern oder Elementen unter sicherem Transport errichten und Ausführung beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Vorschläge für nachhaltiges Handeln bei der Deckenkonstruktion",
+          "text": "Dabei achten sie auf eine wirtschaftliche Ausführung (Arbeitsrichtwerte, Lohnkosten, Materialkosten) und entwickeln Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 16, Planen",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Schall- und Brandschutz in Bezug auf die Nutzung",
+          "text": "Dabei berücksichtigen sie den Einfluss der Tragfähigkeit und die Anforderungen aus Schall- und Brandschutz auch in Bezug auf die Nutzung (Bodenaufbau, Installationen).",
+          "zitat": false,
+          "fundstelle": "LPSV S. 16, Informieren",
+          "sdg": [
+            3,
+            11
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Unfallverhütung bei Transport, Ladungssicherung und Beförderung",
+          "text": "die Einhaltung der geplanten Unfallverhütungsmaßnahmen bei Transport (Ladeplan, Ladungssicherung, Transportgeräte) und Beförderung (Lastaufnahmeeinrichtung, Anschlagpunkte, Anschlagmittel).",
+          "zitat": true,
+          "fundstelle": "LPSV S. 16, Durchführen",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Deckensysteme aus Holz nach Schallschutz, Brandschutz und Materialbedarf vergleichen",
+          "beschreibung": "Für eine Geschossdecke in einem Mehrfamilienhaus vergleichen die Lernenden Holzbalkendecke, Massivholzdecke und Holz-Beton-Verbunddecke. Sie bewerten Tragfähigkeit, Schall- und Brandschutz, Materialbedarf, Gewicht, Bauzeit und Rückbau und entwickeln Vorschläge für nachhaltiges Handeln.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            5,
+            12
+          ],
+          "sdg": [
+            3,
+            11,
+            12
+          ],
+          "zu": [
+            "Vorschläge für nachhaltiges Handeln bei der Deckenkonstruktion",
+            "Schall- und Brandschutz in Bezug auf die Nutzung"
+          ],
+          "leitfrage": "Welche Decke sorgt für ruhige und sichere Wohnungen und kommt mit möglichst wenig Material aus?",
+          "ziele": [
+            "Die Lernenden beschreiben Aufbau und Eigenschaften dreier Deckensysteme.",
+            "Die Lernenden vergleichen Schall- und Brandschutz für eine Wohnnutzung.",
+            "Die Lernenden formulieren Vorschläge zu Material, Verschnitt und Rückbau."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die drei Deckensysteme unterscheiden.",
+            "Ich kann erklären, wie ein schwimmender Estrich oder eine Schüttung den Trittschall verbessert.",
+            "Ich kann einen Vorschlag für nachhaltiges Handeln bei der Decke begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft spielt die Geräusche von Schritten aus der Wohnung darüber vor oder schildert die Beschwerde eines Mieters. Frage: Was muss eine Decke im Mehrfamilienhaus leisten?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Drei Gruppen bearbeiten je ein System anhand von Herstellerunterlagen und stellen Aufbau, Schallschutz, Brandschutz, Gewicht und Materialbedarf auf einem Plakat dar."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht die Plakate und diskutiert Zielkonflikte, zum Beispiel Masse für den Schallschutz gegen Gewicht und Beton gegen Rückbau."
+            },
+            {
+              "phase": "Vorschläge",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen formulieren Vorschläge für nachhaltiges Handeln: Verlegepläne gegen Verschnitt, trennbare Verbindungen, Schüttungen aus Recyclingmaterial, Schutz der Elemente vor Nässe."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren einen Vorschlag mit Begründung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Wird erkannt, dass Schallschutz oft Masse braucht?",
+            "dann": "Wenn nicht, an einem Beispiel die Wirkung einer Schüttung auf den Trittschall zeigen."
+          },
+          "ergebnis": "Plakate zu drei Deckensystemen und Vorschläge für nachhaltiges Handeln.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Herstellerunterlagen zu Holzbalken-, Massivholz- und Holz-Beton-Verbunddecken (Beispielwerte, aktuell prüfen)",
+              "Plakatpapier"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Holzdecken sind beim Brand gefährlicher als Betondecken.",
+              "klaerung": "Massive Holzquerschnitte bilden eine schützende Kohleschicht und behalten lange ihre Tragfähigkeit. Brandschutz wird über Querschnitte und Bekleidungen nachgewiesen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Bauherr wünscht eine Holzdecke mit sehr gutem Schallschutz. Nennen Sie zwei Maßnahmen und eine Folge für Gewicht oder Material.",
+            "erwartung": "Zum Beispiel Schüttung, schwimmender Estrich, abgehängte Unterdecke oder Holz-Beton-Verbund. Folge: mehr Gewicht oder zusätzliche Baustoffe, teils schwerer trennbar."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Schallschutz, Gewicht und Ressourcen ab."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Bauphysik, Statik und Ökologie."
+            }
+          ]
+        },
+        {
+          "titel": "Ladeplan und Anschlagen von Deckenelementen sicher planen",
+          "beschreibung": "Die Lernenden planen den Transport vorgefertigter Deckenelemente zur Baustelle und das Einheben mit dem Kran. Sie erstellen einen Ladeplan mit Ladungssicherung, wählen Lastaufnahmemittel und Anschlagpunkte und legen Regeln für das Arbeiten unter schwebender Last fest.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            10
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Unfallverhütung bei Transport, Ladungssicherung und Beförderung"
+          ],
+          "leitfrage": "Wie kommen die Elemente sicher vom Werk auf die Decke, ohne dass jemand gefährdet wird?",
+          "ziele": [
+            "Die Lernenden erstellen einen Ladeplan in Einbaureihenfolge.",
+            "Die Lernenden wählen Ladungssicherung und Anschlagmittel nach Gewicht und Form aus.",
+            "Die Lernenden legen Verhaltensregeln beim Einheben fest."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum die Ladereihenfolge der Einbaureihenfolge folgt.",
+            "Ich kann ein Anschlagmittel nach Last und Neigungswinkel auswählen.",
+            "Ich kann zwei Regeln für das Arbeiten mit dem Kran nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Foto eines verrutschten Elementstapels auf einem Lkw. Frage: Was ist hier schiefgegangen?"
+            },
+            {
+              "phase": "Ladeplan",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen für einen Verlegeplan den Ladeplan (Reihenfolge, Lage, Zwischenhölzer, Gewicht je Element) und wählen die Ladungssicherung."
+            },
+            {
+              "phase": "Anschlagen",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bestimmen das Elementgewicht, wählen Anschlagpunkte und Anschlagmittel mit Tragfähigkeit und Neigungswinkel aus und prüfen die Ablegereife anhand von Bildern."
+            },
+            {
+              "phase": "Regeln",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse legt Regeln fest: Kommunikation mit dem Kranführer, kein Aufenthalt unter schwebender Last, Führungsseile, Absturzsicherung beim Verlegen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren die Regeln und die Auswahl der Anschlagmittel."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Anschlagen",
+            "text": "Berücksichtigen die Gruppen den Neigungswinkel bei der Tragfähigkeit?",
+            "dann": "Wenn nicht, mit der Tabelle der Anschlagmittel zeigen, wie die Tragfähigkeit mit dem Winkel sinkt."
+          },
+          "ergebnis": "Ladeplan, Auswahl der Anschlagmittel und Verhaltensregeln beim Einheben.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Foto eines verrutschten Elementstapels",
+              "Verlegeplan einer Elementdecke",
+              "Tabelle zu Anschlagmitteln und Merkblatt der Berufsgenossenschaft (aktuelle Fassung prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Schwere Elemente rutschen wegen ihres Gewichts nicht.",
+              "klaerung": "Beim Bremsen und in Kurven wirken große Kräfte. Ohne Ladungssicherung rutscht auch schwere Ladung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Deckenelement wiegt 1,2 t und wird mit einem Zweistranggehänge unter 60 Grad Spreizwinkel angehoben. Begründen Sie, worauf Sie bei der Wahl des Gehänges achten.",
+            "erwartung": "Die Tragfähigkeit des Gehänges muss für den Neigungswinkel ausreichen (Tabellenwert nach Winkel), Anschlagpunkte müssen für die Last geeignet sein. Gute Antworten nennen die Abhängigkeit vom Winkel."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefährdungen bei Transport und Einheben."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 11. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort. RLP-Lernfeld 10 (Leichte Trennwände einziehen) wird in Bayern durch das Berufsgrundschuljahr abgedeckt (LPSV S. 11, LP BGJ S. 14)."
+    },
+    {
+      "nr": 14,
+      "titel": "Treppen herstellen",
+      "jgst": "11",
+      "fach": "tr",
+      "stunden": 63,
+      "fpl": null,
+      "fundstelle": "LPSV S. 17",
+      "kompetenz": "Vorgaben zur Treppe analysieren, gesetzliche Vorschriften und Treppenarten unterscheiden, Verbindungsmittel, Holzarten und Oberflächenbehandlung mit ihren gesundheits- und umwelttechnischen Eigenschaften berücksichtigen, Treppen auch mit Software entwerfen, wirtschaftlich ausführen und Vorschläge für nachhaltiges Handeln entwickeln, fertigen und errichten, Qualität sichern und Dauerhaftigkeit und Nachhaltigkeit beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Gesundheits- und umwelttechnische Eigenschaften der Holzarten und Oberflächen",
+          "text": "Sie unterscheiden die Verbindungsmittel, die Holzarten im Treppenbau, deren Oberflächenbehandlung und berücksichtigen deren gesundheits- und umwelttechnische Eigenschaften.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 17, Informieren",
+          "sdg": [
+            3,
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Dauerhaftigkeit und Nachhaltigkeit der Treppenkonstruktion",
+          "text": "Sie wählen Bearbeitungswerkzeuge aus, achten auf eine wirtschaftliche Ausführung und entwickeln Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich. Am Ende beurteilen sie die Dauerhaftigkeit und Nachhaltigkeit der gesamten Treppenkonstruktion.",
+          "zitat": false,
+          "fundstelle": "LPSV S. 17, Planen und Reflektieren",
+          "sdg": [
+            12,
+            15
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Holztreppe nach Dauerhaftigkeit, Oberfläche und Nachhaltigkeit beurteilen",
+          "beschreibung": "Die Lernenden planen eine Wohnhaustreppe und beurteilen Holzart, Konstruktion und Oberflächenbehandlung. Sie vergleichen Öl, Wachs und Lack nach Abriebfestigkeit, Pflege, Emissionen und Reparierbarkeit und beurteilen die Dauerhaftigkeit und Nachhaltigkeit der gesamten Treppe.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            3
+          ],
+          "sdg": [
+            3,
+            12,
+            15
+          ],
+          "zu": [
+            "Gesundheits- und umwelttechnische Eigenschaften der Holzarten und Oberflächen",
+            "Dauerhaftigkeit und Nachhaltigkeit der Treppenkonstruktion"
+          ],
+          "leitfrage": "Welche Treppe wird von einer Familie viele Jahrzehnte gerne genutzt, ohne Raumluft und Umwelt zu belasten?",
+          "ziele": [
+            "Die Lernenden vergleichen Holzarten für Trittstufen nach Härte, Herkunft und Preis.",
+            "Die Lernenden vergleichen Oberflächen nach Beanspruchbarkeit, Pflege, Emissionen und Reparierbarkeit.",
+            "Die Lernenden beurteilen eine Treppe nach Dauerhaftigkeit und Nachhaltigkeit."
+          ],
+          "erfolgskriterien": [
+            "Ich kann zwei heimische Holzarten nennen, die sich für Trittstufen eignen.",
+            "Ich kann erklären, warum eine geölte Oberfläche leichter auszubessern ist als eine lackierte.",
+            "Ich kann eine Treppe mit drei Kriterien bewerten."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos einer abgetretenen alten Treppe und einer neuen Treppe. Frage: Was soll eine Treppe nach 30 Jahren noch können?"
+            },
+            {
+              "phase": "Holzart",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen Eiche, Buche, Esche und eine Tropenholzart nach Härte, Herkunft, Verfügbarkeit und Preis (Beispielwerte)."
+            },
+            {
+              "phase": "Oberfläche",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen Öl, Hartwachsöl und Lack mit technischen Merkblättern und Sicherheitsdatenblättern: Abrieb, Rutschhemmung, Pflege, Emissionen beim Verarbeiten und im Raum, Ausbesserung."
+            },
+            {
+              "phase": "Beurteilung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse beurteilt zwei Treppenvarianten nach Dauerhaftigkeit, Nachhaltigkeit und Kosten über die Nutzungsdauer."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle schreiben eine kurze Pflegeempfehlung für den Kunden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Oberfläche",
+            "text": "Werden Verarbeitung und spätere Nutzung getrennt betrachtet?",
+            "dann": "Wenn nicht, fragen, wen Emissionen beim Verarbeiten und wen sie im Wohnraum betreffen."
+          },
+          "ergebnis": "Vergleich von Holzarten und Oberflächen, Beurteilung zweier Treppen und eine Pflegeempfehlung.",
+          "wirkung": {
+            "an": "Kunden (Pflegeempfehlung)",
+            "text": "Die Pflegeempfehlung ist so formuliert, dass sie einer Treppe beigelegt werden kann. Wer möchte, stellt sie dem Ausbildungsbetrieb zur Verfügung."
+          },
+          "material": {
+            "vorhanden": [
+              "Holzmuster",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Technische Merkblätter und Sicherheitsdatenblätter zu Öl, Hartwachsöl und Lack",
+              "Fotos von Treppen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Lack schützt immer am besten.",
+              "klaerung": "Lack ist abriebfest, lässt sich aber bei Schäden schwer örtlich ausbessern. Geölte Flächen können ausgebessert werden. Die Wahl hängt von Nutzung und Pflege ab."
+            },
+            {
+              "vorstellung": "Natürliche Öle sind ohne Risiko.",
+              "klaerung": "Auch natürliche Öle können beim Verarbeiten Dämpfe abgeben, und ölgetränkte Lappen können sich selbst entzünden. Sicherheitsdatenblatt beachten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde mit kleinen Kindern fragt nach der Oberfläche seiner Eichentreppe. Beraten Sie ihn mit zwei Argumenten.",
+            "erwartung": "Zum Beispiel Hartwachsöl: emissionsarm nach dem Aushärten, örtlich ausbesserbar, rutschhemmend bei richtiger Pflege. Alternativ Lack mit hoher Abriebfestigkeit. Gute Antworten begründen und nennen die Pflege."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Haltbarkeit, Gesundheit und Pflegeaufwand ab."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden betrachten die Treppe über ihre ganze Nutzungsdauer."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 12. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    },
+    {
+      "nr": 15,
+      "titel": "Ungleichgeneigte Dächer richten",
+      "jgst": "12",
+      "fach": "ud",
+      "stunden": 72,
+      "fpl": null,
+      "fundstelle": "LPSV S. 18",
+      "kompetenz": "Geometrie des Daches nach Kundenauftrag analysieren, Dachflächen, Dachlinien und Schiftungshölzer über zusammengesetzten Grundrissen bestimmen und austragen, Abbundplan erstellen, Maschinendaten erzeugen, Transport, Vormontage und Richten planen, Hebeeinrichtung bestimmen, Dachkonstruktion errichten, Aufmaß erstellen, Wirtschaftlichkeit prüfen und Ergebnisse den Kunden präsentieren.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Hebeeinrichtung und Unfallverhütung beim Richten",
+          "text": "Dabei achten sie auf die Einhaltung der geplanten Unfallverhütungsmaßnahmen. Sie rüsten die Baustelle ein und dokumentieren dies. Sie bestimmen Standort und Art der Hebeeinrichtung (Lastaufnahmeeinrichtung, Anschlagpunkte, Anschlagmittel).",
+          "zitat": true,
+          "fundstelle": "LPSV S. 18, Durchführen",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Kranstandort und Lastaufnahme für das Richten eines Walmdachs festlegen",
+          "beschreibung": "Die Lernenden planen für ein Walmdach über zusammengesetztem Grundriss das Einrüsten und Richten. Sie bestimmen Standort und Art der Hebeeinrichtung, Lastaufnahmeeinrichtung, Anschlagpunkte und Anschlagmittel und dokumentieren den Ablauf.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            10,
+            13
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Hebeeinrichtung und Unfallverhütung beim Richten"
+          ],
+          "leitfrage": "Wo steht der Kran, und wie werden die Hölzer angeschlagen, damit das Richten sicher und zügig gelingt?",
+          "ziele": [
+            "Die Lernenden bestimmen einen Kranstandort nach Reichweite, Last und Umgebung.",
+            "Die Lernenden wählen Lastaufnahmeeinrichtungen und Anschlagmittel für die Bauteile aus.",
+            "Die Lernenden dokumentieren Einrüstung und Richtablauf."
+          ],
+          "erfolgskriterien": [
+            "Ich kann mit einer Lastkurve prüfen, ob der Kran die Last an einem Punkt heben kann.",
+            "Ich kann Anschlagmittel für einen Gratsparren auswählen.",
+            "Ich kann den Richtablauf in einer Dokumentation darstellen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse betrachtet einen Lageplan mit Nachbarbebauung, Stromleitung und Zufahrt. Frage: Wo darf der Kran nicht stehen?"
+            },
+            {
+              "phase": "Standort",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen mit Lastkurve und Gewichten der schwersten Hölzer zwei Kranstandorte. Sie beachten Abstände zu Leitungen, Baugrund und Schwenkbereich."
+            },
+            {
+              "phase": "Anschlagen",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen wählen Anschlagpunkte und Anschlagmittel für Pfetten, Gratsparren und vormontierte Teile und legen die Einweisung des Kranführers fest."
+            },
+            {
+              "phase": "Dokumentation",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare dokumentieren Einrüstung, Absperrung und Richtablauf in einem Formblatt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Die Klasse benennt den kritischsten Schritt des Ablaufs."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Standort",
+            "text": "Berücksichtigen die Gruppen Freileitungen und den Schwenkbereich über Nachbargrundstücken?",
+            "dann": "Wenn nicht, auf dem Lageplan die Gefahrenbereiche gemeinsam einzeichnen."
+          },
+          "ergebnis": "Begründeter Kranstandort, Auswahl der Anschlagmittel und dokumentierter Richtablauf.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Lageplan mit Umgebung",
+              "Lastkurve eines Baukrans (Beispiel)",
+              "Merkblatt der Berufsgenossenschaft zu Kranarbeiten (aktuelle Fassung prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Der Kranführer ist allein für die Sicherheit verantwortlich.",
+              "klaerung": "Auch wer anschlägt und einweist, trägt Verantwortung. Falsch angeschlagene Lasten gefährden alle."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Gratsparren wiegt 180 kg und soll in 18 m Ausladung gehoben werden. Beschreiben Sie, wie Sie prüfen, ob der Kran geeignet ist.",
+            "erwartung": "In der Lastkurve die zulässige Last bei 18 m ablesen, Gewicht von Last und Lastaufnahmemittel addieren, vergleichen. Zusätzlich Anschlagpunkte und Schwerpunkt beachten."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Risiken beim Heben."
+            },
+            {
+              "nr": 5,
+              "stufe": "gefoerdert",
+              "lern": "Die Gruppen planen den Ablauf gemeinsam."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 13. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    },
+    {
+      "nr": 16,
+      "titel": "Dachbauteile einbauen",
+      "jgst": "12",
+      "fach": "db",
+      "stunden": 36,
+      "fpl": null,
+      "fundstelle": "LPSV S. 19",
+      "kompetenz": "Dachsituation analysieren, Anforderungen an Dachbauteile wie Gauben, Dachflächenfenster, Photovoltaik und Solarthermie nach Umsetzbarkeit, Gestaltung, Wirtschaftlichkeit und Nachhaltigkeit beurteilen und eine Entscheidung mit dem Kunden vorbereiten, Einbau planen, Bauteile montieren und anschließen, Bewohner schützen, Qualität prüfen und den Prozess im Team reflektieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Anforderungen an Dachbauteile hinsichtlich Umsetzbarkeit, Gestaltung, Wirtschaftlichkeit und Nachhaltigkeit",
+          "text": "Die Schülerinnen und Schüler informieren sich über die Anforderungen an Dachbauteile wie Gauben, Dachflächenfenster, Photovoltaikelemente und Solarthermiekollektoren hinsichtlich bauphysikalischer und konstruktiver Umsetzbarkeit, Gestaltung, Wirtschaftlichkeit und Nachhaltigkeit und bereiten eine Entscheidung mit dem Kunden vor.",
+          "zitat": false,
+          "fundstelle": "LPSV S. 19, Informieren",
+          "sdg": [
+            7,
+            13
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Schutzmaßnahmen für den bewohnten Innenraum und die Bewohner",
+          "text": "Sie ergreifen und dokumentieren Schutzmaßnahmen für den bewohnten Innenraum und minimieren die Beeinträchtigungen für die Bewohner.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 19, Durchführen",
+          "sdg": [
+            3,
+            11
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Gefährdungsbeurteilung und Schutzmaßnahmen auf dem Dach",
+          "text": "Die Schülerinnen und Schüler ermitteln mögliche Gefährdungen im Arbeitsprozess (Gefährdungsbeurteilung), legen geeignete Schutzmaßnahmen fest (Dachfanggerüst, Dachschutzwand, PSAgA) und gewährleisten die Funktionsfähigkeit (Checkliste). Optionaler Inhalt zur Differenzierung.",
+          "zitat": false,
+          "fundstelle": "LPSV S. 19, Optionale Inhalte",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Photovoltaik, Solarthermie und Dachflächenfenster in einer Entscheidungsvorlage abwägen",
+          "beschreibung": "Ein Kunde möchte sein Dachgeschoss ausbauen und überlegt, was auf das Dach soll: Dachflächenfenster, Gaube, Photovoltaik oder Solarthermie. Die Lernenden bereiten eine Entscheidungsvorlage vor, die bauphysikalische und konstruktive Umsetzbarkeit, Gestaltung, Wirtschaftlichkeit und Nachhaltigkeit gegenüberstellt.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            11,
+            15
+          ],
+          "sdg": [
+            7,
+            11,
+            13
+          ],
+          "zu": [
+            "Anforderungen an Dachbauteile hinsichtlich Umsetzbarkeit, Gestaltung, Wirtschaftlichkeit und Nachhaltigkeit"
+          ],
+          "leitfrage": "Wie hilft die Klasse dem Kunden, eine gute Entscheidung für sein Dach zu treffen, ohne ihm etwas aufzudrängen?",
+          "ziele": [
+            "Die Lernenden beschreiben Anforderungen an Einbau und Anschluss der Dachbauteile.",
+            "Die Lernenden vergleichen die Bauteile nach Umsetzbarkeit, Gestaltung, Wirtschaftlichkeit und Nachhaltigkeit.",
+            "Die Lernenden erstellen eine sachliche Entscheidungsvorlage für den Kunden."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, worauf es beim Anschluss eines Dachflächenfensters ankommt.",
+            "Ich kann den Ertrag einer Photovoltaikanlage mit Beispielwerten abschätzen.",
+            "Ich kann eine Entscheidungsvorlage ohne Wertung gegenüber dem Kunden formulieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt das Dach des Kunden vor (Ausrichtung, Neigung, Fläche, Denkmalschutz ja oder nein). Frage: Was will der Kunde eigentlich erreichen?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Vier Gruppen bearbeiten je ein Bauteil mit Herstellerunterlagen: Einbau und Anschlüsse, Lasten und Verankerung, Belichtung oder Ertrag, Kosten und Förderung als Beispielwerte, Gestaltung, Wartung und Rückbau."
+            },
+            {
+              "phase": "Vorlage",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen tragen ihre Ergebnisse in eine gemeinsame Entscheidungsvorlage ein. Kombinationen sind erlaubt (zum Beispiel Fenster auf der Nordseite, Photovoltaik auf der Südseite)."
+            },
+            {
+              "phase": "Kundengespräch",
+              "min": 15,
+              "sozialform": "Rollenspiel",
+              "text": "Zwei Lernende stellen die Vorlage im Rollenspiel einem Kunden vor. Die Klasse achtet darauf, dass sachlich beraten wird."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren, welche Information für den Kunden am wichtigsten war."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Prüfen die Gruppen auch die Anschlüsse an Dämmung und Luftdichtheit?",
+            "dann": "Wenn nicht, ein Schadensbild an einem undichten Fensteranschluss zeigen."
+          },
+          "ergebnis": "Entscheidungsvorlage für den Kunden mit vier Dachbauteilen.",
+          "wirkung": {
+            "an": "Interessierte Angehörige oder Bekannte (freiwillig)",
+            "text": "Die Vorlage ist allgemein gehalten. Wer möchte, nutzt sie für ein Gespräch im eigenen Umfeld. Die Entscheidung bleibt bei den Eigentümern."
+          },
+          "material": {
+            "vorhanden": [
+              "Herstellerunterlagen",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Beschreibung des Kundendachs",
+              "Beispielwerte für Ertrag, Kosten und Förderung (aktuell prüfen)",
+              "Vorlage Entscheidungsmatrix"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Photovoltaik lohnt nur auf Süddächern.",
+              "klaerung": "Auch Ost- und Westdächer liefern nennenswerte Erträge, verteilt über den Tag. Entscheidend sind Verschattung, Neigung und Verbrauch."
+            },
+            {
+              "vorstellung": "Zimmerer haben mit Solaranlagen nichts zu tun.",
+              "klaerung": "Lastabtragung, Verankerung und Dachdurchdringungen gehören zu den Aufgaben des Zimmerers, die Elektroinstallation übernimmt das Elektrohandwerk."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde fragt, ob er wegen der Photovoltaik auf ein Dachflächenfenster verzichten muss. Antworten Sie sachlich mit zwei Gesichtspunkten.",
+            "erwartung": "Zum Beispiel Flächenaufteilung nach Ausrichtung, Belichtung des Wohnraums, Abstände und Anschlüsse, Kosten. Gute Antworten zeigen Möglichkeiten und überlassen die Entscheidung dem Kunden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Gestaltung, Wirtschaftlichkeit und Nachhaltigkeit ab."
+            },
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden bereiten eine Entscheidung vor, die andere treffen."
+            }
+          ]
+        },
+        {
+          "titel": "Einbau eines Dachbauteils im bewohnten Haus planen",
+          "beschreibung": "Eine Gaube oder ein Dachflächenfenster wird in ein bewohntes Haus eingebaut. Die Lernenden planen Schutzmaßnahmen für Innenraum und Bewohner, Absturzsicherung auf dem Dach mit Gefährdungsbeurteilung und die Abstimmung mit den Bewohnern.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            15
+          ],
+          "sdg": [
+            3,
+            8,
+            11
+          ],
+          "zu": [
+            "Schutzmaßnahmen für den bewohnten Innenraum und die Bewohner",
+            "Gefährdungsbeurteilung und Schutzmaßnahmen auf dem Dach"
+          ],
+          "leitfrage": "Wie baut das Team ein, ohne die Bewohner zu gefährden oder unnötig zu belasten?",
+          "ziele": [
+            "Die Lernenden planen Staub-, Lärm- und Witterungsschutz für den Innenraum.",
+            "Die Lernenden erstellen eine Gefährdungsbeurteilung für die Arbeiten auf dem Dach.",
+            "Die Lernenden formulieren eine verständliche Information für die Bewohner."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Schutzmaßnahmen für den Innenraum nennen.",
+            "Ich kann Dachfanggerüst, Dachschutzwand und persönliche Schutzausrüstung gegen Absturz unterscheiden.",
+            "Ich kann eine Bewohnerinformation klar und höflich formulieren."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft schildert: Eine ältere Bewohnerin lebt allein im Haus und arbeitet im Homeoffice im Raum unter dem Einbauort. Frage: Was bedeutet die Baustelle für sie?"
+            },
+            {
+              "phase": "Innenraum",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen planen Abdeckung, Staubschutzwände, Absaugung, Wetterschutz bei geöffnetem Dach, Arbeitszeiten und Reinigung."
+            },
+            {
+              "phase": "Dach",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen eine Gefährdungsbeurteilung für die Dacharbeiten und legen Schutzmaßnahmen fest (Dachfanggerüst, Dachschutzwand, Anseilschutz) mit Checkliste zur Prüfung."
+            },
+            {
+              "phase": "Information",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare schreiben eine Information an die Bewohnerin: Ablauf, Zeiten, Einschränkungen, Ansprechperson."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Zwei Informationen werden vorgelesen und auf Verständlichkeit geprüft."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Information",
+            "text": "Ist die Information ohne Fachbegriffe verständlich?",
+            "dann": "Wenn nicht, gemeinsam Fachbegriffe durch Alltagssprache ersetzen."
+          },
+          "ergebnis": "Schutzplan für den Innenraum, Gefährdungsbeurteilung mit Checkliste und eine Bewohnerinformation.",
+          "material": {
+            "vorhanden": [
+              "Merkblätter der Berufsgenossenschaft (aktuelle Fassung prüfen)"
+            ],
+            "vorbereiten": [
+              "Fallbeschreibung",
+              "Formblatt Gefährdungsbeurteilung",
+              "Checkliste Absturzsicherung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Was im Haus passiert, ist Sache der Bewohner.",
+              "klaerung": "Wer im bewohnten Haus arbeitet, ist für den Schutz vor Staub, Nässe und Gefahren durch die eigene Arbeit verantwortlich."
+            }
+          ],
+          "aufgabe": {
+            "text": "Während des Einbaus zieht ein Gewitter auf, das Dach ist offen. Beschreiben Sie Ihr Vorgehen.",
+            "erwartung": "Arbeiten auf dem Dach sicher beenden, Öffnung mit vorbereiteter Plane wetterfest schließen, Innenraum kontrollieren, Bewohner informieren. Gute Antworten nennen die vorbereitete Abdeckung als Teil der Planung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden versetzen sich in die Lage der Bewohner."
+            },
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden beurteilen Gefährdungen auf dem Dach."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 14. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    },
+    {
+      "nr": 17,
+      "titel": "Verbundkonstruktionen herstellen",
+      "jgst": "12",
+      "fach": "vk",
+      "stunden": 36,
+      "fpl": null,
+      "fundstelle": "LPSV S. 20",
+      "kompetenz": "Kundenauftrag und bauliche Situation analysieren, Verbund-, Hybrid- und Massivholzkonstruktionen mit ihren Anforderungen an Tragfähigkeit, Wärme-, Schall- und Brandschutz unterscheiden, nachhaltige Herstellung und Rückbau berücksichtigen, Konstruktion mit Tabellen bemessen, Anschlussdetails entwickeln, unter Absturzsicherung errichten und die Konstruktionsauswahl hinsichtlich Nachhaltigkeit reflektieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Nachhaltige Herstellung und Rückbau von Verbundkonstruktionen",
+          "text": "Sie berücksichtigen deren Anforderungen (Tragfähigkeit, Wärme-, Schall- und den Brandschutz) und unterscheiden Möglichkeiten der nachhaltigen Herstellung und des Rückbaus.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 20, Informieren",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Konstruktionsauswahl hinsichtlich Nachhaltigkeit reflektieren und optimieren",
+          "text": "Die Schülerinnen und Schüler reflektieren die Konstruktionsauswahl hinsichtlich ihrer Nachhaltigkeit und entwickeln Vorschläge zur Optimierung.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 20, Reflektieren",
+          "sdg": [
+            9,
+            12,
+            13
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Verbundkonstruktionen nach Herstellung und Rückbau vergleichen",
+          "beschreibung": "Die Lernenden vergleichen für eine Decke oder Wand eine Holz-Beton-Verbundkonstruktion, eine Massivholzkonstruktion und eine Hybridkonstruktion mit Stahl. Sie bewerten die Möglichkeiten einer nachhaltigen Herstellung und des Rückbaus und entwickeln Vorschläge zur Optimierung der gewählten Konstruktion.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            13
+          ],
+          "sdg": [
+            9,
+            12,
+            13
+          ],
+          "zu": [
+            "Nachhaltige Herstellung und Rückbau von Verbundkonstruktionen",
+            "Konstruktionsauswahl hinsichtlich Nachhaltigkeit reflektieren und optimieren"
+          ],
+          "leitfrage": "Wie wird eine Verbundkonstruktion gebaut, damit sie sich am Ende ihrer Nutzung wieder trennen lässt?",
+          "ziele": [
+            "Die Lernenden beschreiben Aufbau und Tragwirkung verschiedener Verbundkonstruktionen.",
+            "Die Lernenden bewerten Herstellung, Transport und Rückbau.",
+            "Die Lernenden schlagen Optimierungen für Trennbarkeit und Materialeinsatz vor."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, wie Holz und Beton in einer Verbunddecke zusammenwirken.",
+            "Ich kann lösbare und nicht lösbare Verbindungen unterscheiden.",
+            "Ich kann einen Vorschlag zur besseren Trennbarkeit begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Foto vom Abriss eines Gebäudes mit gemischtem Bauschutt. Frage: Was müsste ein Gebäude können, damit man es später wieder auseinanderbauen kann?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Drei Gruppen bearbeiten je eine Konstruktion mit Herstellerunterlagen: Aufbau, Tragwirkung, Materialien, Verbindungsmittel, Gewicht, Herstellung im Werk oder vor Ort."
+            },
+            {
+              "phase": "Rückbau",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen beschreiben, wie ihre Konstruktion in 60 Jahren zurückgebaut wird: welche Teile sich trennen lassen, was wiederverwendet, recycelt oder entsorgt wird."
+            },
+            {
+              "phase": "Optimierung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt Vorschläge zur Optimierung (lösbare Verbinder, Trennlagen, Elementierung, Kennzeichnung der Materialien) und ordnet sie nach Aufwand."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren einen Vorschlag mit Begründung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Rückbau",
+            "text": "Unterscheiden die Gruppen Wiederverwenden und Recyceln?",
+            "dann": "Wenn nicht, am Beispiel eines Balkens zeigen, was ganz bleibt und was zerkleinert wird."
+          },
+          "ergebnis": "Vergleich dreier Verbundkonstruktionen mit Rückbaukonzept und Optimierungsvorschlägen.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Herstellerunterlagen zu Verbundsystemen",
+              "Foto eines Abrisses mit gemischtem Bauschutt"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Rückbau ist Sache des Abbruchunternehmens, nicht des Zimmerers.",
+              "klaerung": "Ob sich ein Bauteil trennen lässt, entscheidet sich bei Planung und Einbau. Der Zimmerer legt mit Verbindungen und Schichten den Grundstein."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nennen Sie zwei Maßnahmen, mit denen eine Holz-Beton-Verbunddecke beim Rückbau besser getrennt werden kann.",
+            "erwartung": "Zum Beispiel Trennlage zwischen Holz und Beton bei vorgefertigten Elementen, lösbare Verbindungsmittel, Elementierung mit Kennzeichnung. Gute Antworten nennen die Folgen für Tragwirkung und Aufwand."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden denken die Konstruktion bis zum Rückbau voraus."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Tragwirkung, Aufwand und Trennbarkeit ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 15. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    },
+    {
+      "nr": 18,
+      "titel": "Hallenbinder fertigen und richten",
+      "jgst": "12",
+      "fach": "hb",
+      "stunden": 36,
+      "fpl": null,
+      "fundstelle": "LPSV S. 21",
+      "kompetenz": "Vorgaben zum Einsatz der Hallenbinder analysieren, Binderarten, Binderformen und statische Systeme vergleichen, Verbindungsarten unterscheiden, Herstellung, Zusammenbau, Transport und Richten planen, Binder unter wirtschaftlichen und ergonomischen Abläufen fertigen, Vorschläge für nachhaltiges Handeln entwickeln, richten und Dauerhaftigkeit und Nachhaltigkeit der Binderkonstruktion beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Vorschläge für nachhaltiges Handeln und Dauerhaftigkeit und Nachhaltigkeit der Binderkonstruktion",
+          "text": "Sie entwickeln Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich. […] Die Schülerinnen und Schüler reflektieren den Montageprozesse und beurteilen die Dauerhaftigkeit und Nachhaltigkeit der gesamten Binderkonstruktion.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 21, Durchführen und Reflektieren",
+          "sdg": [
+            9,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Hallenbinder nach Materialeinsatz, Dauerhaftigkeit und Arbeitsablauf beurteilen",
+          "beschreibung": "Für eine Lagerhalle vergleichen die Lernenden einen Brettschichtholzbinder als Vollwandträger und einen Fachwerkbinder mit Nagelplatten. Sie bewerten Holzbedarf, Herstellung, Transport, Montage und Dauerhaftigkeit und entwickeln Vorschläge für nachhaltiges Handeln bei Fertigung und Richten.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            10,
+            17
+          ],
+          "sdg": [
+            9,
+            12
+          ],
+          "zu": [
+            "Vorschläge für nachhaltiges Handeln und Dauerhaftigkeit und Nachhaltigkeit der Binderkonstruktion"
+          ],
+          "leitfrage": "Welcher Binder trägt die Halle mit wenig Material, lässt sich gut montieren und hält lange?",
+          "ziele": [
+            "Die Lernenden unterscheiden Binderarten und ihre statischen Systeme.",
+            "Die Lernenden vergleichen Holzbedarf, Transport und Montage zweier Binderarten.",
+            "Die Lernenden beurteilen Dauerhaftigkeit und Nachhaltigkeit und formulieren Vorschläge."
+          ],
+          "erfolgskriterien": [
+            "Ich kann Vollwandträger und Fachwerkträger unterscheiden.",
+            "Ich kann erklären, warum ein Fachwerkbinder oft weniger Holz braucht.",
+            "Ich kann zwei Voraussetzungen für eine lange Nutzungsdauer eines Binders nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos einer Halle mit Brettschichtholzbindern und einer mit Fachwerkbindern. Frage: Was ist gleich, was ist verschieden?"
+            },
+            {
+              "phase": "Vergleich",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen anhand von Beispielplänen Holzvolumen je Binder, Verbindungsmittel, Gewicht, Transportlänge und Montageaufwand."
+            },
+            {
+              "phase": "Dauerhaftigkeit",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen sammeln Einflüsse auf die Dauerhaftigkeit: Feuchte und Nutzung der Halle, Korrosion der Verbindungsmittel, konstruktiver Holzschutz, Kontrolle und Wartung."
+            },
+            {
+              "phase": "Vorschläge",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen formulieren Vorschläge für nachhaltiges Handeln bei Fertigung und Richten (zum Beispiel Verschnitt, Transportplanung, Schutz vor Nässe, ergonomische Hebehilfen) und schätzen Aufwand und Nutzen ein."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält die drei überzeugendsten Vorschläge fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Wird auch das Gewicht für Transport und Montage berücksichtigt?",
+            "dann": "Wenn nicht, fragen, welche Hebeeinrichtung für jeden Binder nötig ist."
+          },
+          "ergebnis": "Vergleich zweier Binderarten, Einflüsse auf die Dauerhaftigkeit und Vorschläge für nachhaltiges Handeln.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Beispielpläne eines Vollwand- und eines Fachwerkbinders",
+              "Fotos von Hallen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein größerer Querschnitt hält automatisch länger.",
+              "klaerung": "Die Dauerhaftigkeit hängt vor allem von Feuchte, Holzschutz und Verbindungen ab. Überdimensionierung verbraucht Material ohne Gewinn an Lebensdauer."
+            }
+          ],
+          "aufgabe": {
+            "text": "Die Halle soll als Reithalle mit hoher Luftfeuchte genutzt werden. Nennen Sie zwei Folgen für die Wahl und Ausführung der Binder.",
+            "erwartung": "Zum Beispiel korrosionsgeschützte Verbindungsmittel, Nutzungsklasse beachten, Belüftung und konstruktiver Holzschutz, regelmäßige Kontrolle. Gute Antworten verbinden Nutzung und Konstruktion."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Material, Aufwand und Dauerhaftigkeit ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 16. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    },
+    {
+      "nr": 19,
+      "titel": "Bestandsgebäude sanieren",
+      "jgst": "12",
+      "fach": "bs",
+      "stunden": 36,
+      "fpl": null,
+      "fundstelle": "LPSV S. 22",
+      "kompetenz": "Bauliche Situation mit Thermografie und Luftdichtheitsprüfung analysieren und Mängel dokumentieren, Sanierungsmaßnahmen für Steildach und Außenwand erkunden, wirtschaftliche und nachhaltige Sanierung mit nachwachsenden Rohstoffen und Abfallvermeidung planen, Arbeitsschutz bei Asbest und Mineralfaser berücksichtigen, Stoffe beim Rückbau umweltschonend verwerten oder entsorgen, Kunden zur Instandhaltung beraten und die Maßnahme beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Wirtschaftliche und nachhaltige Sanierung mit nachwachsenden Rohstoffen und Abfallvermeidung",
+          "text": "Sie wählen Verfahren, die eine wirtschaftliche und nachhaltige Sanierung ermöglichen, indem sie vorrangig nachwachsende Rohstoffe nutzen und die Vermeidung von Abfällen planen.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 22, Planen",
+          "sdg": [
+            12,
+            13,
+            15
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Analyse und Maßnahmen gegen Wärmeverlust und Feuchteschäden",
+          "text": "Die Schülerinnen und Schüler analysieren die bauliche Situation unter bauphysikalischen Gesichtspunkten auch mit digitalen Medien (Thermografie, Luftdichtheitsprüfung) und informieren sich über Sanierungsmaßnahmen (Maßnahmen gegen Wärmeverlust und Feuchteschäden, Verbesserung des sommerlichen Wärmeschutzes, des Schallschutzes, des Raumklimas).",
+          "zitat": false,
+          "fundstelle": "LPSV S. 22, Analysieren und Informieren",
+          "sdg": [
+            7,
+            11,
+            13
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Arbeitsschutz bei Asbest und Mineralfaserdämmung",
+          "text": "Sie berücksichtigen den Arbeitsschutz (Asbest, Mineralfaserdämmung) sowie die Unfallverhütungsmaßnahmen.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 22, Planen",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschonende Wiederverwertung oder Entsorgung beim Rückbau",
+          "text": "Beim Rückbau führen sie Stoffe und Materialien einer umweltschonenden Wiederverwertung oder Entsorgung zu (Gefahrstoffe, Rückbau, Recycling).",
+          "zitat": true,
+          "fundstelle": "LPSV S. 22, Durchführen",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Sanierungskonzept für Steildach und Außenwand mit nachwachsenden Rohstoffen erstellen",
+          "beschreibung": "Die Lernenden analysieren ein Bestandsgebäude mit Wärmebildern und Messergebnissen einer Luftdichtheitsprüfung, erfassen die Mängel und erstellen ein Sanierungskonzept für Dach und Außenwand. Dabei nutzen sie vorrangig nachwachsende Rohstoffe, planen Abfallvermeidung und verbessern den sommerlichen Wärmeschutz.",
+          "dauer": "3 UE",
+          "baut_auf": [
+            11,
+            12
+          ],
+          "sdg": [
+            7,
+            11,
+            12,
+            13
+          ],
+          "zu": [
+            "Wirtschaftliche und nachhaltige Sanierung mit nachwachsenden Rohstoffen und Abfallvermeidung",
+            "Analyse und Maßnahmen gegen Wärmeverlust und Feuchteschäden"
+          ],
+          "leitfrage": "Wie macht die Klasse ein altes Haus fit für die nächsten Jahrzehnte, mit möglichst wenig neuem Material und Abfall?",
+          "ziele": [
+            "Die Lernenden werten Wärmebilder und Ergebnisse einer Luftdichtheitsprüfung aus.",
+            "Die Lernenden planen Maßnahmen für Dach und Außenwand mit nachwachsenden Rohstoffen.",
+            "Die Lernenden planen Abfallvermeidung und begründen das Konzept gegenüber dem Kunden."
+          ],
+          "erfolgskriterien": [
+            "Ich kann auf einem Wärmebild Wärmebrücken und Undichtheiten erkennen.",
+            "Ich kann zwei Sanierungsmaßnahmen mit nachwachsenden Dämmstoffen beschreiben.",
+            "Ich kann erklären, wie bei der Sanierung Abfälle vermieden werden."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Wärmebilder eines Hauses aus den 1970er Jahren und die Beschreibung der Bewohner (kalte Ecken, Schimmel im Schlafzimmer, heißes Dachgeschoss). Frage: Welche Ursachen vermutet die Klasse?"
+            },
+            {
+              "phase": "Analyse",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen werten Wärmebilder und Messprotokoll aus, markieren Mängel auf einem Schnitt und ordnen Ursachen zu (Wärmebrücke, Leckage, fehlende Dämmung, Feuchte)."
+            },
+            {
+              "phase": "Konzept",
+              "min": 45,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen planen Maßnahmen für Dach und Außenwand: Dämmstoffe aus nachwachsenden Rohstoffen, Luftdichtheit, sommerlicher Wärmeschutz, Erhalt vorhandener Bauteile, Abfallvermeidung beim Rückbau. Sie schätzen den Materialbedarf ab."
+            },
+            {
+              "phase": "Vorstellung",
+              "min": 30,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihr Konzept als Kundenberatung vor. Die Klasse prüft, ob die Mängel behoben sind und ob die Maßnahmen wirtschaftlich vertretbar sind."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle schreiben eine kurze Begründung, warum ihr Konzept nachhaltig ist, mit Bezug auf Material, Energie und Abfall."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Konzept",
+            "text": "Werden vorhandene Bauteile erhalten, wo es möglich ist?",
+            "dann": "Wenn alles ausgebaut wird, fragen, welche Schicht noch funktionsfähig ist und bleiben kann."
+          },
+          "ergebnis": "Mängelanalyse und Sanierungskonzept mit Materialbedarf und Begründung.",
+          "wirkung": {
+            "an": "Kunden (Rollenspiel), freiwillig: eigenes Umfeld",
+            "text": "Das Konzept wird als Kundenberatung vorgestellt. Wer möchte, nutzt die Mängelanalyse für ein Gespräch über ein Gebäude im eigenen Umfeld, ohne Bewertung der Eigentümer."
+          },
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Wärmebilder und Messprotokoll einer Luftdichtheitsprüfung (Beispiel)",
+              "Schnittzeichnung des Bestandsgebäudes",
+              "Herstellerunterlagen nachwachsender Dämmstoffe (Beispielwerte, aktuell prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Bei einer Sanierung muss alles raus.",
+              "klaerung": "Funktionsfähige Bauteile zu erhalten spart Material, Kosten und Abfall. Die Analyse zeigt, was bleiben kann."
+            },
+            {
+              "vorstellung": "Eine dichtere Hülle führt zu Schimmel.",
+              "klaerung": "Schimmel entsteht durch Tauwasser an kalten Stellen und durch Feuchte. Eine luftdichte, gut gedämmte Hülle mit angepasstem Lüften verringert das Risiko."
+            }
+          ],
+          "aufgabe": {
+            "text": "Das Wärmebild zeigt an der Traufe einen dunklen, also kalten Bereich innen. Nennen Sie eine mögliche Ursache und eine Maßnahme.",
+            "erwartung": "Zum Beispiel fehlende oder verrutschte Dämmung, Luftundichtheit an der Fußpfette. Maßnahme: Dämmung schließen, Luftdichtheitsschicht anschließen. Gute Antworten verbinden Bild, Ursache und Maßnahme."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Messwerte, Bauphysik und Materialwahl."
+            },
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden planen für die künftige Nutzung des Gebäudes."
+            }
+          ]
+        },
+        {
+          "titel": "Rückbau mit Gefahrstoffverdacht und Wertstofftrennung planen",
+          "beschreibung": "Vor der Sanierung eines Dachs aus den 1960er Jahren planen die Lernenden den Rückbau: Sie prüfen den Verdacht auf Asbest (zum Beispiel Faserzementplatten), alte Mineralwolle und Holzschutzmittel, legen Arbeitsschutz fest und organisieren die Trennung der Stoffe für Wiederverwertung oder Entsorgung.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            4,
+            11
+          ],
+          "sdg": [
+            3,
+            12
+          ],
+          "zu": [
+            "Arbeitsschutz bei Asbest und Mineralfaserdämmung",
+            "Umweltschonende Wiederverwertung oder Entsorgung beim Rückbau"
+          ],
+          "leitfrage": "Wie baut das Team das alte Dach so zurück, dass alle gesund bleiben und möglichst viel wiederverwertet wird?",
+          "ziele": [
+            "Die Lernenden erkennen Bauteile mit Gefahrstoffverdacht im Bestand.",
+            "Die Lernenden legen fest, wann eine Fachfirma mit Sachkunde zuständig ist.",
+            "Die Lernenden planen die Trennung der Stoffe nach Wiederverwendung, Recycling und Entsorgung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Bauteile nennen, bei denen im Altbau Gefahrstoffe vorkommen können.",
+            "Ich kann erklären, warum bei Asbestverdacht die Arbeit unterbrochen wird.",
+            "Ich kann einen Plan zur Trennung der Rückbaustoffe erstellen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos eines Altbaudachs mit Wellplatten, alter Dämmung und behandelten Hölzern. Frage: Was darf man hier nicht einfach abreißen?"
+            },
+            {
+              "phase": "Gefahrstoffe",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ordnen Bauteile möglichen Gefahrstoffen zu und entnehmen Merkblättern der Berufsgenossenschaft, welche Arbeiten nur mit Sachkunde und Anzeige zulässig sind."
+            },
+            {
+              "phase": "Trennplan",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen einen Trennplan: Ziegel und Balken zur Wiederverwendung, Holz nach Altholzkategorie, Metall, Dämmstoffe, gefährliche Abfälle. Sie planen Container, Kennzeichnung und Nachweise."
+            },
+            {
+              "phase": "Abgleich",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen vergleichen ihre Pläne. Die Klasse klärt offene Fragen zur Zuständigkeit."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren das Vorgehen bei einem Gefahrstoffverdacht."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Trennplan",
+            "text": "Wird behandeltes Altholz getrennt von unbehandeltem erfasst?",
+            "dann": "Wenn nicht, die Altholzkategorien kurz gemeinsam ansehen."
+          },
+          "ergebnis": "Zuordnung der Gefahrstoffverdachte und Trennplan für den Rückbau.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Fotos eines Altbaudachs",
+              "Merkblätter der Berufsgenossenschaft zu Asbest, Mineralwolle und Holzschutzmitteln (aktuelle Fassung prüfen)",
+              "Übersicht der Altholzkategorien"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Asbestplatten kann man mit Schutzmaske selbst abnehmen.",
+              "klaerung": "Arbeiten an asbesthaltigen Bauteilen sind nur mit Sachkunde, Anzeige und besonderen Schutzmaßnahmen zulässig. Bei Verdacht wird die Arbeit unterbrochen."
+            },
+            {
+              "vorstellung": "Altholz ist immer Abfall.",
+              "klaerung": "Unbehandeltes, gut erhaltenes Holz kann wiederverwendet oder stofflich verwertet werden. Behandeltes Holz wird nach Kategorie getrennt."
+            }
+          ],
+          "aufgabe": {
+            "text": "Beim Abdecken eines Schuppendachs finden Sie Wellplatten aus den 1970er Jahren. Beschreiben Sie Ihr Vorgehen.",
+            "erwartung": "Arbeit nicht beginnen oder unterbrechen, Vorgesetzte informieren, Material prüfen lassen, bei Asbest nur durch sachkundige Fachkräfte mit Anzeige ausbauen lassen, Entsorgung als gefährlicher Abfall."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Gefahren und handeln vorsichtig."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 17. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    },
+    {
+      "nr": 20,
+      "titel": "Historische Fachwerke sanieren",
+      "jgst": "12",
+      "fach": "hf",
+      "stunden": 27,
+      "fpl": null,
+      "fundstelle": "LPSV S. 23",
+      "kompetenz": "Baulichen Zustand historischer Fachwerke mit Laserscanning, Tachymetrie und Bohrwiderstandsmessung analysieren und dokumentieren, Fachwerkstile, Zunft und Brauchtum kennen, erhaltenswerte Bausubstanz und Schadensursachen erkennen, Erhalt und Schutz der Bausubstanz unter Denkmalschutz sowie bauphysikalischen und ökologischen Anforderungen planen, Holzbauteile ersetzen und ergänzen, Gefahrstoffe sicher handhaben und Qualität und Dauerhaftigkeit beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Erhaltenswerte Bausubstanz erkennen und Schadensursachen ermitteln",
+          "text": "Sie erkennen erhaltenswerte Bausubstanz, ermitteln die Schadensursachen und unterscheiden Verfahren zur Sanierung von Holzkonstruktionen.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 23, Informieren",
+          "sdg": [
+            11,
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Konstruktiver und chemischer Holzschutz unter bauphysikalischen und ökologischen Anforderungen",
+          "text": "Die Schülerinnen und Schüler planen die Maßnahmen zum Erhalt und Schutz der Bausubstanz (konstruktiver, chemischer Holzschutz) unter Berücksichtigung […] der auftragsspezifischen Vorgaben (Denkmalschutz) sowie der bauphysikalischen und ökologischen Anforderungen.",
+          "zitat": true,
+          "fundstelle": "LPSV S. 23, Planen",
+          "sdg": [
+            11,
+            15
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Umgang mit Gefahrstoffen, Gesundheitsschutz und Entsorgung",
+          "text": "Dabei achten sie auf Sicherheit am Arbeitsplatz für sich und andere, die Einhaltung der geplanten Unfallverhütungsmaßnahmen sowie den Umgang mit Gefahrstoffen (Gesundheitsschutz, Entsorgung).",
+          "zitat": true,
+          "fundstelle": "LPSV S. 23, Durchführen",
+          "sdg": [
+            3,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Schadhaften Fachwerkbalken mit einer Holzprothese erhalten",
+          "beschreibung": "An einem historischen Fachwerk ist ein Ständer am Fuß durch Feuchte zerstört. Die Lernenden dokumentieren den Schaden, ermitteln die Ursache und planen eine Prothese mit traditioneller Verbindung, sodass möglichst viel originale Bausubstanz erhalten bleibt. Sie vergleichen die Reparatur mit dem Austausch des ganzen Ständers.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            5,
+            19
+          ],
+          "sdg": [
+            11,
+            12,
+            15
+          ],
+          "zu": [
+            "Erhaltenswerte Bausubstanz erkennen und Schadensursachen ermitteln"
+          ],
+          "leitfrage": "Wie viel vom alten Holz lässt sich retten, und warum lohnt sich das?",
+          "ziele": [
+            "Die Lernenden dokumentieren einen Schaden und ermitteln seine Ursache.",
+            "Die Lernenden planen eine Prothese mit geeigneter Verbindung.",
+            "Die Lernenden vergleichen Reparatur und Austausch nach Bausubstanz, Material, Aufwand und Denkmalschutz."
+          ],
+          "erfolgskriterien": [
+            "Ich kann einen Schaden mit Foto, Skizze und Beschreibung dokumentieren.",
+            "Ich kann eine Verbindung für eine Prothese auswählen und begründen.",
+            "Ich kann erklären, warum der Erhalt originaler Bausubstanz wichtig ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos eines Fachwerkhauses in der Region und eines zerstörten Ständerfußes. Frage: Warum ist das Holz hier kaputt, und was würde der Denkmalschutz sagen?"
+            },
+            {
+              "phase": "Dokumentation",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare dokumentieren den Schaden anhand von Fotos oder einem Werkstück: Lage, Ausmaß, Ursache (Spritzwasser, Sockel, Anstrich), weitere Prüfung (Bohrwiderstand)."
+            },
+            {
+              "phase": "Planung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen planen die Prothese: Schnittführung, Verbindung (zum Beispiel schräges Blatt, Zapfen), Holzart und Feuchte des Ersatzholzes, temporäre Abfangung, Behebung der Ursache."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht Prothese und Austausch nach erhaltener Substanz, Materialbedarf, Aufwand und Anforderungen des Denkmalschutzes."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren, warum die Ursache behoben werden muss."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Beheben die Gruppen auch die Schadensursache?",
+            "dann": "Wenn nicht, fragen, was mit der neuen Prothese in zehn Jahren geschieht."
+          },
+          "ergebnis": "Schadensdokumentation, Planung einer Prothese und Vergleich mit dem Austausch.",
+          "material": {
+            "vorhanden": [
+              "Werkstück mit Schaden oder Fotos",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Fotos eines Fachwerkhauses der Region",
+              "Skizzenvorlage für Holzverbindungen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Neues Holz ist immer besser als altes.",
+              "klaerung": "Altes, trockenes Holz ist oft sehr tragfähig. Sein Erhalt spart Material und bewahrt die historische Substanz."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Bauherr möchte den ganzen Ständer erneuern, weil es schneller geht. Nennen Sie ihm zwei Gründe für eine Prothese.",
+            "erwartung": "Mehr originale Bausubstanz bleibt erhalten (Denkmalschutz, Wert des Hauses), weniger Eingriff in angrenzende Bauteile und Gefache, geringerer Materialbedarf. Gute Antworten bleiben sachlich und nennen auch den Aufwand."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden betrachten das Gebäude als Teil der Baukultur."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Erhalt, Aufwand und Kosten ab."
+            }
+          ]
+        },
+        {
+          "titel": "Holzschutz im Fachwerk planen und belastetes Altholz sicher handhaben",
+          "beschreibung": "Die Lernenden planen für eine Fachwerksanierung den Schutz des Holzes und ziehen dabei konstruktive Maßnahmen chemischen vor. Sie prüfen, ob altes Holz mit früheren Holzschutzmitteln belastet sein kann, und legen Gesundheitsschutz und Entsorgung fest.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            2,
+            19
+          ],
+          "sdg": [
+            3,
+            12,
+            15
+          ],
+          "zu": [
+            "Konstruktiver und chemischer Holzschutz unter bauphysikalischen und ökologischen Anforderungen",
+            "Umgang mit Gefahrstoffen, Gesundheitsschutz und Entsorgung"
+          ],
+          "leitfrage": "Wie schützt die Klasse das Fachwerk für die nächsten hundert Jahre, ohne Menschen und Umwelt zu belasten?",
+          "ziele": [
+            "Die Lernenden ordnen Holzschutzmaßnahmen nach dem Vorrang konstruktiv vor chemisch.",
+            "Die Lernenden erkennen Hinweise auf frühere Holzschutzmittel im Altholz.",
+            "Die Lernenden planen Gesundheitsschutz und Entsorgung beim Bearbeiten belasteten Holzes."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei Maßnahmen des konstruktiven Holzschutzes am Fachwerk nennen.",
+            "Ich kann erklären, warum chemischer Holzschutz nur bei Bedarf eingesetzt wird.",
+            "Ich kann beschreiben, wie belastetes Altholz entsorgt wird."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt dunkel verfärbte Balken aus einem Dachstuhl der 1970er Jahre und ein altes Holzschutzmittelgebinde (Foto). Frage: Was kann in diesem Holz stecken?"
+            },
+            {
+              "phase": "Holzschutz",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen planen den Holzschutz für ein sanierungsbedürftiges Fachwerk: Sockel, Spritzwasserschutz, Wetterseite, Ausfachung, diffusionsoffene Anstriche. Sie prüfen, wo chemischer Schutz nach den Regeln der Technik nötig wäre."
+            },
+            {
+              "phase": "Altholz",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen entnehmen Merkblättern, wie frühere Holzschutzmittel (zum Beispiel PCP, Lindan) erkannt und behandelt werden, und planen Staubschutz, Absaugung, Schutzausrüstung und Entsorgung als gefährlicher Abfall."
+            },
+            {
+              "phase": "Abgleich",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht die Planungen und hält fest, welche Fragen eine Analyse durch Fachleute klärt."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren den Vorrang des konstruktiven Holzschutzes mit Begründung."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Holzschutz",
+            "text": "Beginnen die Gruppen mit konstruktiven Maßnahmen?",
+            "dann": "Wenn sofort ein Mittel gewählt wird, nach der Ursache des Schadens fragen."
+          },
+          "ergebnis": "Holzschutzplanung für ein Fachwerk und Regeln für den Umgang mit belastetem Altholz.",
+          "material": {
+            "vorhanden": [
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Fotos von belastetem Altholz",
+              "Merkblätter zu früheren Holzschutzmitteln und zur Entsorgung von Altholz (aktuelle Fassung prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Viel Holzschutzmittel hilft viel.",
+              "klaerung": "Chemischer Holzschutz wird nur eingesetzt, wenn konstruktive Maßnahmen nicht genügen. Überdosierung belastet Gesundheit und Umwelt ohne zusätzlichen Schutz."
+            },
+            {
+              "vorstellung": "Altes Holz ist unbedenklich, weil die Mittel längst verflogen sind.",
+              "klaerung": "Manche früheren Wirkstoffe sind langlebig und gelangen beim Bearbeiten mit dem Staub in die Atemluft."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde möchte die alten Balken seines Fachwerks abschleifen und offen zeigen. Was klären Sie vorher?",
+            "erwartung": "Ob die Balken mit früheren Holzschutzmitteln behandelt wurden (Analyse), Schutzmaßnahmen beim Schleifen, Entsorgung des Staubs. Gute Antworten nennen den Schutz der Bewohner."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Risiken und wägen Schutzmaßnahmen ab."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen den Holzschutz für eine lange Nutzungsdauer."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im KMK-Rahmenlehrplan Lernfeld 18. Die LPSV nummeriert die fachlichen Pflichtfächer nicht, die Nummer hier setzt die Zählung des Berufsgrundschuljahres fort."
+    }
+  ]
+}
