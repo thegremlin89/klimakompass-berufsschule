@@ -1,7 +1,15 @@
 {
   "hinweis": "Änderungsprotokoll. Neue Funktionen und neue Inhalte, keine reinen Designänderungen. version ist Datum und Uhrzeit (Europe/Berlin) des Pushs auf main und wird bei jedem Push gesetzt.",
-  "version": "2026-12-19T01:17",
+  "version": "2026-12-19T06:31",
   "eintraege": [
+    {
+      "version": "2026-12-19T06:31",
+      "titel": "Maler/-in und Lackierer/-in",
+      "punkte": [
+        "Neu: Maler/-in und Lackierer/-in in allen fünf Fachrichtungen (Ausbautechnik und Oberflächengestaltung, Bauten- und Korrosionsschutz, Energieeffizienz- und Gestaltungstechnik, Gestaltung und Instandhaltung, Kirchenmalerei und Denkmalpflege) mit den Jahrgangsstufen 10 bis 12 aus der LPR 2021, 41 Bezügen und 35 ausgearbeiteten Unterrichtsideen, unter anderem zur Werkzeugreinigung ohne belastetes Abwasser, staubarmen Untergrundvorbereitung, Überholung statt Erneuerung, kontrastreichen Farbgestaltung für Menschen mit eingeschränktem Sehvermögen, Putzarbeit bei Hitze und Starkregen, Algenschutz mit und ohne Biozide, Dämmstoffwahl nach Nachhaltigkeit, Einhausung von Strahlarbeiten, Rückbau alter Wärmedämmverbundsysteme, historischen Pigmenten und Vergoldung.",
+        "Neues Berufsfeld Farbtechnik und Raumgestaltung."
+      ]
+    },
     {
       "version": "2026-12-19T01:17",
       "titel": "Zimmerer/-in",

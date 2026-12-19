@@ -1,0 +1,2715 @@
+{
+  "id": "maler-lackierer-kirchenmalerei",
+  "name": "Maler/-in und Lackierer/-in, Fachrichtung Kirchenmalerei und Denkmalpflege",
+  "berufsfeld": "farbtechnik",
+  "dauer_monate": 36,
+  "stand": "2026-12-19",
+  "quellen": [
+    {
+      "art": "Lehrplanrichtlinien Bayern",
+      "titel": "Lehrplanrichtlinien für die Berufsschule, Fachklassen Maler und Lackierer/Malerin und Lackiererin, Jahrgangsstufen 10 bis 12",
+      "herausgeber": "ISB München im Auftrag des StMUK",
+      "stand": "2021-08",
+      "gueltig_ab": "Schuljahr 2021/22 (Verfügung vom 20.08.2021)",
+      "url": "https://www.isb.bayern.de/fileadmin/user_upload/Berufliche_Schulen/Berufsschule/Lehrplan/bs_lpr_maler_und_lackierer.pdf",
+      "kuerzel": "LPR"
+    },
+    {
+      "art": "Rahmenlehrplan KMK",
+      "titel": "Rahmenlehrplan für den Ausbildungsberuf Maler und Lackierer und Malerin und Lackiererin",
+      "stand": "Beschluss vom 18.12.2020",
+      "url": "https://www.kmk.org/service/servicebereich-berufliche-schulen/downloadbereich-rahmenlehrplaene?tx_fedownloads_single%5Baction%5D=forceDownload&tx_fedownloads_single%5Bcontroller%5D=Downloads&tx_fedownloads_single%5Bdownload%5D=46879&type=150",
+      "kuerzel": "RLP"
+    }
+  ],
+  "standardberufsbildposition_nachhaltigkeit": true,
+  "jahrgangsstufen": [
+    {
+      "id": "10",
+      "name": "Jahrgangsstufe 10",
+      "ausbildungsjahr": "1. Ausbildungsjahr",
+      "hinweis": "Die Reihenfolge der Lernfelder innerhalb einer Jahrgangsstufe ist nicht verbindlich (LPR S. 3). Die Lernfelder 1 bis 4 sind für alle Fachrichtungen gleich und lassen eine gemeinsame Beschulung mit Fahrzeuglackiererinnen und Fahrzeuglackierern zu (LPR S. 20)."
+    },
+    {
+      "id": "11",
+      "name": "Jahrgangsstufe 11",
+      "ausbildungsjahr": "2. Ausbildungsjahr",
+      "hinweis": "Die Lernfelder 1 bis 8 sind vor Teil 1 der gestreckten Abschlussprüfung zu unterrichten (LPR S. 20)."
+    },
+    {
+      "id": "12",
+      "name": "Jahrgangsstufe 12",
+      "ausbildungsjahr": "3. Ausbildungsjahr",
+      "hinweis": "In der Fachrichtung Kirchenmalerei und Denkmalpflege werden alle Lernfelder der Jahrgangsstufe 12 fachrichtungsspezifisch unterrichtet (LPR S. 19)."
+    }
+  ],
+  "faecher": [
+    {
+      "id": "ub",
+      "name": "Untergrundbearbeitung"
+    },
+    {
+      "id": "ob",
+      "name": "Oberflächenbearbeitung"
+    },
+    {
+      "id": "tp",
+      "name": "Trockenbau und Putz"
+    },
+    {
+      "id": "mfv",
+      "name": "Mal-, Fass- und Vergoldetechniken"
+    },
+    {
+      "id": "inst",
+      "name": "Instandsetzung"
+    }
+  ],
+  "stundentafel": {
+    "fundstelle": "LPR S. 12 und 13",
+    "teilzeit": {
+      "beschreibung": "Einzeltagesunterricht, Wochenstunden (Jgst. 10: 1,5 Tage, Jgst. 11 und 12: 1 Tag), 0 heißt: in dieser Jahrgangsstufe nicht unterrichtet. Dazu Wahlunterricht nach BSO.",
+      "spalten": [
+        "10",
+        "11",
+        "12"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "fach": "Untergrundbearbeitung",
+          "werte": [
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "Oberflächenbearbeitung",
+          "werte": [
+            6,
+            3,
+            0
+          ]
+        },
+        {
+          "fach": "Trockenbau und Putz",
+          "werte": [
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "fach": "Mal-, Fass- und Vergoldetechniken",
+          "werte": [
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "fach": "Instandsetzung",
+          "werte": [
+            0,
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    "block": {
+      "beschreibung": "Blockunterricht, je 10 Wochen, Wochenstunden, 0 heißt: in dieser Jahrgangsstufe nicht unterrichtet. Dazu Wahlunterricht nach BSO.",
+      "spalten": [
+        "10",
+        "11",
+        "12"
+      ],
+      "zeilen": [
+        {
+          "fach": "Religionslehre",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Deutsch",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Politik und Gesellschaft",
+          "werte": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "fach": "Sport",
+          "werte": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "fach": "Untergrundbearbeitung",
+          "werte": [
+            14,
+            0,
+            0
+          ]
+        },
+        {
+          "fach": "Oberflächenbearbeitung",
+          "werte": [
+            14,
+            16,
+            0
+          ]
+        },
+        {
+          "fach": "Trockenbau und Putz",
+          "werte": [
+            0,
+            12,
+            0
+          ]
+        },
+        {
+          "fach": "Mal-, Fass- und Vergoldetechniken",
+          "werte": [
+            0,
+            0,
+            14
+          ]
+        },
+        {
+          "fach": "Instandsetzung",
+          "werte": [
+            0,
+            0,
+            14
+          ]
+        }
+      ]
+    }
+  },
+  "einleitung": "Malerinnen und Maler und Lackiererinnen und Lackierer bereiten Untergründe vor, beschichten, gestalten und bekleiden Oberflächen, bauen Trockenbauelemente ein und erstellen Putze. Schwerpunkt der Fachrichtung Kirchenmalerei und Denkmalpflege sind Werk- und Beschichtungsstoffe nach historischen Rezepturen, historische und gestalterische Arbeitstechniken, Rekonstruktionen und Reproduktionen sowie Instandsetzungsmaßnahmen im Rahmen der Denkmalpflege (LPR S. 18). Die Lernfelder 1 bis 8 der Jahrgangsstufen 10 und 11 sind für alle fünf Fachrichtungen gleich. In der Jahrgangsstufe 12 folgen vier fachrichtungsspezifische Lernfelder zu Mal-, Fass- und Vergoldetechniken und zur Instandsetzung im Rahmen der Denkmalpflege. Arbeitssicherheit, Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder. Mehrere Lernfelder nennen die Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft, Vorschläge für nachhaltiges Handeln, Abfallvermeidung und wirtschaftliche, umweltverträgliche und soziale Gesichtspunkte der Nachhaltigkeit wörtlich.",
+  "uebergreifend": [
+    {
+      "stufe": "explizit",
+      "thema": "Mitgestaltung von Arbeitswelt und Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung",
+      "text": "Damit werden die Schülerinnen und Schüler zur Erfüllung der spezifischen Aufgaben im Beruf sowie zur Mitgestaltung der Arbeitswelt und der Gesellschaft in sozialer, ökonomischer und ökologischer Verantwortung […] befähigt.",
+      "zitat": true,
+      "fundstelle": "LPR S. 2, Bildungs- und Erziehungsauftrag",
+      "sdg": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "stufe": "explizit",
+      "thema": "Arbeitssicherheit, Gesundheits- und Umweltschutz als durchgängige Ziele",
+      "text": "Die Förderung und Anwendung von Kompetenzen in den Bereichen Arbeitssicherheit, Gesundheits- und Umweltschutz sind durchgängige Ziele aller Lernfelder.",
+      "zitat": true,
+      "fundstelle": "LPR S. 19, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        3,
+        8,
+        12
+      ]
+    },
+    {
+      "stufe": "direkt",
+      "thema": "Erhalt von Baudenkmälern als Schwerpunkt der Fachrichtung",
+      "text": "Die Fachrichtung Kirchenmalerei und Denkmalpflege hat ihren Schwerpunkt im Herstellen von Werk- und Beschichtungsstoffen nach historischen Rezepturen, in historischen Arbeitstechniken und in Instandsetzungsmaßnahmen im Rahmen der Denkmalpflege. Das trägt zum Schutz des Kulturerbes bei.",
+      "zitat": false,
+      "fundstelle": "LPR S. 18, Berufsbezogene Vorbemerkungen",
+      "sdg": [
+        11
+      ]
+    }
+  ],
+  "lernfelder": [
+    {
+      "nr": 1,
+      "titel": "Oberflächen vorbereiten und beschichten",
+      "jgst": "10",
+      "fach": "ob",
+      "stunden": 70,
+      "fpl": 20,
+      "fundstelle": "LPR S. 21",
+      "kompetenz": "Arbeitsplätze nach Gefährdungspotential einrichten und sicher nutzen, Untergrundvorbereitung, Beschichtungsaufbau und Applikationsverfahren planen, Persönliche Schutzausrüstung festlegen, Abklebe- und Abdeckarbeiten ausführen, Oberflächen erstbeschichten und die Oberflächenqualität kontrollieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft",
+          "text": "Dabei beachten sie Möglichkeiten zur Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft im eigenen Aufgabenbereich (Entsorgung, Reinigen von Werkzeugen).",
+          "zitat": true,
+          "fundstelle": "LPR S. 21, Absatz 5",
+          "sdg": [
+            6,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Gefährdungen am Arbeitsplatz und Persönliche Schutzausrüstung",
+          "text": "Die Lernenden analysieren den Arbeitsplatz nach seinem Gefährdungspotential (Gefahrstoffe, Ordnung am Arbeitsplatz, Betriebsanweisungen, Umgang mit elektrischem Strom) und legen die notwendige Persönliche Schutzausrüstung fest.",
+          "zitat": false,
+          "fundstelle": "LPR S. 21, Absatz 2 und 3",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Reinigung von Werkzeugen und Entsorgung von Restmengen organisieren",
+          "beschreibung": "Die Lernenden reinigen Pinsel, Rollen und Gefäße nach Arbeiten mit wasserverdünnbaren und lösemittelhaltigen Beschichtungsstoffen und vergleichen dabei verschiedene Vorgehensweisen. Sie legen fest, wie Restmengen, Reinigungswasser und leere Gebinde in der Schulwerkstatt erfasst und entsorgt werden, und halten das in einer Arbeitsanweisung fest.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            6,
+            12
+          ],
+          "zu": [
+            "Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft"
+          ],
+          "leitfrage": "Wie richtet die Klasse ihren Arbeitsplatz so ein, dass vom Beschichten nichts ins Abwasser oder in den Restmüll gelangt, was dort nicht hingehört?",
+          "ziele": [
+            "Die Lernenden unterscheiden die Reinigung von Werkzeugen bei wasserverdünnbaren und lösemittelhaltigen Stoffen.",
+            "Die Lernenden ordnen Restmengen, Reinigungswasser und Gebinde einem Entsorgungsweg zu.",
+            "Die Lernenden formulieren eine Arbeitsanweisung für die Werkzeugreinigung in der Schulwerkstatt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum Farbreste nicht in den Ausguss gehören.",
+            "Ich kann Werkzeug mit wenig Wasser oder Lösemittel gründlich reinigen.",
+            "Ich kann für jede Art von Rest den richtigen Sammelbehälter nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Glas mit trübem Reinigungswasser vom Vortag. Frage: Wohin damit, und wie hätte weniger davon entstehen können?"
+            },
+            {
+              "phase": "Erprobung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen reinigen je eine Rolle und einen Pinsel nach zwei Verfahren (zum Beispiel ausstreichen und in mehreren kleinen Wassermengen auswaschen gegen Auswaschen unter fließendem Wasser). Sie messen die verbrauchte Wassermenge und vergleichen das Ergebnis."
+            },
+            {
+              "phase": "Information",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen auf dem technischen Merkblatt und dem Sicherheitsdatenblatt eines Beschichtungsstoffs die Hinweise zur Reinigung und Entsorgung und markieren, was für die Werkstatt gilt."
+            },
+            {
+              "phase": "Arbeitsanweisung",
+              "min": 25,
+              "sozialform": "Plenum",
+              "text": "Die Klasse erstellt gemeinsam eine Arbeitsanweisung: Restmengen im Gebinde lassen und verschließen, Werkzeug ausstreichen, Reinigungswasser sammeln und absetzen lassen, eingetrocknete Reste und leere Gebinde getrennt erfassen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren drei Regeln, die sie ab der nächsten Stunde anwenden."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erprobung",
+            "text": "Messen die Gruppen tatsächlich die Wassermenge, oder schätzen sie nur?",
+            "dann": "Wird nur geschätzt, einen Messbecher ausgeben und den Versuch mit dem zweiten Werkzeug wiederholen lassen."
+          },
+          "ergebnis": "Messergebnisse zum Wasserverbrauch und eine Arbeitsanweisung zur Werkzeugreinigung.",
+          "wirkung": {
+            "an": "Schule (Werkstattleitung)",
+            "text": "Die Arbeitsanweisung wird mit der Werkstattleitung abgestimmt und am Waschplatz ausgehängt."
+          },
+          "material": {
+            "vorhanden": [
+              "Schulwerkstatt mit Waschplatz",
+              "Pinsel, Rollen, Beschichtungsstoffe"
+            ],
+            "vorbereiten": [
+              "Messbecher",
+              "technisches Merkblatt und Sicherheitsdatenblatt eines Beschichtungsstoffs (aktuelle Fassung)",
+              "Sammelbehälter für Reste"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Wasserverdünnbare Farbe ist harmlos und darf in den Ausguss.",
+              "klaerung": "Auch wasserverdünnbare Beschichtungsstoffe enthalten Bindemittel, Pigmente und Zusatzstoffe, die nicht ins Abwasser gehören. Reste werden gesammelt und nach Herstellerangaben entsorgt."
+            },
+            {
+              "vorstellung": "Je mehr Wasser beim Reinigen, desto sauberer das Werkzeug.",
+              "klaerung": "Mehrere kleine Wassermengen nacheinander reinigen meist genauso gut und erzeugen deutlich weniger belastetes Wasser."
+            }
+          ],
+          "aufgabe": {
+            "text": "Nach einem Arbeitstag bleiben ein halb voller Eimer Dispersionsfarbe, eingetrocknete Farbreste und ein leerer Lackeimer. Beschreiben Sie, was Sie mit jedem dieser Reste tun.",
+            "erwartung": "Halb voller Eimer gut verschließen und weiterverwenden, eingetrocknete Reste und leere, restentleerte Gebinde nach betrieblicher Regelung und Herstellerangabe entsorgen, flüssige Lackreste als gefährlichen Abfall sammeln. Gute Antworten nennen die Weiterverwendung zuerst."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Folgen ihres Arbeitsverhaltens für Abwasser und Abfall. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse legt eine gemeinsame Regel für die Werkstatt fest."
+            }
+          ]
+        },
+        {
+          "titel": "Gefahrstoffkennzeichnung und Betriebsanweisung für einen Beschichtungsstoff auswerten",
+          "beschreibung": "Die Lernenden werten Etikett, Sicherheitsdatenblatt und Betriebsanweisung eines Beschichtungsstoffs aus. Sie leiten daraus Schutzmaßnahmen und die Persönliche Schutzausrüstung für einen Arbeitsauftrag ab und prüfen, ob sich ein Stoff mit geringerem Gefährdungspotential einsetzen ließe.",
+          "dauer": "2 UE",
+          "baut_auf": [],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Gefährdungen am Arbeitsplatz und Persönliche Schutzausrüstung"
+          ],
+          "leitfrage": "Welche Informationen braucht die Klasse, um mit einem Beschichtungsstoff gesund zu arbeiten, und wo findet sie diese?",
+          "ziele": [
+            "Die Lernenden deuten Gefahrenpiktogramme sowie H- und P-Sätze auf einem Gebinde.",
+            "Die Lernenden leiten aus der Betriebsanweisung Schutzmaßnahmen und Persönliche Schutzausrüstung ab.",
+            "Die Lernenden vergleichen zwei Produkte nach ihrem Gefährdungspotential."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die Piktogramme auf einem Gebinde erklären.",
+            "Ich kann für einen Auftrag die passende Schutzausrüstung festlegen.",
+            "Ich kann begründen, wann ein anderes Produkt die bessere Wahl ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt zwei Gebinde nebeneinander (zum Beispiel einen lösemittelhaltigen Lack und einen wasserverdünnbaren Lack). Frage: Woran ist zu erkennen, welcher Stoff gefährlicher ist?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare werten Etikett und Sicherheitsdatenblatt beider Produkte aus und tragen Piktogramme, wichtige H- und P-Sätze, Schutzausrüstung und Hinweise zur Lüftung in eine Tabelle ein."
+            },
+            {
+              "phase": "Betriebsanweisung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ergänzen für einen konkreten Auftrag (Lackieren einer Tür im Innenraum) eine Betriebsanweisung nach Vorlage: Gefahren, Schutzmaßnahmen, Verhalten im Gefahrfall, Erste Hilfe, Entsorgung."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen vor. Die Klasse diskutiert, ob für den Auftrag ein Produkt mit geringerem Gefährdungspotential möglich ist und was dagegen sprechen könnte (Haltbarkeit, Untergrund, Verarbeitung)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle tragen die Schutzausrüstung für den Auftrag in ihre Arbeitsplanung ein."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Erarbeitung",
+            "text": "Finden die Paare im Sicherheitsdatenblatt die Abschnitte zu Schutzausrüstung und Entsorgung?",
+            "dann": "Wenn nicht, gemeinsam das Inhaltsverzeichnis des Sicherheitsdatenblatts durchgehen und die Abschnittsnummern an die Tafel schreiben."
+          },
+          "ergebnis": "Vergleichstabelle zweier Produkte und eine ausgefüllte Betriebsanweisung für einen Auftrag.",
+          "material": {
+            "vorhanden": [
+              "Gebinde verschiedener Beschichtungsstoffe",
+              "Persönliche Schutzausrüstung der Werkstatt"
+            ],
+            "vorbereiten": [
+              "Sicherheitsdatenblätter (aktuelle Fassung beim Hersteller)",
+              "Vorlage Betriebsanweisung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ohne Totenkopf auf dem Etikett ist der Stoff ungefährlich.",
+              "klaerung": "Auch Stoffe mit anderen Piktogrammen oder nur mit Hinweisen im Sicherheitsdatenblatt können reizen, sensibilisieren oder langfristig schaden."
+            },
+            {
+              "vorstellung": "Eine Staubmaske schützt auch vor Lösemitteldämpfen.",
+              "klaerung": "Partikelfilter halten keine Dämpfe zurück. Gegen Lösemitteldämpfe sind Gasfilter oder Kombinationsfilter nötig, vorrangig aber gute Lüftung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Auf einem Gebinde steht ein Ausrufezeichen und der Satz „Kann allergische Hautreaktionen verursachen.“ Nennen Sie zwei Schutzmaßnahmen.",
+            "erwartung": "Geeignete Schutzhandschuhe tragen, Hautkontakt vermeiden, Hautschutzplan beachten, verschmutzte Kleidung wechseln. Gute Antworten begründen die Maßnahme mit dem Satz."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen Gefährdungen ein und leiten Maßnahmen ab."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Gefährdungspotential und Eignung zweier Produkte ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 2,
+      "titel": "Nichtmetallische Untergründe bearbeiten und beschichten",
+      "jgst": "10",
+      "fach": "ub",
+      "stunden": 70,
+      "fpl": 20,
+      "fundstelle": "LPR S. 23",
+      "kompetenz": "Wechselwirkungen zwischen nichtmetallischen Untergründen und Beschichtungsstoffen erfassen, Arbeitsschritte zur Beseitigung von Untergrundmängeln planen, ein Beschichtungssystem auswählen, Flächen und Materialbedarf berechnen, beschichten, Ergebnisse kontrollieren und auf Pflegeanleitungen hinweisen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Maßnahmen zum Arbeits- und Umweltschutz bei der Untergrundvorbereitung",
+          "text": "Sie listen die Werkzeuge und Materialen auf, legen ihre Persönliche Schutzausrüstung fest und ergreifen Maßnahmen zum Arbeits- und Umweltschutz.",
+          "zitat": true,
+          "fundstelle": "LPR S. 23, Absatz 4",
+          "sdg": [
+            3,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Staubarme Untergrundvorbereitung planen",
+          "beschreibung": "Vor dem Schleifen und Spachteln eines Untergrunds planen die Lernenden die Schutzmaßnahmen für sich, die Kundschaft und die Umgebung. Sie vergleichen Schleifen mit und ohne Absaugung, prüfen, ob Altbeschichtungen Schadstoffe enthalten könnten, und legen Schutzausrüstung, Abdeckung und Reinigung fest.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            12
+          ],
+          "zu": [
+            "Maßnahmen zum Arbeits- und Umweltschutz bei der Untergrundvorbereitung"
+          ],
+          "leitfrage": "Wie bereitet die Klasse einen Untergrund so vor, dass der Staub im Sauger landet und nicht in Lunge und Wohnung?",
+          "ziele": [
+            "Die Lernenden beschreiben Gefährdungen durch Schleifstaub für Beschäftigte und Bewohner.",
+            "Die Lernenden vergleichen Schleifen mit und ohne Absaugung.",
+            "Die Lernenden legen Schutzmaßnahmen nach der Rangfolge technisch, organisatorisch, persönlich fest."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum feiner Staub gesundheitsschädlich ist.",
+            "Ich kann eine Schleifmaschine mit Absaugung richtig einsetzen.",
+            "Ich kann begründen, warum ich Altanstriche vor dem Schleifen prüfe."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft schleift kurz eine Probeplatte ohne Absaugung vor einer dunklen Fläche oder zeigt ein Foto davon. Frage: Wohin geht dieser Staub, wenn niemand etwas tut?"
+            },
+            {
+              "phase": "Versuch",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen schleifen gleich große Probeflächen von Hand, mit Maschine ohne und mit Absaugung. Sie beurteilen Staub auf einer Abdeckfolie daneben und notieren Zeitbedarf und Ergebnis."
+            },
+            {
+              "phase": "Information",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare informieren sich mit Unterlagen der Berufsgenossenschaft über Staubklassen von Saugern und über Altbeschichtungen, die vor dem Schleifen zu prüfen sind (zum Beispiel bleihaltige Anstriche)."
+            },
+            {
+              "phase": "Planung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe plant die Untergrundvorbereitung für eine bewohnte Wohnung: Abdeckung, Absaugung, Lüftung, Schutzausrüstung, Reinigung am Ende, Entsorgung des Staubs."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren die Rangfolge der Schutzmaßnahmen mit je einem Beispiel."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Steht die Atemschutzmaske an erster Stelle der Maßnahmen?",
+            "dann": "Dann fragen, wie die Bewohner geschützt werden, die keine Maske tragen."
+          },
+          "ergebnis": "Versuchsprotokoll und Plan für eine staubarme Untergrundvorbereitung in einer bewohnten Wohnung.",
+          "material": {
+            "vorhanden": [
+              "Schleifmaschine mit und ohne Absaugung",
+              "Probeplatten, Abdeckfolie"
+            ],
+            "vorbereiten": [
+              "Unterlagen der Berufsgenossenschaft zu Staub (aktuelle Fassung prüfen)",
+              "Planungsvorlage"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Was man nicht sieht, schadet nicht.",
+              "klaerung": "Gerade feinste Staubteilchen sind kaum sichtbar und gelangen tief in die Lunge. Deshalb ist Absaugung an der Quelle wichtig."
+            },
+            {
+              "vorstellung": "Feucht wischen am Ende reicht als Staubschutz.",
+              "klaerung": "Reinigung am Ende ist nötig, ersetzt aber nicht die Absaugung beim Schleifen. Der Staub ist bis dahin längst eingeatmet oder verteilt."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Tür in einem Altbau soll angeschliffen und neu lackiert werden. Nennen Sie in der richtigen Reihenfolge drei Maßnahmen, bevor Sie schleifen.",
+            "erwartung": "Altbeschichtung prüfen (Alter, mögliche Schadstoffe), Raum abdecken und abkleben, Schleifmaschine mit geeigneter Absaugung bereitstellen, Schutzausrüstung festlegen. Gute Antworten beginnen mit der Prüfung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Risiken für sich und andere und wählen Schutzmaßnahmen."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Arbeitsschutz, Kundenschutz und Entsorgung."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 3,
+      "titel": "Metallische Untergründe bearbeiten und beschichten",
+      "jgst": "10",
+      "fach": "ub",
+      "stunden": 70,
+      "fpl": 20,
+      "fundstelle": "LPR S. 24",
+      "kompetenz": "Wechselwirkungen zwischen metallischen Untergründen und Beschichtung erfassen (Umgebungsbedingungen, Korrosionsarten), Reinigungs- und Entrostungsverfahren und Applikation planen, Kennwerte auch aus fremdsprachigen Merkblättern ermitteln, Ein- und Mehrkomponentensysteme verarbeiten und die Qualität mit Schichtdicken- und Haftungsprüfungen kontrollieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Transport, Lagerung und Entsorgung gefährlicher Abfälle",
+          "text": "Sie führen den Auftrag unter Beachtung der Arbeitsschutzvorschriften und des Umweltschutzes aus (Transport, Lagerung und Entsorgung von gefährlichen Abfällen).",
+          "zitat": true,
+          "fundstelle": "LPR S. 24, Absatz 5",
+          "sdg": [
+            6,
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Korrosion und Korrosionsschutz für eine lange Nutzungsdauer",
+          "text": "Die Lernenden erfassen die Wechselwirkungen zwischen metallischen Untergründen (Umgebungsbedingungen, Korrosionsarten und -produkte) und der Beschichtung. Daran lässt sich zeigen, wie ein passender Korrosionsschutz die Nutzungsdauer verlängert und Material spart.",
+          "zitat": false,
+          "fundstelle": "LPR S. 24, Absatz 2",
+          "sdg": [
+            9,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Entsorgungsweg für gefährliche Abfälle beim Beschichten von Metall festlegen",
+          "beschreibung": "Für einen Auftrag mit Entrostung und Beschichtung eines Stahlgeländers ermitteln die Lernenden, welche Abfälle entstehen (Rost und Altbeschichtung, Strahlmittel, Reste von Mehrkomponentenstoffen, Lösemittel, verschmutzte Putzlappen). Sie unterscheiden gefährliche und nicht gefährliche Abfälle und planen Transport, Lagerung und Entsorgung.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            6,
+            12
+          ],
+          "zu": [
+            "Transport, Lagerung und Entsorgung gefährlicher Abfälle"
+          ],
+          "leitfrage": "Was bleibt nach dem Beschichten eines Geländers übrig, und wie gelangt es sicher dorthin, wo es hingehört?",
+          "ziele": [
+            "Die Lernenden listen die Abfälle eines Beschichtungsauftrags auf Metall vollständig auf.",
+            "Die Lernenden unterscheiden gefährliche von nicht gefährlichen Abfällen mit Hilfe des Sicherheitsdatenblatts.",
+            "Die Lernenden planen Transport und Lagerung gefährlicher Abfälle bis zur Entsorgung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann alle Abfälle eines Auftrags nennen.",
+            "Ich kann erklären, warum ausgehärtete und flüssige Reste unterschiedlich behandelt werden.",
+            "Ich kann beschreiben, wie Lösemittel und Lappen sicher gelagert werden."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt eine Kiste mit typischen Resten eines Auftrags (leere Gebinde, Lappen, Schleifscheiben, angemischter Rest). Frage: Was davon ist gefährlich?"
+            },
+            {
+              "phase": "Sortieren",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen ordnen Abfallkärtchen den Gruppen gefährlich und nicht gefährlich zu und begründen ihre Wahl mit dem Abschnitt Entsorgung im Sicherheitsdatenblatt."
+            },
+            {
+              "phase": "Planung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe plant für den Auftrag: Wie viel Mehrkomponentenmaterial wird angemischt, damit wenig Rest bleibt? Wie werden Lösemittelreste und getränkte Lappen transportiert und gelagert (dicht schließende, nicht brennbare Behälter)? Wer übernimmt die Entsorgung?"
+            },
+            {
+              "phase": "Abgleich",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse vergleicht die Pläne mit der Entsorgungsregelung der Schule oder eines Ausbildungsbetriebs (freiwillig mitgebracht) und ergänzt Lücken."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren den Entsorgungsweg für drei Abfälle."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Sortieren",
+            "text": "Werden ausgehärtete und flüssige Reste von Mehrkomponentenstoffen unterschieden?",
+            "dann": "Wenn nicht, ein ausgehärtetes und ein flüssiges Muster zeigen und die Hinweise im Sicherheitsdatenblatt vergleichen."
+          },
+          "ergebnis": "Abfallliste mit Zuordnung und ein Plan für Transport, Lagerung und Entsorgung.",
+          "material": {
+            "vorhanden": [
+              "Sicherheitsdatenblätter eines Mehrkomponentenstoffs und eines Verdünners"
+            ],
+            "vorbereiten": [
+              "Abfallkärtchen",
+              "Kiste mit typischen Resten (gereinigt oder als Foto)",
+              "Entsorgungsregelung der Schule"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Leere Gebinde sind immer normaler Abfall.",
+              "klaerung": "Nur restentleerte Gebinde können je nach Inhalt und Regelung anders entsorgt werden. Gebinde mit flüssigen Resten gefährlicher Stoffe bleiben gefährlicher Abfall."
+            },
+            {
+              "vorstellung": "Lösemittelgetränkte Lappen kann man im Container sammeln.",
+              "klaerung": "Getränkte Lappen können sich bei manchen Stoffen selbst entzünden und gehören in dicht schließende, nicht brennbare Behälter."
+            }
+          ],
+          "aufgabe": {
+            "text": "Sie haben zu viel Zweikomponenten-Beschichtungsstoff angemischt. Was tun Sie, und wie vermeiden Sie das beim nächsten Mal?",
+            "erwartung": "Rest nach Herstellerangabe aushärten lassen oder als gefährlichen Abfall entsorgen, je nach Sicherheitsdatenblatt. Künftig Materialbedarf aus Fläche und Ergiebigkeit berechnen und in Teilmengen anmischen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Risiken von Abfällen für Umwelt und Gesundheit."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen vorausschauend, damit wenig Abfall entsteht."
+            }
+          ]
+        },
+        {
+          "titel": "Korrosionsschutz und Nutzungsdauer eines Stahlbauteils abschätzen",
+          "beschreibung": "Die Lernenden untersuchen Korrosionsschäden an einem Stahlbauteil (Geländer, Tor) und ordnen die Umgebungsbedingungen ein. Sie vergleichen zwei Beschichtungssysteme mit unterschiedlicher Schutzdauer und schätzen mit Beispielwerten ab, was die Wahl für Material, Arbeit und Kosten über die Nutzungsdauer bedeutet.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            1,
+            2
+          ],
+          "sdg": [
+            9,
+            12
+          ],
+          "zu": [
+            "Korrosion und Korrosionsschutz für eine lange Nutzungsdauer"
+          ],
+          "leitfrage": "Wie lange soll das Geländer halten, und welcher Korrosionsschutz macht das möglich?",
+          "ziele": [
+            "Die Lernenden erklären die Entstehung von Korrosion an einem Stahlbauteil.",
+            "Die Lernenden ordnen Umgebungsbedingungen und Korrosionsbelastung einander zu.",
+            "Die Lernenden vergleichen zwei Beschichtungssysteme über die Nutzungsdauer."
+          ],
+          "erfolgskriterien": [
+            "Ich kann beschreiben, unter welchen Bedingungen Stahl rostet.",
+            "Ich kann erklären, warum eine dickere Beschichtung länger schützt.",
+            "Ich kann zwei Systeme über mehrere Jahre vergleichen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse betrachtet ein rostiges Bauteil oder Fotos vom Schulgelände. Frage: Warum rostet es gerade an diesen Stellen?"
+            },
+            {
+              "phase": "Erkundung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen beschreiben Rostgrad, Lage der Schäden (Kanten, Schweißnähte, Wasserablauf) und Umgebung (innen, Land, Stadt, Streusalz) und ordnen die Belastung ein."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen mit technischen Merkblättern zwei Systeme (einfache Grund- und Deckbeschichtung gegen mehrschichtiges System mit höherer Schichtdicke). Mit Beispielwerten für Material, Arbeitszeit und Erneuerungsintervall berechnen sie die Aufwendungen über 25 Jahre."
+            },
+            {
+              "phase": "Diskussion",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse diskutiert, wie sich Material, Arbeitszeit und Abfall bei häufiger Erneuerung entwickeln und wie sie eine Kundin oder einen Kunden beraten würde."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 5,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle halten ihre Empfehlung mit zwei Gründen fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Vergleich",
+            "text": "Rechnen die Paare nur den Anschaffungspreis?",
+            "dann": "Dann nach der Zahl der Erneuerungen in 25 Jahren und dem Aufwand je Erneuerung fragen."
+          },
+          "ergebnis": "Beschreibung des Schadensbilds und eine begründete Empfehlung für ein Beschichtungssystem.",
+          "material": {
+            "vorhanden": [
+              "rostiges Bauteil oder Fotos",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "technische Merkblätter zweier Korrosionsschutzsysteme",
+              "Beispielwerte für Preise und Intervalle (von der Lehrkraft zu prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Rost entsteht nur durch Regen.",
+              "klaerung": "Feuchtigkeit genügt, auch Kondenswasser. Salze und Luftschadstoffe beschleunigen die Korrosion."
+            },
+            {
+              "vorstellung": "Das billigste System ist für die Kundschaft das günstigste.",
+              "klaerung": "Über die Nutzungsdauer gerechnet kann ein haltbareres System weniger Arbeit, Material und Kosten verursachen."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Treppengeländer an einer Straße mit Streusalz soll neu beschichtet werden. Nennen Sie zwei Gründe für ein System mit höherer Schutzdauer.",
+            "erwartung": "Höhere Belastung durch Salz und Feuchtigkeit, längere Intervalle bis zur Erneuerung, weniger Material und Arbeitsaufwand über die Jahre, geringere Folgeschäden am Stahl."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden denken die Nutzungsdauer vorausschauend mit. Überprüfbar über Berechnung und Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Kosten, Haltbarkeit und Ressourcen ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 4,
+      "titel": "Oberflächen gestalten",
+      "jgst": "10",
+      "fach": "ob",
+      "stunden": 70,
+      "fpl": 20,
+      "fundstelle": "LPR S. 22",
+      "kompetenz": "Gestaltung nach den Grundsätzen der Farb- und Formgestaltung planen, Muster anlegen und mit der Kundschaft abstimmen, Farbtöne mischen, Übertragungstechniken anwenden, Oberflächen durch Beschichten und Kleben gestalten, manuell und digital entwerfen und Entwurf und Ausführung beurteilen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Umwelt-, Gesundheits- und Arbeitsschutz bei Gestaltungsarbeiten",
+          "text": "Sie berücksichtigen ökonomische und fertigungstechnische Möglichkeiten und beachten bei der Ausführung den Umwelt-, Gesundheits- und Arbeitsschutz.",
+          "zitat": true,
+          "fundstelle": "LPR S. 22, Absatz 5",
+          "sdg": [
+            3,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Emissionsarme Beschichtungsstoffe für eine Wandgestaltung auswählen",
+          "beschreibung": "Für eine Gestaltung in einem Kinderzimmer oder einem Klassenzimmer vergleichen die Lernenden Beschichtungsstoffe nach Gestaltungswirkung, Verarbeitung und Emissionen. Sie werten Kennzeichnungen und Angaben in technischen Merkblättern aus und begründen eine Auswahl gegenüber der Kundschaft.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            1
+          ],
+          "sdg": [
+            3,
+            12
+          ],
+          "zu": [
+            "Umwelt-, Gesundheits- und Arbeitsschutz bei Gestaltungsarbeiten"
+          ],
+          "leitfrage": "Wie wählt die Klasse Stoffe für eine Gestaltung aus, die gut aussieht und in einem Raum, in dem Kinder schlafen oder lernen, die Raumluft möglichst wenig belastet?",
+          "ziele": [
+            "Die Lernenden werten Angaben zu Emissionen und Inhaltsstoffen in technischen Merkblättern aus.",
+            "Die Lernenden vergleichen Kennzeichnungen von Beschichtungsstoffen.",
+            "Die Lernenden begründen eine Stoffauswahl gegenüber der Kundschaft."
+          ],
+          "erfolgskriterien": [
+            "Ich finde im Merkblatt die Angaben zu Emissionen und Inhaltsstoffen.",
+            "Ich kann erklären, was eine Kennzeichnung aussagt und was nicht.",
+            "Ich kann der Kundschaft meine Auswahl in einfachen Worten begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft beschreibt einen Auftrag: Wandgestaltung mit Muster in einem Kinderzimmer, die Eltern fragen nach Gerüchen und Schadstoffen. Frage: Was antwortet die Klasse?"
+            },
+            {
+              "phase": "Recherche",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen drei Produkte anhand technischer Merkblätter und Kennzeichnungen (Gehalt an flüchtigen organischen Verbindungen, Konservierungsmittel, Umweltzeichen). Sie notieren auch, was die Angaben nicht aussagen."
+            },
+            {
+              "phase": "Gestaltung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen, ob sich die gewünschte Gestaltung (Farbton, Glanzgrad, Struktur) mit dem emissionsärmsten Produkt erreichen lässt, und legen eine Musterfläche an oder beschreiben sie."
+            },
+            {
+              "phase": "Beratung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Zwei Paare spielen das Gespräch mit den Eltern. Die Klasse gibt Rückmeldung zu Verständlichkeit und Ehrlichkeit der Aussagen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle schreiben drei Sätze für eine Kundeninformation."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Recherche",
+            "text": "Unterscheiden die Paare zwischen Angaben im Merkblatt und Werbeaussagen?",
+            "dann": "Wenn nicht, je eine Aussage aus Merkblatt und Werbeprospekt nebeneinanderstellen und fragen, welche überprüfbar ist."
+          },
+          "ergebnis": "Vergleich dreier Produkte, Musterfläche oder Gestaltungsbeschreibung und eine kurze Kundeninformation.",
+          "material": {
+            "vorhanden": [
+              "Beschichtungsstoffe der Werkstatt",
+              "Musterplatten"
+            ],
+            "vorbereiten": [
+              "technische Merkblätter dreier Produkte (aktuelle Fassung)",
+              "Übersicht über Kennzeichnungen von Bauprodukten"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Was nicht riecht, gibt auch nichts ab.",
+              "klaerung": "Manche Stoffe geben Emissionen ab, ohne dass sie zu riechen sind. Verlässlicher sind Prüfangaben und Kennzeichnungen."
+            },
+            {
+              "vorstellung": "Ein Umweltzeichen bedeutet, dass das Produkt keine Schadstoffe enthält.",
+              "klaerung": "Umweltzeichen legen Grenzwerte und Kriterien fest. Sie sagen nicht, dass gar keine Inhaltsstoffe mit Wirkung enthalten sind."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Kundin möchte einen kräftigen Farbton in hochglänzender Ausführung im Kinderzimmer. Was klären Sie bei der Stoffauswahl?",
+            "erwartung": "Ob der Farbton und Glanzgrad mit einem emissionsarmen, wasserverdünnbaren Produkt erreichbar ist, Angaben zu Emissionen und Inhaltsstoffen im Merkblatt, Lüftung und Trocknungszeit vor dem Bezug. Gute Antworten verbinden Gestaltung und Gesundheit."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Gestaltung, Gesundheit und Umwelt in einer Entscheidung."
+            },
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden prüfen Herstellerangaben auf ihre Aussagekraft."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im Rahmenlehrplan Lernfeld 4. Die LPR ordnet es dem Fach Oberflächenbearbeitung zu und führt es in der Übersicht nach Lernfeld 1 (LPR S. 14). Die Lernfelder 1 bis 4 sind so gestaltet, dass eine gemeinsame Beschulung mit Fahrzeuglackiererinnen und Fahrzeuglackierern möglich ist (LPR S. 20)."
+    },
+    {
+      "nr": 5,
+      "titel": "Überholungs- und Erneuerungsbeschichtungen ausführen",
+      "jgst": "11",
+      "fach": "ob",
+      "stunden": 80,
+      "fpl": 24,
+      "fundstelle": "LPR S. 25",
+      "kompetenz": "Zustand vorhandener Beschichtungen mit baustellenüblichen Prüfverfahren beurteilen, Instandhaltungsmaßnahmen ableiten, Untergrundvorbereitung, Holz- und Korrosionsschutz und Beschichtung planen, Aufmaß und Kosten berechnen, im Team ausführen und die Kundschaft über Pflege, Wartung und Instandhaltungsintervalle informieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich",
+          "text": "Sie planen die Untergrundvorbereitung […], vorbeugende Schutzmaßnahmen (Holz- und Korrosionsschutz) und Beschichtungsarbeiten […] und entwickeln Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich.",
+          "zitat": true,
+          "fundstelle": "LPR S. 25, Absatz 3",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "explizit",
+          "thema": "Umweltschutz bei Stäuben, Gasen, Dämpfen, Lärm und Abwässern",
+          "text": "Sie führen den Auftrag unter Beachtung der Arbeitsschutzvorschriften und des Umweltschutzes aus (Stäube, Gase, Dämpfe, Lärm, Abwässer).",
+          "zitat": true,
+          "fundstelle": "LPR S. 25, Absatz 5",
+          "sdg": [
+            3,
+            6,
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Pflege, Wartung und Instandhaltungsintervalle",
+          "text": "Die Lernenden informieren die Kundschaft über Pflege, Wartung und Instandhaltungsintervalle. Rechtzeitige Pflege und Überholung verlängern die Nutzungsdauer von Beschichtung und Bauteil.",
+          "zitat": false,
+          "fundstelle": "LPR S. 25, Absatz 7",
+          "sdg": [
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Überholungs- oder Erneuerungsbeschichtung eines Holzfensters begründet entscheiden",
+          "beschreibung": "Die Lernenden beurteilen den Zustand der Beschichtung eines Holzfensters mit baustellenüblichen Prüfverfahren. Sie entscheiden, ob eine Überholungsbeschichtung genügt oder eine Erneuerung nötig ist, vergleichen Aufwand, Material und Abfall beider Wege und schreiben für die Kundschaft einen Pflege- und Wartungshinweis mit Instandhaltungsintervall.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich",
+            "Pflege, Wartung und Instandhaltungsintervalle"
+          ],
+          "leitfrage": "Wann genügt es, eine Beschichtung zu überholen, und wie hilft die Klasse der Kundschaft, dass das Fenster lange hält?",
+          "ziele": [
+            "Die Lernenden prüfen den Zustand einer vorhandenen Beschichtung mit Gitterschnitt, Klebebandabriss und Sichtprüfung.",
+            "Die Lernenden vergleichen Überholung und Erneuerung nach Arbeitsaufwand, Material und Abfall.",
+            "Die Lernenden verfassen einen Pflege- und Wartungshinweis für die Kundschaft."
+          ],
+          "erfolgskriterien": [
+            "Ich kann aus den Prüfergebnissen ableiten, ob überholt oder erneuert wird.",
+            "Ich kann zwei Vorteile einer rechtzeitigen Überholung nennen.",
+            "Ich kann einer Kundin verständlich erklären, wann das Fenster wieder gepflegt werden muss."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt zwei Fensterflügel oder Fotos: einer mit leicht verwitterter, einer mit abblätternder Beschichtung. Frage: Was muss jeweils geschehen?"
+            },
+            {
+              "phase": "Prüfung",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen prüfen Musterflügel oder Probeplatten mit Sichtprüfung, Gitterschnitt und Klebebandabriss und protokollieren das Ergebnis."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare vergleichen für ihren Befund Überholung und Erneuerung: Arbeitsschritte, Zeit, Materialmenge, entstehende Abfälle (Schleifstaub, Altbeschichtung) und Kosten mit Beispielwerten."
+            },
+            {
+              "phase": "Kundenhinweis",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare schreiben einen Pflege- und Wartungshinweis: Reinigung, Kontrolle der Wetterseite, Zeitpunkt der nächsten Überholung."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Zwei Hinweise werden vorgelesen und auf Verständlichkeit geprüft."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Prüfung",
+            "text": "Leiten die Gruppen ihre Entscheidung aus dem Prüfergebnis ab oder aus dem Eindruck?",
+            "dann": "Bei bloßem Eindruck nach dem Kennwert des Gitterschnitts fragen und die Entscheidung daran knüpfen."
+          },
+          "ergebnis": "Prüfprotokoll, Vergleich beider Wege und ein Pflege- und Wartungshinweis für die Kundschaft.",
+          "wirkung": {
+            "an": "Kundschaft",
+            "text": "Der Pflegehinweis kann im Ausbildungsbetrieb als Vorlage für die Übergabe an Kundinnen und Kunden angeboten werden. Ob er genutzt wird, entscheidet der Betrieb."
+          },
+          "material": {
+            "vorhanden": [
+              "Gitterschnittgerät, Klebeband",
+              "Musterflügel oder Probeplatten"
+            ],
+            "vorbereiten": [
+              "Fotos verwitterter Fenster",
+              "Beispielwerte für Material und Arbeitszeit"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Eine Erneuerung ist immer die gründlichere und damit bessere Lösung.",
+              "klaerung": "Eine rechtzeitige Überholung erhält die tragfähige Altbeschichtung, spart Material und Arbeit und erzeugt weniger Abfall."
+            },
+            {
+              "vorstellung": "Pflege ist Sache der Kundschaft und gehört nicht zum Auftrag.",
+              "klaerung": "Die Information über Pflege und Instandhaltungsintervalle ist Teil des Auftrags. Sie entscheidet mit darüber, wie lange die Beschichtung hält."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Fenster zeigt auf der Wetterseite feine Risse, die Beschichtung haftet aber gut. Was empfehlen Sie, und warum?",
+            "erwartung": "Überholungsbeschichtung: reinigen, anschleifen, Risse schließen, neu beschichten. Die Altbeschichtung ist tragfähig, so werden Material, Arbeitszeit und Abfall gespart. Dazu den nächsten Kontrolltermin nennen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden planen über die Nutzungsdauer hinaus. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Überholung und Erneuerung ab."
+            }
+          ]
+        },
+        {
+          "titel": "Entschichtungsverfahren nach Emissionen und Abwasser vergleichen",
+          "beschreibung": "Die Lernenden vergleichen Abbeizen, Schleifen, Heißluft und Strahlen für das Entfernen einer Altbeschichtung. Sie bewerten die Verfahren nach Stäuben, Gasen, Dämpfen, Lärm und Abwässern und nach dem Schutz von Beschäftigten, Kundschaft und Umgebung und wählen für zwei Aufträge ein Verfahren aus.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            1,
+            2,
+            3
+          ],
+          "sdg": [
+            3,
+            6,
+            12
+          ],
+          "zu": [
+            "Umweltschutz bei Stäuben, Gasen, Dämpfen, Lärm und Abwässern"
+          ],
+          "leitfrage": "Wie entfernt die Klasse eine alte Beschichtung, ohne dass Staub, Dämpfe oder belastetes Wasser in die Umgebung gelangen?",
+          "ziele": [
+            "Die Lernenden beschreiben vier Entschichtungsverfahren und ihre Emissionen.",
+            "Die Lernenden bewerten die Verfahren in einer Matrix nach Umwelt- und Arbeitsschutz.",
+            "Die Lernenden wählen für zwei Aufträge ein Verfahren und begründen die Schutzmaßnahmen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für jedes Verfahren die wichtigste Belastung nennen.",
+            "Ich kann erklären, wie Abwasser beim Abbeizen aufgefangen wird.",
+            "Ich kann für einen Auftrag ein Verfahren begründet auswählen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft stellt zwei Aufträge vor: eine Holztür im bewohnten Treppenhaus und ein Gartentor aus Stahl. Frage: Wie kommt die alte Beschichtung jeweils herunter?"
+            },
+            {
+              "phase": "Expertengruppen",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Je eine Gruppe erarbeitet ein Verfahren (Abbeizen, Schleifen, Heißluft, Strahlen) mit Merkblättern und Unterlagen der Berufsgenossenschaft: Ablauf, Stäube, Gase, Dämpfe, Lärm, Abwasser, Schutzmaßnahmen."
+            },
+            {
+              "phase": "Matrix",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "In gemischten Gruppen füllen die Lernenden eine Bewertungsmatrix für alle vier Verfahren aus und ergänzen eine Zeile zu Altbeschichtungen mit möglichen Schadstoffen."
+            },
+            {
+              "phase": "Entscheidung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen wählen für beide Aufträge ein Verfahren und nennen die nötigen Schutzmaßnahmen. Unterschiedliche begründete Entscheidungen bleiben stehen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle übertragen die Matrix in ihre Unterlagen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Matrix",
+            "text": "Wird bei der Heißluft an die Dämpfe der erhitzten Altbeschichtung gedacht?",
+            "dann": "Wenn nicht, die Hinweise zur Temperatur und zu Zersetzungsprodukten im Merkblatt lesen lassen."
+          },
+          "ergebnis": "Bewertungsmatrix der Verfahren und begründete Verfahrenswahl für zwei Aufträge.",
+          "material": {
+            "vorhanden": [
+              "Unterlagen der Berufsgenossenschaft zu Entschichtungsverfahren (aktuelle Fassung prüfen)"
+            ],
+            "vorbereiten": [
+              "technische Merkblätter eines Abbeizmittels und eines Heißluftgeräts",
+              "Bewertungsmatrix"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Abbeizen ist sauber, weil kein Staub entsteht.",
+              "klaerung": "Beim Abbeizen entstehen Dämpfe und belastete Reste. Abgelöste Beschichtung und Spülwasser müssen aufgefangen und entsorgt werden."
+            },
+            {
+              "vorstellung": "Mit Heißluft entsteht keine Belastung, es wird nur erwärmt.",
+              "klaerung": "Bei zu hoher Temperatur zersetzen sich Altbeschichtungen und setzen schädliche Dämpfe frei."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Kunde möchte eine alte Haustür im Hof mit dem Hochdruckreiniger entschichten lassen. Was geben Sie zu bedenken?",
+            "erwartung": "Abwasser mit Beschichtungsresten gelangt in Boden oder Kanalisation, mögliche Schadstoffe in der Altbeschichtung, Auffangen des Wassers nötig, eventuell anderes Verfahren wählen. Gute Antworten bieten eine Alternative an."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden schätzen Risiken der Verfahren für Mensch und Umwelt ein."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Verfahren nach mehreren Kriterien ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Findet der Unterricht als Einzeltagesunterricht statt, wird ein Lernfeld des Fachs Oberflächenbearbeitung der Jahrgangsstufe 11 bereits in der Jahrgangsstufe 10 unterrichtet (LPR S. 19 f.)."
+    },
+    {
+      "nr": 6,
+      "titel": "Trockenbauelemente verarbeiten",
+      "jgst": "11",
+      "fach": "tp",
+      "stunden": 60,
+      "fpl": 18,
+      "fundstelle": "LPR S. 27",
+      "kompetenz": "Auftragssituation mit Grundrissen, Schnitten und Verlegeplänen analysieren, Unterkonstruktionen, Materialien und Montageregeln ermitteln, Bauart und Qualitätsstufe der Verspachtelung festlegen, Aufmaß und Kosten berechnen, Transport, Lagerung und Entsorgung festlegen und Bauelemente unter Beachtung des Brand-, Schall- und Feuchteschutzes montieren.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Transport, Lagerung, Entsorgung und Vorschläge für nachhaltiges Handeln",
+          "text": "Sie erstellen einen Arbeitsablaufplan und legen Maßnahmen zum Transport, Lagerung und Entsorgung der Materialien fest. Dabei entwickeln sie Vorschläge für nachhaltiges Handeln für den eigenen Arbeitsbereich.",
+          "zitat": true,
+          "fundstelle": "LPR S. 27, Absatz 4",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Brand-, Schall- und Feuchteschutz für die Nutzenden",
+          "text": "Die Lernenden montieren die Bauteile unter Beachtung des Brand-, Schall- und Feuchteschutzes und analysieren dazu die Nutzung der Räume. Daran lässt sich der Schutz von Gesundheit und Sicherheit der Menschen im Gebäude anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 27, Absatz 2 und 5",
+          "sdg": [
+            3,
+            11
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Verschnitt im Trockenbau planen und Reste getrennt erfassen",
+          "beschreibung": "Die Lernenden erstellen einen Verlegeplan für eine Trennwand so, dass möglichst wenig Verschnitt entsteht. Sie legen Transport, Lagerung und Entsorgung der Materialien fest, erfassen Gipsplattenreste, Metallprofile und Verpackungen getrennt und entwickeln Vorschläge für nachhaltiges Handeln, die sie dem Ausbildungsbetrieb vorlegen können.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            12
+          ],
+          "zu": [
+            "Transport, Lagerung, Entsorgung und Vorschläge für nachhaltiges Handeln"
+          ],
+          "leitfrage": "Wie viel von einer Trennwand landet im Container, und wie kann die Klasse das verringern?",
+          "ziele": [
+            "Die Lernenden erstellen einen Verlegeplan mit geringem Verschnitt.",
+            "Die Lernenden planen Transport und Lagerung, damit kein Material beschädigt wird.",
+            "Die Lernenden entwickeln Vorschläge für die getrennte Erfassung der Reste im Betrieb."
+          ],
+          "erfolgskriterien": [
+            "Ich kann einen Verlegeplan mit Plattenversatz und wenig Verschnitt zeichnen.",
+            "Ich kann erklären, warum Gipsplatten trocken gelagert werden müssen.",
+            "Ich kann zwei Vorschläge für weniger Abfall auf der Baustelle begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Foto eines Baustellencontainers mit gemischten Abfällen. Frage: Was davon hätte nicht hineingemusst?"
+            },
+            {
+              "phase": "Verlegeplan",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen für eine Trennwand mit Türöffnung zwei Verlegepläne mit unterschiedlichen Plattenformaten und berechnen den Verschnitt in Quadratmetern."
+            },
+            {
+              "phase": "Logistik",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen legen Transport und Lagerung fest (trocken, liegend, Kanten geschützt) und ordnen alle Reste einem Sammelweg zu: Gipsplattenreste, Metallprofile, Dämmstoffreste, Verpackungen."
+            },
+            {
+              "phase": "Vorschläge",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "Jede Gruppe formuliert zwei Vorschläge für nachhaltiges Handeln im eigenen Arbeitsbereich, zum Beispiel Plattenformate nach Raumhöhe bestellen, Reststücke für Laibungen nutzen, Sammelbehälter für Gips aufstellen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse sammelt die Vorschläge in einer Liste."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Verlegeplan",
+            "text": "Berechnen die Paare den Verschnitt, oder schätzen sie?",
+            "dann": "Bei Schätzung ein Rechenbeispiel für eine Platte gemeinsam durchführen."
+          },
+          "ergebnis": "Zwei Verlegepläne mit Verschnittberechnung, Logistikplan und eine Liste mit Vorschlägen.",
+          "wirkung": {
+            "an": "Ausbildungsbetrieb",
+            "text": "Wer möchte, legt die Vorschläge im Ausbildungsbetrieb vor. Ob und wie sie umgesetzt werden, entscheidet der Betrieb."
+          },
+          "material": {
+            "vorhanden": [
+              "Grundriss mit Trennwand",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Produktinformationen zu Plattenformaten",
+              "Foto eines Baustellencontainers"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Gipsplattenreste sind Bauschutt und können zum Beton.",
+              "klaerung": "Gips stört im Recycling von mineralischem Bauschutt und wird deshalb getrennt erfasst."
+            },
+            {
+              "vorstellung": "Verschnitt lässt sich nicht vermeiden, er ist eingepreist.",
+              "klaerung": "Mit passendem Plattenformat und Planung lässt sich der Verschnitt deutlich verringern. Das spart Material, Entsorgung und Kosten."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für eine Decke stehen Platten in 2000 mm und 2500 mm Länge zur Wahl, der Raum ist 4,50 m lang. Welche Länge wählen Sie, und warum?",
+            "erwartung": "Zum Beispiel 2500 mm und 2000 mm kombiniert ergibt 4,50 m ohne Verschnitt, oder Platten so wählen, dass Reststücke in der nächsten Reihe weiterverwendet werden. Gute Antworten rechnen und nennen den Plattenversatz."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 7,
+              "stufe": "gefoerdert",
+              "lern": "Die Klasse entwickelt gemeinsam Vorschläge für den Betrieb."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Formate, Aufwand und Abfall ab."
+            }
+          ]
+        },
+        {
+          "titel": "Brand-, Schall- und Feuchteschutz einer Trennwand nach der Raumnutzung festlegen",
+          "beschreibung": "Die Lernenden planen eine Trennwand zwischen einem Klassenzimmer und einem Flur oder zwischen zwei Wohnungen. Sie leiten aus der Nutzung die Anforderungen an Brand-, Schall- und Feuchteschutz ab, wählen Bauart und Beplankung und erklären, welche Folgen Ausführungsfehler für die Nutzenden haben.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            2
+          ],
+          "sdg": [
+            3,
+            11
+          ],
+          "zu": [
+            "Brand-, Schall- und Feuchteschutz für die Nutzenden"
+          ],
+          "leitfrage": "Wie baut die Klasse eine Wand, hinter der man ungestört lernen oder schlafen kann und die im Brandfall schützt?",
+          "ziele": [
+            "Die Lernenden leiten aus der Raumnutzung Anforderungen an Brand-, Schall- und Feuchteschutz ab.",
+            "Die Lernenden wählen Bauart, Dämmung und Beplankung mit Hilfe von Herstellerunterlagen.",
+            "Die Lernenden beschreiben Ausführungsfehler, die den Schutz verringern."
+          ],
+          "erfolgskriterien": [
+            "Ich kann für einen Raum die wichtigsten Schutzanforderungen nennen.",
+            "Ich kann erklären, warum eine Fuge oder Steckdose den Schallschutz verschlechtern kann.",
+            "Ich kann die gewählte Wand mit den Anforderungen begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hört eine Tonaufnahme durch eine dünne Wand (oder die Lehrkraft spricht hinter einer Tür). Frage: Was muss eine Wand leisten, damit nebenan gelernt werden kann?"
+            },
+            {
+              "phase": "Anforderungen",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erhalten je eine Nutzung (Klassenzimmer, Wohnungstrennwand, Bad, Fluchtweg) und leiten mit Herstellerunterlagen die Anforderungen ab."
+            },
+            {
+              "phase": "Planung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen wählen für ihre Nutzung Unterkonstruktion, Dämmung und Beplankung aus einer Systemübersicht und skizzieren Anschlüsse an Boden, Decke und Wand."
+            },
+            {
+              "phase": "Fehleranalyse",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos typischer Ausführungsfehler (offene Anschlussfuge, durchgehende Steckdosen, fehlende Dämmung). Die Klasse beschreibt die Folgen für die Nutzenden."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren für ihre Wand die Anforderungen und zwei kritische Ausführungspunkte."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Planung",
+            "text": "Denken die Gruppen auch an die Anschlüsse und nicht nur an die Wandfläche?",
+            "dann": "Wenn nicht, eine Detailskizze des Deckenanschlusses ausgeben und nach dem Weg des Schalls fragen."
+          },
+          "ergebnis": "Ausgewählter Wandaufbau mit Anschlussskizzen und eine Liste kritischer Ausführungspunkte.",
+          "material": {
+            "vorhanden": [
+              "Systemübersichten eines Herstellers",
+              "Tabellenbuch"
+            ],
+            "vorbereiten": [
+              "Fotos von Ausführungsfehlern",
+              "Tonaufnahme oder Vorführung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Mehr Dämmstoff in der Wand bringt immer mehr Schallschutz.",
+              "klaerung": "Entscheidend sind auch Masse der Beplankung, Entkopplung und dichte Anschlüsse. Eine offene Fuge kann viel verderben."
+            },
+            {
+              "vorstellung": "Brandschutz betrifft nur die Feuerwehr, nicht den Trockenbau.",
+              "klaerung": "Brandschutzwände halten Feuer und Rauch nur, wenn sie genau nach System gebaut sind. Das schützt Menschen auf Fluchtwegen."
+            }
+          ],
+          "aufgabe": {
+            "text": "In einer Wohnungstrennwand sollen Steckdosen auf beiden Seiten genau gegenüber eingebaut werden. Was raten Sie?",
+            "erwartung": "Steckdosen versetzt anordnen oder Schallschutzdosen verwenden, damit keine Schallbrücke entsteht. Gute Antworten nennen die Folge für die Bewohner."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Folgen von Ausführungsfehlern für die Nutzenden."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Bauphysik mit Gesundheit und Sicherheit der Nutzenden."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 7,
+      "titel": "Putzoberflächen erstellen und instand setzen",
+      "jgst": "11",
+      "fach": "tp",
+      "stunden": 60,
+      "fpl": 18,
+      "fundstelle": "LPR S. 28",
+      "kompetenz": "Putze nach technischen und optischen Eigenschaften vergleichen, Untergründe auf Mängel und Eignung prüfen, Leistungen anderer Gewerke beurteilen, Putzverfahren und Instandsetzungsmaßnahmen auswählen, die Baustelle sichern, Putze verarbeiten und Oberflächen strukturieren, Witterungs- und Klimabedingungen berücksichtigen und Abfälle vermeiden.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Abfallvermeidung, Wiederverwertung und ökologisch verantwortliches Reinigen",
+          "text": "Sie vermeiden Abfälle und führen Stoffe und Materialien einer umweltschonenden Wiederverwertung oder Entsorgung zu. Sie handeln beim Reinigen der Arbeitsmittel ökologisch verantwortlich.",
+          "zitat": true,
+          "fundstelle": "LPR S. 28, Absatz 5",
+          "sdg": [
+            6,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Staubminimierung, Klimatisierung und Persönliche Schutzausrüstung",
+          "text": "Die Lernenden nutzen Gerüste und Personenaufnahmemittel, verwenden Anlagen zur Klimatisierung und Staubminimierung, setzen ihre Persönliche Schutzausrüstung ein und beachten die Betriebsanweisungen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 28, Absatz 5",
+          "sdg": [
+            3,
+            8
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Witterungs- und Klimabedingungen bei der Ausführung",
+          "text": "Sie berücksichtigen Witterungs- und Klimabedingungen bei der Durchführung der Arbeiten. Daran lässt sich die Anpassung an zunehmende Hitze und Starkregen für Material und Beschäftigte anschließen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 28, Absatz 5",
+          "sdg": [
+            13,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Arbeitsmittel beim Putzen ohne Zementschlamm im Abwasser reinigen",
+          "beschreibung": "Nach einer Putzarbeit reinigen die Lernenden Putzmaschine, Mischgefäße und Werkzeug so, dass kein Zement- oder Kalkschlamm in Kanal oder Boden gelangt. Sie planen ein Absetzverfahren für das Reinigungswasser, vermeiden Reste durch genaue Materialberechnung und ordnen Säcke, Restputz und Verpackungen einem Verwertungs- oder Entsorgungsweg zu.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            2,
+            6
+          ],
+          "sdg": [
+            6,
+            12
+          ],
+          "zu": [
+            "Abfallvermeidung, Wiederverwertung und ökologisch verantwortliches Reinigen"
+          ],
+          "leitfrage": "Wohin geht das Wasser, mit dem die Klasse ihre Putzwerkzeuge reinigt, und was macht der Zement darin?",
+          "ziele": [
+            "Die Lernenden erklären die Wirkung von zementhaltigem Reinigungswasser auf Gewässer und Kanal.",
+            "Die Lernenden planen ein Absetzverfahren für das Reinigungswasser auf der Baustelle.",
+            "Die Lernenden berechnen den Materialbedarf so, dass wenig Restputz bleibt."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum zementhaltiges Wasser nicht in den Gully darf.",
+            "Ich kann ein einfaches Absetzbecken aufbauen und benutzen.",
+            "Ich kann die Putzmenge für eine Fläche aus Kennwerten berechnen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft prüft mit einem Teststreifen den pH-Wert von Leitungswasser und von Wasser, in dem eine Kelle mit Zementputz ausgewaschen wurde. Frage: Was bedeutet das für Fische im Bach?"
+            },
+            {
+              "phase": "Materialbedarf",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen für eine Wandfläche mit Kennwerten aus dem Merkblatt die Putzmenge und planen das Anmischen in Teilmengen."
+            },
+            {
+              "phase": "Absetzverfahren",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen bauen mit Eimern oder einer Wanne ein Absetzverfahren auf, reinigen Werkzeug und Mischgefäß mit wenig Wasser und beobachten das Absetzen. Sie halten fest, was mit dem Bodensatz und dem klaren Wasser geschieht."
+            },
+            {
+              "phase": "Zuordnung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse ordnet Restputz, ausgehärteten Bodensatz, Papiersäcke und Folien einem Verwertungs- oder Entsorgungsweg zu."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 15,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle schreiben eine Kurzanleitung zur Reinigung der Arbeitsmittel auf der Baustelle."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Absetzverfahren",
+            "text": "Wird das Reinigungswasser mehrfach verwendet, bevor es abgesetzt wird?",
+            "dann": "Wenn nicht, fragen, wie mit einem Eimer Wasser alle Werkzeuge vorgereinigt werden könnten."
+          },
+          "ergebnis": "Materialberechnung, erprobtes Absetzverfahren und eine Kurzanleitung zur Reinigung.",
+          "wirkung": {
+            "an": "Schule (Werkstattleitung)",
+            "text": "Die Kurzanleitung wird mit der Werkstattleitung abgestimmt und für den Waschplatz der Putzwerkstatt verwendet."
+          },
+          "material": {
+            "vorhanden": [
+              "Putzwerkstatt mit Werkzeug",
+              "Merkblatt eines Putzes"
+            ],
+            "vorbereiten": [
+              "pH-Teststreifen",
+              "Eimer oder Wanne für das Absetzen"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Zement ist ein Naturstoff und schadet im Wasser nicht.",
+              "klaerung": "Zementhaltiges Wasser ist stark alkalisch und schädigt Lebewesen in Gewässern. Feststoffe können Leitungen zusetzen."
+            },
+            {
+              "vorstellung": "Es ist sparsamer, lieber zu viel anzumischen, als nachmischen zu müssen.",
+              "klaerung": "Angesteifter Restputz ist nicht mehr verwendbar. Genaue Berechnung und Anmischen in Teilmengen vermeiden Abfall."
+            }
+          ],
+          "aufgabe": {
+            "text": "Auf einer Baustelle gibt es keinen Wasseranschluss mit Abscheider. Wie reinigen Sie die Putzmaschine?",
+            "erwartung": "Reinigungswasser in Behältern auffangen, absetzen lassen, klares Wasser wiederverwenden, ausgehärteten Bodensatz als Baustellenabfall entsorgen. Kein Einleiten in Gully oder Boden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen die Folgen von Reinigungswasser für Gewässer."
+            },
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden planen Materialmenge und Reinigung vorausschauend."
+            }
+          ]
+        },
+        {
+          "titel": "Putzarbeiten bei Hitze und Starkregen planen",
+          "beschreibung": "Die Lernenden planen eine Außenputzarbeit für eine Woche mit Hitze und angekündigtem Starkregen. Sie berücksichtigen Witterungs- und Klimabedingungen für das Material (Verarbeitungstemperatur, Austrocknung, Schutz der frischen Fläche) und für die Beschäftigten (Hitzeschutz, Pausen, Sonnenschutz, Staubminimierung) und legen Maßnahmen fest.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            1,
+            6
+          ],
+          "sdg": [
+            3,
+            8,
+            13
+          ],
+          "zu": [
+            "Witterungs- und Klimabedingungen bei der Ausführung",
+            "Staubminimierung, Klimatisierung und Persönliche Schutzausrüstung"
+          ],
+          "leitfrage": "Wie organisiert die Klasse eine Putzarbeit, wenn Hitze und Starkregen häufiger werden, damit Putz und Menschen keinen Schaden nehmen?",
+          "ziele": [
+            "Die Lernenden lesen Verarbeitungsbedingungen aus Merkblättern ab.",
+            "Die Lernenden planen Maßnahmen zum Schutz der frischen Putzfläche vor Hitze und Regen.",
+            "Die Lernenden planen Maßnahmen zum Schutz der Beschäftigten vor Hitze, UV-Strahlung und Staub."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die zulässigen Temperaturen für einen Putz nennen.",
+            "Ich kann zwei Maßnahmen gegen zu schnelles Austrocknen begründen.",
+            "Ich kann erklären, wie ich mich auf der Baustelle vor Hitze und Sonne schütze."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt eine Wettervorhersage mit 34 Grad und einem Gewitter am Donnerstag. Frage: Was bedeutet das für die Fassade, die diese Woche geputzt werden soll?"
+            },
+            {
+              "phase": "Material",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare entnehmen dem Merkblatt Verarbeitungs- und Untergrundtemperaturen und Hinweise zur Nachbehandlung. Sie planen Schutzmaßnahmen: Gerüstplane, Arbeitszeit am Morgen, Vornässen, feucht halten, Abdecken vor Regen."
+            },
+            {
+              "phase": "Gesundheit",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen informieren sich mit Unterlagen der Berufsgenossenschaft über Hitze und UV-Strahlung auf Baustellen und über Staubminimierung beim Anmischen. Sie ergänzen Maßnahmen: Trinkwasser, Pausen im Schatten, Kopf- und Nackenschutz, Sonnenschutzmittel, Absaugung oder staubarme Mischverfahren."
+            },
+            {
+              "phase": "Wochenplan",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse erstellt einen gemeinsamen Wochenplan mit Arbeitszeiten und Maßnahmen und diskutiert, warum solche Planungen mit dem Klimawandel häufiger nötig werden."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren je drei Maßnahmen für Material und für Menschen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Gesundheit",
+            "text": "Denken die Gruppen nur an das Material oder auch an sich selbst?",
+            "dann": "Wenn nur das Material vorkommt, fragen, wer am Donnerstagmittag auf dem Gerüst steht."
+          },
+          "ergebnis": "Wochenplan für eine Außenputzarbeit mit Maßnahmen für Material und Beschäftigte.",
+          "material": {
+            "vorhanden": [
+              "Merkblatt eines Außenputzes"
+            ],
+            "vorbereiten": [
+              "Wettervorhersage als Beispiel",
+              "Unterlagen der Berufsgenossenschaft zu Hitze und UV-Strahlung (aktuelle Fassung prüfen)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Bei Hitze trocknet Putz schneller und ist damit früher fertig.",
+              "klaerung": "Zu schnelles Austrocknen führt zu Rissen und mangelnder Festigkeit. Der Putz braucht Zeit und Feuchtigkeit zum Erhärten."
+            },
+            {
+              "vorstellung": "Sonnenbrand gehört auf dem Bau dazu.",
+              "klaerung": "UV-Strahlung kann langfristig Hautkrebs verursachen. Schutz ist Teil des Arbeitsschutzes."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für Mittwoch sind 33 Grad und volle Sonne auf der Südfassade angekündigt. Nennen Sie je zwei Maßnahmen für den Putz und für die Beschäftigten.",
+            "erwartung": "Putz: früh am Morgen arbeiten, Gerüstplane als Schatten, Untergrund vornässen, Fläche feucht halten. Beschäftigte: Pausen und Trinkwasser, Kopf- und Nackenschutz, Sonnenschutzmittel, Arbeiten in der Mittagshitze vermeiden."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden planen vorausschauend mit Wetter und Klima. Überprüfbar über die Aufgabe."
+            },
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Risiken für Material und Gesundheit."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 8,
+      "titel": "Oberflächen bekleiden und gestalten",
+      "jgst": "11",
+      "fach": "ob",
+      "stunden": 80,
+      "fpl": 24,
+      "fundstelle": "LPR S. 26",
+      "kompetenz": "Auftragssituation nach Objektfunktion, vorhandenen Farben und Materialien analysieren, Wandbekleidungen, Klebemittel, pastöse und flüssige Gestaltungsstoffe und Bodenbeläge vergleichen, Entwürfe nach Form- und Farbenlehre entwickeln, Farbordnungssysteme nutzen, Schriften und Symbole anordnen und Klebe- und Gestaltungsarbeiten ausführen.",
+      "bezuege": [
+        {
+          "stufe": "indirekt",
+          "thema": "Farbpsychologie, Kontraste und Raumwirkung für die Nutzenden",
+          "text": "Die Lernenden planen die Auftragsausführung unter Beachtung der Form- und Farbenlehre (Kontraste, Farbklänge, Farbharmonie, Farbpsychologie) und ordnen Schriften und Symbole als Kommunikations- und Gestaltungsmittel an. Daran lässt sich eine Gestaltung anschließen, die Orientierung und Teilhabe aller Nutzenden unterstützt.",
+          "zitat": false,
+          "fundstelle": "LPR S. 26, Absatz 3 und 4",
+          "sdg": [
+            3,
+            10,
+            11
+          ]
+        },
+        {
+          "stufe": "indirekt",
+          "thema": "Wandbekleidungen, Klebemittel und Bodenbeläge",
+          "text": "Die Lernenden informieren sich über die Verarbeitung von Wandbekleidungen (Klebemittel, Klebetechniken) und über Bodenbeläge. Emissionen, Rückbau und Entsorgung lassen sich als weitere Auswahlkriterien einbeziehen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 26, Absatz 2",
+          "sdg": [
+            12,
+            3
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Kontrastreiche Farbgestaltung für einen Flur in einer Pflegeeinrichtung planen",
+          "beschreibung": "Die Lernenden planen die Farbgestaltung eines Flurs, in dem Menschen mit eingeschränktem Sehvermögen oder mit Demenz wohnen. Sie nutzen Farbkontraste, Hellbezugswerte und Farbpsychologie, um Orientierung und Sicherheit zu unterstützen, und stimmen den Entwurf mit den Wünschen der Einrichtung ab.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            4
+          ],
+          "sdg": [
+            3,
+            10,
+            11
+          ],
+          "zu": [
+            "Farbpsychologie, Kontraste und Raumwirkung für die Nutzenden"
+          ],
+          "leitfrage": "Wie gestaltet die Klasse einen Flur so, dass sich auch Menschen mit schlechtem Sehvermögen sicher darin bewegen?",
+          "ziele": [
+            "Die Lernenden erklären Hell-Dunkel-Kontrast und Hellbezugswert.",
+            "Die Lernenden planen Kontraste an Boden, Wand, Türen und Handlauf für die Orientierung.",
+            "Die Lernenden begründen einen Farbentwurf mit Farbwirkung und Nutzungsanforderung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum ein deutlicher Hell-Dunkel-Kontrast bei der Orientierung hilft.",
+            "Ich kann Hellbezugswerte aus einer Farbkarte ablesen und vergleichen.",
+            "Ich kann meinen Entwurf mit den Bedürfnissen der Bewohnerinnen und Bewohner begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse betrachtet Fotos eines Flurs mit gleichfarbigen Wänden, Türen und Boden durch eine milchige Folie oder Brille. Frage: Wo ist die Tür, wo endet der Boden?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare lesen Hellbezugswerte aus Farbkarten ab und prüfen an Musterkarten, welche Farbpaare sich auch mit eingeschränkter Sicht deutlich unterscheiden."
+            },
+            {
+              "phase": "Entwurf",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erstellen einen Farbentwurf für einen Flurabschnitt: Boden, Sockel, Wand, Türen, Türzargen, Handlauf und Beschriftung. Sie berücksichtigen Farbwirkung (beruhigend, anregend) und vermeiden Muster, die wie Hindernisse wirken können."
+            },
+            {
+              "phase": "Abstimmung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen vor. Die Lehrkraft übernimmt die Rolle der Einrichtungsleitung und bringt Wünsche ein (wohnliche Wirkung, Pflegeleichtigkeit)."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren drei Gestaltungsregeln für Räume mit Menschen mit eingeschränktem Sehvermögen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Entwurf",
+            "text": "Prüfen die Gruppen die Kontraste mit den Hellbezugswerten oder nur nach Farbton?",
+            "dann": "Bei Farbton allein zwei Farben mit unterschiedlichem Farbton, aber gleichem Hellbezugswert durch die Folie betrachten lassen."
+          },
+          "ergebnis": "Farbentwurf für einen Flurabschnitt mit begründeten Kontrasten.",
+          "wirkung": {
+            "an": "Einrichtung",
+            "text": "Der Entwurf kann einer Pflegeeinrichtung oder der eigenen Schule (Flure, Treppen) als Anregung angeboten werden."
+          },
+          "material": {
+            "vorhanden": [
+              "Farbkarten mit Hellbezugswerten",
+              "Zeichenmaterial oder Software für Farbentwürfe"
+            ],
+            "vorbereiten": [
+              "milchige Folie oder Simulationsbrille",
+              "Fotos eines Flurs",
+              "Grundriss eines Flurabschnitts"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Unterschiedliche Farbtöne sind automatisch ein guter Kontrast.",
+              "klaerung": "Entscheidend für die Erkennbarkeit ist vor allem der Helligkeitsunterschied. Rot und Grün können bei gleicher Helligkeit kaum zu unterscheiden sein."
+            },
+            {
+              "vorstellung": "Kräftige Muster am Boden machen den Flur freundlicher.",
+              "klaerung": "Starke Muster oder dunkle Flächen am Boden können als Stufen oder Löcher wahrgenommen werden und verunsichern."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Tür soll sich gut von der Wand abheben. Die Wand hat einen Hellbezugswert von 80. Welche Tür wählen Sie, und warum?",
+            "erwartung": "Eine deutlich dunklere Tür oder Türzarge, zum Beispiel mit einem Hellbezugswert um 30 oder darunter, damit der Helligkeitsunterschied groß ist. Gute Antworten begründen mit dem Helligkeitsunterschied, nicht mit dem Farbton."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 11,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden berücksichtigen die Bedürfnisse von Menschen mit eingeschränktem Sehvermögen in der Gestaltung."
+            },
+            {
+              "nr": 3,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verbinden Farbwirkung, Sicherheit und Wohnlichkeit."
+            }
+          ]
+        },
+        {
+          "titel": "Wandbekleidung und Klebstoff nach Raumluft, Rückbau und Entsorgung auswählen",
+          "beschreibung": "Für die Renovierung eines Büros vergleichen die Lernenden Wandbekleidungen (Papiertapete, Vliestapete, Glasgewebe, Vinyltapete) und passende Klebstoffe. Sie bewerten Gestaltungsmöglichkeiten, Emissionen, spätere Ablösbarkeit und Entsorgung und legen der Kundschaft einen begründeten Vorschlag vor.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            4,
+            5
+          ],
+          "sdg": [
+            12,
+            3
+          ],
+          "zu": [
+            "Wandbekleidungen, Klebemittel und Bodenbeläge"
+          ],
+          "leitfrage": "Welche Wandbekleidung wählt die Klasse, wenn auch die nächste Renovierung leicht und sauber gehen soll?",
+          "ziele": [
+            "Die Lernenden vergleichen vier Wandbekleidungen nach Gestaltung, Eigenschaften und Rückbau.",
+            "Die Lernenden ordnen den Wandbekleidungen geeignete Klebstoffe zu.",
+            "Die Lernenden begründen einen Vorschlag mit Gestaltung, Gesundheit und Entsorgung."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum sich manche Tapeten trocken abziehen lassen.",
+            "Ich kann den passenden Klebstoff für eine Wandbekleidung auswählen.",
+            "Ich kann meine Auswahl einer Kundin begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Stück Wand, an dem mehrere Tapetenschichten übereinander kleben. Frage: Was kostet es, das zu entfernen?"
+            },
+            {
+              "phase": "Materialprobe",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen kleben Proben verschiedener Wandbekleidungen auf Platten (vorbereitet aus der letzten Stunde oder von der Lehrkraft) und versuchen, sie trocken und nass abzulösen. Sie notieren Aufwand und Rückstände."
+            },
+            {
+              "phase": "Recherche",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare werten Produktinformationen zu Zusammensetzung, Emissionen, Klebstoff und Entsorgung aus und ergänzen eine Vergleichstabelle."
+            },
+            {
+              "phase": "Vorschlag",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen einen Vorschlag für das Büro vor. Die Klasse prüft, ob Gestaltungswunsch und Rückbau zusammenpassen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle schreiben eine kurze Begründung für die Kundschaft."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Materialprobe",
+            "text": "Werden Rückstände am Untergrund beachtet und nicht nur die Tapete selbst?",
+            "dann": "Wenn nicht, die Platte nach dem Ablösen betrachten lassen und nach dem Aufwand für die nächste Beschichtung fragen."
+          },
+          "ergebnis": "Vergleichstabelle der Wandbekleidungen und ein begründeter Vorschlag für die Kundschaft.",
+          "material": {
+            "vorhanden": [
+              "Tapetenproben, Klebstoffe, Probeplatten"
+            ],
+            "vorbereiten": [
+              "Produktinformationen der Hersteller (aktuelle Fassung)",
+              "Vergleichstabelle"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Tapete ist Papier und damit immer leicht zu entsorgen.",
+              "klaerung": "Viele Wandbekleidungen enthalten Kunststoffe oder Glasfasern und werden zusammen mit Klebstoff und Beschichtung entsorgt."
+            },
+            {
+              "vorstellung": "Eine robuste Tapete ist immer die nachhaltigere Wahl.",
+              "klaerung": "Robustheit verlängert die Nutzung, kann aber den Rückbau erschweren. Beides gehört in die Abwägung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Vermieter möchte für eine Wohnung eine Wandbekleidung, die sich bei jedem Mieterwechsel schnell erneuern lässt. Was schlagen Sie vor?",
+            "erwartung": "Zum Beispiel eine trocken abziehbare Vliestapete mit geeignetem Klebstoff, überstreichbar. Begründung: geringer Aufwand beim Wechsel, wenig Schäden am Untergrund. Gute Antworten nennen auch Emissionen oder Entsorgung."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden denken die nächste Renovierung bei der Auswahl mit."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Gestaltung, Haltbarkeit und Rückbau ab."
+            }
+          ]
+        }
+      ],
+      "hinweis": ""
+    },
+    {
+      "nr": 9,
+      "titel": "Wandgebundene Mal-, Fass- und Vergoldetechniken ausführen",
+      "jgst": "12",
+      "fach": "mfv",
+      "stunden": 60,
+      "fpl": 18,
+      "fundstelle": "LPR S. 46",
+      "kompetenz": "Wandgebundene Mal-, Fass- und Vergoldetechniken (Fresco- und Seccotechniken) zeitlich und stilistisch einordnen, historische und moderne Werkstoffe auf Eignung und Gefahrenpotential prüfen, Farb- und Materialpläne erstellen, Beschichtungsstoffe nach historischen Rezepturen herstellen, Schablonen und Illusionsmalerei umsetzen und Gestaltungsarbeiten in Putz und Stuck ausführen.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Belastungen für Umwelt und Gesellschaft bei wandgebundenen Techniken vermeiden",
+          "text": "Sie wenden Möglichkeiten zur Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft im eigenen Aufgabenbereich an und tragen zur Weiterentwicklung dieser bei.",
+          "zitat": true,
+          "fundstelle": "LPR S. 46, Absatz 5",
+          "sdg": [
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Gefahrenpotentiale historischer und moderner Werkstoffe",
+          "text": "Die Lernenden unterscheiden historische und moderne Werkstoffe, prüfen sie auf ihre Eignung, erkennen deren Gefahrenpotentiale und informieren sich über Sicherheitsvorkehrungen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 46, Absatz 2",
+          "sdg": [
+            3,
+            8
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Kalk- und Kaseinfarbe nach historischer Rezeptur mit einer modernen Innenfarbe vergleichen",
+          "beschreibung": "Die Lernenden stellen eine Kalkfarbe und eine Kaseinfarbe nach historischen Rezepturen her und vergleichen sie an Musterflächen mit einer modernen Dispersionsfarbe. Sie bewerten Inhaltsstoffe, Herstellung, Verarbeitung, Wirkung auf den Untergrund und Belastungen für Umwelt und Gesellschaft und tragen ihre Erfahrungen für den eigenen Aufgabenbereich zusammen.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            4,
+            7
+          ],
+          "sdg": [
+            12,
+            3
+          ],
+          "zu": [
+            "Belastungen für Umwelt und Gesellschaft bei wandgebundenen Techniken vermeiden"
+          ],
+          "leitfrage": "Was können alte Rezepturen, was moderne Farben nicht können, und was bedeutet das für Umwelt und Bauwerk?",
+          "ziele": [
+            "Die Lernenden stellen Kalk- und Kaseinfarbe nach historischen Rezepturen her.",
+            "Die Lernenden vergleichen historische und moderne Farben nach festgelegten Kriterien.",
+            "Die Lernenden leiten Hinweise für die Vermeidung von Belastungen im eigenen Aufgabenbereich ab."
+          ],
+          "erfolgskriterien": [
+            "Ich kann eine Kalkfarbe sicher ansetzen.",
+            "Ich kann erklären, warum Kalkfarbe auf einem Kalkputz gut haftet und Feuchte aufnehmen kann.",
+            "Ich kann Vor- und Nachteile beider Farbarten für einen Auftrag benennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt eine historische Rezeptur und eine Inhaltsangabe einer Dispersionsfarbe. Frage: Was ist bekannt, was nicht?"
+            },
+            {
+              "phase": "Herstellung",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen setzen unter Schutzmaßnahmen (Schutzbrille, Handschuhe beim Kalk) Kalkfarbe und Kaseinfarbe nach Rezeptur an und streichen Musterflächen auf Kalkputzplatten. Eine Fläche erhält Dispersionsfarbe."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen nach Kriterien: Inhaltsstoffe, Konservierung, Haltbarkeit des Gebindes, Verarbeitung, Deckvermögen, Wirkung auf den Untergrund (Feuchte, Haftung), Reste und Reinigung."
+            },
+            {
+              "phase": "Auswertung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse trägt zusammen, wann historische Farben denkmalpflegerisch und bauphysikalisch sinnvoll sind und wie sich Belastungen bei Herstellung und Reinigung vermeiden lassen."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren ihre Rezeptur mit Erfahrungen für die eigene Arbeit."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Herstellung",
+            "text": "Werden beim Umgang mit Kalk Schutzbrille und Handschuhe getragen?",
+            "dann": "Wenn nicht, sofort unterbrechen und die Gefahr durch Kalk für die Augen erklären."
+          },
+          "ergebnis": "Musterflächen, ausgefüllte Vergleichskriterien und eine dokumentierte Rezeptur mit Erfahrungen.",
+          "material": {
+            "vorhanden": [
+              "Kalkputzplatten",
+              "Sumpfkalk, Quark oder Kasein, Pigmente",
+              "Dispersionsfarbe"
+            ],
+            "vorbereiten": [
+              "historische Rezepturen aus Fachliteratur",
+              "Sicherheitsdatenblatt Kalk (aktuelle Fassung)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Kalkfarbe ist ungefährlich, weil sie natürlich ist.",
+              "klaerung": "Kalk ist ätzend und kann die Augen schwer schädigen. Beim Ansetzen sind Schutzbrille und Handschuhe nötig."
+            },
+            {
+              "vorstellung": "Moderne Farbe ist auf jedem Untergrund besser.",
+              "klaerung": "Auf historischen Kalkputzen kann eine wenig durchlässige Beschichtung Feuchte einschließen und Schäden verursachen. Die Wahl hängt vom Untergrund ab."
+            }
+          ],
+          "aufgabe": {
+            "text": "Ein Pfarrer möchte die Wände einer Dorfkirche mit Kalkputz mit einer günstigen Dispersionsfarbe streichen lassen. Was geben Sie zu bedenken?",
+            "erwartung": "Verträglichkeit mit dem Kalkputz, Feuchteverhalten, denkmalpflegerische Vorgaben, spätere Entfernbarkeit, Abstimmung mit der Denkmalpflege. Gute Antworten bieten eine begründete Alternative an."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 3,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden verbinden Materialkunde, Denkmalpflege und Umwelt."
+            },
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden nutzen historisches Wissen als Perspektive für heutiges Handeln."
+            }
+          ]
+        },
+        {
+          "titel": "Gefahrenpotential historischer Pigmente und Bindemittel einschätzen",
+          "beschreibung": "Die Lernenden ordnen historische Pigmente und Bindemittel (zum Beispiel Bleiweiß, Zinnober, Grünspan, Kalk, Kasein, Leinöl) nach Epoche und Verwendung und ermitteln ihr Gefahrenpotential. Sie planen Schutzmaßnahmen für das Herstellen historischer Rezepturen und für das Arbeiten an Altbeständen und vergleichen mit heutigen Ersatzstoffen.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            1,
+            5
+          ],
+          "sdg": [
+            3,
+            8
+          ],
+          "zu": [
+            "Gefahrenpotentiale historischer und moderner Werkstoffe"
+          ],
+          "leitfrage": "Welche Gefahren stecken in den Farben der alten Meister, und wie arbeitet die Klasse damit sicher?",
+          "ziele": [
+            "Die Lernenden ordnen historische Pigmente und Bindemittel zeitlich und stilistisch ein.",
+            "Die Lernenden ermitteln das Gefahrenpotential mit Sicherheitsdatenblättern und Fachliteratur.",
+            "Die Lernenden planen Schutzmaßnahmen und prüfen den Einsatz von Ersatzstoffen."
+          ],
+          "erfolgskriterien": [
+            "Ich kann drei historische Pigmente mit ihrem Gefahrenpotential nennen.",
+            "Ich kann Schutzmaßnahmen für das Anreiben von Pigmenten festlegen.",
+            "Ich kann abwägen, wann ein Ersatzstoff für die Denkmalpflege vertretbar ist."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt eine Pigmentsammlung oder Fotos davon. Frage: Welche dieser Farben würden Sie ohne Handschuhe anfassen?"
+            },
+            {
+              "phase": "Recherche",
+              "min": 30,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erstellen für je zwei Pigmente oder Bindemittel einen Steckbrief: Herkunft, Epoche, typische Verwendung, Gefahrenpotential, Schutzmaßnahmen, heutiger Ersatzstoff."
+            },
+            {
+              "phase": "Austausch",
+              "min": 20,
+              "sozialform": "Gruppenarbeit",
+              "text": "In Gruppen ordnen die Lernenden die Steckbriefe auf einer Zeitleiste und markieren die Stoffe mit hohem Gefahrenpotential."
+            },
+            {
+              "phase": "Abwägung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Klasse diskutiert: Wann verlangt die Denkmalpflege den historischen Stoff, wann ist ein Ersatzstoff vertretbar? Welche Schutzmaßnahmen sind beim Abnehmen alter Fassungen nötig?"
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren Schutzmaßnahmen für das Anreiben von Pigmentpulver."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Recherche",
+            "text": "Unterscheiden die Paare zwischen dem Pulver beim Anreiben und der fertigen, gebundenen Farbe?",
+            "dann": "Wenn nicht, fragen, in welchem Zustand der Stoff in die Lunge gelangen kann."
+          },
+          "ergebnis": "Steckbriefe auf einer Zeitleiste und Schutzmaßnahmen für das Arbeiten mit historischen Stoffen.",
+          "material": {
+            "vorhanden": [
+              "Pigmentsammlung oder Fotos",
+              "Fachliteratur zu historischen Maltechniken"
+            ],
+            "vorbereiten": [
+              "Sicherheitsdatenblätter historischer Pigmente (aktuelle Fassung)",
+              "Vorlage Steckbrief"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Historische Farben sind Naturstoffe und deshalb harmlos.",
+              "klaerung": "Viele historische Pigmente enthalten Blei, Quecksilber, Arsen oder Kupfer und sind giftig, besonders als Pulver."
+            },
+            {
+              "vorstellung": "An alten Fassungen gibt es keine Gefahr mehr, weil sie längst trocken sind.",
+              "klaerung": "Beim Schleifen, Abnehmen oder Reinigen alter Fassungen werden Stoffe als Staub oder gelöst wieder freigesetzt."
+            }
+          ],
+          "aufgabe": {
+            "text": "Für die Rekonstruktion einer barocken Fassung soll Bleiweiß angerieben werden. Welche Schutzmaßnahmen treffen Sie?",
+            "erwartung": "Prüfen, ob ein Ersatzstoff denkmalpflegerisch vertretbar ist, sonst staubarm arbeiten (angeteigt statt Pulver), Absaugung, Atemschutz, Handschuhe, nicht essen und trinken am Arbeitsplatz, Reste als gefährlichen Abfall entsorgen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden erkennen Risiken historischer Stoffe und wägen Maßnahmen ab."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden berücksichtigen den Zielkonflikt zwischen Werktreue und Gesundheitsschutz."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im Rahmenlehrplan Lernfeld 9KD. In der Fachrichtung Kirchenmalerei und Denkmalpflege werden alle Lernfelder der Jahrgangsstufe 12 fachrichtungsspezifisch unterrichtet (LPR S. 19)."
+    },
+    {
+      "nr": 10,
+      "titel": "Nicht wandgebundene Mal-, Fass- und Vergoldetechniken ausführen",
+      "jgst": "12",
+      "fach": "mfv",
+      "stunden": 80,
+      "fpl": 24,
+      "fundstelle": "LPR S. 47",
+      "kompetenz": "Mal-, Fass- und Vergoldetechniken sowie Pinselschriften an Ausstattungsgegenständen nach kunsthistorischen und objektspezifischen Besonderheiten unterscheiden, Untergründe auch digital prüfen, Gestaltungsentwürfe entwickeln, Kreidegründe, Polimente, Binde- und Überzugsmittel nach historischen Rezepturen herstellen und Mal-, Fass-, Imitations- und Vergoldetechniken anwenden.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Gesichtspunkte der Nachhaltigkeit bei Mal-, Fass- und Vergoldetechniken",
+          "text": "Sie führen die Technik entsprechend dem Umsetzungskonzept aus. Dabei berücksichtigen sie wirtschaftliche, umweltverträgliche und soziale Gesichtspunkte der Nachhaltigkeit.",
+          "zitat": true,
+          "fundstelle": "LPR S. 47, Absatz 5",
+          "sdg": [
+            8,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Materialeinsatz und Herkunft bei der Vergoldung bewerten",
+          "beschreibung": "Die Lernenden berechnen für die Vergoldung eines Ausstattungsgegenstands den Bedarf an Blattmetall, Poliment und Kreidegrund. Sie vergleichen Blattgold, Schlagmetall und Bronzen nach Wirkung, Haltbarkeit und Verbrauch und informieren sich über Gewinnung und Herkunft von Gold, um wirtschaftliche, umweltverträgliche und soziale Gesichtspunkte in die Beratung einzubeziehen.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            9
+          ],
+          "sdg": [
+            8,
+            12
+          ],
+          "zu": [
+            "Gesichtspunkte der Nachhaltigkeit bei Mal-, Fass- und Vergoldetechniken"
+          ],
+          "leitfrage": "Wie viel Gold braucht ein Bilderrahmen, woher kommt es, und wie geht die Klasse sparsam und verantwortungsvoll damit um?",
+          "ziele": [
+            "Die Lernenden berechnen den Materialbedarf für eine Vergoldung.",
+            "Die Lernenden vergleichen Blattgold, Schlagmetall und Bronzen.",
+            "Die Lernenden beziehen Herkunft und Gewinnung von Gold in eine Beratung ein."
+          ],
+          "erfolgskriterien": [
+            "Ich kann den Bedarf an Blattgold aus der Fläche berechnen.",
+            "Ich kann erklären, warum Schlagmetall anders altert als Blattgold.",
+            "Ich kann zwei Folgen des Goldabbaus für Mensch und Umwelt nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt ein Heftchen Blattgold und ein Stück Schlagmetall. Frage: Was unterscheidet die beiden, und was kostet ein Blatt?"
+            },
+            {
+              "phase": "Berechnung",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare berechnen für einen Rahmen die zu vergoldende Fläche, den Bedarf an Blättern mit Zuschlag für Verluste und den Materialpreis mit Beispielwerten."
+            },
+            {
+              "phase": "Vergleich",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen vergleichen Blattgold, Schlagmetall und Bronzen nach Wirkung, Alterung, Schutzbedarf, Verbrauch und Eignung für Innen und Außen."
+            },
+            {
+              "phase": "Herkunft",
+              "min": 25,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen informieren sich mit bereitgestellten Texten über Goldgewinnung (Energie, Chemikalien, Arbeitsbedingungen) und über Recyclinggold und Nachweise der Herkunft. Sie formulieren, was sie Kundinnen und Kunden dazu sagen können."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Klasse hält Regeln für einen sparsamen Umgang mit Blattmetall in der Werkstatt fest."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Berechnung",
+            "text": "Berücksichtigen die Paare einen Zuschlag für Verluste beim Anschießen?",
+            "dann": "Wenn nicht, nach Erfahrungen aus der Werkstatt fragen, wie viele Blätter verloren gehen."
+          },
+          "ergebnis": "Materialberechnung, Vergleich der Blattmetalle und Hinweise für Beratung und Werkstatt.",
+          "material": {
+            "vorhanden": [
+              "Blattgold, Schlagmetall, Bronzen der Werkstatt"
+            ],
+            "vorbereiten": [
+              "Beispielwerte für Preise (von der Lehrkraft zu prüfen)",
+              "Texte zu Goldgewinnung und Recyclinggold (von der Lehrkraft ausgewählt)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Blattgold ist so dünn, dass der Verbrauch keine Rolle spielt.",
+              "klaerung": "Das einzelne Blatt ist dünn, die Gewinnung des Goldes erfordert aber viel Energie und Gestein. Sparsamer Umgang und Wiederverwendung von Resten zählen."
+            },
+            {
+              "vorstellung": "Schlagmetall ist einfach billiges Gold.",
+              "klaerung": "Schlagmetall ist eine Kupfer-Zink-Legierung. Es oxidiert und muss geschützt werden. Die Wahl hängt von Wirkung, Ort und Anspruch ab."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Kirchengemeinde möchte ein Altarelement neu vergolden lassen und fragt nach der Herkunft des Goldes. Was antworten Sie?",
+            "erwartung": "Herkunft beim Lieferanten erfragen, Recyclinggold oder Gold mit Herkunftsnachweis anbieten, sparsamer Einsatz, Wiederverwendung von Resten. Gute Antworten sind sachlich und versprechen nichts, was nicht belegbar ist."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 1,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden beziehen weltweite Folgen der Goldgewinnung ein."
+            },
+            {
+              "nr": 12,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden bedenken Arbeitsbedingungen anderer Menschen bei ihrer Materialwahl."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im Rahmenlehrplan Lernfeld 10KD. In der Fachrichtung Kirchenmalerei und Denkmalpflege werden alle Lernfelder der Jahrgangsstufe 12 fachrichtungsspezifisch unterrichtet (LPR S. 19)."
+    },
+    {
+      "nr": 11,
+      "titel": "Rekonstruktionen und Reproduktionen herstellen",
+      "jgst": "12",
+      "fach": "inst",
+      "stunden": 60,
+      "fpl": 18,
+      "fundstelle": "LPR S. 48",
+      "kompetenz": "Historische Arbeitstechniken zeitlich und stilistisch einordnen, den Beschichtungsaufbau historischer Fassungen bestimmen, Reproduktion und Rekonstruktion unter denkmalpflegerischen Aspekten planen, Ornamente konstruieren, Abformungen und Abgüsse herstellen und Arbeitsprozesse schriftlich, zeichnerisch und fotografisch dokumentieren.",
+      "bezuege": [
+        {
+          "stufe": "direkt",
+          "thema": "Verantwortung gegenüber historischen Bauwerken und Objekten",
+          "text": "Sie handeln gemäß ihrer beruflichen und gesellschaftlichen Verantwortung respektvoll gegenüber historischen Bauwerken und Objekten.",
+          "zitat": true,
+          "fundstelle": "LPR S. 48, Absatz 5",
+          "sdg": [
+            11
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Rekonstruktion oder Reproduktion einer Raumfassung nach denkmalpflegerischen Grundsätzen abwägen",
+          "beschreibung": "An einem Fallbeispiel einer historischen Raumfassung mit teilweise erhaltenem Bestand wägen die Lernenden ab, ob rekonstruiert, reproduziert oder nur gesichert wird. Sie lernen denkmalpflegerische Grundsätze kennen, planen die Dokumentation und begründen ihr Vorgehen gegenüber Eigentümern und Denkmalpflege.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            9,
+            10
+          ],
+          "sdg": [
+            11
+          ],
+          "zu": [
+            "Verantwortung gegenüber historischen Bauwerken und Objekten"
+          ],
+          "leitfrage": "Wie viel Neues verträgt ein altes Bauwerk, und wer entscheidet darüber?",
+          "ziele": [
+            "Die Lernenden unterscheiden Sicherung, Rekonstruktion und Reproduktion.",
+            "Die Lernenden wägen das Vorgehen an einem Fallbeispiel nach denkmalpflegerischen Grundsätzen ab.",
+            "Die Lernenden planen eine Dokumentation in Schrift, Zeichnung und Foto."
+          ],
+          "erfolgskriterien": [
+            "Ich kann die drei Begriffe an einem Beispiel erklären.",
+            "Ich kann begründen, warum Bestand Vorrang vor Neuem hat.",
+            "Ich kann eine Dokumentation so anlegen, dass Spätere sie nachvollziehen können."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt zwei Fotos derselben Kapelle: vor und nach einer umfassenden Neubemalung. Frage: Ist das noch dieselbe Kapelle?"
+            },
+            {
+              "phase": "Begriffe",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare erarbeiten mit einem Fachtext die Begriffe Sicherung, Konservierung, Restaurierung, Rekonstruktion und Reproduktion und ordnen Beispiele zu."
+            },
+            {
+              "phase": "Fallbeispiel",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen erhalten den Befund einer Raumfassung (Fotos, Befundbericht, Wünsche der Eigentümer) und erarbeiten einen Vorschlag: Was wird gesichert, was ergänzt, was neu gefasst? Sie begründen mit Bestand, Nutzung und Wirkung des Raums."
+            },
+            {
+              "phase": "Abstimmung",
+              "min": 20,
+              "sozialform": "Plenum",
+              "text": "Die Gruppen stellen ihre Vorschläge in einer Abstimmungsrunde mit Eigentümer, Denkmalpflege und Betrieb vor (Rollen). Die Klasse beobachtet, wie unterschiedliche Interessen ausgeglichen werden."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren, was in die Dokumentation ihres Vorschlags gehört."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Fallbeispiel",
+            "text": "Unterscheiden die Gruppen zwischen nachgewiesenem Befund und Vermutung?",
+            "dann": "Wenn nicht, im Befundbericht markieren lassen, was belegt ist und was nicht."
+          },
+          "ergebnis": "Begriffsübersicht, begründeter Vorschlag für das Fallbeispiel und Gliederung einer Dokumentation.",
+          "material": {
+            "vorhanden": [
+              "Fachliteratur zur Denkmalpflege"
+            ],
+            "vorbereiten": [
+              "Fotos und Befundbericht einer Raumfassung (Beispiel)",
+              "Rollenkarten für Eigentümer, Denkmalpflege und Betrieb"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Denkmalpflege heißt, alles wieder wie neu aussehen zu lassen.",
+              "klaerung": "Denkmalpflege erhält vorrangig den überlieferten Bestand. Ergänzungen bleiben erkennbar und werden dokumentiert."
+            },
+            {
+              "vorstellung": "Was der Eigentümer bezahlt, darf er bestimmen.",
+              "klaerung": "Bei Baudenkmälern stimmen Eigentümer, Denkmalpflege und Betrieb das Vorgehen ab, weil das Denkmal auch für die Allgemeinheit erhalten wird."
+            }
+          ],
+          "aufgabe": {
+            "text": "In einer Kirche ist ein Ornamentfries nur zur Hälfte erhalten. Die Gemeinde wünscht einen vollständigen Fries. Welche Möglichkeiten gibt es?",
+            "erwartung": "Bestand sichern und konservieren, fehlende Teile nach Befund ergänzen und erkennbar lassen, Reproduktion an anderer Stelle, Abstimmung mit der Denkmalpflege, Dokumentation. Gute Antworten nennen den Vorrang des Bestands."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 9,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden reflektieren ihr Leitbild vom Umgang mit historischer Substanz."
+            },
+            {
+              "nr": 6,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden erleben eine Abstimmung zwischen unterschiedlichen Beteiligten."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im Rahmenlehrplan Lernfeld 11KD. In der Fachrichtung Kirchenmalerei und Denkmalpflege werden alle Lernfelder der Jahrgangsstufe 12 fachrichtungsspezifisch unterrichtet (LPR S. 19)."
+    },
+    {
+      "nr": 12,
+      "titel": "Instandsetzungsmaßnahmen im Rahmen der Denkmalpflege ausführen",
+      "jgst": "12",
+      "fach": "inst",
+      "stunden": 80,
+      "fpl": 24,
+      "fundstelle": "LPR S. 49",
+      "kompetenz": "Befunduntersuchungen durchführen, Reinigungsverfahren im Hinblick auf die Bewahrung erhaltenswerter Substanz unterscheiden, Instandsetzungskonzepte mit Beteiligten abstimmen, Fassungen und Fassungsträger sichern, festigen, konservieren und restaurieren, Reinigungs- und Lösemittelgemische herstellen, Maßnahmen dokumentieren und über Instandhaltungsintervalle beraten.",
+      "bezuege": [
+        {
+          "stufe": "explizit",
+          "thema": "Gesichtspunkte der Nachhaltigkeit bei Reinigungs- und Lösemittelgemischen",
+          "text": "Sie stellen Reinigungs- und Lösemittelgemische sowie -gele her, setzen diese ein. Sie berücksichtigen dabei im Hinblick auf Produkte, Waren und Ausführungen wirtschaftliche, umweltverträgliche und soziale Gesichtspunkte der Nachhaltigkeit.",
+          "zitat": true,
+          "fundstelle": "LPR S. 49, Absatz 5",
+          "sdg": [
+            3,
+            12
+          ]
+        },
+        {
+          "stufe": "direkt",
+          "thema": "Erhalt historischer Substanz und Instandhaltungsintervalle",
+          "text": "Die Lernenden unterscheiden Reinigungsverfahren im Hinblick auf die Bewahrung erhaltenswerter Substanz, handeln respektvoll gegenüber historischen Bauwerken und beraten die Kundschaft über Instandhaltungsintervalle und Instandhaltungsmaßnahmen.",
+          "zitat": false,
+          "fundstelle": "LPR S. 49, Absatz 2, 6 und 8",
+          "sdg": [
+            11,
+            12
+          ]
+        }
+      ],
+      "ideen": [
+        {
+          "titel": "Reinigungs- und Lösemittelgemische für eine Fassungsabnahme nach Wirkung, Gesundheit und Umwelt auswählen",
+          "beschreibung": "Für die Abnahme einer Übermalung auf einer historischen Fassung vergleichen die Lernenden Lösemittelgemische, Gele und wässrige Reinigungssysteme. Sie wählen das Verfahren mit der geringsten Wirkung, die zum Ziel führt, prüfen es an einer Probefläche und berücksichtigen wirtschaftliche, umweltverträgliche und soziale Gesichtspunkte sowie den Arbeitsschutz.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            9,
+            11
+          ],
+          "sdg": [
+            3,
+            12
+          ],
+          "zu": [
+            "Gesichtspunkte der Nachhaltigkeit bei Reinigungs- und Lösemittelgemischen"
+          ],
+          "leitfrage": "Wie entfernt die Klasse eine spätere Übermalung, ohne die Originalfassung, die eigene Gesundheit und die Umwelt zu schädigen?",
+          "ziele": [
+            "Die Lernenden unterscheiden Lösemittelgemische, Gele und wässrige Systeme nach Wirkung.",
+            "Die Lernenden planen eine Probefläche mit steigender Wirkung der Mittel.",
+            "Die Lernenden legen Arbeitsschutz, Lüftung und Entsorgung fest."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum zuerst das mildeste Mittel geprüft wird.",
+            "Ich kann erklären, warum ein Gel weniger Lösemittel freisetzt.",
+            "Ich kann die Schutzmaßnahmen für das gewählte Mittel nennen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt eine Probetafel mit Originalfassung und Übermalung. Frage: Womit beginnen Sie, und woran merken Sie, dass es zu viel ist?"
+            },
+            {
+              "phase": "Erarbeitung",
+              "min": 25,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ordnen mit Fachliteratur und Sicherheitsdatenblättern Reinigungssysteme nach Wirkung und Gefährdung: wässrige Lösungen, milde Lösemittel, Gemische, gelförmige Systeme mit verringerter Verdunstung."
+            },
+            {
+              "phase": "Probefläche",
+              "min": 30,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen planen und, wo möglich, erproben an Probetafeln eine Reihe von Testfeldern mit steigender Wirkung. Sie dokumentieren Wirkung, Einwirkzeit und Rückstände."
+            },
+            {
+              "phase": "Schutz",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Die Klasse legt für das gewählte Mittel Lüftung, Absaugung, Schutzausrüstung, Mengen und Entsorgung der Reste und Tupfer fest."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle notieren die Reihenfolge der Testfelder und die Schutzmaßnahmen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Probefläche",
+            "text": "Beginnen die Gruppen mit dem mildesten System?",
+            "dann": "Wenn nicht, fragen, was mit der Originalfassung geschieht, wenn das stärkste Mittel zuerst wirkt."
+          },
+          "ergebnis": "Dokumentierte Testfelder, begründete Auswahl des Reinigungssystems und festgelegte Schutzmaßnahmen.",
+          "material": {
+            "vorhanden": [
+              "Probetafeln mit Übermalung",
+              "Wattestäbchen und Tupfer"
+            ],
+            "vorbereiten": [
+              "Fachliteratur zu Reinigungssystemen",
+              "Sicherheitsdatenblätter der Mittel (aktuelle Fassung)"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Ein stärkeres Lösemittel spart Zeit und ist deshalb besser.",
+              "klaerung": "Zu starke Mittel können die Originalfassung angreifen. Das mildeste wirksame Mittel schont Bestand, Gesundheit und Umwelt."
+            },
+            {
+              "vorstellung": "Bei kleinen Mengen braucht man keinen Atemschutz.",
+              "klaerung": "Auch kleine Mengen verdunsten in die Atemluft, besonders bei langer Arbeit über Kopf. Lüftung, Absaugung und Gele verringern die Belastung."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Übermalung lässt sich mit Wasser nicht lösen. Wie gehen Sie weiter vor?",
+            "erwartung": "Testfelder mit schrittweise stärkeren Mitteln anlegen, zuerst milde Lösemittel, dann Gemische oder Gele, Wirkung und Rückstände dokumentieren, Arbeitsschutz und Entsorgung beachten, Ergebnis mit der Denkmalpflege abstimmen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 4,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden wägen Risiken für Bestand, Gesundheit und Umwelt ab."
+            },
+            {
+              "nr": 8,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden berücksichtigen den Zielkonflikt zwischen Wirkung und Schonung."
+            }
+          ]
+        },
+        {
+          "titel": "Instandhaltungsempfehlung für eine restaurierte Kirchenausstattung verfassen",
+          "beschreibung": "Nach Abschluss einer Instandsetzung formulieren die Lernenden für Eigentümer und Nutzer eine Instandhaltungsempfehlung. Sie beschreiben Raumklima, Reinigung, Kontrolle und Intervalle so, dass die restaurierte Substanz lange erhalten bleibt, und berücksichtigen die Nutzung des Raums durch die Gemeinde.",
+          "dauer": "2 UE",
+          "baut_auf": [
+            9,
+            11
+          ],
+          "sdg": [
+            11,
+            12
+          ],
+          "zu": [
+            "Erhalt historischer Substanz und Instandhaltungsintervalle"
+          ],
+          "leitfrage": "Wie sorgt die Klasse dafür, dass eine restaurierte Ausstattung auch in 30 Jahren noch erhalten ist?",
+          "ziele": [
+            "Die Lernenden beschreiben Einflüsse von Raumklima und Nutzung auf historische Fassungen.",
+            "Die Lernenden legen Kontrollen, Reinigung und Intervalle fest.",
+            "Die Lernenden verfassen eine verständliche Instandhaltungsempfehlung für Laien."
+          ],
+          "erfolgskriterien": [
+            "Ich kann erklären, warum schwankende Luftfeuchte Fassungen schädigt.",
+            "Ich kann Reinigungshinweise für Laien formulieren.",
+            "Ich kann Intervalle für Kontrollen begründen."
+          ],
+          "ablauf": [
+            {
+              "phase": "Einstieg",
+              "min": 10,
+              "sozialform": "Plenum",
+              "text": "Die Lehrkraft zeigt Fotos von Fassungsschäden durch Heizung, Kerzenruß und Feuchte. Frage: Was hätte die Gemeinde anders machen können?"
+            },
+            {
+              "phase": "Ursachen",
+              "min": 20,
+              "sozialform": "Partnerarbeit",
+              "text": "Die Paare ordnen Schäden Ursachen zu: Heizen im Winter, Kondensat, Kerzenruß, Staub, Reinigung mit ungeeigneten Mitteln, Berührung."
+            },
+            {
+              "phase": "Empfehlung",
+              "min": 35,
+              "sozialform": "Gruppenarbeit",
+              "text": "Die Gruppen verfassen eine Instandhaltungsempfehlung: Raumklima (Heizverhalten, Lüften), Reinigung (Mittel, wer darf was), Kontrollen und Intervalle, Ansprechpartner. Sie verwenden Fachbegriffe nur mit Erklärung."
+            },
+            {
+              "phase": "Prüfung",
+              "min": 15,
+              "sozialform": "Plenum",
+              "text": "Eine Gruppe liest vor, die anderen nehmen die Rolle des Mesners oder der Mesnerin ein und fragen nach, was unklar ist."
+            },
+            {
+              "phase": "Sicherung",
+              "min": 10,
+              "sozialform": "Einzelarbeit",
+              "text": "Alle überarbeiten einen Abschnitt nach den Rückfragen."
+            }
+          ],
+          "zwischencheck": {
+            "phase": "Empfehlung",
+            "text": "Ist die Empfehlung für Laien verständlich?",
+            "dann": "Wenn nicht, jeden Fachbegriff markieren lassen und eine Erklärung in einem Satz ergänzen."
+          },
+          "ergebnis": "Eine verständliche Instandhaltungsempfehlung mit Intervallen und Ansprechpartnern.",
+          "wirkung": {
+            "an": "Eigentümer",
+            "text": "Die Empfehlung kann im Ausbildungsbetrieb als Vorlage für die Übergabe an Kirchengemeinden oder andere Eigentümer angeboten werden. Ob sie genutzt wird, entscheidet der Betrieb."
+          },
+          "material": {
+            "vorhanden": [
+              "Fachliteratur zu Raumklima und Denkmalpflege"
+            ],
+            "vorbereiten": [
+              "Fotos von Fassungsschäden",
+              "Gliederung einer Instandhaltungsempfehlung"
+            ]
+          },
+          "fehlvorstellungen": [
+            {
+              "vorstellung": "Nach der Restaurierung ist das Objekt für lange Zeit sicher.",
+              "klaerung": "Raumklima, Nutzung und Reinigung wirken weiter. Ohne Pflege und Kontrolle entstehen neue Schäden."
+            },
+            {
+              "vorstellung": "Warm heizen schützt die Ausstattung vor Feuchte.",
+              "klaerung": "Starkes Aufheizen trocknet Holz und Fassungen aus und führt zu Rissen. Gleichmäßige Bedingungen sind schonender."
+            }
+          ],
+          "aufgabe": {
+            "text": "Eine Gemeinde heizt ihre Kirche nur zum Gottesdienst schnell auf 20 Grad. Welche Empfehlung geben Sie?",
+            "erwartung": "Langsam und weniger stark heizen, Grundtemperatur halten, Luftfeuchte beobachten, nicht direkt auf Ausstattung blasen. Begründung: Schwankungen von Temperatur und Feuchte schädigen Holz und Fassungen."
+          },
+          "gestaltungskompetenz": [
+            {
+              "nr": 2,
+              "stufe": "ueberpruefbar",
+              "lern": "Die Lernenden denken die Entwicklung des Objekts über Jahrzehnte voraus."
+            },
+            {
+              "nr": 10,
+              "stufe": "gefoerdert",
+              "lern": "Die Lernenden verfassen eigenständig eine Empfehlung für Dritte."
+            }
+          ]
+        }
+      ],
+      "hinweis": "Im Rahmenlehrplan Lernfeld 12KD. In der Fachrichtung Kirchenmalerei und Denkmalpflege werden alle Lernfelder der Jahrgangsstufe 12 fachrichtungsspezifisch unterrichtet (LPR S. 19)."
+    }
+  ]
+}

@@ -6,7 +6,8 @@
     { "id": "wirtschaft", "name": "Wirtschaft und Verwaltung" },
     { "id": "gastgewerbe", "name": "Gastgewerbe" },
     { "id": "holztechnik", "name": "Holztechnik" },
-    { "id": "bautechnik", "name": "Bautechnik" }
+    { "id": "bautechnik", "name": "Bautechnik" },
+    { "id": "farbtechnik", "name": "Farbtechnik und Raumgestaltung" }
   ],
   "berufe": [
     {
@@ -164,6 +165,61 @@
       "status": "in-arbeit",
       "hinweis": "Jgst. 10 (Berufsgrundschuljahr Zimmerer) sowie Jgst. 11 und 12 aus der Lehrplanstrukturvorgabe 2026 (gültig ab 2027/28) erfasst.",
       "suchbegriffe": ["Zimmerer", "Zimmerin", "Zimmermann", "Holzbau", "Dach", "Dachstuhl", "Fachwerk", "Ausbaufacharbeiter", "BGJ Zimmerer", "BGJ Bau-Holz"]
+    },
+    {
+      "id": "maler-lackierer-ausbautechnik",
+      "name": "Maler/-in und Lackierer/-in, Fachrichtung Ausbautechnik und Oberflächengestaltung",
+      "berufsfeld": "farbtechnik",
+      "datei": "berufe/maler-lackierer-ausbautechnik.json",
+      "bericht": "berichte/maler-lackierer-ausbautechnik.pdf",
+      "grundstufe": null,
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 12 erfasst (LPR 2021). Gemeinsame LPR mit vier weiteren Fachrichtungen, LF 1 bis 8 für alle gleich.",
+      "suchbegriffe": ["Maler", "Malerin", "Lackierer", "Lackiererin", "Maler und Lackierer", "Ausbautechnik", "Trockenbau", "Montage"]
+    },
+    {
+      "id": "maler-lackierer-bauten-korrosionsschutz",
+      "name": "Maler/-in und Lackierer/-in, Fachrichtung Bauten- und Korrosionsschutz",
+      "berufsfeld": "farbtechnik",
+      "datei": "berufe/maler-lackierer-bauten-korrosionsschutz.json",
+      "bericht": "berichte/maler-lackierer-bauten-korrosionsschutz.pdf",
+      "grundstufe": null,
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 12 erfasst (LPR 2021). Gemeinsame LPR mit vier weiteren Fachrichtungen, LF 1 bis 8 für alle gleich.",
+      "suchbegriffe": ["Maler", "Malerin", "Lackierer", "Lackiererin", "Maler und Lackierer", "Korrosionsschutz", "Betonschutz", "Bautenschutz"]
+    },
+    {
+      "id": "maler-lackierer-energieeffizienz",
+      "name": "Maler/-in und Lackierer/-in, Fachrichtung Energieeffizienz- und Gestaltungstechnik",
+      "berufsfeld": "farbtechnik",
+      "datei": "berufe/maler-lackierer-energieeffizienz.json",
+      "bericht": "berichte/maler-lackierer-energieeffizienz.pdf",
+      "grundstufe": null,
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 12 erfasst (LPR 2021). Gemeinsame LPR mit vier weiteren Fachrichtungen, LF 1 bis 8 für alle gleich.",
+      "suchbegriffe": ["Maler", "Malerin", "Lackierer", "Lackiererin", "Maler und Lackierer", "Energieeffizienz", "Wärmedämmung", "WDVS"]
+    },
+    {
+      "id": "maler-lackierer-gestaltung-instandhaltung",
+      "name": "Maler/-in und Lackierer/-in, Fachrichtung Gestaltung und Instandhaltung",
+      "berufsfeld": "farbtechnik",
+      "datei": "berufe/maler-lackierer-gestaltung-instandhaltung.json",
+      "bericht": "berichte/maler-lackierer-gestaltung-instandhaltung.pdf",
+      "grundstufe": null,
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 12 erfasst (LPR 2021). Gemeinsame LPR mit vier weiteren Fachrichtungen, LF 1 bis 8 für alle gleich.",
+      "suchbegriffe": ["Maler", "Malerin", "Lackierer", "Lackiererin", "Maler und Lackierer", "Raumgestaltung", "Gestaltung", "Instandhaltung"]
+    },
+    {
+      "id": "maler-lackierer-kirchenmalerei",
+      "name": "Maler/-in und Lackierer/-in, Fachrichtung Kirchenmalerei und Denkmalpflege",
+      "berufsfeld": "farbtechnik",
+      "datei": "berufe/maler-lackierer-kirchenmalerei.json",
+      "bericht": "berichte/maler-lackierer-kirchenmalerei.pdf",
+      "grundstufe": null,
+      "status": "in-arbeit",
+      "hinweis": "Jgst. 10 bis 12 erfasst (LPR 2021). Gemeinsame LPR mit vier weiteren Fachrichtungen, LF 1 bis 8 für alle gleich.",
+      "suchbegriffe": ["Maler", "Malerin", "Lackierer", "Lackiererin", "Maler und Lackierer", "Kirchenmaler", "Denkmalpflege", "Vergolder"]
     }
   ]
 }
